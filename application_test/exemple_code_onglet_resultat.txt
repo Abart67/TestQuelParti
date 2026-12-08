@@ -1,0 +1,504 @@
+Ceci est un exemple de code pour l'onglet "résultat".
+
+
+import json
+import math
+import streamlit as st
+import streamlit.components.v1 as components
+
+st.set_page_config(page_title="Votre profil politique", layout="centered")
+
+st.markdown(
+    """
+    <style>
+    .block-container {
+        max-width: 560px;
+        padding-top: 1.5rem;
+        padding-bottom: 2.5rem;
+    }
+    .subtitle {
+        color: #5a6275;
+        font-size: 0.95rem;
+        margin-top: -0.6rem;
+        margin-bottom: 1.1rem;
+    }
+    .family-card {
+        background: #eefaf2;
+        border: 1px solid #ccebd7;
+        border-radius: 14px;
+        padding: 14px 16px;
+        margin-bottom: 1.2rem;
+    }
+    .family-kicker {
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        color: #166534;
+        text-transform: uppercase;
+        margin-bottom: 4px;
+    }
+    .family-name {
+        font-size: 1.35rem;
+        font-weight: 800;
+        color: #14532d;
+        margin-bottom: 6px;
+    }
+    .family-desc {
+        font-size: 0.9rem;
+        line-height: 1.45;
+        color: #243b2e;
+        margin: 0;
+    }
+    .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 1rem;
+    }
+    .kpi-card {
+        background: #fff;
+        border: 1px solid #e5e8f0;
+        border-radius: 12px;
+        padding: 10px;
+    }
+    .kpi-top {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 4px;
+    }
+    .kpi-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 28px;
+        height: 22px;
+        padding: 0 7px;
+        border-radius: 999px;
+        color: #fff;
+        font-size: 0.72rem;
+        font-weight: 700;
+    }
+    .kpi-score {
+        font-size: 1.1rem;
+        font-weight: 800;
+        color: #111827;
+    }
+    .kpi-label {
+        font-size: 0.72rem;
+        color: #6b7280;
+        line-height: 1.25;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+
+def to_percent(note: float, min_note: float = 1.0, max_note: float = 5.0) -> float:
+    pct = ((float(note) - min_note) / (max_note - min_note)) * 100.0
+    return max(0.0, min(100.0, pct))
+
+
+def proximite_manhattan(
+    scores_vous: dict[str, float],
+    scores_parti: dict[str, float],
+    axes_ids: list[str],
+    min_note: float = 1.0,
+    max_note: float = 5.0,
+) -> float:
+    ecart_max = (max_note - min_note) * len(axes_ids)
+    distance = sum(abs(float(scores_vous[k]) - float(scores_parti[k])) for k in axes_ids)
+    return round(max(0.0, 1.0 - distance / ecart_max) * 100.0)
+
+
+def niveaux_empilement(scores_pct: list[float], seuil_pct: float) -> tuple[int, int]:
+    placed = []
+    max_haut = 0
+    max_bas = 0
+    for pct in sorted(scores_pct):
+        level = 0
+        while any(abs(item["pct"] - pct) < seuil_pct and item["level"] == level for item in placed):
+            level += 1
+        placed.append({"pct": pct, "level": level})
+        if level > 0:
+            rang = math.ceil(level / 2)
+            if level % 2 == 1:
+                max_haut = max(max_haut, rang)
+            else:
+                max_bas = max(max_bas, rang)
+    return max_haut, max_bas
+
+
+def estimer_hauteur_axes(axes: list[dict], partis: list[dict], vous: dict[str, float]) -> int:
+    step_y = 26
+    total = 20
+    for axe in axes:
+        pcts = [to_percent(vous[axe["id"]])] + [
+            to_percent(p["scores"][axe["id"]]) for p in partis if axe["id"] in p["scores"]
+        ]
+        haut, bas = niveaux_empilement(pcts, seuil_pct=15.0)
+        total += 44 + (18 + haut * step_y) + (18 + bas * step_y) + 12
+    return total
+
+
+def afficher_axes(axes: list[dict], partis: list[dict], vous: dict[str, float]):
+    payload = json.dumps({"axes": axes, "partis": partis, "vous": vous}, ensure_ascii=False)
+    hauteur_init = estimer_hauteur_axes(axes, partis, vous)
+
+    html = f"""
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {{ box-sizing: border-box; }}
+        body {{
+            margin: 0;
+            padding: 2px 0 8px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: #111827;
+            background: transparent;
+        }}
+        .axis-card {{
+            background: #fff;
+            border: 1px solid #e5e8f0;
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 12px;
+        }}
+        .axis-title {{
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }}
+        .axis-row {{
+            display: grid;
+            grid-template-columns: 82px minmax(0, 1fr) 82px;
+            align-items: center;
+            gap: 8px;
+        }}
+        .pole {{
+            font-size: 11px;
+            color: #5a6275;
+            line-height: 1.25;
+        }}
+        .pole.right {{ text-align: right; }}
+        .stage {{
+            position: relative;
+            margin: 0 10px;
+        }}
+        .track {{
+            position: relative;
+            height: 6px;
+            border-radius: 999px;
+            background: #dce2ec;
+        }}
+        .dot {{
+            position: absolute;
+            top: 50%;
+            min-width: 30px;
+            height: 22px;
+            padding: 0 7px;
+            border-radius: 999px;
+            border: 2px solid #fff;
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+            white-space: nowrap;
+            cursor: pointer;
+        }}
+        .dot.vous {{
+            z-index: 5;
+            padding: 0 8px;
+        }}
+        .detail {{
+            margin-top: 8px;
+            padding: 7px 10px;
+            border-radius: 8px;
+            background: #f4f6fa;
+            font-size: 12px;
+            color: #374151;
+            display: none;
+        }}
+        .detail.open {{ display: block; }}
+    </style>
+    </head>
+    <body>
+        <div id="axes"></div>
+        <script>
+            const data = {payload};
+            const axesEl = document.getElementById("axes");
+
+            function toPercent(note) {{
+                return Math.max(0, Math.min(100, ((Number(note) - 1) / 4) * 100));
+            }}
+
+            function resizeIframe() {{
+                const h = Math.ceil(document.documentElement.scrollHeight) + 6;
+                if (window.frameElement) {{
+                    window.frameElement.style.height = `${{h}}px`;
+                }}
+            }}
+
+            function render() {{
+                axesEl.innerHTML = "";
+                const width = document.documentElement.clientWidth || 360;
+                const trackWidth = Math.max(120, width - 216);
+                const seuilPct = Math.max(10, (48 / trackWidth) * 100);
+                const stepY = 26;
+
+                data.axes.forEach((axe) => {{
+                    const card = document.createElement("div");
+                    card.className = "axis-card";
+                    card.innerHTML = `
+                        <div class="axis-title">${{axe.theme}}</div>
+                        <div class="axis-row">
+                            <div class="pole">${{axe.gauche}}</div>
+                            <div class="stage"><div class="track"></div></div>
+                            <div class="pole right">${{axe.droite}}</div>
+                        </div>
+                        <div class="detail"></div>
+                    `;
+
+                    const stage = card.querySelector(".stage");
+                    const track = card.querySelector(".track");
+                    const detail = card.querySelector(".detail");
+
+                    const points = [
+                        {{
+                            id: "vous",
+                            sigle: "Vous",
+                            nom: "Votre position",
+                            couleur: "#e11d74",
+                            isVous: true,
+                            pct: toPercent(data.vous[axe.id]),
+                        }},
+                        ...data.partis
+                            .filter((p) => axe.id in p.scores)
+                            .map((p) => ({{
+                                ...p,
+                                isVous: false,
+                                pct: toPercent(p.scores[axe.id]),
+                            }})),
+                    ].sort((a, b) => a.pct - b.pct);
+
+                    const placed = [];
+                    let maxHaut = 0;
+                    let maxBas = 0;
+
+                    points.forEach((pt) => {{
+                        let level = 0;
+                        while (placed.some((item) => Math.abs(item.pct - pt.pct) < seuilPct && item.level === level)) {{
+                            level += 1;
+                        }}
+                        placed.push({{ pct: pt.pct, level }});
+
+                        let offsetY = 0;
+                        if (level > 0) {{
+                            const rang = Math.ceil(level / 2);
+                            if (level % 2 === 1) {{
+                                maxHaut = Math.max(maxHaut, rang);
+                                offsetY = -rang * stepY;
+                            }} else {{
+                                maxBas = Math.max(maxBas, rang);
+                                offsetY = rang * stepY;
+                            }}
+                        }}
+
+                        const dot = document.createElement("div");
+                        dot.className = pt.isVous ? "dot vous" : "dot";
+                        dot.textContent = pt.sigle;
+                        dot.style.background = pt.couleur;
+dot.style.left = ${{pt.pct}}%;
+dot.style.marginTop = ${{offsetY}}px;
+dot.addEventListener("click", () => {{
+detail.textContent = ${{pt.nom}} — ${{axe.theme}};
+detail.classList.add("open");
+resizeIframe();
+}});
+track.appendChild(dot);
+}});
+stage.style.paddingTop = ${{18 + maxHaut * stepY}}px;
+stage.style.paddingBottom = ${{18 + maxBas * stepY}}px;
+axesEl.appendChild(card);
+}});
+resizeIframe();
+}}
+render();
+new ResizeObserver(() => render()).observe(document.body);
+
+
+
+"""
+components.html(html, height=hauteur_init, scrolling=False)
+def afficher_radar(partis_avec_score: list[dict]):
+payload = json.dumps(partis_avec_score, ensure_ascii=False)
+html = f"""
+
+
+
+
+
+body {{
+margin: 0;
+padding: 4px 0;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+background: transparent;
+}}
+.card {{
+background: #fff;
+border: 1px solid #e5e8f0;
+border-radius: 12px;
+padding: 12px;
+text-align: center;
+}}
+svg {{
+width: 100%;
+max-width: 340px;
+height: auto;
+display: block;
+margin: 0 auto;
+}}
+.caption {{
+font-size: 12px;
+color: #5a6275;
+margin-top: 6px;
+}}
+
+
+
+
+
+Plus la pointe s'éloigne du centre, plus la proximité (Manhattan) est élevée.
+
+
+const items = {payload};
+const svg = document.getElementById("radar");
+const ns = "w3.org";
+const cx = 170, cy = 160, maxR = 108;
+const n = items.length;
+function el(tag, attrs, text) {{
+const node = document.createElementNS(ns, tag);
+Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
+if (text !== undefined) node.textContent = text;
+return node;
+}}
+function pointAt(i, ratio) {{
+const angle = -Math.PI / 2 + (2 * Math.PI * i) / n;
+return [cx + Math.cos(angle) * maxR * ratio, cy + Math.sin(angle) * maxR * ratio];
+}}
+[0.25, 0.5, 0.75, 1].forEach((r) => {{
+const pts = items.map((_, i) => pointAt(i, r).join(",")).join(" ");
+svg.appendChild(el("polygon", {{
+points: pts,
+fill: "none",
+stroke: "#e5e8f0",
+"stroke-width": 1
+}}));
+}});
+items.forEach((item, i) => {{
+const [x, y] = pointAt(i, 1);
+svg.appendChild(el("line", {{
+x1: cx, y1: cy, x2: x, y2: y,
+stroke: "#dce2ec", "stroke-width": 1
+}}));
+const [lx, ly] = pointAt(i, 1.24);
+svg.appendChild(el("text", {{
+x: lx, y: ly + 4,
+"text-anchor": "middle",
+"font-size": 12,
+"font-weight": 700,
+fill: "#111827"
+}}, ${{item.sigle}} (${{item.proximite}}%)));
+}});
+const poly = items.map((item, i) => pointAt(i, item.proximite / 100).join(",")).join(" ");
+svg.appendChild(el("polygon", {{
+points: poly,
+fill: "rgba(225, 29, 116, 0.18)",
+stroke: "#e11d74",
+"stroke-width": 2.5
+}}));
+items.forEach((item, i) => {{
+const [px, py] = pointAt(i, item.proximite / 100);
+svg.appendChild(el("circle", {{
+cx: px, cy: py, r: 5,
+fill: item.couleur,
+stroke: "#fff",
+"stroke-width": 2
+}}));
+}});
+
+
+
+"""
+components.html(html, height=375, scrolling=False)
+axes = [
+{"id": "eco", "theme": "Économie & Social", "gauche": "Gauche", "droite": "Droite"},
+{"id": "ecol", "theme": "Écologie & Climat", "gauche": "Priorité", "droite": "Secondaire"},
+{"id": "etat", "theme": "Institutions & État", "gauche": "Décentralisé", "droite": "Centralisé"},
+{"id": "ue", "theme": "Europe & Souveraineté", "gauche": "Souverainisme", "droite": "Intégration"},
+{"id": "sp", "theme": "Services publics", "gauche": "Renforcement", "droite": "Privatisation"},
+]
+vous = {"eco": 2.1, "ecol": 1.8, "etat": 2.4, "ue": 2.8, "sp": 1.7}
+partis = [
+{"id": "pa", "sigle": "PA", "nom": "Parti A (fictif)", "couleur": "#c93b3b", "scores": {"eco": 1.6, "ecol": 2.2, "etat": 2.4, "ue": 1.8, "sp": 1.7}},
+{"id": "pc", "sigle": "PC", "nom": "Parti C (fictif)", "couleur": "#16a34a", "scores": {"eco": 2.1, "ecol": 1.8, "etat": 2.0, "ue": 3.4, "sp": 2.2}},
+{"id": "pe", "sigle": "PE", "nom": "Parti E (fictif)", "couleur": "#7c3aed", "scores": {"eco": 2.6, "ecol": 3.0, "etat": 2.9, "ue": 3.4, "sp": 2.9}},
+{"id": "pb", "sigle": "PB", "nom": "Parti B (fictif)", "couleur": "#2563eb", "scores": {"eco": 3.1, "ecol": 3.4, "etat": 3.3, "ue": 3.9, "sp": 3.4}},
+{"id": "pd", "sigle": "PD", "nom": "Parti D (fictif)", "couleur": "#ea580c", "scores": {"eco": 3.9, "ecol": 4.2, "etat": 4.1, "ue": 2.4, "sp": 4.2}},
+]
+axes_ids = [a["id"] for a in axes]
+for parti in partis:
+parti["proximite"] = proximite_manhattan(vous, parti["scores"], axes_ids)
+top3 = sorted(partis, key=lambda p: p["proximite"], reverse=True)[:3]
+st.title("Votre profil politique")
+st.markdown('Résultats de votre test de positionnement', unsafe_allow_html=True)
+st.markdown(
+"""
+
+Votre famille politique
+Gauche de rupture
+Vos réponses indiquent un fort engagement pour la redistribution sociale,
+la planification écologique et la démocratisation des institutions.
+""",
+unsafe_allow_html=True,
+)
+st.subheader("Partis les plus proches")
+kpi_html = "".join(
+f"""
+
+
+{p['sigle']}
+{p['proximite']} %
+
+Proximité (Manhattan)
+
+"""
+for p in top3
+)
+st.markdown(f'{kpi_html}', unsafe_allow_html=True)
+tab_axes, tab_radar = st.tabs(["Axes par thème", "Radar de proximité"])
+with tab_axes:
+afficher_axes(axes, partis, vous)
+with tab_radar:
+afficher_radar(partis)
+
+### Points à surveiller à l'intégration
+* **Grille CSS plutôt que `st.columns(3)`.** Sur téléphone, `st.columns(3)` empile les colonnes verticalement ; `.kpi-grid` les garde côte à côte.
+* **Onglet caché au chargement.** `ResizeObserver` recalcule la hauteur dès que l'onglet devient visible.
+* **Classification séparée.** Branchez votre modèle (k-means, règles ou arbre) sur la variable affichée dans `.family-name` : la distance de Manhattan ne sert ici qu'à classer les partis.
+
+<FollowUp>
+Si vous branchez vos vraies données, dites-moi :
+
+* Si certains thèmes ont un **poids différent** dans la distance de Manhattan
+* Si le radar doit afficher **tous les partis** ou seulement les `5` ou `6` plus proches
+* Le **format de sortie** de votre classifieur (label seul ou probabilités par famille)
+</FollowUp>
