@@ -50,10 +50,10 @@ ABBR = {
 NAMES = {v: k for k, v in ABBR.items()}
 
 COLORS = {
-    "LO": "#7f1d1d", "LFI": "#dc2626", "PCF": "#c2410c", "ECO": "#16a34a",
-    "PP": "#0d9488", "LFH": "#0891b2", "REN": "#d97706", "HOR": "#2563eb",
-    "LR": "#1e3a8a", "NE": "#7c3aed", "DLF": "#475569", "RN": "#1e293b",
-    "REC": "#64748b",
+    "LO": "#7f1d1d", "LFI": "#CD5CCF", "PCF": "#ff0037", "ECO": "#16a34a",
+    "PP": "#987f00", "LFH": "#600085", "REN": "#ff8800", "HOR": "#0026FF",
+    "LR": "#3388FF", "NE": "#545454", "DLF": "#0090A0", "RN": "#09005e",
+    "REC": "#000000",
 }
 VOUS_COLOR = "#e11d74"
 
@@ -95,7 +95,7 @@ QUESTIONS = [
   "question": "Quelle orientation la politique fiscale devrait-elle privilégier concernant les hauts revenus, les grandes fortunes et les patrimoines importants ?",
   "modalites": {
    "A": [
-    "Rupture avec l'accumulation capitaliste",
+    "Rupture avec le capitalisme",
     "remettre en cause la concentration des grandes fortunes par des taux confiscatoires sur les très hauts revenus et héritages, voire par l'expropriation des grands groupes privés."
    ],
    "B": [
