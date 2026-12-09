@@ -61,19 +61,32 @@ VOUS_COLOR = "#e11d74"
 # des codes des questions qui le composent, ramenés sur une échelle de 1 à 5.
 AXES = [
     {"id": "eco", "theme": "Économie et Social", "csv": "Économie et Social", "questions": [1, 2, 3, 4],
-     "gauche": "Rupture avec le capitalisme", "droite": "Libéralisme économique"},
+     "gauche": "Rupture avec le capitalisme", "droite": "Libéralisme économique",
+     "tend_bas": "redistributive", "tend_haut": "libérale"},
     {"id": "soc", "theme": "Sociétal et Culturel", "csv": "Sociétal et Culturel", "questions": [5, 6, 7, 8],
-     "gauche": "Transformation sociale", "droite": "Normes traditionnelles"},
+     "gauche": "Transformation sociale", "droite": "Normes traditionnelles",
+     "tend_bas": "progressiste", "tend_haut": "conservatrice"},
     {"id": "ecol", "theme": "Écologie", "csv": "Écologie", "questions": [9],
-     "gauche": "Bifurcation écologique", "droite": "Allègement des normes"},
+     "gauche": "Bifurcation écologique", "droite": "Allègement des normes",
+     "tend_bas": "écologiste", "tend_haut": "productiviste"},
     {"id": "reg", "theme": "Régalien", "csv": "Régalien", "questions": [10, 11, 12, 15],
-     "gauche": "Prévention et contre-pouvoirs", "droite": "Fermeté et autorité"},
+     "gauche": "Prévention et contre-pouvoirs", "droite": "Fermeté et autorité",
+     "tend_bas": "préventive", "tend_haut": "sécuritaire"},
     {"id": "int", "theme": "International", "csv": "International", "questions": [13, 14],
-     "gauche": "Souverainisme, non-alignement", "droite": "Alliances et intégration"},
+     "gauche": "Souverainisme, non-alignement", "droite": "Alliances et intégration",
+     "tend_bas": "souverainiste", "tend_haut": "intégrationniste"},
 ]
 THEME_OF_Q = {f"Q{n}": a["theme"] for a in AXES for n in a["questions"]}
 
-PAGES = ["Questionnaire", "Résultats", "Profil des partis", "Méthodologie"]
+PAGES = ["Accueil", "Questionnaire", "Résultats", "Profil des partis", "Méthodologie"]
+
+# Intitulés abrégés des questions (tableau comparatif de la page d'un parti).
+SHORT_Q = {
+    "Q1": "Fiscalité", "Q2": "Capitalisme", "Q3": "Services publics", "Q4": "Droit du travail",
+    "Q5": "Minorités et normes", "Q6": "Immigration", "Q7": "Audiovisuel public", "Q8": "Culture",
+    "Q9": "Transition écologique", "Q10": "Politique pénale", "Q11": "Justice", "Q12": "Sécurité",
+    "Q13": "Défense", "Q14": "Union européenne", "Q15": "Institutions",
+}
 
 QUESTIONS = [
  {
@@ -645,6 +658,41 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .st-key-quiz [data-testid="stRadio"] label:has(input:checked){border-color:#e11d74;background:#fdf2f8;}
 .st-key-quiz_nav [data-testid="stHorizontalBlock"]{flex-wrap:nowrap !important;gap:.5rem !important;}
 .st-key-quiz_nav [data-testid="stColumn"],.st-key-quiz_nav [data-testid="column"]{min-width:0 !important;flex:1 1 0 !important;width:auto !important;}
+.family-pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 0;}
+.family-pills-label{font-size:.85rem;color:#243b2e;margin-right:2px;}
+.family-tend{font-size:.9rem;color:#14532d;margin:8px 0 0;}
+.pc-vous{background:#e11d74 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Ccircle cx='12' cy='8' r='4.2'/%3E%3Cpath d='M4 21c0-4.4 3.6-7.5 8-7.5s8 3.1 8 7.5z'/%3E%3C/svg%3E") center/14px 14px no-repeat;}
+.pc-axis{background:#fff;border:1px solid #e5e8f0;border-radius:12px;padding:12px;margin-bottom:12px;color:#111827;}
+.pc-axis-title{font-size:14px;font-weight:700;margin-bottom:6px;}
+.pc-axis-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"l s r";align-items:center;gap:8px;}
+.pc-pole{font-size:11px;color:#5a6275;line-height:1.25;max-width:92px;}
+.pc-pole.l{grid-area:l;} .pc-pole.r{grid-area:r;text-align:right;}
+.pc-stage{grid-area:s;position:relative;margin:0 24px;}
+.pc-track{position:relative;height:6px;border-radius:999px;background:#dce2ec;}
+.pc-dot{position:absolute;top:50%;height:22px;padding:0 7px;box-sizing:border-box;border-radius:999px;border:2px solid #fff;color:#fff;font-size:11px;font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center;transform:translate(-50%,-50%);box-shadow:0 2px 5px rgba(0,0,0,.18);white-space:nowrap;}
+.pc-dot.pc-vous{z-index:5;width:30px;padding:0;}
+.pc-detail{margin-top:8px;font-size:12px;color:#374151;}
+.pc-detail summary{cursor:pointer;color:#5a6275;}
+.pc-items{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:8px;}
+.pc-item{display:inline-flex;align-items:center;gap:4px;font-size:12px;}
+.pc-chip{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:20px;padding:0 6px;border-radius:999px;color:#fff;font-size:11px;font-weight:700;}
+.pc-chip.pc-vous{width:30px;padding:0;}
+@media (max-width:479px){
+  .pc-axis-row{grid-template-columns:1fr 1fr;grid-template-areas:"s s" "l r";row-gap:4px;}
+  .pc-pole{max-width:none;}
+  .pc-stage{margin:0 26px;}
+}
+.pc-bars{background:#fff;border:1px solid #e5e8f0;border-radius:12px;padding:6px 12px;color:#111827;}
+.pc-bar-row{display:grid;grid-template-columns:46px minmax(0,1fr) 48px;align-items:center;gap:10px;padding:7px 0;}
+.pc-bar-row + .pc-bar-row{border-top:1px solid #f0f2f7;}
+.pc-bar-row .kpi-pill{width:100%;}
+.pc-bar-name{font-size:12px;color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:3px;}
+.pc-bar-track{height:10px;border-radius:999px;background:#eef1f6;overflow:hidden;}
+.pc-bar-fill{height:100%;border-radius:999px;}
+.pc-bar-val{font-size:14px;font-weight:800;text-align:right;}
+.legend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 16px;margin-bottom:.5rem;}
+.legend-item{display:flex;align-items:center;gap:10px;font-size:.92rem;}
+.legend-item .kpi-pill{min-width:46px;}
 @media (max-width:768px){.st-key-vtest_block{display:none !important;}}
 </style>
 """
@@ -664,7 +712,7 @@ if POSITIONS is None:
 # ------------------------------------------------------------
 def init_state():
     ss = st.session_state
-    ss.setdefault("nav", "Questionnaire")
+    ss.setdefault("nav", "Accueil")
     ss.setdefault("answers", {})
     ss.setdefault("q_idx", 0)
     ss.setdefault("validated", False)
@@ -791,162 +839,122 @@ def scroll_to_top():
 # ------------------------------------------------------------
 # Composants visuels (HTML/JS dans des iframes : pas de zoom ni de déplacement)
 # ------------------------------------------------------------
-AXES_HTML = """
-<!DOCTYPE html><html><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-*{box-sizing:border-box;}
-body{margin:0;padding:2px 0 8px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#111827;background:transparent;}
-.axis-card{background:#fff;border:1px solid #e5e8f0;border-radius:12px;padding:12px;margin-bottom:12px;}
-.axis-title{font-size:14px;font-weight:700;margin-bottom:6px;}
-.axis-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"l s r";align-items:center;gap:8px;}
-.pole{font-size:11px;color:#5a6275;line-height:1.25;max-width:92px;}
-.pole.left{grid-area:l;} .pole.right{grid-area:r;text-align:right;}
-.stage{grid-area:s;position:relative;margin:0 24px;}
-.track{position:relative;height:6px;border-radius:999px;background:#dce2ec;}
-.dot{position:absolute;top:50%;height:22px;padding:0 7px;border-radius:999px;border:2px solid #fff;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;transform:translate(-50%,-50%);box-shadow:0 2px 5px rgba(0,0,0,.18);white-space:nowrap;cursor:pointer;}
-.dot.vous{z-index:5;padding:0 8px;}
-.detail{margin-top:8px;padding:7px 10px;border-radius:8px;background:#f4f6fa;font-size:12px;color:#374151;display:none;}
-.detail.open{display:block;}
-@media (max-width:479px){
-  .axis-row{grid-template-columns:1fr 1fr;grid-template-areas:"s s" "l r";row-gap:4px;}
-  .pole{max-width:none;}
-  .stage{margin:0 26px;}
-}
-</style></head><body>
-<div id="axes"></div>
-<script>
-const data = __PAYLOAD__;
-const root = document.getElementById("axes");
-const STEP = 26;
-let lastW = -1;
-function pctOf(n){ return Math.max(0, Math.min(100, (Number(n) - 1) / 4 * 100)); }
-function pillW(p){ return p.isVous ? 62 : 18 + 7.4 * p.sigle.length; }
-function resize(){
-  const h = Math.ceil(document.documentElement.scrollHeight) + 4;
-  if (window.frameElement) window.frameElement.style.height = h + "px";
-}
-function render(){
-  root.innerHTML = "";
-  data.axes.forEach(function(axe){
-    const card = document.createElement("div");
-    card.className = "axis-card";
-    card.innerHTML = '<div class="axis-title">' + axe.theme + '</div>' +
-      '<div class="axis-row"><div class="pole left">' + axe.gauche + '</div>' +
-      '<div class="stage"><div class="track"></div></div>' +
-      '<div class="pole right">' + axe.droite + '</div></div><div class="detail"></div>';
-    root.appendChild(card);
-    const stage = card.querySelector(".stage"), track = card.querySelector(".track"), detail = card.querySelector(".detail");
-    const W = track.getBoundingClientRect().width || 200;
-    const pts = [];
-    if (data.vous) pts.push({sigle: "Vous", nom: "Votre position", couleur: "#e11d74", isVous: true, score: data.vous[axe.id]});
-    data.partis.forEach(function(p){ pts.push({sigle: p.sigle, nom: p.nom, couleur: p.couleur, isVous: false, score: p.scores[axe.id]}); });
-    const placed = []; let maxUp = 0, maxDown = 0;
-    pts.forEach(function(pt){
-      const x = pctOf(pt.score) / 100 * W, w = pillW(pt);
-      let level = 0;
-      while (placed.some(function(it){ return it.level === level && Math.abs(it.x - x) < (it.w + w) / 2 + 3; })) level++;
-      placed.push({x: x, w: w, level: level});
-      let off = 0;
-      if (level > 0) {
-        const rank = Math.ceil(level / 2);
-        if (level % 2 === 1) { maxUp = Math.max(maxUp, rank); off = -rank * STEP; }
-        else { maxDown = Math.max(maxDown, rank); off = rank * STEP; }
-      }
-      const dot = document.createElement("div");
-      dot.className = pt.isVous ? "dot vous" : "dot";
-      dot.textContent = pt.isVous ? "\\u{1F464} Vous" : pt.sigle;
-      dot.style.background = pt.couleur;
-      dot.style.left = pctOf(pt.score) + "%";
-      dot.style.marginTop = off + "px";
-      dot.title = pt.nom + " : " + Number(pt.score).toFixed(1) + " / 5";
-      dot.addEventListener("click", function(){
-        detail.textContent = pt.nom + " \\u2014 " + axe.theme + " : " + Number(pt.score).toFixed(1) + " / 5";
-        detail.classList.add("open"); resize();
-      });
-      track.appendChild(dot);
-    });
-    stage.style.paddingTop = (14 + maxUp * STEP) + "px";
-    stage.style.paddingBottom = (14 + maxDown * STEP) + "px";
-  });
-  resize();
-}
-render();
-new ResizeObserver(function(){
-  const w = Math.round(document.body.getBoundingClientRect().width);
-  if (w !== lastW) { lastW = w; render(); }
-}).observe(document.body);
-</script></body></html>
-"""
+AXIS_TRACK_W = 240.0  # largeur de piste supposée (px), prudente, pour décider de l'empilement
+AXIS_STEP = 26        # décalage vertical (px) d'un niveau d'empilement
 
-RADAR_HTML = """
-<!DOCTYPE html><html><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-body{margin:0;padding:4px 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:transparent;}
-.card{background:#fff;border:1px solid #e5e8f0;border-radius:12px;padding:8px;text-align:center;}
-svg{width:100%;height:auto;display:block;margin:0 auto;}
-.caption{font-size:12px;color:#5a6275;margin:2px 6px 6px;}
-</style></head><body>
-<div class="card"><svg id="radar" viewBox="0 0 360 350" role="img" aria-label="Radar de proximité"></svg>
-<div class="caption">Plus la pointe s'éloigne du centre, plus votre proximité avec ce parti est élevée.</div></div>
-<script>
-const items = __PAYLOAD__;
-const svg = document.getElementById("radar");
-const NS = "http://www.w3.org/2000/svg";
-const cx = 180, cy = 172, maxR = 100, n = items.length;
-function el(tag, attrs, text){
-  const node = document.createElementNS(NS, tag);
-  Object.keys(attrs).forEach(function(k){ node.setAttribute(k, attrs[k]); });
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
-function pointAt(i, ratio){
-  const a = -Math.PI / 2 + 2 * Math.PI * i / n;
-  return [cx + Math.cos(a) * maxR * ratio, cy + Math.sin(a) * maxR * ratio, a];
-}
-[0.25, 0.5, 0.75, 1].forEach(function(r){
-  svg.appendChild(el("polygon", {points: items.map(function(_, i){ return pointAt(i, r).slice(0, 2).join(","); }).join(" "), fill: "none", stroke: "#e5e8f0", "stroke-width": 1}));
-});
-items.forEach(function(it, i){
-  const p = pointAt(i, 1);
-  svg.appendChild(el("line", {x1: cx, y1: cy, x2: p[0], y2: p[1], stroke: "#dce2ec", "stroke-width": 1}));
-  const l = pointAt(i, 1.2), c = Math.cos(l[2]);
-  const anchor = c > 0.3 ? "start" : (c < -0.3 ? "end" : "middle");
-  const t = el("text", {x: l[0], y: l[1] - 2, "text-anchor": anchor, "font-size": 11, "font-weight": 700, fill: "#111827"});
-  t.appendChild(el("tspan", {x: l[0]}, it.sigle));
-  t.appendChild(el("tspan", {x: l[0], dy: 12, "font-weight": 400, "font-size": 10, fill: "#5a6275"}, it.proximite + " %"));
-  svg.appendChild(t);
-});
-svg.appendChild(el("polygon", {points: items.map(function(it, i){ return pointAt(i, it.proximite / 100).slice(0, 2).join(","); }).join(" "), fill: "rgba(225,29,116,0.18)", stroke: "#e11d74", "stroke-width": 2.5}));
-items.forEach(function(it, i){
-  const p = pointAt(i, it.proximite / 100);
-  const c = el("circle", {cx: p[0], cy: p[1], r: 5, fill: it.couleur, stroke: "#fff", "stroke-width": 2});
-  c.appendChild(el("title", {}, it.nom + " : " + it.proximite + " %"));
-  svg.appendChild(c);
-});
-</script></body></html>
-"""
+
+def _fmt(v):
+    return f"{v:.1f}".replace(".", ",")
+
+
+def pill(sig):
+    return f'<span class="kpi-pill" style="background:{COLORS[sig]}" title="{NAMES[sig]}">{sig}</span>'
+
+
+def axes_html(sigles, vous=None):
+    """Axes thématiques en HTML natif (pas d'iframe : la hauteur suit le contenu, rien ne se superpose)."""
+    cards = []
+    for a in AXES:
+        pts = []
+        if vous is not None:
+            pts.append({"sigle": None, "nom": "Vous", "score": float(vous[a["id"]]), "w": 30})
+        for s in sigles:
+            pts.append({"sigle": s, "nom": NAMES[s], "score": float(AXES_PARTIS.loc[s, a["id"]]),
+                        "w": 18 + 7.4 * len(s)})
+        placed, dots, up, down = [], [], 0, 0
+        for p in pts:  # « Vous » est placé en premier : il reste sur l'axe
+            pct = (p["score"] - 1) / 4 * 100
+            x = pct / 100 * AXIS_TRACK_W
+            level = 0
+            while any(o["level"] == level and abs(o["x"] - x) < (o["w"] + p["w"]) / 2 + 3 for o in placed):
+                level += 1
+            placed.append({"x": x, "w": p["w"], "level": level})
+            off = 0
+            if level:
+                rank = (level + 1) // 2
+                if level % 2:
+                    up, off = max(up, rank), -rank * AXIS_STEP
+                else:
+                    down, off = max(down, rank), rank * AXIS_STEP
+            title = f'{p["nom"]} : {_fmt(p["score"])} / 5'
+            if p["sigle"] is None:
+                dots.append(f'<span class="pc-dot pc-vous" style="left:{pct:.2f}%;margin-top:{off}px" title="{title}"></span>')
+            else:
+                dots.append(f'<span class="pc-dot" style="left:{pct:.2f}%;margin-top:{off}px;'
+                            f'background:{COLORS[p["sigle"]]}" title="{title}">{p["sigle"]}</span>')
+
+        def chip(p):
+            if p["sigle"] is None:
+                return '<span class="pc-chip pc-vous"></span>'
+            return f'<span class="pc-chip" style="background:{COLORS[p["sigle"]]}">{p["sigle"]}</span>'
+
+        detail = "".join(f'<span class="pc-item">{chip(p)}<b>{_fmt(p["score"])}</b></span>'
+                         for p in sorted(pts, key=lambda p: p["score"]))
+        cards.append(
+            '<div class="pc-axis">'
+            f'<div class="pc-axis-title">{a["theme"]}</div>'
+            '<div class="pc-axis-row">'
+            f'<div class="pc-pole l">{a["gauche"]}</div>'
+            f'<div class="pc-stage" style="padding:{14 + up * AXIS_STEP}px 0 {14 + down * AXIS_STEP}px">'
+            f'<div class="pc-track">{"".join(dots)}</div></div>'
+            f'<div class="pc-pole r">{a["droite"]}</div></div>'
+            f'<details class="pc-detail"><summary>Détail des scores (de 1 à 5)</summary>'
+            f'<div class="pc-items">{detail}</div></details>'
+            '</div>'
+        )
+    return "".join(cards)
 
 
 def show_axes(sigles, vous=None):
-    payload = {
-        "axes": [{k: a[k] for k in ("id", "theme", "gauche", "droite")} for a in AXES],
-        "partis": [
-            {"sigle": s, "nom": NAMES[s], "couleur": COLORS[s],
-             "scores": {a["id"]: float(AXES_PARTIS.loc[s, a["id"]]) for a in AXES}}
-            for s in sigles
-        ],
-        "vous": vous,
-    }
-    html = AXES_HTML.replace("__PAYLOAD__", json.dumps(payload, ensure_ascii=False))
-    embed_html(html, 150 * len(AXES))
+    st.markdown(axes_html(sigles, vous), unsafe_allow_html=True)
 
 
-def show_radar(prox):
-    items = [{"sigle": s, "nom": NAMES[s], "couleur": COLORS[s], "proximite": int(prox.loc[s, "proximite"])}
-             for s in PARTY_ORDER]
-    embed_html(RADAR_HTML.replace("__PAYLOAD__", json.dumps(items, ensure_ascii=False)), 400)
+def bars_html(prox):
+    """Classement de proximité en barres horizontales, du plus proche au moins proche."""
+    order = prox.assign(i=range(len(prox))).sort_values(["distance", "i"]).index
+    rows = "".join(
+        f'<div class="pc-bar-row">{pill(s)}<div><div class="pc-bar-name">{NAMES[s]}</div>'
+        f'<div class="pc-bar-track"><div class="pc-bar-fill" '
+        f'style="width:{int(prox.loc[s, "proximite"])}%;background:{COLORS[s]}"></div></div></div>'
+        f'<div class="pc-bar-val">{int(prox.loc[s, "proximite"])} %</div></div>'
+        for s in order
+    )
+    return f'<div class="pc-bars">{rows}</div>'
+
+
+def tendances(scores, family, exclude=None):
+    """Axes sur lesquels `scores` dépasse le plus haut (ou passe sous le plus bas) score de la famille."""
+    members = [s for s in CLASSES[CLASSES == family].index if s != exclude]
+    out = []
+    if not members:
+        return out
+    for a in AXES:
+        vals = AXES_PARTIS.loc[members, a["id"]]
+        v = float(scores[a["id"]])
+        if v > vals.max() + 1e-9:
+            out.append(a["tend_haut"])
+        elif v < vals.min() - 1e-9:
+            out.append(a["tend_bas"])
+    return out
+
+
+def family_card_html(kicker, family, intro, tend):
+    members = CLASSES[CLASSES == family].index
+    html = (f'<div class="family-card"><div class="family-kicker">{kicker}</div>'
+            f'<div class="family-name">{family} 🧭</div><p class="family-desc">{intro}</p>'
+            f'<div class="family-pills"><span class="family-pills-label">Partis de la famille :</span>'
+            f'{"".join(pill(s) for s in members)}</div>')
+    if tend:
+        html += f'<p class="family-tend"><b>Tendance</b> : {", ".join(tend)}</p>'
+    return html + "</div>"
+
+
+def code_label(v):
+    if pd.isna(v):
+        return "—"
+    if abs(v - round(v)) < 1e-9:
+        return chr(64 + int(round(v)))
+    return f"{chr(64 + int(np.floor(v)))}/{chr(64 + int(np.ceil(v)))}"
 
 
 def kpi_cards(prox, n=3):
@@ -1018,6 +1026,20 @@ def page_questionnaire():
                   on_click=next_q, key="btn_next")
 
 
+def page_home():
+    st.title("Cartographie politique")
+    st.write(f"Répondez à {len(QUESTIONS)} questions pour situer vos opinions par rapport à {len(PARTY_ORDER)} partis : "
+             "votre famille politique, les partis les plus proches de vous et votre position sur 5 grands thèmes.")
+    st.info("**Navigation** : touchez l'icône **»** (chevron) en haut à gauche de l'écran pour ouvrir la barre "
+            "latérale et passer d'une page à l'autre.")
+    st.button("Commencer le questionnaire", type="primary", width="stretch", on_click=goto,
+              args=("Questionnaire",), key="btn_start")
+    st.subheader("Les partis et leurs abréviations")
+    items = "".join(f'<div class="legend-item">{pill(s)}<span>{NAMES[s]}</span></div>' for s in PARTY_ORDER)
+    st.markdown(f'<div class="legend-grid">{items}</div>', unsafe_allow_html=True)
+    st.caption("Ce test est indicatif : il mesure une proximité d'opinions, il ne prédit pas un vote.")
+
+
 def page_results():
     ss = st.session_state
     if not ss.validated or ss.results is None:
@@ -1030,22 +1052,22 @@ def page_results():
     st.title("Votre profil politique")
     st.markdown('<div class="subtitle">Résultats de votre test de positionnement</div>', unsafe_allow_html=True)
 
-    members = ", ".join(CLASSES[CLASSES == res["family"]].index)
+    fam = res["family"]
     st.markdown(
-        f'<div class="family-card"><div class="family-kicker">Votre famille politique</div>'
-        f'<div class="family-name">{res["family"]} 🧭</div>'
-        f'<p class="family-desc">Vos réponses vous rapprochent de la famille « {res["family"]} », qui regroupe : {members}.</p></div>',
+        family_card_html("Votre famille politique", fam,
+                         f"Vos réponses vous rapprochent de la famille « {fam} ».",
+                         tendances(res["axes_vous"], fam)),
         unsafe_allow_html=True,
     )
     st.subheader("Partis les plus proches")
     kpi_cards(prox)
 
-    tab_axes, tab_radar = st.tabs(["Axes par thème", "Radar de proximité"])
+    tab_axes, tab_prox = st.tabs(["Axes par thème", "Toutes les proximités"])
     with tab_axes:
         show_axes(PARTY_ORDER, vous=res["axes_vous"])
-        st.caption("💡 Touchez une pastille pour afficher le nom du parti et son score.")
-    with tab_radar:
-        show_radar(prox)
+    with tab_prox:
+        st.caption("Du parti le plus proche au moins proche (indice de proximité, de 0 à 100 %).")
+        st.markdown(bars_html(prox), unsafe_allow_html=True)
 
     st.divider()
     st.subheader("Explorer une référence")
@@ -1061,12 +1083,24 @@ def page_profile():
     st.selectbox("Choisir un parti", PARTY_ORDER, key="profile_party", on_change=reset_profile_q,
                  format_func=lambda s: f"{NAMES[s]} ({s})")
     sig = ss.profile_party
-    line = f"**{NAMES[sig]} ({sig})** · famille « {CLASSES[sig]} »"
-    if ss.validated and ss.results is not None:
-        line += f" · proximité avec vous : **{int(ss.results['prox'].loc[sig, 'proximite'])} %**"
-    st.markdown(line)
+    fam = CLASSES[sig]
+    st.markdown(
+        family_card_html("Famille politique du parti", fam, f"{NAMES[sig]} fait partie de la famille « {fam} ».",
+                         tendances(AXES_PARTIS.loc[sig], fam, exclude=sig)),
+        unsafe_allow_html=True,
+    )
+    has_res = ss.validated and ss.results is not None
+    if has_res:
+        st.markdown(f"Proximité avec vous : **{int(ss.results['prox'].loc[sig, 'proximite'])} %**")
     with st.expander("Position du parti sur les 5 axes"):
-        show_axes([sig], vous=ss.results["axes_vous"] if ss.validated and ss.results else None)
+        show_axes([sig], vous=ss.results["axes_vous"] if has_res else None)
+    with st.expander("Tableau comparatif des positions par question"):
+        comp = pd.DataFrame({
+            "Question": [SHORT_Q[c] for c in QCODES],
+            NAMES[sig]: [code_label(POSITIONS.loc[sig, c]) for c in QCODES],
+            "Vous": [ss.answers.get(c, "—") if has_res else "—" for c in QCODES],
+        })
+        st.table(comp.set_index("Question"))
 
     n = len(QUESTIONS)
     i = ss.profile_q
@@ -1089,7 +1123,7 @@ def page_profile():
             if abs(value - round(value)) > 1e-9:
                 lo, hi = chr(64 + int(np.floor(value))), chr(64 + int(np.ceil(value)))
                 st.caption(f"Position intermédiaire entre {lo} et {hi}.")
-    if ss.validated and ss.answers.get(code):
+    if has_res and ss.answers.get(code):
         st.caption(f"Votre réponse : {ss.answers[code]}")
     with st.container(key="quiz_nav"):
         c1, c2 = st.columns(2)
@@ -1125,10 +1159,9 @@ proximité, pas une probabilité de vote ou d'adhésion.
 """
     )
 
-    st.subheader("Radar de proximité")
-    st.write("Chaque pointe du radar est un parti ; sa distance au centre est l'indice de proximité ci-dessus "
-             "(de 0 à 100). Les partis sont placés dans l'ordre de la matrice des distances (de l'extrême gauche "
-             "à l'extrême droite), pour que la forme du radar reste comparable d'un répondant à l'autre.")
+    st.subheader("Classement de proximité")
+    st.write("L'onglet « Toutes les proximités » affiche l'indice de proximité avec chacun des partis, en barres "
+             "horizontales, du plus proche au moins proche (de 0 à 100 %).")
 
     st.subheader("Familles de références")
     st.write("Les familles de partis ont été établies en amont par classification ascendante hiérarchique sur la "
@@ -1151,6 +1184,11 @@ proximité, pas une probabilité de vote ou d'adhésion.
     fam_df = pd.DataFrame({"Famille": FAMILIES,
                            "Partis": [", ".join(CLASSES[CLASSES == f].index) for f in FAMILIES]})
     st.dataframe(fam_df, hide_index=True, width="stretch")
+
+    st.subheader("Tendance")
+    st.write("La tendance signale un thème sur lequel le répondant (ou un parti, comparé aux autres partis de sa "
+             "famille) a un score plus élevé que tous les partis de la famille, ou plus bas que tous. Elle indique "
+             "alors dans quelle direction il se démarque de sa famille.")
 
     st.subheader("Thèmes qui distinguent les familles")
     eta = pd.DataFrame({
@@ -1202,7 +1240,7 @@ with st.sidebar:
     st.radio("Navigation", PAGES, key="nav", on_change=flag_scroll)
     st.caption("Votre positionnement face à 13 partis politiques.")
 
-{"Questionnaire": page_questionnaire, "Résultats": page_results,
+{"Accueil": page_home, "Questionnaire": page_questionnaire, "Résultats": page_results,
  "Profil des partis": page_profile, "Méthodologie": page_methodology}[st.session_state.nav]()
 
 if st.session_state.scroll_top:
