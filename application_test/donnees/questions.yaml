@@ -2,7 +2,7 @@
 #
 # Règles de rédaction (validées par le script scripts/valider.py) :
 #   - « question » : 120 caractères au plus (3 lignes sur un smartphone).
-#   - « libelle » d'une modalité : 95 caractères au plus (2 lignes), sans jargon.
+#   - « libelle » d'une modalité : 120 caractères au plus (3 lignes), sans jargon.
 #   - « detail » : précisions et exemples, affichés dans le déroulant « Plus de précisions ».
 #   - Les modalités sont ordonnées (A, B, C, D…) : A et la dernière lettre sont les deux
 #     pôles de l'axe du thème. L'ordre compte pour les calculs.
@@ -60,13 +60,13 @@ questions:
     question: À quel âge et comment partir à la retraite ?
     modalites:
       A:
-        libelle: Revenir à la retraite à 60 ans à taux plein
+        libelle: Retraite à 60 ans à taux plein, financée par des cotisations supplémentaires sur les revenus du capital.
         detail: >-
           Abroger la réforme de 2023 et rétablir la retraite à 60 ans avec 40 années de
           cotisation, financée par des cotisations supplémentaires (notamment sur les revenus du
           capital).
       B:
-        libelle: Revenir à 62 ans
+        libelle: Revenir à 62 ans, avec des départs anticipés pour les carrières longues et les métiers pénibles.
         detail: >-
           Annuler le report à 64 ans et revenir à 62 ans, avec des départs anticipés pour les
           carrières longues et les métiers pénibles.
@@ -89,15 +89,15 @@ questions:
     question: Comment financer les services publics face à la dette ?
     modalites:
       A:
-        libelle: Relance massive des services publics, quitte à creuser le déficit.
+        libelle: Relance massive et extension des services publics, quitte à creuser le déficit.
         detail: >-
           Embaucher massivement dans les services publics et augmenter les prestations, financé
           par de forts prélèvements sur les plus aisés, quitte à creuser le déficit et à ne pas
           respecter les règles budgétaires européennes.
       B:
-        libelle: Investir de manière ciblée dans les services publics financées par les plus hauts revenus en contenant la dette.
+        libelle: Investissements publics ciblés (santé, école et transition écologique)  en contenant la dette.
         detail: >-
-          Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées
+          Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées,
           financées par les plus hauts revenus.
       C:
         libelle: Réduire le déficit par des économies ciblées, sans hausse d'impôts
@@ -117,17 +117,16 @@ questions:
     question: Que faire du temps de travail et de l'aide aux demdaneurs d'emploi ?
     modalites:
       A:
-        libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC, renforcer les protections contre les licenciements
+        libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC et renforcer les protections contre les licenciements.
         detail: >-
           Réduire le temps de travail, augmenter fortement le salaire minimum, abroger les
           réformes de l'assurance chômage et renforcer les droits des salariés face aux
           licenciements.
       B:
-        libelle: Garder les 35 heures et mieux protéger les salariés et les chômeurs
+        libelle: Maintenir les 35 heures et les protections actuelles, et augmenter les salaires par la négociation de branche.
         detail: >-
-          Maintenir la durée légale, augmenter les salaires par la négociation, réduire le temps
-          de travail dans les métiers pénibles et revenir sur les réformes du chômage jugées trop
-          dures.
+          Maintenir la durée légale, augmenter les salaires par la négociation de branche plutôt que par
+          forte hausse du SMIC, réduire le temps de travail dans les métiers pénibles.
       C:
         libelle: Garder les 35 heures mais durcir les règles du chômage et des aides
         detail: >-
