@@ -89,16 +89,16 @@ questions:
     question: Comment financer les services publics face à la dette ?
     modalites:
       A:
-        libelle: Dépenser beaucoup plus pour les services publics, même au prix de plus de déficit
+        libelle: Relance massive des services publics, quitte à creuser le déficit.
         detail: >-
           Embaucher massivement dans les services publics et augmenter les prestations, financé
           par de forts prélèvements sur les plus aisés, quitte à creuser le déficit et à ne pas
           respecter les règles budgétaires européennes.
       B:
-        libelle: Investir dans les services publics, financé par plus d'impôts sur les plus aisés
+        libelle: Investir de manière ciblée dans les services publics financées par les plus hauts revenus en contenant la dette.
         detail: >-
-          Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées,
-          tout en réduisant progressivement le déficit.
+          Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées
+          financées par les plus hauts revenus.
       C:
         libelle: Réduire le déficit par des économies ciblées, sans hausse d'impôts
         detail: >-
@@ -114,10 +114,10 @@ questions:
     theme: eco
     titre_court: Travail et chômage
     titre: Travail et chômage
-    question: Que faire du temps de travail et de l'aide aux chômeurs ?
+    question: Que faire du temps de travail et de l'aide aux demdaneurs d'emploi ?
     modalites:
       A:
-        libelle: Travailler moins (vers 32 heures) et augmenter fortement le SMIC
+        libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC, renforcer les protections contre les licenciements
         detail: >-
           Réduire le temps de travail, augmenter fortement le salaire minimum, abroger les
           réformes de l'assurance chômage et renforcer les droits des salariés face aux
