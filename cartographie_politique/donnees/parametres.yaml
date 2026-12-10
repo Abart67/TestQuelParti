@@ -1,0 +1,112 @@
+# Paramètres de calcul. Chaque valeur est justifiée dans METHODOLOGIE.md.
+# Après toute modification : `python scripts/valider.py` (contrôles + rapport).
+
+# ------------------------------------------------------------------
+# 1. Poids des thèmes dans la distance (proximité et familles)
+# ------------------------------------------------------------------
+# Le poids d'un thème est réparti également entre ses questions, puis multiplié par
+# l'éventuel multiplicateur de la question (section 2). Les poids sont normalisés : seule
+# leur proportion compte. Justification : hiérarchie des préoccupations des électeurs
+# (sources L11, L12, L13) — le social, l'immigration et la sécurité dominent, l'environnement
+# et l'international viennent après.
+poids_themes:
+  eco: 1.0
+  soc: 1.0
+  reg: 1.0
+  ecol: 0.8
+  int: 0.6
+
+# ------------------------------------------------------------------
+# 2. Multiplicateurs par question (facultatif, 1.0 par défaut)
+# ------------------------------------------------------------------
+# À n'utiliser qu'avec une justification documentée (commentaire obligatoire).
+multiplicateurs_questions: {}
+#   Q8: 0.8   # exemple : question jugée moins saillante (source …)
+
+# ------------------------------------------------------------------
+# 3. Axes thématiques (visuels) et charges croisées
+# ------------------------------------------------------------------
+# Chaque question contribue à l'axe de son thème avec une charge de 1.
+# Une « charge croisée » fait aussi compter une réponse sur un autre axe.
+# Une charge négative signifie que la question est lue en sens inverse sur cet axe :
+# la dernière modalité (la plus restrictive) tire vers le pôle « gauche » de l'axe.
+# Justification : clivage transnational qui associe immigration, primauté du droit national
+# et rejet de l'intégration européenne (Hooghe et Marks 2018 ; CHES 2024 — sources L05, L06).
+charges_croisees:
+  - question: Q5      # immigration : restreindre = souveraineté nationale
+    axe: int
+    charge: -0.5
+    justification: L'immigration est au cœur du clivage transnational souveraineté / ouverture (L05, L06).
+  - question: Q14     # juges : primauté du droit national, sortie de la CEDH
+    axe: int
+    charge: -0.5
+    justification: La primauté du droit national sur le droit européen et la CEDH relève de la souveraineté (L05).
+
+axes:
+  eco:
+    gauche: Redistribution
+    droite: Libéralisme économique
+    tendance_bas: redistributive
+    tendance_haut: libérale
+  soc:
+    gauche: Progressisme
+    droite: Conservatisme
+    tendance_bas: progressiste
+    tendance_haut: conservatrice
+  ecol:
+    gauche: Bifurcation écologique
+    droite: Allègement des normes
+    tendance_bas: écologiste
+    tendance_haut: productiviste
+  reg:
+    gauche: Prévention et contre-pouvoirs
+    droite: Autorité
+    tendance_bas: préventive
+    tendance_haut: sécuritaire
+  int:
+    gauche: Souverainisme, non-alignement
+    droite: OTAN, intégration UE
+    tendance_bas: souverainiste
+    tendance_haut: euro-atlantiste
+
+# ------------------------------------------------------------------
+# 4. Familles de partis (classification ascendante hiérarchique)
+# ------------------------------------------------------------------
+classification:
+  methode: ward           # ward, average (lien moyen) ou complete (lien complet)
+  nb_familles: 5
+  # Une famille reçoit le nom dont le parti « ancre » fait partie. Chaque famille issue
+  # de la classification doit contenir exactement une ancre (contrôlé par valider.py).
+  familles:
+    - nom: Gauche de rupture
+      ancre: LFI
+      description: Rupture avec le capitalisme, forte redistribution, non-alignement.
+    - nom: Gauche réformiste et écologiste
+      ancre: ECO
+      description: Redistribution ciblée, priorité écologique, Europe intégrée.
+    - nom: Centre libéral
+      ancre: REN
+      description: Libéralisme économique, libéralisme culturel modéré, pro-européen.
+    - nom: Droite libérale et conservatrice
+      ancre: LR
+      description: Libéralisme économique, conservatisme, fermeté régalienne, Europe des nations.
+    - nom: Droite nationale et souverainiste
+      ancre: RN
+      description: Priorité nationale, souverainisme, protection sociale ciblée, fermeté régalienne.
+
+# ------------------------------------------------------------------
+# 5. Rattachement du répondant et « Profil hybride »
+# ------------------------------------------------------------------
+# Famille du répondant = famille du parti le plus proche (cohérence garantie).
+# « Profil hybride » si l'une des deux conditions est remplie :
+#   - écart : la famille suivante est presque aussi proche (écart de distance normalisée
+#     inférieur à `ecart_min`, sur une échelle de 0 à 1) ;
+#   - éloignement : même le parti le plus proche est loin (distance normalisée supérieure
+#     à `distance_max`).
+# Valeurs calibrées par simulation (`python scripts/calibrer_seuils.py`, décembre 2026) :
+# 97 % des profils cohérents bien classés, 86 % des profils contradictoires signalés.
+# Une distance de 0,20 correspond à une proximité de 80 % avec le parti le plus proche.
+# À recalibrer avec les réponses réelles des premiers utilisateurs.
+profil_hybride:
+  ecart_min: 0.01
+  distance_max: 0.20
