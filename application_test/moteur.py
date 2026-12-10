@@ -182,6 +182,16 @@ def valider(d: Donnees) -> tuple[list, list]:
     for c in d.params.get("charges_croisees", []) or []:
         if c["question"] not in d.qids or c["axe"] not in theme_ids:
             err.append(f"parametres.yaml : charge croisée invalide {c}")
+    for c in d.params.get("charges_modalites", []) or []:
+        try:
+            q = d.question(c["question"])
+            ok = (str(c["modalite"]).upper() in q["modalites"] and c["axe"] in theme_ids
+                  and 0.0 <= float(c["valeur"]) <= 1.0 and float(c["charge"]) >= 0.0)
+        except (KeyError, StopIteration, TypeError, ValueError):
+            ok = False
+        if not ok:
+            err.append(f"parametres.yaml : charge de modalité invalide {c} "
+                       "(question et modalité existantes, axe connu, valeur dans [0, 1], charge ≥ 0)")
     for t in theme_ids:
         if t not in d.params.get("axes", {}):
             err.append(f"parametres.yaml : libellés d'axe manquants pour {t}")
@@ -311,9 +321,33 @@ def matrice_charges(d: Donnees) -> pd.DataFrame:
     return L
 
 
+def charges_modalites(d: Donnees) -> list:
+    """Charges par modalité (parametres.yaml, `charges_modalites`) : un point supplémentaire
+    (`valeur` dans [0, 1]) ajouté à la moyenne d'un axe quand la réponse est exactement la
+    modalité indiquée. Une charge de 0 neutralise la règle."""
+    out = []
+    for c in d.params.get("charges_modalites") or []:
+        out.append({
+            "question": c["question"], "rang": LETTRES.index(str(c["modalite"]).upper()),
+            "axe": c["axe"], "valeur": float(c["valeur"]), "charge": float(c["charge"]),
+        })
+    return out
+
+
 def scores_bruts(d: Donnees, V: pd.DataFrame) -> pd.DataFrame:
-    """Moyenne pondérée par les charges des valeurs [0, 1] (questions non codées ignorées)."""
+    """Moyenne pondérée par les charges des valeurs [0, 1] (questions non codées ignorées).
+
+    Deux types de charges :
+      - charges de question (`charges_croisees`) : la valeur de la réponse compte sur l'axe
+        d'un autre thème, avec une charge (négative = lecture inversée) ;
+      - charges de modalité (`charges_modalites`) : une modalité précise ajoute un point de
+        valeur fixe à la moyenne de l'axe. Seule une réponse exactement égale à la modalité
+        déclenche la règle (une position intermédiaire comme « C/D » ne la déclenche pas).
+    """
     L = matrice_charges(d)
+    CM = charges_modalites(d)
+    # Rang choisi (0..k-1) retrouvé à partir de la valeur normalisée.
+    R = V[d.qids].to_numpy(float) * (d.nmod - 1)
     out = {}
     for a in L.columns:
         l = L[a].to_numpy(float)
@@ -324,6 +358,13 @@ def scores_bruts(d: Donnees, V: pd.DataFrame) -> pd.DataFrame:
         M = ~np.isnan(X)
         num = np.nansum(X * l, axis=1)
         den = (M * l).sum(axis=1)
+        for c in CM:
+            if c["axe"] != a:
+                continue
+            j = d.qids.index(c["question"])
+            actif = np.isclose(R[:, j], c["rang"])  # NaN -> False
+            num = num + np.where(actif, c["charge"] * c["valeur"], 0.0)
+            den = den + np.where(actif, c["charge"], 0.0)
         out[a] = np.where(den > 0, num / np.where(den > 0, den, 1), np.nan)
     return pd.DataFrame(out, index=V.index)
 

@@ -35,12 +35,30 @@ multiplicateurs_questions: {}
 charges_croisees:
   - question: Q5      # immigration : restreindre = souveraineté nationale
     axe: int
-    charge: -0.5
+    charge: 0       # neutralisée (valeur précédente : -0.5)
     justification: L'immigration est au cœur du clivage transnational souveraineté / ouverture (L05, L06).
   - question: Q14     # juges : primauté du droit national, sortie de la CEDH
     axe: int
-    charge: -0.5
+    charge: 0       # neutralisée (valeur précédente : -0.5)
     justification: La primauté du droit national sur le droit européen et la CEDH relève de la souveraineté (L05).
+
+# Charges par modalité (généralisation des charges croisées) :
+# quand une réponse est exactement la modalité indiquée, un point supplémentaire est ajouté à
+# la moyenne de l'axe `axe`. Il s'ajoute comme une question de plus : numérateur += charge × valeur,
+# dénominateur += charge. Seul l'affichage des axes est concerné (pas la distance ni les familles).
+#   question   : id de la question déclenchante
+#   modalite   : lettre de la modalité qui déclenche (une position intermédiaire « C/D » ne déclenche pas)
+#   axe        : id du thème dont on modifie la moyenne
+#   valeur     : score ajouté, de 0 (pôle gauche de l'axe) à 1 (pôle droit)
+#   charge     : poids du point (0 = règle neutralisée ; 1 = autant qu'une question entière)
+# Toute valeur non nulle exige une justification documentée.
+charges_modalites:
+  - question: Q8
+    modalite: D
+    axe: eco
+    valeur: 1.0       # pôle droit : libéralisme économique
+    charge: 0         # neutralisée
+    justification: Privatiser l'audiovisuel public et laisser le marché financer la culture a une dimension économique libérale.
 
 axes:
   eco:
