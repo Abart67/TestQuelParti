@@ -98,7 +98,7 @@ questions:
         libelle: Investissements publics ciblés (santé, école et transition écologique) en contenant la dette
         detail: >-
           Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées,
-          financées par les plus hauts revenus.
+          prélevés sur les plus hauts revenus.
       C:
         libelle: Réduire le déficit par des économies ciblées, sans hausse d'impôts
         detail: >-
@@ -114,7 +114,7 @@ questions:
     theme: eco
     titre_court: Travail et chômage
     titre: Travail et chômage
-    question: Que faire du temps de travail et de l'aide aux demdaneurs d'emploi ?
+    question: Que faire du temps de travail et de l'aide aux demandeurs d'emploi ?
     modalites:
       A:
         libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC et étendre les protections des salariés
@@ -230,7 +230,7 @@ questions:
     theme: soc
     titre_court: Culture et audiovisuel public
     titre: Culture et audiovisuel public
-    question: Quel rôle pour l'État dans la culture (intermittance, patrimoine...) et l'audiovisuel public ?
+    question: Quel rôle pour l'État dans la culture (intermittence, patrimoine...) et l'audiovisuel public ?
     modalites:
       A:
         libelle: Renforcement en faveur de l'éducation populaire et de l'intermittence, et d'un audiovisuel public étendu
@@ -265,7 +265,7 @@ questions:
           Planification écologique par l'État, réduction de la consommation d'énergie et de
           ressources, transformation profonde des modes de vie et de production.
       B:
-        libelle: Réguler fortement et investir dans la transition dans le cadre de l'économie de marché
+        libelle: Réguler fortement et investir en faveur de la transition dans le cadre de l'économie de marché
         detail: >-
           Règles environnementales strictes (fiscalité verte, aides conditionnées) et grands
           investissements publics dans les infrastructures durables, dans le cadre de l'économie
@@ -317,7 +317,7 @@ questions:
     question: Quelle politique agricole face aux pesticides et aux normes environnementales ?
     modalites:
       A:
-        libelle: Sortir rapidement des pesticides, avec des prix garantis pour les agriculteurs
+        libelle: Sortir rapidement des pesticides vers l'agroécologie et au bio en garantissant des prix planchers aux agriculteurs
         detail: >-
           Interdire les pesticides les plus dangereux, accélérer le passage à l'agroécologie et au
           bio, garantir des prix planchers et réorienter les aides européennes (PAC).
@@ -329,7 +329,7 @@ questions:
       C:
         libelle: Pas plus de normes que ce qu'impose l'Europe et n'interdire un produit que s'il existe une alternative
         detail: >-
-          Aligner la France sur les règles européennes (« pas de surtransposition »)
+          Aligner la France sur les règles européennes (« pas de surtransposition »).
       D:
         libelle: Alléger les normes jugées excessives et réautoriser certains pesticides interdits pour préserver la production
         detail: >-
