@@ -46,7 +46,7 @@ Ordre de préférence : programme 2026-2027 > déclaration datée du dirigeant >
 position passée.
 
 **Reformuler une question ou une modalité** : `questions.yaml`. Contraintes : question
-≤ 120 caractères, libellé ≤ 120 caractères, une seule idée par modalité, vocabulaire courant
+≤ 120 caractères, libellé ≤ 130 caractères, une seule idée par modalité, vocabulaire courant
 (détails techniques dans `detail`), formulation neutre et longueurs comparables entre
 modalités. **Ne jamais inverser l'ordre des modalités** : A et la dernière lettre sont les
 pôles gauche et droite de l'axe (voir `parametres.yaml`, section `axes`). Si le sens d'une

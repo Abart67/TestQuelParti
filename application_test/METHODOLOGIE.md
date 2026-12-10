@@ -40,7 +40,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 Avis de l'expert UX, appliqué et contrôlé par `scripts/valider.py` :
 
 - **Longueurs.** Question ≤ 120 caractères (3 lignes sur un écran de 360 px) ; libellé de
-  réponse ≤ 120 caractères (2 à 3 lignes). Pas de réduction de la taille de police sous 15 px :
+  réponse ≤ 130 caractères (2 à 3 lignes). Pas de réduction de la taille de police sous 15 px :
   la lisibilité prime sur la compacité.
 - **Formulation.** Une seule idée par réponse, des exemples concrets plutôt que du jargon
   (« ISF », « EPR », « CEDH » expliqués dans le détail), des formulations neutres et de

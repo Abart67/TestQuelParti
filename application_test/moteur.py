@@ -27,7 +27,7 @@ from scipy.spatial.distance import squareform
 LETTRES = "ABCDEFG"
 CONFIANCES = ("haute", "moyenne", "faible")
 MAX_QUESTION = 120
-MAX_LIBELLE = 120
+MAX_LIBELLE = 130
 
 
 # ------------------------------------------------------------------

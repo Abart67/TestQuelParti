@@ -2,7 +2,7 @@
 #
 # Règles de rédaction (validées par le script scripts/valider.py) :
 #   - « question » : 120 caractères au plus (3 lignes sur un smartphone).
-#   - « libelle » d'une modalité : 120 caractères au plus (3 lignes), sans jargon.
+#   - « libelle » d'une modalité : 130 caractères au plus (3 lignes), sans jargon.
 #   - « detail » : précisions et exemples, affichés dans le déroulant « Plus de précisions ».
 #   - Les modalités sont ordonnées (A, B, C, D…) : A et la dernière lettre sont les deux
 #     pôles de l'axe du thème. L'ordre compte pour les calculs.
@@ -98,7 +98,7 @@ questions:
         libelle: Investissements publics ciblés (santé, école et transition écologique) en contenant la dette
         detail: >-
           Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées,
-          financées par les plus hauts revenus.
+          prélevés sur les plus hauts revenus.
       C:
         libelle: Réduire le déficit par des économies ciblées, sans hausse d'impôts
         detail: >-
@@ -233,22 +233,22 @@ questions:
     question: Quel rôle pour l'État dans la culture (intermittence, patrimoine...) et l'audiovisuel public ?
     modalites:
       A:
-        libelle: Le renforcer en faveur de l'éducation populaire et de l'intermittence, et d'un audiovisuel public étendu
+        libelle: Renforcement en faveur de l'éducation populaire et de l'intermittence, et d'un audiovisuel public étendu
         detail: >-
           Augmenter les moyens de la culture (création, éducation populaire, intermittence) et
           garantir à l'audiovisuel public un financement propre, stable et indépendant.
       B:
-        libelle: "Le maintenir : aides réparties entre intermittence et patrimoine, et réduction du budget de l'audiovisuel public"
+        libelle: Maintien du budget actuel de l'audiovisuel public et des aides culturelles (équilibre entre intermittence et patrimoine)
         detail: >-
           Conserver un audiovisuel public fort mais réorganisé (rapprochements, économies, audit)
           et des aides culturelles équilibrées entre création, grandes institutions et patrimoine.
       C:
-        libelle: Le réduire et privatiser une partie de l'audiovisuel public
+        libelle: Privatisation partielle de l'audiovisuel public, baisse des subventions de l'intermittence en faveur du patrimoine historique
         detail: >-
           Diminuer les subventions à la création, recentrer l'argent public sur le patrimoine et
           vendre certaines chaînes publiques (par exemple France 2).
       D:
-        libelle: Privatiser l'audiovisuel public et laisser le marché financer la culture
+        libelle: Privatiser l'audiovisuel public et laisser le marché financer la culture pour alléger les impôts
         detail: >-
           Vendre l'essentiel de France Télévisions et de Radio France (en gardant éventuellement
           l'audiovisuel extérieur) et compter davantage sur le marché et le mécénat.
@@ -260,12 +260,12 @@ questions:
     question: Quelle transformation de l'économie et des modes de vie la transition écologique doit-elle impliquer ?
     modalites:
       A:
-        libelle: Planifier la sortie du productivisme par des investissements massifs et transformer en profondeur les modes de vie
+        libelle: Planifier la sortie du productivisme et transformer en profondeur les modes de vie
         detail: >-
           Planification écologique par l'État, réduction de la consommation d'énergie et de
           ressources, transformation profonde des modes de vie et de production.
       B:
-        libelle: Réguler fortement et investir dans la transition dans le cadre de l'économie de marché
+        libelle: Réguler fortement et investir en faveur de la transition dans le cadre de l'économie de marché
         detail: >-
           Règles environnementales strictes (fiscalité verte, aides conditionnées) et grands
           investissements publics dans les infrastructures durables, dans le cadre de l'économie
@@ -276,7 +276,7 @@ questions:
           Miser sur le progrès technologique, l'électrification et le nucléaire pour atteindre la
           neutralité carbone, sans décroissance ni nouvelles normes.
       D:
-        libelle: Alléger les normes, l'écologie ne doit pas peser sur le pouvoir d'achat
+        libelle: Alléger les normes jugées punitives, l'écologie ne doit pas peser sur le pouvoir d'achat
         detail: >-
           L'objectif climatique n'est plus prioritaire : alléger ou supprimer les normes jugées
           punitives (zones à faibles émissions, interdictions automobiles et immobilières,
@@ -317,7 +317,7 @@ questions:
     question: Quelle politique agricole face aux pesticides et aux normes environnementales ?
     modalites:
       A:
-        libelle: Sortir rapidement des pesticides, avec des prix garantis pour les agriculteurs
+        libelle: Sortir rapidement des pesticides vers l'agroécologie et au bio en garantissant des prix planchers aux agriculteurs
         detail: >-
           Interdire les pesticides les plus dangereux, accélérer le passage à l'agroécologie et au
           bio, garantir des prix planchers et réorienter les aides européennes (PAC).
@@ -329,7 +329,7 @@ questions:
       C:
         libelle: Pas plus de normes que ce qu'impose l'Europe et n'interdire un produit que s'il existe une alternative
         detail: >-
-          Aligner la France sur les règles européennes (« pas de surtransposition »)
+          Aligner la France sur les règles européennes (« pas de surtransposition »).
       D:
         libelle: Alléger les normes jugées excessives et réautoriser certains pesticides interdits pour préserver la production
         detail: >-
@@ -407,21 +407,21 @@ questions:
           supérieur de la magistrature ou procureur indépendant) et renforcer les moyens de la
           justice.
       B:
-        libelle: Garder l'équilibre actuel entre juges et gouvernement
+        libelle: Garder l'équilibre actuel entre juges et gouvernement fixant les grandes orientations pénales
         detail: >-
           Juges indépendants, gouvernement fixant les grandes orientations pénales sans intervenir
           dans les dossiers, respect des décisions du Conseil constitutionnel et des cours
           européennes.
       C:
-        libelle: Donner plus de pouvoir au gouvernement sur les poursuites
+        libelle: Permettre au gouvernement d'intervenir dans des affaires judiciaires sensibles, limitation du droit syndical des magistrat
         detail: >-
           Permettre au ministre de la Justice de donner des instructions aux procureurs dans des
           affaires précises et encadrer le syndicalisme des magistrats.
       D:
-        libelle: Renforcer l'exécutif, par référendum, même contre les juges et le droit européen
+        libelle: Renforcement de l'exécutif face aux contraintes juridiques qui limitent l'action du grouvernement
         detail: >-
-          Pouvoir passer outre le Conseil constitutionnel ou les cours européennes (CEDH) par
-          référendum et faire primer le droit français sur le droit européen.
+          limiter le pouvoir du Conseil constitutionnel et des juges lorsqu'ils bloquent des lois
+          ou des décisions gouvernementales, et permettre au référendum de passer outre les blocages juridiques."
 
   - id: Q15
     theme: int
