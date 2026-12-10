@@ -114,7 +114,7 @@ questions:
     theme: eco
     titre_court: Travail et chômage
     titre: Travail et chômage
-    question: Que faire du temps de travail et de l'aide aux demdaneurs d'emploi ?
+    question: Que faire du temps de travail et de l'aide aux demandeurs d'emploi ?
     modalites:
       A:
         libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC et étendre les protections des salariés
@@ -230,7 +230,7 @@ questions:
     theme: soc
     titre_court: Culture et audiovisuel public
     titre: Culture et audiovisuel public
-    question: Quel rôle pour l'État dans la culture (intermittance, patrimoine...) et l'audiovisuel public ?
+    question: Quel rôle pour l'État dans la culture (intermittence, patrimoine...) et l'audiovisuel public ?
     modalites:
       A:
         libelle: Le renforcer en faveur de l'éducation populaire et de l'intermittence, et d'un audiovisuel public étendu
@@ -238,7 +238,7 @@ questions:
           Augmenter les moyens de la culture (création, éducation populaire, intermittence) et
           garantir à l'audiovisuel public un financement propre, stable et indépendant.
       B:
-        libelle: Le maintenir : aides réparties entre intermittence et patrimoine, et réduction du budget de l'audiovisuel public
+        libelle: "Le maintenir : aides réparties entre intermittence et patrimoine, et réduction du budget de l'audiovisuel public"
         detail: >-
           Conserver un audiovisuel public fort mais réorganisé (rapprochements, économies, audit)
           et des aides culturelles équilibrées entre création, grandes institutions et patrimoine.
