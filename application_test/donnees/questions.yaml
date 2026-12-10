@@ -60,13 +60,13 @@ questions:
     question: À quel âge et comment partir à la retraite ?
     modalites:
       A:
-        libelle: Retraite à 60 ans à taux plein, financée par des cotisations supplémentaires sur les revenus du capital.
+        libelle: Retraite à 60 ans à taux plein, financée par des cotisations supplémentaires sur les revenus du capital
         detail: >-
           Abroger la réforme de 2023 et rétablir la retraite à 60 ans avec 40 années de
           cotisation, financée par des cotisations supplémentaires (notamment sur les revenus du
           capital).
       B:
-        libelle: Revenir à 62 ans, avec des départs anticipés pour les carrières longues et les métiers pénibles.
+        libelle: Revenir à 62 ans, avec des départs anticipés pour les carrières longues et les métiers pénibles
         detail: >-
           Annuler le report à 64 ans et revenir à 62 ans, avec des départs anticipés pour les
           carrières longues et les métiers pénibles.
@@ -89,13 +89,13 @@ questions:
     question: Comment financer les services publics face à la dette ?
     modalites:
       A:
-        libelle: Relance massive et extension des services publics, quitte à creuser le déficit.
+        libelle: Relance massive et extension des services publics, quitte à creuser le déficit
         detail: >-
           Embaucher massivement dans les services publics et augmenter les prestations, financé
           par de forts prélèvements sur les plus aisés, quitte à creuser le déficit et à ne pas
           respecter les règles budgétaires européennes.
       B:
-        libelle: Investissements publics ciblés (santé, école et transition écologique)  en contenant la dette.
+        libelle: Investissements publics ciblés (santé, école et transition écologique) en contenant la dette
         detail: >-
           Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées,
           financées par les plus hauts revenus.
@@ -117,15 +117,15 @@ questions:
     question: Que faire du temps de travail et de l'aide aux demdaneurs d'emploi ?
     modalites:
       A:
-        libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC et renforcer les protections contre les licenciements.
+        libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC et étendre les protections des salariés
         detail: >-
           Réduire le temps de travail, augmenter fortement le salaire minimum, abroger les
           réformes de l'assurance chômage et renforcer les droits des salariés face aux
           licenciements.
       B:
-        libelle: Maintenir les 35 heures et les protections actuelles, et augmenter les salaires par la négociation de branche.
+        libelle: Maintenir les 35 heures et les protections actuelles, et augmenter les salaires par la négociation de branche
         detail: >-
-          Maintenir la durée légale, augmenter les salaires par la négociation de branche plutôt que par
+          Maintenir la durée légale, augmenter les salaires par la négociation de branche plutôt que par une
           forte hausse du SMIC, réduire le temps de travail dans les métiers pénibles.
       C:
         libelle: Garder les 35 heures mais durcir les règles du chômage et des aides
@@ -157,15 +157,15 @@ questions:
           Garantir le droit d'asile et l'aide médicale d'État, régulariser les travailleurs des
           métiers en tension, investir dans l'apprentissage du français et l'insertion.
       C:
-        libelle: Réduire et choisir (quotas, regroupement familial limité, expulsions effectives)
+        libelle: Réduire (regroupement familial limité, expulsions effectives) et choisir selon les besoins économiques (quotas)
         detail: >-
-          Fixer des quotas votés par le Parlement, réduire fortement le regroupement familial,
+          Fixer des quotas votés par le Parlement selon les besoins économiques, réduire fortement le regroupement familial,
           conditionner les titres de séjour à l'intégration et exécuter les obligations de
           quitter le territoire.
       D:
-        libelle: Réduire drastiquement et réserver certains droits aux Français
+        libelle: Réduire drastiquement et réserver certains droits aux Français (« Préférence nationale »)
         detail: >-
-          « Priorité nationale » pour certaines aides et le logement social, suppression du droit
+          « Préférence nationale » pour certaines aides et le logement social, suppression du droit
           du sol et de l'aide médicale d'État, révision de la Constitution par référendum, voire
           organisation du départ d'étrangers (« remigration »).
 
@@ -201,16 +201,16 @@ questions:
     theme: soc
     titre_court: Droits et mœurs
     titre: Droits des minorités et évolutions sociétales
-    question: Faut-il aller plus loin sur les droits des minorités et les évolutions de société (PMA, droits LGBT…) ?
+    question: Faut-il étendre les droits des minorités et les évolutions sociales (PMA, droits LGBTQI+…) ?
     modalites:
       A:
-        libelle: Oui, en luttant contre les discriminations comme un problème de société
+        libelle: Oui, en agissant pour transformer en profondeur les normes sociales et étendre les droits
         detail: >-
           Traiter le racisme, le sexisme et les LGBTphobies comme des inégalités entre groupes à
-          corriger par des politiques ciblées et des réformes des institutions, et créer de
+          combattre par des réformes profondes des institutions, et créer de
           nouveaux droits (par exemple un changement d'état civil facilité).
       B:
-        libelle: Oui, en renforçant les droits et les recours de chaque personne
+        libelle: Oui, en agissant principalement sur l'extension des droits et des recours de chaque personne
         detail: >-
           Renforcer les protections contre les discriminations (recours, sanctions) et consolider
           les droits acquis (PMA pour toutes, IVG inscrite dans la Constitution).
@@ -220,7 +220,7 @@ questions:
           Ne pas revenir sur les droits acquis, mais refuser de nouvelles évolutions (GPA) et
           encadrer strictement certaines pratiques comme la transition de genre des mineurs.
       D:
-        libelle: Revenir sur certaines évolutions récentes
+        libelle: Non, revenir sur certaines évolutions récentes (PMA, délai légal de l'IVG, transition de genre des mineurs)
         detail: >-
           Restreindre des droits jugés contraires aux normes familiales et sociales
           traditionnelles : PMA pour toutes, délai légal de l'IVG, transition de genre des
@@ -230,15 +230,15 @@ questions:
     theme: soc
     titre_court: Culture et audiovisuel public
     titre: Culture et audiovisuel public
-    question: Quel rôle pour l'État dans la culture et l'audiovisuel public (France Télévisions, Radio France) ?
+    question: Quel rôle pour l'État dans la culture (intermittance, patrimoine...) et l'audiovisuel public ?
     modalites:
       A:
-        libelle: Le renforcer (plus de budget culturel, audiovisuel public mieux financé)
+        libelle: Le renforcer en faveur de l'éducation populaire et de l'intermittence, et d'un audiovisuel public étendu
         detail: >-
           Augmenter les moyens de la culture (création, éducation populaire, intermittence) et
           garantir à l'audiovisuel public un financement propre, stable et indépendant.
       B:
-        libelle: Le maintenir en le réformant
+        libelle: Le maintenir : aides réparties entre intermittence et patrimoine, et réduction du budget de l'audiovisuel public
         detail: >-
           Conserver un audiovisuel public fort mais réorganisé (rapprochements, économies, audit)
           et des aides culturelles équilibrées entre création, grandes institutions et patrimoine.
@@ -260,18 +260,18 @@ questions:
     question: Quelle transformation de l'économie et des modes de vie la transition écologique doit-elle impliquer ?
     modalites:
       A:
-        libelle: Planifier la sortie du productivisme et la sobriété
+        libelle: Planifier la sortie du productivisme par des investissements massifs et transformer en profondeur les modes de vie
         detail: >-
           Planification écologique par l'État, réduction de la consommation d'énergie et de
           ressources, transformation profonde des modes de vie et de production.
       B:
-        libelle: Réguler fortement et investir massivement dans la transition
+        libelle: Réguler fortement et investir dans la transition dans le cadre de l'économie de marché
         detail: >-
           Règles environnementales strictes (fiscalité verte, aides conditionnées) et grands
           investissements publics dans les infrastructures durables, dans le cadre de l'économie
           de marché.
       C:
-        libelle: Décarboner par l'innovation et le nucléaire, sans nouvelles contraintes
+        libelle: Décarboner par l'innovation technologique et le nucléaire, sans nouvelles contraintes
         detail: >-
           Miser sur le progrès technologique, l'électrification et le nucléaire pour atteindre la
           neutralité carbone, sans décroissance ni nouvelles normes.
@@ -322,17 +322,16 @@ questions:
           Interdire les pesticides les plus dangereux, accélérer le passage à l'agroécologie et au
           bio, garantir des prix planchers et réorienter les aides européennes (PAC).
       B:
-        libelle: Réduire fortement les pesticides selon un calendrier
+        libelle: Réduire fortement les pesticides selon un calendrier avec un accompagnement financier des agriculteurs
         detail: >-
           Objectifs chiffrés (par exemple moitié moins de pesticides d'ici 2030), accompagnement
           financier des agriculteurs et recherche d'alternatives.
       C:
-        libelle: Pas plus de normes que ce qu'impose l'Europe
+        libelle: Pas plus de normes que ce qu'impose l'Europe et n'interdire un produit que s'il existe une alternative
         detail: >-
-          Aligner la France sur les règles européennes (« pas de surtransposition ») et n'interdire
-          un produit que s'il existe une alternative.
+          Aligner la France sur les règles européennes (« pas de surtransposition »)
       D:
-        libelle: Alléger les normes et réautoriser certains pesticides interdits
+        libelle: Alléger les normes jugées excessives et réautoriser certains pesticides interdits pour préserver la production
         detail: >-
           Lever les contraintes jugées excessives (stockage de l'eau, élevage) et réautoriser des
           produits interdits en France, comme l'acétamipride, pour préserver la production.
@@ -373,23 +372,23 @@ questions:
     question: Quels pouvoirs donner à la police et aux outils de surveillance ?
     modalites:
       A:
-        libelle: Mieux contrôler la police (contrôle indépendant, armes limitées)
+        libelle: Favoriser la prévention, le désarmement partiel, le contrôle indépendant et l'interdiction de la reconnaissance faciale
         detail: >-
           Dissoudre certaines unités (BAC, BRAV-M), interdire les lanceurs de balles de défense et
           la reconnaissance faciale, remplacer l'IGPN par une autorité indépendante, récépissé
           lors des contrôles d'identité.
       B:
-        libelle: Police de proximité tournée vers la prévention, surveillance encadrée
+        libelle: Favoriser la prévention tout en augmentant les effectifs et les moyens matériels. Encadrement strict de la reconnaissance faciale
         detail: >-
-          Plus d'agents de proximité dans les quartiers, vidéosurveillance strictement encadrée
+          Plus d'agents de proximité dans les quartiers, vidéosurveillance et techniques algorithmiques strictement encadrées
           par la loi, récépissé lors des contrôles.
       C:
-        libelle: Plus de moyens et de nouveaux outils, sous le contrôle du juge
+        libelle: Augmenter les effectifs (Police Nationale et Municipales) et développer la reconnaissance faciale ciblée (terrorisme, banditisme)
         detail: >-
-          Hausse des effectifs, vidéoprotection, reconnaissance faciale ciblée (narcotrafic,
+          Hausse des effectifs, vidéoprotection, reconnaissance faciale ciblée (banditisme,
           terrorisme), polices municipales renforcées.
       D:
-        libelle: Présumer la légitime défense des policiers et étendre la surveillance
+        libelle: Présumer la légitime défense des policiers, étendre la surveillance algorithmique et armer la police municipale
         detail: >-
           Présomption de légitime défense pour les forces de l'ordre, vidéosurveillance par
           intelligence artificielle et reconnaissance faciale généralisées, polices municipales
@@ -419,7 +418,7 @@ questions:
           Permettre au ministre de la Justice de donner des instructions aux procureurs dans des
           affaires précises et encadrer le syndicalisme des magistrats.
       D:
-        libelle: Le peuple, par référendum, même contre les juges et le droit européen
+        libelle: Renforcer l'exécutif, par référendum, même contre les juges et le droit européen
         detail: >-
           Pouvoir passer outre le Conseil constitutionnel ou les cours européennes (CEDH) par
           référendum et faire primer le droit français sur le droit européen.
