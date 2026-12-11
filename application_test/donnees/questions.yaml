@@ -255,62 +255,41 @@ questions:
 
   - id: Q9
     theme: ecol
-    titre_court: Transition écologique
-    titre: Transition écologique
-    question: Quelle transformation de l'économie et des modes de vie la transition écologique doit-elle impliquer ?
+    titre_court: Transition écologique et énergie
+    titre: Transition écologique et énergie
+    question: Comment mener la transition écologique, et quelle place donner au nucléaire et aux renouvelables ?
     modalites:
       A:
-        libelle: Planifier la sortie du productivisme et transformer en profondeur les modes de vie
+        libelle: Planifier la sortie du productivisme et de la surconsommation, sortir du nucléaire et viser 100 % de renouvelables
         detail: >-
           Planification écologique par l'État, réduction de la consommation d'énergie et de
-          ressources, transformation profonde des modes de vie et de production.
+          ressources, transformation profonde des modes de vie et de production. Côté énergie :
+          pas de nouveaux réacteurs, fermeture progressive des centrales existantes et
+          développement massif de l'éolien, du solaire et des économies d'énergie.
       B:
-        libelle: Réguler fortement et investir en faveur de la transition dans le cadre de l'économie de marché
+        libelle: Réguler fortement et investir massivement dans le cadre du marché, avec nucléaire et renouvelables développés ensemble
         detail: >-
           Règles environnementales strictes (fiscalité verte, aides conditionnées) et grands
           investissements publics dans les infrastructures durables, dans le cadre de l'économie
-          de marché.
+          de marché. Côté énergie : construire de nouveaux réacteurs (EPR) tout en développant
+          fortement l'éolien et le solaire pour sortir du pétrole et du gaz.
       C:
-        libelle: Décarboner par l'innovation technologique et le nucléaire, sans nouvelles contraintes
+        libelle: Décarboner par l'innovation et le nucléaire sans nouvelles contraintes, renouvelables seulement là où elles sont rentables
         detail: >-
           Miser sur le progrès technologique, l'électrification et le nucléaire pour atteindre la
-          neutralité carbone, sans décroissance ni nouvelles normes.
+          neutralité carbone, sans décroissance ni nouvelles normes. Côté énergie : prolonger et
+          relancer le nucléaire, arrêter les subventions publiques à l'éolien et au solaire, n'en
+          développer que là où ils sont efficaces.
       D:
-        libelle: Alléger les normes jugées punitives, l'écologie ne doit pas peser sur le pouvoir d'achat
+        libelle: Alléger les normes pour préserver le pouvoir d'achat, tout miser sur le nucléaire et stopper l'éolien
         detail: >-
           L'objectif climatique n'est plus prioritaire : alléger ou supprimer les normes jugées
           punitives (zones à faibles émissions, interdictions automobiles et immobilières,
-          contraintes sur les entreprises), stopper l'éolien, s'appuyer sur le nucléaire et
-          laisser le marché fixer le rythme de la transition.
+          contraintes sur les entreprises) et laisser le marché fixer le rythme de la transition.
+          Côté énergie : moratoire sur les nouveaux projets éoliens et solaires, démantèlement
+          progressif des parcs éoliens, relance massive du nucléaire et de l'hydroélectricité.
 
   - id: Q10
-    theme: ecol
-    titre_court: Nucléaire et renouvelables
-    titre: Énergie
-    question: Quelle place pour le nucléaire et les énergies renouvelables (éolien, solaire) ?
-    modalites:
-      A:
-        libelle: Sortir progressivement du nucléaire et viser 100 % de renouvelables
-        detail: >-
-          Pas de nouveaux réacteurs, fermeture progressive des centrales existantes et
-          développement massif de l'éolien, du solaire et des économies d'énergie.
-      B:
-        libelle: Relancer le nucléaire et accélérer les renouvelables
-        detail: >-
-          Construire de nouveaux réacteurs (EPR) tout en développant fortement l'éolien et le
-          solaire pour sortir du pétrole et du gaz.
-      C:
-        libelle: Priorité au nucléaire, renouvelables seulement là où elles sont rentables
-        detail: >-
-          Prolonger et relancer le nucléaire, arrêter les subventions publiques à l'éolien et au
-          solaire, n'en développer que là où ils sont efficaces.
-      D:
-        libelle: Tout miser sur le nucléaire et démanteler les éoliennes
-        detail: >-
-          Moratoire sur les nouveaux projets éoliens et solaires, démantèlement progressif des
-          parcs éoliens, relance massive du nucléaire et de l'hydroélectricité.
-
-  - id: Q11
     theme: ecol
     titre_court: Agriculture et pesticides
     titre: Agriculture et pesticides
@@ -336,7 +315,7 @@ questions:
           Lever les contraintes jugées excessives (stockage de l'eau, élevage) et réautoriser des
           produits interdits en France, comme l'acétamipride, pour préserver la production.
 
-  - id: Q12
+  - id: Q11
     theme: reg
     titre_court: Prisons et sanctions
     titre: Prisons et sanctions
@@ -365,7 +344,7 @@ questions:
           suppression des réductions de peine automatiques et construction massive de places de
           prison.
 
-  - id: Q13
+  - id: Q12
     theme: reg
     titre_court: Police et surveillance
     titre: Police et surveillance
@@ -394,7 +373,7 @@ questions:
           intelligence artificielle et reconnaissance faciale généralisées, polices municipales
           armées.
 
-  - id: Q14
+  - id: Q13
     theme: reg
     titre_court: Juges et État de droit
     titre: Juges et État de droit
@@ -423,7 +402,7 @@ questions:
           limiter le pouvoir du Conseil constitutionnel et des juges lorsqu'ils bloquent des lois
           ou des décisions gouvernementales, et permettre au référendum de passer outre les blocages juridiques."
 
-  - id: Q15
+  - id: Q14
     theme: int
     titre_court: Défense et OTAN
     titre: Défense et alliances
@@ -450,7 +429,7 @@ questions:
           Participation pleine à l'OTAN, vocation de l'Ukraine à rejoindre l'Alliance,
           coopération militaire étroite avec les alliés occidentaux.
 
-  - id: Q16
+  - id: Q15
     theme: int
     titre_court: Union européenne
     titre: Union européenne

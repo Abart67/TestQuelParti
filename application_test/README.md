@@ -1,7 +1,7 @@
 # Cartographie politique
 
 Application Streamlit de positionnement politique, conçue d'abord pour le smartphone.
-Le répondant répond à 16 questions (environ 5 minutes) et obtient sa famille politique (ou un
+Le répondant répond à 15 questions (environ 5 minutes) et obtient sa famille politique (ou un
 « Profil hybride »), ses partis les plus proches, sa position sur 5 axes thématiques et ses
 points d'accord et de désaccord avec son parti le plus proche, face à 13 partis.
 

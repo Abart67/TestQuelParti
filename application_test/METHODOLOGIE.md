@@ -20,20 +20,20 @@ position de parti est dans `NOTICE_CODAGE.md`.
 - **Thèmes inchangés** : Économie et social, Sociétal et culturel, Écologie, Régalien,
   International.
 
-### 1.2 Révision des questions (15 → 16 questions)
+### 1.2 Révision des questions (15 → 16, puis fusion en 15 questions)
 
 | Décision | Question | Raison |
 |---|---|---|
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
-| Ajoutée | Énergie (Q10) | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). |
-| Ajoutée | Agriculture et pesticides (Q11) | Enjeu documenté par des votes nominatifs (loi Duplomb, P28). |
+| Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
+| Ajoutée | Agriculture et pesticides (Q10) | Enjeu documenté par des votes nominatifs (loi Duplomb, P28). |
 | Fusionnées | Audiovisuel public + création culturelle → Q8 | La question de l'audiovisuel seule était moins informative ; la fusion garde l'enjeu le plus clivant (privatisation). |
 | Fusionnées | Modalités D et E de la transition écologique (Q9) | Les deux modalités se recoupaient (déréglementation, du RN à Nouvelle Énergie). |
 | Retirée | Capitalisme et nationalisations | Redondante avec la fiscalité ; le RN (renationalisation des autoroutes) brouillait l'axe. |
-| Retirée | Institutions (VIe République, RIC) | Le RIC est défendu à la fois par LFI et le RN : clivage transversal, peu discriminant ; positions mal documentées pour plusieurs partis. Le référendum « contre les juges » est conservé dans Q14. |
+| Retirée | Institutions (VIe République, RIC) | Le RIC est défendu à la fois par LFI et le RN : clivage transversal, peu discriminant ; positions mal documentées pour plusieurs partis. Le référendum « contre les juges » est conservé dans Q13. |
 | Non retenue | Libre-échange (Mercosur) | Quasi-unanimité contre l'accord UE-Mercosur : résolution d'opposition adoptée par 244 voix contre 1 à l'Assemblée (nov. 2025). Pas de pouvoir discriminant. |
-| Non retenue | Ukraine | Retirée à votre demande ; le soutien à l'Ukraine figure dans le détail de Q15. |
+| Non retenue | Ukraine | Retirée à votre demande ; le soutien à l'Ukraine figure dans le détail de Q14. |
 
 ### 1.3 Règles d'expérience utilisateur (smartphone)
 
@@ -49,7 +49,7 @@ Avis de l'expert UX, appliqué et contrôlé par `scripts/valider.py` :
   carte de réponse crée deux zones tactiles imbriquées : toucher « plus » sélectionne aussi la
   réponse, une erreur fréquente sur mobile. Le déroulant est donc placé **une fois sous les
   réponses** et détaille les quatre modalités. Un seul geste, aucune sélection accidentelle.
-- **Durée.** 16 questions, environ 5 minutes, avec barre de progression et nom du thème. La
+- **Durée.** 15 questions, environ 5 minutes, avec barre de progression et nom du thème. La
   longueur du questionnaire est une cause connue de fatigue et d'abandon dans ces outils, au point
   que certains (Smartvote) proposent une version courte (Bachmann et al. 2024, L14).
 - **Lien questions-résultats.** La page Résultats montre les 3 points d'accord et de désaccord
@@ -86,7 +86,7 @@ Le poids d'un thème est réparti également entre ses questions, puis normalis�
 Pondérer par thème plutôt que par question évite qu'un thème pèse plus simplement parce qu'il
 compte plus de questions (effet de sélection des questions, L01). Un multiplicateur par question
 est possible (`multiplicateurs_questions`), avec une justification obligatoire. Aucun n'est
-appliqué : toutes les questions ont un pouvoir discriminant élevé (η² de 0,79 à 0,97).
+appliqué : toutes les questions ont un pouvoir discriminant élevé (η² de 0,73 à 0,97).
 
 ### 2.3 Une réponse qui compte sur un autre thème : les charges croisées
 
@@ -104,9 +104,13 @@ souveraineté nationale et rejet de l'intégration européenne (Hooghe et Marks 
 | Question | Axe touché | Charge | Effet |
 |---|---|---|---|
 | Q5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souverainisme ». |
-| Q14 Juges et État de droit | International | −0,5 | Faire primer le droit national sur le droit européen tire vers le même pôle. |
+| Q13 Juges et État de droit | International | −0,5 | Faire primer le droit national sur le droit européen tire vers le même pôle. |
 
-Une charge négative inverse le sens de lecture de la question sur l'axe touché. Contrôle
+Une charge négative inverse le sens de lecture de la question sur l'axe touché.
+
+**État actuel : ces deux charges sont neutralisées (0)** dans `parametres.yaml`, en attendant une décision ; −0,5 est la valeur qui avait été validée. Le mécanisme a été généralisé : `charges_modalites` permet à une modalité précise d'ajouter un point de valeur fixe à la moyenne d'un axe (par exemple Q8-D vers l'axe économique, aussi à 0 pour l'instant). Avec les charges à 0, l'axe International corrèle à 0,82 avec la position sur l'UE du CHES (voir 3.2).
+
+Contrôle
 empirique sur les partis présents dans le CHES 2024 (corrélation de rang de l'axe International) :
 
 | Variante | avec la position sur l'UE | avec le nationalisme (inversé) |
@@ -134,22 +138,24 @@ Classification ascendante hiérarchique en 5 familles. Comparaison des méthodes
 
 | Méthode | Silhouette | Corrélation cophénétique | Familles |
 |---|---|---|---|
-| Lien moyen | 0,317 | 0,832 | LO, LFI, PCF / ECO, PP / LR, NE, DLF, RN, REC / LFH, REN / **HOR seul** |
-| Lien complet | 0,317 | 0,831 | identique au lien moyen |
-| **Ward (retenue)** | **0,368** | 0,823 | LO, LFI, PCF / ECO, PP, LFH / REN, HOR / LR, NE, REC / DLF, RN |
+| Lien moyen | 0,353 | 0,844 | LO, LFI, PCF / ECO, PP / REN, HOR / LR, NE, DLF, RN, REC / **LFH seul** |
+| Lien complet | 0,353 | 0,841 | identique au lien moyen |
+| **Ward (retenue)** | **0,383** | 0,771 | LO, LFI, PCF / ECO, PP / LFH, REN / HOR, LR, NE / DLF, RN, REC |
 
-Ward est retenue : meilleure silhouette, aucune famille réduite à un seul parti, et une
-partition conforme à la littérature, qui distingue au sein des droites un pôle libéral et
-conservateur (LR, Nouvelle Énergie, Reconquête) et un pôle national-souverainiste à l'économie
-plus sociale (RN, DLF). Cagé et Piketty (L07) rapprochent ainsi l'électorat de Zemmour de celui
-de la droite LR, et le CHES 2024 place le RN nettement plus au centre économiquement (1,8 point
-de moins que LR sur une échelle de 10). Ward exige des distances euclidiennes : elle est appliquée aux réponses
-pondérées (racine des poids), les trois questions non codées de LO étant remplacées par la
-médiane.
+Ward est retenue : meilleure silhouette, aucune famille réduite à un seul parti (les liens moyen
+et complet isolent LFH), et une partition conforme à la littérature, qui distingue au sein des
+droites un pôle libéral et conservateur (Horizons, LR, Nouvelle Énergie) et un pôle
+national-souverainiste (DLF, RN, Reconquête). Le CHES 2024 place le RN nettement plus au centre
+économiquement (1,8 point de moins que LR sur une échelle de 10). Reconquête est un cas limite :
+elle est à 87 % de proximité du RN et à 85 % de LR, et Cagé et Piketty (L07) rapprochent
+l'électorat de Zemmour de celui de la droite LR. Ward exige des distances euclidiennes : elle est
+appliquée aux réponses pondérées (racine des poids), les trois questions non codées de LO étant
+remplacées par la médiane.
 
-La Gauche réformiste et écologiste inclut La France humaniste : sur les données, LFH est à
-égale distance de Place publique et de Renaissance (proximité de 83 % avec chacun) et Ward la
-rattache à la gauche réformiste. Les noms des familles se modifient dans `parametres.yaml`.
+La France humaniste est rattachée au Centre libéral : sur les données, LFH est presque à égalité
+entre Place publique (83 % de proximité) et Renaissance (81 %) et Ward la place avec
+Renaissance. C'est un cas limite, à surveiller. Les noms des familles se modifient dans
+`parametres.yaml`.
 
 ### 2.6 Rattachement du répondant : cohérence garantie
 
@@ -167,17 +173,17 @@ Deux critères, sur l'échelle de distance de 0 à 1 :
   proximité inférieure à 80 %). C'est le cas typique des positions contradictoires : avec des
   partis très structurés, un mélange de positions extrêmes opposées ne correspond à aucun parti.
 
-Calibration par simulation (`scripts/calibrer_seuils.py`) sur 1 560 profils « cohérents » (un
-parti dont chaque réponse bouge d'un cran avec une probabilité de 35 %) et 1 560 profils
+Calibration par simulation (`scripts/calibrer_seuils.py`) sur 1 950 profils « cohérents » (un
+parti dont chaque réponse bouge d'un cran avec une probabilité de 35 %) et 1 950 profils
 « contradictoires » (économie et écologie d'une famille, autres thèmes d'une famille éloignée).
 Règle : détecter au moins 85 % des profils contradictoires, puis maximiser les profils cohérents
 bien classés.
 
 | Seuils | Cohérents bien classés | Contradictoires signalés | Réponses aléatoires signalées |
 |---|---|---|---|
-| **0,01 / 0,20 (retenu)** | **97 %** | **86 %** | 97 % |
-| 0,01 / 0,18 | 95 % | 92 % | 99 % |
-| 0,01 / 0,25 | 97 % | 64 % | 83 % |
+| **0,01 / 0,20 (retenu)** | **96,5 %** | **89 %** | 97 % |
+| 0,01 / 0,18 | 95 % | 95 % | 99 % |
+| 0,01 / 0,25 | 97 % | 69 % | 83 % |
 
 Ces seuils reposent sur des répondants simulés : ils devront être recalibrés avec les réponses
 réelles des premiers utilisateurs (« validation dynamique » de Germann et al., L04).
@@ -194,10 +200,10 @@ adjectifs sont dans `parametres.yaml`. Pas de tendance pour un profil hybride.
 
 - Chaque parti, pris comme répondant, est rattaché à sa propre famille, sans « hybride ».
 - Pouvoir discriminant des questions (η², part des écarts entre partis expliquée par leur
-  famille) : de 0,79 (droits et mœurs, énergie) à 0,97 (impôts des plus riches).
+  famille) : de 0,73 (impôts des plus riches) à 0,97 (prisons et sanctions).
 - Redondances (corrélation > 0,95 entre deux questions d'un même thème) : retraites / dépenses
-  publiques (0,97), retraites / travail (0,95), immigration / culture (0,98), transition /
-  énergie (0,96), transition / pesticides (0,97). Avec 13 partis très structurés, presque toutes
+  publiques (0,97), retraites / travail (0,95), immigration / culture (0,98), transition et
+  énergie / pesticides (0,97). Avec 13 partis très structurés, presque toutes
   les questions sont corrélées (König et Jäckle, L08) ; ces questions restent utiles pour les
   répondants, dont les opinions sont moins alignées que celles des partis.
 
@@ -212,7 +218,7 @@ du CHES, pour les 9 partis communs (le PS sert d'approximation pour Place publiq
 | Sociétal et culturel | galtan (libertaire-autoritaire) | 0,97 |
 | Écologie | environment | 0,96 |
 | Régalien | civlib_laworder | 0,96 |
-| International | eu_position | 0,83 |
+| International | eu_position | 0,82 |
 
 Les positions obtenues à partir des programmes concordent avec le jugement indépendant des
 experts. L'axe International est le moins concordant, parce qu'il mêle l'OTAN, l'UE et la
@@ -222,8 +228,8 @@ modification.
 ## 4. Limites
 
 - Réponses ordinales traitées comme des intervalles réguliers.
-- 208 codages, dont 48 en confiance faible et 4 non codés (LO sur l'énergie, les pesticides, la
-  justice et l'UE) : la notice les signale en priorité pour vérification.
+- 195 codages, dont 49 en confiance faible et 3 non codés (LO sur les pesticides, la justice et
+  l'UE) : la notice les signale en priorité pour vérification.
 - Plusieurs positions viennent de comparateurs (Repère 2027, Voter en 2027) qui renvoient à
   des sources primaires datées ; les programmes évoluent pendant la campagne.
 - Poids des thèmes et seuils : choix documentés, à réviser avec des données d'utilisateurs.

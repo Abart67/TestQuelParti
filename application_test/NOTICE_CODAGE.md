@@ -1,6 +1,6 @@
 # Notice de codage des positions des partis
 
-*Générée automatiquement le 10/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
+*Générée automatiquement le 11/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
 
 ## Méthode de codage
 
@@ -41,8 +41,8 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 *À quel âge et comment partir à la retraite ?*
 
-- **A** — Revenir à la retraite à 60 ans à taux plein
-- **B** — Revenir à 62 ans
+- **A** — Retraite à 60 ans à taux plein, financée par des cotisations supplémentaires sur les revenus du capital
+- **B** — Revenir à 62 ans, avec des départs anticipés pour les carrières longues et les métiers pénibles
 - **C** — Ne pas toucher à l'âge mais changer de système (retraite par points, départ au choix)
 - **D** — Travailler plus longtemps (vers 65 ans) et ajouter une part de capitalisation
 
@@ -66,8 +66,8 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 *Comment financer les services publics face à la dette ?*
 
-- **A** — Dépenser beaucoup plus pour les services publics, même au prix de plus de déficit
-- **B** — Investir dans les services publics, financé par plus d'impôts sur les plus aisés
+- **A** — Relance massive et extension des services publics, quitte à creuser le déficit
+- **B** — Investissements publics ciblés (santé, école et transition écologique) en contenant la dette
 - **C** — Réduire le déficit par des économies ciblées, sans hausse d'impôts
 - **D** — Réduire fortement les dépenses publiques et le nombre de fonctionnaires
 
@@ -89,10 +89,10 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ### Q4. Travail et chômage
 
-*Que faire du temps de travail et de l'aide aux chômeurs ?*
+*Que faire du temps de travail et de l'aide aux demandeurs d'emploi ?*
 
-- **A** — Travailler moins (vers 32 heures) et augmenter fortement le SMIC
-- **B** — Garder les 35 heures et mieux protéger les salariés et les chômeurs
+- **A** — Travailler moins (vers 32 heures), augmenter fortement le SMIC et étendre les protections des salariés
+- **B** — Maintenir les 35 heures et les protections actuelles, et augmenter les salaires par la négociation de branche
 - **C** — Garder les 35 heures mais durcir les règles du chômage et des aides
 - **D** — Sortir des 35 heures et réduire fortement les aides
 
@@ -120,8 +120,8 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 - **A** — Ouvrir largement (régularisations, mêmes droits pour tous les résidents)
 - **B** — Accueillir dignement et régulariser au cas par cas
-- **C** — Réduire et choisir (quotas, regroupement familial limité, expulsions effectives)
-- **D** — Réduire drastiquement et réserver certains droits aux Français
+- **C** — Réduire (regroupement familial limité, expulsions effectives) et choisir selon les besoins économiques (quotas)
+- **D** — Réduire drastiquement et réserver certains droits aux Français (« Préférence nationale »)
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
@@ -166,12 +166,12 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ### Q7. Droits des minorités et évolutions sociétales
 
-*Faut-il aller plus loin sur les droits des minorités et les évolutions de société (PMA, droits LGBT…) ?*
+*Faut-il étendre les droits des minorités et les évolutions sociales (PMA, droits LGBTQI+…) ?*
 
-- **A** — Oui, en luttant contre les discriminations comme un problème de société
-- **B** — Oui, en renforçant les droits et les recours de chaque personne
+- **A** — Oui, en agissant pour transformer en profondeur les normes sociales et étendre les droits
+- **B** — Oui, en agissant principalement sur l'extension des droits et des recours de chaque personne
 - **C** — Non, garder les droits actuels sans nouvelle évolution
-- **D** — Revenir sur certaines évolutions récentes
+- **D** — Non, revenir sur certaines évolutions récentes (PMA, délai légal de l'IVG, transition de genre des mineurs)
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
@@ -191,12 +191,12 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ### Q8. Culture et audiovisuel public
 
-*Quel rôle pour l'État dans la culture et l'audiovisuel public (France Télévisions, Radio France) ?*
+*Quel rôle pour l'État dans la culture (intermittence, patrimoine...) et l'audiovisuel public ?*
 
-- **A** — Le renforcer (plus de budget culturel, audiovisuel public mieux financé)
-- **B** — Le maintenir en le réformant
-- **C** — Le réduire et privatiser une partie de l'audiovisuel public
-- **D** — Privatiser l'audiovisuel public et laisser le marché financer la culture
+- **A** — Renforcement en faveur de l'éducation populaire et de l'intermittence, et d'un audiovisuel public étendu
+- **B** — Maintien du budget actuel de l'audiovisuel public et des aides culturelles (équilibre entre intermittence et patrimoine)
+- **C** — Privatisation partielle de l'audiovisuel public, baisse des subventions de l'intermittence en faveur du patrimoine historique
+- **D** — Privatiser l'audiovisuel public et laisser le marché financer la culture pour alléger les impôts
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
@@ -216,64 +216,39 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## Écologie
 
-### Q9. Transition écologique
+### Q9. Transition écologique et énergie
 
-*Quelle transformation de l'économie et des modes de vie la transition écologique doit-elle impliquer ?*
+*Comment mener la transition écologique, et quelle place donner au nucléaire et aux renouvelables ?*
 
-- **A** — Planifier la sortie du productivisme et la sobriété
-- **B** — Réguler fortement et investir massivement dans la transition
-- **C** — Décarboner par l'innovation et le nucléaire, sans nouvelles contraintes
-- **D** — Alléger les normes, l'écologie ne doit pas peser sur le pouvoir d'achat
-
-| Parti | Modalité | Confiance | Justification | Sources |
-|---|---|---|---|---|
-| LO | A | ●●○ | La transition ne peut passer par la planification sans « l'expropriation de la bourgeoisie » ; réquisition des profits pétroliers (sept. 2026). | R05 |
-| LFI | A | ●●● | « Règle verte » constitutionnelle et planification écologique (programme, nov. 2026). | R05 |
-| PCF | B | ●●○ | Pôle public de l'énergie (nationalisation de TotalEnergies et d'Engie avec EDF), électricité doublée d'ici 2050 avec nucléaire et renouvelables. | R05 |
-| ECO | A | ●●● | Sobriété et efficacité énergétique en priorité, 100 % renouvelables (juin 2026). | R05 |
-| PP | B | ●●● | « Cent jours de la révolution écologique », sortie du gaz et du pétrole (août-oct. 2026). | R05 |
-| LFH | B | ●●● | Neutralité carbone 2050 dans la Charte de l'environnement, pesticides divisés par deux, encadrement du prix des carburants (nov. 2026). | R05 |
-| REN | B/C | ●●● | Tripler le rythme de baisse des émissions d'ici 2030, rénovation thermique et électrification massives (2026). | R05 |
-| HOR | C | ●●● | Électrification massive, 14 EPR, renouvelables « là où elles sont efficaces », pas de surtransposition des normes (18 nov. 2026). | R05 |
-| LR | D | ●●● | « Écologie d'adaptation » opposée à l'écologie « punitive », fin des subventions aux renouvelables (2025-2026). | R05 |
-| NE | C/D | ●●○ | L'État fixe des objectifs sans imposer les moyens, rejet de l'objectif « zéro artificialisation nette », critique de l'intermittence. | R05 |
-| DLF | D | ●●● | Suppression définitive des zones à faibles émissions et de l'interdiction des véhicules thermiques en 2035 (févr. 2026). | R05 |
-| RN | D | ●●● | Moratoire sur les renouvelables, abandon du marché carbone ETS2, suppression du plan vélo, abrogation des ZFE (2026). | R05, P21 |
-| REC | D | ●●○ | Priorité au prix de l'électricité, arrêt des nouveaux projets éoliens (position 2022 non reformulée). | R05 |
-
-### Q10. Énergie
-
-*Quelle place pour le nucléaire et les énergies renouvelables (éolien, solaire) ?*
-
-- **A** — Sortir progressivement du nucléaire et viser 100 % de renouvelables
-- **B** — Relancer le nucléaire et accélérer les renouvelables
-- **C** — Priorité au nucléaire, renouvelables seulement là où elles sont rentables
-- **D** — Tout miser sur le nucléaire et démanteler les éoliennes
+- **A** — Planifier la sortie du productivisme et de la surconsommation, sortir du nucléaire et viser 100 % de renouvelables
+- **B** — Réguler fortement et investir massivement dans le cadre du marché, avec nucléaire et renouvelables développés ensemble
+- **C** — Décarboner par l'innovation et le nucléaire sans nouvelles contraintes, renouvelables seulement là où elles sont rentables
+- **D** — Alléger les normes pour préserver le pouvoir d'achat, tout miser sur le nucléaire et stopper l'éolien
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
-| LO | non codé | ●●● | Aucune position sur le nucléaire (discours du 26 sept. 2026) : question non codée pour ce parti. | R05 |
-| LFI | A | ●●● | Fermeture progressive des centrales, arrêt de l'EPR2, 100 % renouvelables au plus tard en 2060 (nov. 2026). | R05 |
-| PCF | B | ●●● | Nouveaux EPR et davantage de photovoltaïque, d'éolien et d'hydraulique (juin 2026). | R05 |
-| ECO | A | ●●● | Rejette la relance du nucléaire, « le 100 % renouvelable, c'est possible » (juin 2026). | R05 |
-| PP | B | ●●● | Construction de nouveaux réacteurs et soutien aux renouvelables (août-oct. 2026). | R05 |
-| LFH | B | ●●● | Poursuite des six EPR2 puis évaluation ; nucléaire et renouvelables associés contre les fossiles (nov. 2026). | R05 |
-| REN | B | ●●● | Défend le nucléaire ; G. Attal a qualifié la fin des subventions aux renouvelables de « contresens historique et scientifique ». | R05 |
-| HOR | B/C | ●●● | Quatorze EPR au total, renouvelables « là où elles sont efficaces » (18 nov. 2026). | R05 |
-| LR | C | ●●● | Prolongement maximal du parc, six EPR2, fin des subventions publiques à l'éolien et au solaire (2025-2026). | R05 |
-| NE | C | ●●○ | Énergie « adossée au nucléaire », critique de l'intermittence sans mesure chiffrée. | R05 |
-| DLF | C | ●●○ | Au moins 70 % de nucléaire, quatrième génération et thorium (oct. 2025) ; pas de mesure sur l'éolien relevée. | R05 |
-| RN | D | ●●● | Arrêt des projets éoliens et démantèlement progressif des parcs, relance du nucléaire et de l'hydroélectricité. | P21, R05 |
-| REC | C/D | ●●○ | Six EPR d'ici 2035 et quatorze d'ici 2045 (sept. 2026) ; arrêt des nouveaux projets éoliens en 2022. | R05 |
+| LO | A | ●●○ | La transition ne peut passer par la planification sans « l'expropriation de la bourgeoisie » ; réquisition des profits pétroliers (sept. 2026). (Énergie : parti non codé sur cette question.) | R05 |
+| LFI | A | ●●● | Transition : « Règle verte » constitutionnelle et planification écologique (programme, nov. 2026). Énergie : Fermeture progressive des centrales, arrêt de l'EPR2, 100 % renouvelables au plus tard en 2060 (nov. 2026). | R05 |
+| PCF | B | ●●○ | Transition : Pôle public de l'énergie (nationalisation de TotalEnergies et d'Engie avec EDF), électricité doublée d'ici 2050 avec nucléaire et renouvelables. Énergie : Nouveaux EPR et davantage de photovoltaïque, d'éolien et d'hydraulique (juin 2026). | R05 |
+| ECO | A | ●●● | Transition : Sobriété et efficacité énergétique en priorité, 100 % renouvelables (juin 2026). Énergie : Rejette la relance du nucléaire, « le 100 % renouvelable, c'est possible » (juin 2026). | R05 |
+| PP | B | ●●● | Transition : « Cent jours de la révolution écologique », sortie du gaz et du pétrole (août-oct. 2026). Énergie : Construction de nouveaux réacteurs et soutien aux renouvelables (août-oct. 2026). | R05 |
+| LFH | B | ●●● | Transition : Neutralité carbone 2050 dans la Charte de l'environnement, pesticides divisés par deux, encadrement du prix des carburants (nov. 2026). Énergie : Poursuite des six EPR2 puis évaluation ; nucléaire et renouvelables associés contre les fossiles (nov. 2026). | R05 |
+| REN | B/C | ●●● | Transition : Tripler le rythme de baisse des émissions d'ici 2030, rénovation thermique et électrification massives (2026). Énergie : Défend le nucléaire ; G. Attal a qualifié la fin des subventions aux renouvelables de « contresens historique et scientifique ». | R05 |
+| HOR | C | ●●● | Transition : Électrification massive, 14 EPR, renouvelables « là où elles sont efficaces », pas de surtransposition des normes (18 nov. 2026). Énergie : Quatorze EPR au total, renouvelables « là où elles sont efficaces » (18 nov. 2026). | R05 |
+| LR | C/D | ●●● | Transition : « Écologie d'adaptation » opposée à l'écologie « punitive », fin des subventions aux renouvelables (2025-2026). Énergie : Prolongement maximal du parc, six EPR2, fin des subventions publiques à l'éolien et au solaire (2025-2026). | R05 |
+| NE | C/D | ●●○ | Transition : L'État fixe des objectifs sans imposer les moyens, rejet de l'objectif « zéro artificialisation nette », critique de l'intermittence. Énergie : Énergie « adossée au nucléaire », critique de l'intermittence sans mesure chiffrée. | R05 |
+| DLF | C/D | ●●○ | Transition : Suppression définitive des zones à faibles émissions et de l'interdiction des véhicules thermiques en 2035 (févr. 2026). Énergie : Au moins 70 % de nucléaire, quatrième génération et thorium (oct. 2025) ; pas de mesure sur l'éolien relevée. | R05 |
+| RN | D | ●●● | Transition : Moratoire sur les renouvelables, abandon du marché carbone ETS2, suppression du plan vélo, abrogation des ZFE (2026). Énergie : Arrêt des projets éoliens et démantèlement progressif des parcs, relance du nucléaire et de l'hydroélectricité. | R05, P21 |
+| REC | D | ●●○ | Transition : Priorité au prix de l'électricité, arrêt des nouveaux projets éoliens (position 2022 non reformulée). Énergie : Six EPR d'ici 2035 et quatorze d'ici 2045 (sept. 2026) ; arrêt des nouveaux projets éoliens en 2022. | R05 |
 
-### Q11. Agriculture et pesticides
+### Q10. Agriculture et pesticides
 
 *Quelle politique agricole face aux pesticides et aux normes environnementales ?*
 
-- **A** — Sortir rapidement des pesticides, avec des prix garantis pour les agriculteurs
-- **B** — Réduire fortement les pesticides selon un calendrier
-- **C** — Pas plus de normes que ce qu'impose l'Europe
-- **D** — Alléger les normes et réautoriser certains pesticides interdits
+- **A** — Sortir rapidement des pesticides vers l'agroécologie et au bio en garantissant des prix planchers aux agriculteurs
+- **B** — Réduire fortement les pesticides selon un calendrier avec un accompagnement financier des agriculteurs
+- **C** — Pas plus de normes que ce qu'impose l'Europe et n'interdire un produit que s'il existe une alternative
+- **D** — Alléger les normes jugées excessives et réautoriser certains pesticides interdits pour préserver la production
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
@@ -293,7 +268,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## Régalien
 
-### Q12. Prisons et sanctions
+### Q11. Prisons et sanctions
 
 *Comment la justice doit-elle sanctionner la délinquance ?*
 
@@ -318,14 +293,14 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | ●●● | Perpétuité réelle, peines planchers, majorité pénale à 16 ans (22 mesures). | P21, R04 |
 | REC | D | ●●○ | Expulsion des détenus étrangers (sept. 2026) ; peines planchers et majorité pénale à 16 ans dans le programme 2022. | R04 |
 
-### Q13. Police et surveillance
+### Q12. Police et surveillance
 
 *Quels pouvoirs donner à la police et aux outils de surveillance ?*
 
-- **A** — Mieux contrôler la police (contrôle indépendant, armes limitées)
-- **B** — Police de proximité tournée vers la prévention, surveillance encadrée
-- **C** — Plus de moyens et de nouveaux outils, sous le contrôle du juge
-- **D** — Présumer la légitime défense des policiers et étendre la surveillance
+- **A** — Favoriser la prévention, le désarmement partiel, le contrôle indépendant et l'interdiction de la reconnaissance faciale
+- **B** — Favoriser la prévention tout en augmentant les effectifs et les moyens matériels. Encadrement strict de la reconnaissance faciale
+- **C** — Augmenter les effectifs (Police Nationale et Municipales) et développer la reconnaissance faciale ciblée (terrorisme, banditisme)
+- **D** — Présumer la légitime défense des policiers, étendre la surveillance algorithmique et armer la police municipale
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
@@ -343,14 +318,14 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | ●●● | Présomption de légitime défense (22 mesures) ; groupe unanimement favorable (juill. 2026). | P21, P29 |
 | REC | D | ●○○ | Aucune mesure 2026 relevée sur la police ; position inférée de la ligne du parti. | R04 |
 
-### Q14. Juges et État de droit
+### Q13. Juges et État de droit
 
 *Qui doit avoir le dernier mot entre les juges et le pouvoir politique ?*
 
 - **A** — Les juges, en rendant les procureurs indépendants du gouvernement
-- **B** — Garder l'équilibre actuel entre juges et gouvernement
-- **C** — Donner plus de pouvoir au gouvernement sur les poursuites
-- **D** — Le peuple, par référendum, même contre les juges et le droit européen
+- **B** — Garder l'équilibre actuel entre juges et gouvernement fixant les grandes orientations pénales
+- **C** — Permettre au gouvernement d'intervenir dans des affaires judiciaires sensibles, limitation du droit syndical des magistrat
+- **D** — Renforcement de l'exécutif face aux contraintes juridiques qui limitent l'action du grouvernement
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
@@ -370,7 +345,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## International
 
-### Q15. Défense et alliances
+### Q14. Défense et alliances
 
 *Quelle place pour la France dans les alliances militaires ?*
 
@@ -395,7 +370,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B/C | ●●● | Retrait du commandement intégré « à terme », mais pas tant qu'une guerre existe aux portes de l'Europe (sept. 2026). | R06 |
 | REC | B | ●●○ | Retrait du commandement intégré de l'OTAN (programme défense). | P34, P27 |
 
-### Q16. Union européenne
+### Q15. Union européenne
 
 *Quel avenir pour la France dans l'Union européenne ?*
 

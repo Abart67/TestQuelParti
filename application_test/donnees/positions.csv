@@ -103,107 +103,94 @@ NE,Q8,C,haute,"Privatisation de France 2 (D. Lisnard, déc. 2026).",P13
 DLF,Q8,C,faible,Aucune position 2026 relevée ; position inférée.,
 RN,Q8,D,haute,"Privatisation de l'audiovisuel public, en ne conservant qu'une partie (franceinfo, Arte, réseau local) (2026).",P13;P21;V01
 REC,Q8,D,haute,"Privatisation totale de l'audiovisuel public (É. Zemmour, 7 déc. 2026).",P14
-LO,Q9,A,moyenne,La transition ne peut passer par la planification sans « l'expropriation de la bourgeoisie » ; réquisition des profits pétroliers (sept. 2026).,R05
-LFI,Q9,A,haute,"« Règle verte » constitutionnelle et planification écologique (programme, nov. 2026).",R05
-PCF,Q9,B,moyenne,"Pôle public de l'énergie (nationalisation de TotalEnergies et d'Engie avec EDF), électricité doublée d'ici 2050 avec nucléaire et renouvelables.",R05
-ECO,Q9,A,haute,"Sobriété et efficacité énergétique en priorité, 100 % renouvelables (juin 2026).",R05
-PP,Q9,B,haute,"« Cent jours de la révolution écologique », sortie du gaz et du pétrole (août-oct. 2026).",R05
-LFH,Q9,B,haute,"Neutralité carbone 2050 dans la Charte de l'environnement, pesticides divisés par deux, encadrement du prix des carburants (nov. 2026).",R05
-REN,Q9,B/C,haute,"Tripler le rythme de baisse des émissions d'ici 2030, rénovation thermique et électrification massives (2026).",R05
-HOR,Q9,C,haute,"Électrification massive, 14 EPR, renouvelables « là où elles sont efficaces », pas de surtransposition des normes (18 nov. 2026).",R05
-LR,Q9,D,haute,"« Écologie d'adaptation » opposée à l'écologie « punitive », fin des subventions aux renouvelables (2025-2026).",R05
-NE,Q9,C/D,moyenne,"L'État fixe des objectifs sans imposer les moyens, rejet de l'objectif « zéro artificialisation nette », critique de l'intermittence.",R05
-DLF,Q9,D,haute,Suppression définitive des zones à faibles émissions et de l'interdiction des véhicules thermiques en 2035 (févr. 2026).,R05
-RN,Q9,D,haute,"Moratoire sur les renouvelables, abandon du marché carbone ETS2, suppression du plan vélo, abrogation des ZFE (2026).",R05;P21
-REC,Q9,D,moyenne,"Priorité au prix de l'électricité, arrêt des nouveaux projets éoliens (position 2022 non reformulée).",R05
-LO,Q10,,haute,Aucune position sur le nucléaire (discours du 26 sept. 2026) : question non codée pour ce parti.,R05
-LFI,Q10,A,haute,"Fermeture progressive des centrales, arrêt de l'EPR2, 100 % renouvelables au plus tard en 2060 (nov. 2026).",R05
-PCF,Q10,B,haute,"Nouveaux EPR et davantage de photovoltaïque, d'éolien et d'hydraulique (juin 2026).",R05
-ECO,Q10,A,haute,"Rejette la relance du nucléaire, « le 100 % renouvelable, c'est possible » (juin 2026).",R05
-PP,Q10,B,haute,Construction de nouveaux réacteurs et soutien aux renouvelables (août-oct. 2026).,R05
-LFH,Q10,B,haute,Poursuite des six EPR2 puis évaluation ; nucléaire et renouvelables associés contre les fossiles (nov. 2026).,R05
-REN,Q10,B,haute,Défend le nucléaire ; G. Attal a qualifié la fin des subventions aux renouvelables de « contresens historique et scientifique ».,R05
-HOR,Q10,B/C,haute,"Quatorze EPR au total, renouvelables « là où elles sont efficaces » (18 nov. 2026).",R05
-LR,Q10,C,haute,"Prolongement maximal du parc, six EPR2, fin des subventions publiques à l'éolien et au solaire (2025-2026).",R05
-NE,Q10,C,moyenne,"Énergie « adossée au nucléaire », critique de l'intermittence sans mesure chiffrée.",R05
-DLF,Q10,C,moyenne,"Au moins 70 % de nucléaire, quatrième génération et thorium (oct. 2025) ; pas de mesure sur l'éolien relevée.",R05
-RN,Q10,D,haute,"Arrêt des projets éoliens et démantèlement progressif des parcs, relance du nucléaire et de l'hydroélectricité.",P21;R05
-REC,Q10,C/D,moyenne,Six EPR d'ici 2035 et quatorze d'ici 2045 (sept. 2026) ; arrêt des nouveaux projets éoliens en 2022.,R05
-LO,Q11,,haute,Aucune position sur les pesticides relevée : question non codée pour ce parti.,R05
-LFI,Q11,A,haute,"Prix planchers, refonte de la PAC ; groupe opposé à la loi Duplomb (motion de censure, juill. 2025).",R05;P28
-PCF,Q11,A/B,moyenne,Groupe GDR opposé à la loi Duplomb (juill. 2025) ; défense de prix rémunérateurs.,P28
-ECO,Q11,A,haute,Groupe écologiste opposé à la loi Duplomb et à la réintroduction de l'acétamipride (juill. 2025).,P28
-PP,Q11,B,faible,Groupe socialiste (auquel PP est allié) opposé à la loi Duplomb ; pas de proposition propre relevée.,P28
-LFH,Q11,B,haute,"Réduction de moitié des produits phytosanitaires d'ici 2030 (programme, nov. 2026).",R05
-REN,Q11,C/D,moyenne,Groupe EPR majoritairement favorable à la loi Duplomb (2025) ; G. Attal réservé sur l'acétamipride en 2026.,P28;P33
-HOR,Q11,C/D,haute,Suppression de toute surtransposition des normes européennes (nov. 2026) ; groupe Horizons favorable à la loi Duplomb.,R05;P28
-LR,Q11,D,haute,"Loi Duplomb (sénateur LR) levant des contraintes et réintroduisant l'acétamipride, votée par le groupe DR (juill. 2025).",P28
-NE,Q11,D,faible,Aucune position 2026 relevée ; libéralisme réglementaire du programme. Position inférée.,
-DLF,Q11,D,faible,Aucune position relevée ; position inférée de la défense des agriculteurs contre les normes.,
-RN,Q11,D,haute,Groupe RN favorable à la loi Duplomb (juill. 2025).,P28
-REC,Q11,D,faible,Aucune position 2026 relevée ; position inférée.,
-LO,Q12,A,faible,Aucune proposition publiée sur les peines ; dénonciation de la répression d'État. Position inférée.,R04
-LFI,Q12,A/B,haute,"Régulation carcérale contraignante, retour des jurés populaires (nov. 2026).",R04
-PCF,Q12,B,faible,Aucune proposition sur les peines relevée ; position inférée.,R04
-ECO,Q12,B,moyenne,"Chantier « Humaniser la prison », opposition au plaider-coupable criminel (juin 2026).",R04
-PP,Q12,B,haute,"Peines adaptées contre la surpopulation, justice restaurative, travaux d'intérêt général (juin 2025).",R04
-LFH,Q12,C,haute,"Structures éducatives fermées pour primo-délinquants, courtes incarcérations en centres à sécurité réduite, recrutement de magistrats (nov. 2026).",R04
-REN,Q12,C/D,moyenne,"« Fermeté totale » annoncée pour la justice pénale des mineurs (oct. 2026), sans contenu publié.",R04
-HOR,Q12,D,haute,"Courtes peines dès la première infraction, peines planchers pour les infractions graves, 30 000 places de prison (18 nov. 2026).",R04
-LR,Q12,D,haute,"Peines minimales inscrites dans la Constitution, majorité pénale à 15 ans (sept. 2026).",R04
-NE,Q12,D,haute,"Perpétuité réelle, peines planchers pour les récidivistes, majorité pénale à 16 ans (nov. 2026).",R04
-DLF,Q12,D,haute,"Perpétuité réelle, peines planchers, majorité pénale à 16 ans, 40 000 places (juin 2026).",R04
-RN,Q12,D,haute,"Perpétuité réelle, peines planchers, majorité pénale à 16 ans (22 mesures).",P21;R04
-REC,Q12,D,moyenne,Expulsion des détenus étrangers (sept. 2026) ; peines planchers et majorité pénale à 16 ans dans le programme 2022.,R04
-LO,Q13,A,faible,"Dénonce la violence policière et le racisme dans la police (sept.-oct. 2026), sans proposition.",R04
-LFI,Q13,A,haute,"Démantèlement de la BAC et de la BRAV-M, interdiction des LBD et de la reconnaissance faciale, IGPN remplacée (nov. 2026).",R04
-PCF,Q13,A/B,haute,"60 000 policiers de proximité, interdiction des LBD ; groupe GDR opposé à la présomption de légitime défense.",R04;P29
-ECO,Q13,A/B,haute,"Récépissé de contrôle d'identité, modification de la loi de 2017 sur l'usage des armes ; groupe opposé à la présomption de légitime défense.",R04;P29
-PP,Q13,B,haute,"Police de proximité axée sur la prévention, vidéosurveillance « encadrée par la loi » (2025).",R04
-LFH,Q13,C,haute,"Agence de renseignement contre le narcotrafic, 75 brigades de terrain (nov. 2026).",R04
-REN,Q13,C/D,moyenne,"Groupe EPR majoritairement favorable à la présomption de légitime défense (55 pour, 12 contre, juill. 2026).",P29
-HOR,Q13,C/D,haute,Reconnaissance faciale ciblée en « état d'urgence narco » ; groupe unanimement favorable à la présomption de légitime défense.,R04;P29
-LR,Q13,D,haute,Proposition de loi de présomption de légitime défense portée par le groupe Droite républicaine et votée unanimement (juill. 2026).,P29
-NE,Q13,C/D,moyenne,"Armement facultatif des polices municipales, recours accru aux drones (nov. 2026).",R04
-DLF,Q13,D,haute,Présomption de légitime défense pour le policier ayant fait usage de son arme (févr. 2026).,R04
-RN,Q13,D,haute,Présomption de légitime défense (22 mesures) ; groupe unanimement favorable (juill. 2026).,P21;P29
-REC,Q13,D,faible,Aucune mesure 2026 relevée sur la police ; position inférée de la ligne du parti.,R04
-LO,Q14,,haute,Aucune position sur l'organisation de la justice : question non codée pour ce parti.,R04
-LFI,Q14,A,moyenne,Commission d'enquête présidée par un député LFI (2020) recommandant d'aligner le statut des procureurs sur celui des juges ; jurés populaires.,P30;R04
-PCF,Q14,A/B,faible,Respect de la CEDH ; aucune proposition sur le parquet relevée. Position inférée.,R03
-ECO,Q14,A,faible,"Respect de la CEDH, défense des jurés populaires ; position inférée sur le parquet.",R03;R04
-PP,Q14,A/B,faible,Hausse des effectifs judiciaires ; aucune proposition sur le parquet relevée.,R04
-LFH,Q14,A,haute,"Procureur général élu pour six ans, indépendant de l'exécutif (programme, nov. 2026).",R04
-REN,Q14,B,faible,Aucune proposition relevée ; défense de l'État de droit par la majorité sortante. Position inférée.,
-HOR,Q14,C,haute,"Instructions individuelles du garde des Sceaux aux procureurs, interdiction syndicale pour les magistrats (18 nov. 2026).",R04
-LR,Q14,D,haute,"« Bouclier constitutionnel » faisant primer le droit français, référendum possible contre des décisions du Conseil constitutionnel (2026).",P24
-NE,Q14,D,haute,"Primauté du droit national dans la Constitution, sortie de la CEDH en dernier recours (nov. 2026).",R03
-DLF,Q14,D,haute,Primauté du droit national sur le droit européen (oct. 2026).,R06
-RN,Q14,D,haute,"Révision de la Constitution par référendum de l'article 11, conflit ouvert avec le président du Conseil constitutionnel (oct. 2026).",P25;R03
-REC,Q14,D,haute,Modifier l'article 55 pour la primauté du droit national et interdire aux juges d'écarter une loi contraire au droit européen ; refus du « gouvernement des juges ».,P26;R06
-LO,Q15,A,haute,"Opposition au réarmement et à une armée européenne ; « au nationalisme, il faut opposer l'internationalisme des travailleurs » (sept. 2026).",R06
-LFI,Q15,A/B,haute,"Retrait du commandement intégré puis, par étapes, de l'OTAN (nov. 2026).",R06
-PCF,Q15,A,haute,"Sortie de l'OTAN, arrêt de l'économie de guerre et du surarmement (2026).",R06
-ECO,Q15,C,faible,Soutien à l'Ukraine et au projet européen (document 2024) ; pas de position 2026 sur l'OTAN.,R06
-PP,Q15,C,haute,"La France socle d'une « puissance européenne indépendante », soutien massif à l'Ukraine (oct. 2026).",R06
-LFH,Q15,C,haute,"Réforme de l'OTAN avec un pilier et un état-major européens, conseil de sécurité européen (nov. 2026).",R06
-REN,Q15,C,moyenne,Soutien à l'Ukraine et intégration européenne poussée (« États-Unis d'Europe ») ; pas de position 2026 sur l'OTAN.,R06
-HOR,Q15,D,haute,Rester dans l'OTAN et y intégrer l'Ukraine (18 nov. 2026).,R06
-LR,Q15,C/D,faible,Aucune position 2026 relevée sur l'OTAN ; ligne atlantiste de la droite depuis 2009. Position inférée.,R06
-NE,Q15,C/D,faible,Coalitions volontaires d'États européens ; pas de position sur l'OTAN. Position inférée.,R06
-DLF,Q15,B,haute,Sortie du commandement militaire intégré de l'OTAN (oct. 2026).,R06
-RN,Q15,B/C,haute,"Retrait du commandement intégré « à terme », mais pas tant qu'une guerre existe aux portes de l'Europe (sept. 2026).",R06
-REC,Q15,B,moyenne,Retrait du commandement intégré de l'OTAN (programme défense).,P34;P27
-LO,Q16,,haute,"Opposée à l'UE comme au nationalisme (« internationalisme des travailleurs ») : position hors de l'échelle, question non codée.",R06
-LFI,Q16,A,haute,"Droit d'objection souveraine et désobéissance aux règles bloquantes, sans sortie de l'UE ni de l'euro (nov. 2026).",R06
-PCF,Q16,A/B,faible,Opposition aux traités européens actuels ; pas de position 2026 relevée. Position inférée.,
-ECO,Q16,D,faible,Soutien au projet européen (document 2024) ; tradition fédéraliste des écologistes. Position inférée.,R06
-PP,Q16,D,moyenne,"Puissance européenne, « réunification du continent » ; soutien à une Europe plus intégrée.",R06;V01
-LFH,Q16,C,haute,"Conseil de sécurité européen à cinq, adhésion graduelle de l'Ukraine ; ni fédéralisme ni primauté du droit national (nov. 2026).",R06
-REN,Q16,D,haute,« États-Unis d'Europe » avec un noyau de pays volontaires (sept. 2026).,R06;V01
-HOR,Q16,C,faible,Aucune position institutionnelle relevée ; défense européenne financée en commun. Position inférée.,R06
-LR,Q16,B,haute,"Primauté du droit national (« bouclier constitutionnel »), baisse négociée de la contribution, attachement au projet européen.",P24;R06;V01
-NE,Q16,B,haute,"Rejet explicite du fédéralisme, révision des compétences, primauté du droit national.",R06;V01
-DLF,Q16,A,haute,"Référendum sur l'appartenance à l'UE avec sortie possible, primauté du droit national, sortie de Schengen (oct. 2026).",R06
-RN,Q16,B,haute,"Primauté du droit national, baisse de 11,1 Md€ par an de la contribution française (sept.-oct. 2026).",R06;V01
-REC,Q16,B,haute,"Primauté du droit national sur le droit européen (article 55), abandon du Frexit.",P26;V01
+LO,Q9,A,moyenne,La transition ne peut passer par la planification sans « l'expropriation de la bourgeoisie » ; réquisition des profits pétroliers (sept. 2026). (Énergie : parti non codé sur cette question.),R05
+LFI,Q9,A,haute,"Transition : « Règle verte » constitutionnelle et planification écologique (programme, nov. 2026). Énergie : Fermeture progressive des centrales, arrêt de l'EPR2, 100 % renouvelables au plus tard en 2060 (nov. 2026).",R05
+PCF,Q9,B,moyenne,"Transition : Pôle public de l'énergie (nationalisation de TotalEnergies et d'Engie avec EDF), électricité doublée d'ici 2050 avec nucléaire et renouvelables. Énergie : Nouveaux EPR et davantage de photovoltaïque, d'éolien et d'hydraulique (juin 2026).",R05
+ECO,Q9,A,haute,"Transition : Sobriété et efficacité énergétique en priorité, 100 % renouvelables (juin 2026). Énergie : Rejette la relance du nucléaire, « le 100 % renouvelable, c'est possible » (juin 2026).",R05
+PP,Q9,B,haute,"Transition : « Cent jours de la révolution écologique », sortie du gaz et du pétrole (août-oct. 2026). Énergie : Construction de nouveaux réacteurs et soutien aux renouvelables (août-oct. 2026).",R05
+LFH,Q9,B,haute,"Transition : Neutralité carbone 2050 dans la Charte de l'environnement, pesticides divisés par deux, encadrement du prix des carburants (nov. 2026). Énergie : Poursuite des six EPR2 puis évaluation ; nucléaire et renouvelables associés contre les fossiles (nov. 2026).",R05
+REN,Q9,B/C,haute,"Transition : Tripler le rythme de baisse des émissions d'ici 2030, rénovation thermique et électrification massives (2026). Énergie : Défend le nucléaire ; G. Attal a qualifié la fin des subventions aux renouvelables de « contresens historique et scientifique ».",R05
+HOR,Q9,C,haute,"Transition : Électrification massive, 14 EPR, renouvelables « là où elles sont efficaces », pas de surtransposition des normes (18 nov. 2026). Énergie : Quatorze EPR au total, renouvelables « là où elles sont efficaces » (18 nov. 2026).",R05
+LR,Q9,C/D,haute,"Transition : « Écologie d'adaptation » opposée à l'écologie « punitive », fin des subventions aux renouvelables (2025-2026). Énergie : Prolongement maximal du parc, six EPR2, fin des subventions publiques à l'éolien et au solaire (2025-2026).",R05
+NE,Q9,C/D,moyenne,"Transition : L'État fixe des objectifs sans imposer les moyens, rejet de l'objectif « zéro artificialisation nette », critique de l'intermittence. Énergie : Énergie « adossée au nucléaire », critique de l'intermittence sans mesure chiffrée.",R05
+DLF,Q9,C/D,moyenne,"Transition : Suppression définitive des zones à faibles émissions et de l'interdiction des véhicules thermiques en 2035 (févr. 2026). Énergie : Au moins 70 % de nucléaire, quatrième génération et thorium (oct. 2025) ; pas de mesure sur l'éolien relevée.",R05
+RN,Q9,D,haute,"Transition : Moratoire sur les renouvelables, abandon du marché carbone ETS2, suppression du plan vélo, abrogation des ZFE (2026). Énergie : Arrêt des projets éoliens et démantèlement progressif des parcs, relance du nucléaire et de l'hydroélectricité.",R05;P21
+REC,Q9,D,moyenne,"Transition : Priorité au prix de l'électricité, arrêt des nouveaux projets éoliens (position 2022 non reformulée). Énergie : Six EPR d'ici 2035 et quatorze d'ici 2045 (sept. 2026) ; arrêt des nouveaux projets éoliens en 2022.",R05
+LO,Q10,,haute,Aucune position sur les pesticides relevée : question non codée pour ce parti.,R05
+LFI,Q10,A,haute,"Prix planchers, refonte de la PAC ; groupe opposé à la loi Duplomb (motion de censure, juill. 2025).",R05;P28
+PCF,Q10,A/B,moyenne,Groupe GDR opposé à la loi Duplomb (juill. 2025) ; défense de prix rémunérateurs.,P28
+ECO,Q10,A,haute,Groupe écologiste opposé à la loi Duplomb et à la réintroduction de l'acétamipride (juill. 2025).,P28
+PP,Q10,B,faible,Groupe socialiste (auquel PP est allié) opposé à la loi Duplomb ; pas de proposition propre relevée.,P28
+LFH,Q10,B,haute,"Réduction de moitié des produits phytosanitaires d'ici 2030 (programme, nov. 2026).",R05
+REN,Q10,C/D,moyenne,Groupe EPR majoritairement favorable à la loi Duplomb (2025) ; G. Attal réservé sur l'acétamipride en 2026.,P28;P33
+HOR,Q10,C/D,haute,Suppression de toute surtransposition des normes européennes (nov. 2026) ; groupe Horizons favorable à la loi Duplomb.,R05;P28
+LR,Q10,D,haute,"Loi Duplomb (sénateur LR) levant des contraintes et réintroduisant l'acétamipride, votée par le groupe DR (juill. 2025).",P28
+NE,Q10,D,faible,Aucune position 2026 relevée ; libéralisme réglementaire du programme. Position inférée.,
+DLF,Q10,D,faible,Aucune position relevée ; position inférée de la défense des agriculteurs contre les normes.,
+RN,Q10,D,haute,Groupe RN favorable à la loi Duplomb (juill. 2025).,P28
+REC,Q10,D,faible,Aucune position 2026 relevée ; position inférée.,
+LO,Q11,A,faible,Aucune proposition publiée sur les peines ; dénonciation de la répression d'État. Position inférée.,R04
+LFI,Q11,A/B,haute,"Régulation carcérale contraignante, retour des jurés populaires (nov. 2026).",R04
+PCF,Q11,B,faible,Aucune proposition sur les peines relevée ; position inférée.,R04
+ECO,Q11,B,moyenne,"Chantier « Humaniser la prison », opposition au plaider-coupable criminel (juin 2026).",R04
+PP,Q11,B,haute,"Peines adaptées contre la surpopulation, justice restaurative, travaux d'intérêt général (juin 2025).",R04
+LFH,Q11,C,haute,"Structures éducatives fermées pour primo-délinquants, courtes incarcérations en centres à sécurité réduite, recrutement de magistrats (nov. 2026).",R04
+REN,Q11,C/D,moyenne,"« Fermeté totale » annoncée pour la justice pénale des mineurs (oct. 2026), sans contenu publié.",R04
+HOR,Q11,D,haute,"Courtes peines dès la première infraction, peines planchers pour les infractions graves, 30 000 places de prison (18 nov. 2026).",R04
+LR,Q11,D,haute,"Peines minimales inscrites dans la Constitution, majorité pénale à 15 ans (sept. 2026).",R04
+NE,Q11,D,haute,"Perpétuité réelle, peines planchers pour les récidivistes, majorité pénale à 16 ans (nov. 2026).",R04
+DLF,Q11,D,haute,"Perpétuité réelle, peines planchers, majorité pénale à 16 ans, 40 000 places (juin 2026).",R04
+RN,Q11,D,haute,"Perpétuité réelle, peines planchers, majorité pénale à 16 ans (22 mesures).",P21;R04
+REC,Q11,D,moyenne,Expulsion des détenus étrangers (sept. 2026) ; peines planchers et majorité pénale à 16 ans dans le programme 2022.,R04
+LO,Q12,A,faible,"Dénonce la violence policière et le racisme dans la police (sept.-oct. 2026), sans proposition.",R04
+LFI,Q12,A,haute,"Démantèlement de la BAC et de la BRAV-M, interdiction des LBD et de la reconnaissance faciale, IGPN remplacée (nov. 2026).",R04
+PCF,Q12,A/B,haute,"60 000 policiers de proximité, interdiction des LBD ; groupe GDR opposé à la présomption de légitime défense.",R04;P29
+ECO,Q12,A/B,haute,"Récépissé de contrôle d'identité, modification de la loi de 2017 sur l'usage des armes ; groupe opposé à la présomption de légitime défense.",R04;P29
+PP,Q12,B,haute,"Police de proximité axée sur la prévention, vidéosurveillance « encadrée par la loi » (2025).",R04
+LFH,Q12,C,haute,"Agence de renseignement contre le narcotrafic, 75 brigades de terrain (nov. 2026).",R04
+REN,Q12,C/D,moyenne,"Groupe EPR majoritairement favorable à la présomption de légitime défense (55 pour, 12 contre, juill. 2026).",P29
+HOR,Q12,C/D,haute,Reconnaissance faciale ciblée en « état d'urgence narco » ; groupe unanimement favorable à la présomption de légitime défense.,R04;P29
+LR,Q12,D,haute,Proposition de loi de présomption de légitime défense portée par le groupe Droite républicaine et votée unanimement (juill. 2026).,P29
+NE,Q12,C/D,moyenne,"Armement facultatif des polices municipales, recours accru aux drones (nov. 2026).",R04
+DLF,Q12,D,haute,Présomption de légitime défense pour le policier ayant fait usage de son arme (févr. 2026).,R04
+RN,Q12,D,haute,Présomption de légitime défense (22 mesures) ; groupe unanimement favorable (juill. 2026).,P21;P29
+REC,Q12,D,faible,Aucune mesure 2026 relevée sur la police ; position inférée de la ligne du parti.,R04
+LO,Q13,,haute,Aucune position sur l'organisation de la justice : question non codée pour ce parti.,R04
+LFI,Q13,A,moyenne,Commission d'enquête présidée par un député LFI (2020) recommandant d'aligner le statut des procureurs sur celui des juges ; jurés populaires.,P30;R04
+PCF,Q13,A/B,faible,Respect de la CEDH ; aucune proposition sur le parquet relevée. Position inférée.,R03
+ECO,Q13,A,faible,"Respect de la CEDH, défense des jurés populaires ; position inférée sur le parquet.",R03;R04
+PP,Q13,A/B,faible,Hausse des effectifs judiciaires ; aucune proposition sur le parquet relevée.,R04
+LFH,Q13,A,haute,"Procureur général élu pour six ans, indépendant de l'exécutif (programme, nov. 2026).",R04
+REN,Q13,B,faible,Aucune proposition relevée ; défense de l'État de droit par la majorité sortante. Position inférée.,
+HOR,Q13,C,haute,"Instructions individuelles du garde des Sceaux aux procureurs, interdiction syndicale pour les magistrats (18 nov. 2026).",R04
+LR,Q13,D,haute,"« Bouclier constitutionnel » faisant primer le droit français, référendum possible contre des décisions du Conseil constitutionnel (2026).",P24
+NE,Q13,D,haute,"Primauté du droit national dans la Constitution, sortie de la CEDH en dernier recours (nov. 2026).",R03
+DLF,Q13,D,haute,Primauté du droit national sur le droit européen (oct. 2026).,R06
+RN,Q13,D,haute,"Révision de la Constitution par référendum de l'article 11, conflit ouvert avec le président du Conseil constitutionnel (oct. 2026).",P25;R03
+REC,Q13,D,haute,Modifier l'article 55 pour la primauté du droit national et interdire aux juges d'écarter une loi contraire au droit européen ; refus du « gouvernement des juges ».,P26;R06
+LO,Q14,A,haute,"Opposition au réarmement et à une armée européenne ; « au nationalisme, il faut opposer l'internationalisme des travailleurs » (sept. 2026).",R06
+LFI,Q14,A/B,haute,"Retrait du commandement intégré puis, par étapes, de l'OTAN (nov. 2026).",R06
+PCF,Q14,A,haute,"Sortie de l'OTAN, arrêt de l'économie de guerre et du surarmement (2026).",R06
+ECO,Q14,C,faible,Soutien à l'Ukraine et au projet européen (document 2024) ; pas de position 2026 sur l'OTAN.,R06
+PP,Q14,C,haute,"La France socle d'une « puissance européenne indépendante », soutien massif à l'Ukraine (oct. 2026).",R06
+LFH,Q14,C,haute,"Réforme de l'OTAN avec un pilier et un état-major européens, conseil de sécurité européen (nov. 2026).",R06
+REN,Q14,C,moyenne,Soutien à l'Ukraine et intégration européenne poussée (« États-Unis d'Europe ») ; pas de position 2026 sur l'OTAN.,R06
+HOR,Q14,D,haute,Rester dans l'OTAN et y intégrer l'Ukraine (18 nov. 2026).,R06
+LR,Q14,C/D,faible,Aucune position 2026 relevée sur l'OTAN ; ligne atlantiste de la droite depuis 2009. Position inférée.,R06
+NE,Q14,C/D,faible,Coalitions volontaires d'États européens ; pas de position sur l'OTAN. Position inférée.,R06
+DLF,Q14,B,haute,Sortie du commandement militaire intégré de l'OTAN (oct. 2026).,R06
+RN,Q14,B/C,haute,"Retrait du commandement intégré « à terme », mais pas tant qu'une guerre existe aux portes de l'Europe (sept. 2026).",R06
+REC,Q14,B,moyenne,Retrait du commandement intégré de l'OTAN (programme défense).,P34;P27
+LO,Q15,,haute,"Opposée à l'UE comme au nationalisme (« internationalisme des travailleurs ») : position hors de l'échelle, question non codée.",R06
+LFI,Q15,A,haute,"Droit d'objection souveraine et désobéissance aux règles bloquantes, sans sortie de l'UE ni de l'euro (nov. 2026).",R06
+PCF,Q15,A/B,faible,Opposition aux traités européens actuels ; pas de position 2026 relevée. Position inférée.,
+ECO,Q15,D,faible,Soutien au projet européen (document 2024) ; tradition fédéraliste des écologistes. Position inférée.,R06
+PP,Q15,D,moyenne,"Puissance européenne, « réunification du continent » ; soutien à une Europe plus intégrée.",R06;V01
+LFH,Q15,C,haute,"Conseil de sécurité européen à cinq, adhésion graduelle de l'Ukraine ; ni fédéralisme ni primauté du droit national (nov. 2026).",R06
+REN,Q15,D,haute,« États-Unis d'Europe » avec un noyau de pays volontaires (sept. 2026).,R06;V01
+HOR,Q15,C,faible,Aucune position institutionnelle relevée ; défense européenne financée en commun. Position inférée.,R06
+LR,Q15,B,haute,"Primauté du droit national (« bouclier constitutionnel »), baisse négociée de la contribution, attachement au projet européen.",P24;R06;V01
+NE,Q15,B,haute,"Rejet explicite du fédéralisme, révision des compétences, primauté du droit national.",R06;V01
+DLF,Q15,A,haute,"Référendum sur l'appartenance à l'UE avec sortie possible, primauté du droit national, sortie de Schengen (oct. 2026).",R06
+RN,Q15,B,haute,"Primauté du droit national, baisse de 11,1 Md€ par an de la contribution française (sept.-oct. 2026).",R06;V01
+REC,Q15,B,haute,"Primauté du droit national sur le droit européen (article 55), abandon du Frexit.",P26;V01

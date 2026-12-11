@@ -37,7 +37,7 @@ charges_croisees:
     axe: int
     charge: 0       # neutralisée (valeur précédente : -0.5)
     justification: L'immigration est au cœur du clivage transnational souveraineté / ouverture (L05, L06).
-  - question: Q14     # juges : primauté du droit national, sortie de la CEDH
+  - question: Q13     # juges : primauté du droit national, sortie de la CEDH
     axe: int
     charge: 0       # neutralisée (valeur précédente : -0.5)
     justification: La primauté du droit national sur le droit européen et la CEDH relève de la souveraineté (L05).
@@ -122,7 +122,8 @@ classification:
 #   - éloignement : même le parti le plus proche est loin (distance normalisée supérieure
 #     à `distance_max`).
 # Valeurs calibrées par simulation (`python scripts/calibrer_seuils.py`, décembre 2026) :
-# 97 % des profils cohérents bien classés, 86 % des profils contradictoires signalés.
+# 96,5 % des profils cohérents bien classés, 89 % des profils contradictoires signalés
+# (recalibré après la fusion de Q9 et Q10 : 15 questions).
 # Une distance de 0,20 correspond à une proximité de 80 % avec le parti le plus proche.
 # À recalibrer avec les réponses réelles des premiers utilisateurs.
 profil_hybride:
