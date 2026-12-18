@@ -94,10 +94,11 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .kpi-label{font-size:.72rem;color:#6b7280;line-height:1.25;}
 .st-key-quiz [data-testid="stElementContainer"]:has([data-testid="stRadio"]),.st-key-quiz [data-testid="stRadio"],.st-key-quiz [data-testid="stRadio"] > div,.st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{width:100% !important;}
 .st-key-quiz [data-testid="stRadio"] [role="radiogroup"] > div{display:flex;width:100%;align-self:stretch;}
-/* Contours : même gris soutenu pour les réponses et les déroulants, sur PC comme sur mobile
-   (contraste de 3:1 avec le fond blanc, norme WCAG 1.4.11) */
+/* Contours : gris soutenu pour les réponses (contraste de 3:1 avec le fond blanc, norme WCAG 1.4.11),
+   gris plus léger pour les déroulants, afin de les distinguer des réponses */
 .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #8a94a6;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100% !important;background:#fff;color:#111827;cursor:pointer;transition:border-color .15s,background-color .15s;}
-[data-testid="stExpander"] details{border:1px solid #8a94a6 !important;border-radius:12px !important;}
+[data-testid="stExpander"] details{border:1px solid #cfd5de !important;border-radius:12px !important;}
+.q-text{line-height:1.4;margin:0 0 1rem;}
 .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{color:#111827;font-size:.95rem;line-height:1.4;}
 /* Pas de bouton radio : la carte entière se sélectionne, la réponse choisie est en surbrillance */
 .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] > div{gap:0 !important;}
@@ -502,7 +503,7 @@ def page_questionnaire():
     st.progress(i / n, text=f"Question {i + 1} sur {n} · {D.nom_theme(q['theme'])}")
     with st.container(key="quiz"):
         st.markdown(f"### {i + 1}. {q['titre']}")
-        st.write(q["question"])
+        st.markdown(f'<p class="q-text">{q["question"]}</p>', unsafe_allow_html=True)
         if f"w_{code}" not in ss and code in ss.answers:
             ss[f"w_{code}"] = ss.answers[code]
         st.radio(
@@ -626,7 +627,7 @@ def page_profile():
     st.progress((i + 1) / n, text=f"Question {i + 1} sur {n}")
     with st.container(key="quiz"):
         st.markdown(f"### {i + 1}. {q['titre']}")
-        st.write(q["question"])
+        st.markdown(f'<p class="q-text">{q["question"]}</p>', unsafe_allow_html=True)
         if pd.isna(value):
             st.info("Ce parti n'a pas de position identifiable sur cette question.")
         else:
