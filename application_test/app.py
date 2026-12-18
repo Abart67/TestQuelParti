@@ -5,6 +5,7 @@ Cartographie politique : application Streamlit (conçue d'abord pour le mobile).
 Les données (questions, positions des partis, poids, familles, seuils) sont dans donnees/
 et les calculs dans moteur.py. Ce fichier ne contient que l'interface.
 """
+import random
 from pathlib import Path
 
 import numpy as np
@@ -91,9 +92,28 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .kpi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:22px;padding:0 7px;border-radius:999px;color:#fff;font-size:.72rem;font-weight:700;}
 .kpi-score{font-size:1.1rem;font-weight:800;color:#111827;}
 .kpi-label{font-size:.72rem;color:#6b7280;line-height:1.25;}
-.st-key-quiz [data-testid="stRadio"] label{border:1px solid #e5e8f0;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100%;background:#fff;color:#111827;}
-.st-key-quiz [data-testid="stRadio"] label p{color:#111827;font-size:.95rem;line-height:1.4;}
-.st-key-quiz [data-testid="stRadio"] label:has(input:checked){border-color:#e11d74;background:#fdf2f8;}
+.st-key-quiz [data-testid="stRadio"] [role="radiogroup"] > div{display:flex;width:100%;align-self:stretch;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #e5e8f0;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100% !important;background:#fff;color:#111827;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{color:#111827;font-size:.95rem;line-height:1.4;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked){border-color:#e11d74;background:#fdf2f8;}
+/* PC : contour des réponses bien visible (contraste de 3:1 avec le fond, norme WCAG 1.4.11) */
+@media (min-width:641px){
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{border:1.5px solid #8a94a6;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:hover{border-color:#4b5563;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked){border-color:#e11d74;box-shadow:0 0 0 1px #e11d74;}
+}
+/* Mobile : police réduite au minimum confortable (14 px), cartes de même hauteur dans une question */
+@media (max-width:640px){
+  .st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{display:grid !important;grid-auto-rows:1fr;align-items:stretch !important;gap:8px;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{margin-bottom:0;padding:8px 10px;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{font-size:14px;line-height:1.35;}
+}
+/* Très petits écrans (320 px) : marges réduites pour tenir en 3 lignes */
+@media (max-width:359px){
+  .block-container{padding-left:.4rem;padding-right:.4rem;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:7px 6px;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] > div{gap:6px;}
+}
 .st-key-quiz_nav [data-testid="stHorizontalBlock"]{flex-wrap:nowrap !important;gap:.5rem !important;}
 .st-key-quiz_nav [data-testid="stColumn"],.st-key-quiz_nav [data-testid="column"]{min-width:0 !important;flex:1 1 0 !important;width:auto !important;}
 .details-list{font-size:.9rem;line-height:1.45;color:#1f2937;}
@@ -214,6 +234,7 @@ def reset_quiz():
     for c in QCODES:
         ss.pop(f"w_{c}", None)
     ss.answers = {}
+    ss.pop("ordres", None)  # nouvel ordre aléatoire des modalités
     ss.q_idx = 0
     ss.validated = False
     ss.results = None
@@ -244,8 +265,31 @@ def profile_prev():
     st.session_state.scroll_top = True
 
 
+def ordre_modalites(code):
+    """Ordre d'affichage des modalités d'une question : aléatoire, tiré une fois par session.
+
+    Côté données et calculs, les modalités gardent leur lettre (A = pôle gauche … dernière lettre
+    = pôle droit) ; côté utilisateur, ni lettre ni ordre ne sont visibles."""
+    ordres = st.session_state.setdefault("ordres", {})
+    lettres = list(D.question(code)["modalites"])
+    if sorted(ordres.get(code, [])) != sorted(lettres):
+        random.shuffle(lettres)
+        ordres[code] = lettres
+    return ordres[code]
+
+
 def option_label(q, lettre):
-    return f"**{lettre}** — {q['modalites'][lettre]['libelle']}"
+    return q["modalites"][lettre]["libelle"]
+
+
+def texte_code(q, code):
+    """Code de position (« B », « B/C », « — ») -> libellé(s) de la ou des modalités, sans lettre."""
+    if not code or code == "—":
+        return "—"
+    lettres = code.split("/")
+    if len(lettres) == 1:
+        return f"« {q['modalites'][lettres[0]]['libelle']} »"
+    return "entre " + " et ".join(f"« {q['modalites'][l]['libelle']} »" for l in lettres)
 
 
 def embed_html(html, height):
@@ -393,7 +437,8 @@ def kpi_cards(prox, n=3):
 
 def details_expander(q, titre="Plus de précisions sur les réponses"):
     with st.expander(titre):
-        html = "".join(f"<p><b>{l}</b> — {mod['detail']}</p>" for l, mod in q["modalites"].items())
+        html = "".join(f"<p><b>{q['modalites'][l]['libelle']}</b><br>{q['modalites'][l]['detail']}</p>"
+                       for l in ordre_modalites(q["id"]))
         st.markdown(f'<div class="details-list">{html}</div>', unsafe_allow_html=True)
 
 
@@ -456,7 +501,7 @@ def page_questionnaire():
         if f"w_{code}" not in ss and code in ss.answers:
             ss[f"w_{code}"] = ss.answers[code]
         st.radio(
-            "Votre position", list(q["modalites"]), index=None, key=f"w_{code}",
+            "Votre position", ordre_modalites(code), index=None, key=f"w_{code}",
             format_func=lambda l, q=q: option_label(q, l),
             on_change=save_answer, args=(code,), label_visibility="collapsed",
         )
@@ -476,9 +521,10 @@ def accords_html(v, parti, n=3):
 
     def ligne(qid):
         q = D.question(qid)
-        pos = m.libelle_code(D.rangs.loc[parti, qid])
-        return (f'<p class="accord"><b>{q["titre_court"]}</b> : vous avez répondu <b>{ans[qid]}</b>, '
-                f'{parti} est en <b>{pos}</b>.</p>')
+        pos = texte_code(q, m.libelle_code(D.rangs.loc[parti, qid]))
+        rep_ = texte_code(q, ans[qid])
+        return (f'<p class="accord"><b>{q["titre_court"]}</b> : vous avez répondu <b>{rep_}</b> ; '
+                f'position de {parti} : <b>{pos}</b>.</p>')
 
     proches = e.sort_values(kind="stable").head(n).index
     loin = e[e > 0].sort_values(ascending=False, kind="stable").head(n).index
@@ -561,8 +607,8 @@ def page_profile():
     with st.expander("Tableau comparatif des positions par question"):
         comp = pd.DataFrame({
             "Question": [D.question(c)["titre_court"] for c in QCODES],
-            NAMES[sig]: [m.libelle_code(D.rangs.loc[sig, c]) for c in QCODES],
-            "Vous": [ss.answers.get(c, "—") if has_res else "—" for c in QCODES],
+            NAMES[sig]: [texte_code(D.question(c), m.libelle_code(D.rangs.loc[sig, c])) for c in QCODES],
+            "Vous": [texte_code(D.question(c), ss.answers.get(c, "—")) if has_res else "—" for c in QCODES],
         })
         st.table(comp.set_index("Question"))
 
@@ -583,14 +629,14 @@ def page_profile():
             key = f"p_{sig}_{code}"
             if key not in ss:
                 ss[key] = letter
-            st.radio("Position du parti", list(q["modalites"]), index=None, key=key, disabled=True,
+            st.radio("Position du parti", ordre_modalites(code), index=None, key=key, disabled=True,
                      format_func=lambda l, q=q: option_label(q, l), label_visibility="collapsed")
             if abs(value - round(value)) > 1e-9:
-                st.caption(f"Position intermédiaire : {m.libelle_code(value)}.")
+                st.caption(f"Position intermédiaire : {texte_code(q, m.libelle_code(value))}.")
     st.caption(f"Pourquoi ce codage ? {ligne['justification']} (confiance : {ligne['confiance']})")
     details_expander(q)
     if has_res and ss.answers.get(code):
-        st.caption(f"Votre réponse : {ss.answers[code]}")
+        st.caption(f"Votre réponse : {texte_code(q, ss.answers[code])}")
     with st.container(key="quiz_nav"):
         c1, c2 = st.columns(2)
         c1.button("← Précédente", width="stretch", disabled=(i == 0), on_click=profile_prev, key="pf_prev")
