@@ -92,15 +92,21 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .kpi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:22px;padding:0 7px;border-radius:999px;color:#fff;font-size:.72rem;font-weight:700;}
 .kpi-score{font-size:1.1rem;font-weight:800;color:#111827;}
 .kpi-label{font-size:.72rem;color:#6b7280;line-height:1.25;}
+.st-key-quiz [data-testid="stElementContainer"]:has([data-testid="stRadio"]),.st-key-quiz [data-testid="stRadio"],.st-key-quiz [data-testid="stRadio"] > div,.st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{width:100% !important;}
 .st-key-quiz [data-testid="stRadio"] [role="radiogroup"] > div{display:flex;width:100%;align-self:stretch;}
-.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #e5e8f0;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100% !important;background:#fff;color:#111827;}
+/* Contours : même gris soutenu pour les réponses et les déroulants, sur PC comme sur mobile
+   (contraste de 3:1 avec le fond blanc, norme WCAG 1.4.11) */
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #8a94a6;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100% !important;background:#fff;color:#111827;cursor:pointer;transition:border-color .15s,background-color .15s;}
+[data-testid="stExpander"] details{border:1px solid #8a94a6 !important;border-radius:12px !important;}
 .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{color:#111827;font-size:.95rem;line-height:1.4;}
-.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked){border-color:#e11d74;background:#fdf2f8;}
-/* PC : contour des réponses bien visible (contraste de 3:1 avec le fond, norme WCAG 1.4.11) */
-@media (min-width:641px){
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{border:1.5px solid #8a94a6;}
+/* Pas de bouton radio : la carte entière se sélectionne, la réponse choisie est en surbrillance */
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] > div{gap:0 !important;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] > div > div:not([data-testid="stMarkdownContainer"]){display:none !important;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked){border-color:#e11d74;background:#fdf2f8;box-shadow:0 0 0 1px #e11d74;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:focus-visible){outline:2px solid #e11d74;outline-offset:2px;}
+@media (hover:hover){
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:hover{border-color:#4b5563;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked){border-color:#e11d74;box-shadow:0 0 0 1px #e11d74;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked):hover{border-color:#e11d74;}
 }
 /* Mobile : police réduite au minimum confortable (14 px), cartes de même hauteur dans une question */
 @media (max-width:640px){
@@ -112,7 +118,6 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 @media (max-width:359px){
   .block-container{padding-left:.4rem;padding-right:.4rem;}
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:7px 6px;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] > div{gap:6px;}
 }
 .st-key-quiz_nav [data-testid="stHorizontalBlock"]{flex-wrap:nowrap !important;gap:.5rem !important;}
 .st-key-quiz_nav [data-testid="stColumn"],.st-key-quiz_nav [data-testid="column"]{min-width:0 !important;flex:1 1 0 !important;width:auto !important;}
