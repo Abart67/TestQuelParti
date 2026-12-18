@@ -72,6 +72,10 @@ une famille sans ancre ou avec deux ancres, proposer à l'utilisateur un nouveau
 - Décrire les positions par des faits datés et sourcés, sans qualificatif évaluatif.
 - Ne pas modifier une position sans source ; si l'utilisateur en donne une, l'ajouter à
   `sources.csv`.
+- **Toute nouvelle source met à jour le classement** : chaque source apportée par
+  l'utilisateur ou trouvée lors d'une recherche est intégrée systématiquement, et le codage
+  des partis concernés est revu en conséquence (modalité, justification, confiance dans
+  `positions.csv`, ou tableau de classement d'une question en cours de conception).
 - Signaler toute modification qui avantage ou désavantage systématiquement un camp (par
   exemple un poids changé sur un seul thème).
 
