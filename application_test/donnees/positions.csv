@@ -12,19 +12,19 @@ NE,Q1,D,moyenne,Programme de Nouvelle Énergie : suppression de la C3S et baisse
 DLF,Q1,B,haute,"Rétablir un impôt sur les très grandes fortunes hors résidence principale, avec déduction des investissements productifs en France (10 oct. 2026).",R02
 RN,Q1,B/C,moyenne,Contre-budget RN (oct. 2026) : remplacement de l'IFI par un impôt sur la fortune financière ; exonérations ciblées (jeunes actifs) ; pas de hausse générale.,R02;P21
 REC,Q1,D,moyenne,"Rejette l'impôt plancher sur les très hauts patrimoines (oct. 2025) ; programme 2022 centré sur des baisses d'impôts, notamment des entreprises.",R02
-LO,Q2,A,faible,La retraite à 60 ans est une revendication de longue date de LO ; le dépliant 2026 porte surtout sur la hausse des pensions et un salaire minimum à 2 200 €.,R01
+LO,Q2,A,moyenne,"Retour à 60 ans avec 37,5 annuités au plus et pension minimum de 2 000 € net indexée sur les prix (programme de campagne, 2026).",R01;P44
 LFI,Q2,A,haute,"Abrogation de la réforme de 2023 et retour à 60 ans à taux plein avec 40 annuités (programme, 6 nov. 2026).",R01
-PCF,Q2,A,moyenne,"Opposé à la capitalisation, financement par cotisations sur les revenus financiers ; le retour à 60 ans lui est attribué par la presse mais n'apparaît pas dans ses discours 2026.",R01
-ECO,Q2,A/B,haute,Retour immédiat à 62 ans puis objectif de 60 ans pour les carrières précoces et pénibles (sept. 2026).,R01
-PP,Q2,B,haute,Retour à 62 ans après abrogation de la réforme de 2023 ; retour à 60 ans écarté (4 oct. 2026).,R01
-LFH,Q2,C,haute,"Pas d'âge légal : départ selon les points acquis et l'espérance de vie du métier, système à trois étages avec capitalisation publique (programme, chap. 16).",R01
+PCF,Q2,A,moyenne,"Retour à 60 ans avec 40 annuités et pension minimum de 1 200 € ; refuse une capitalisation obligatoire, accepte un complément facultatif ; projet détaillé non présenté (oct.-déc. 2026).",R01;P41;P45
+ECO,Q2,B,haute,"Retour immédiat à 62 ans, puis objectif de 60 ans pour les carrières précoces et pénibles (sept. 2026) ; répartition seule.",R01
+PP,Q2,B,moyenne,"Abrogation de la réforme de 2023, réforme fondée sur la durée de cotisation et la pénibilité ; retour à 62 ans selon Repère 2027 (4 oct. 2026), aucun âge fixé selon LCP.",R01;P42
+LFH,Q2,C,haute,"Abrogation de la réforme de 2023, âge de départ choisi : pension selon les points acquis et l'espérance de vie du métier, système à trois étages avec capitalisation publique à rendement fixe (programme, chap. 16).",R01;P43
 REN,Q2,C,haute,"Suppression de l'âge légal comme outil de pilotage, système universel par points avec décote et surcote, part de capitalisation (30 sept. 2026).",R01;V01
 HOR,Q2,D,haute,"Âge légal à 65 ans en moins de dix ans, 45 annuités, fonds collectif de capitalisation obligatoire (29 sept. 2026).",R01;P17
 LR,Q2,D,haute,"Âge minimal de 63 ans avec décote, taux plein à 65 ans, capitalisation pour 25 à 30 % de la retraite des nouveaux entrants (sept. 2026).",R01
-NE,Q2,D,haute,"Âge légal à 65 ans, 43,5 années de cotisation, système mixte évoluant vers la capitalisation (nov. 2026).",R01
+NE,Q2,D,haute,"Âge légal à 65 ans, 43,5 années de cotisation ; 3 points de cotisation sur 27 à 28 affectés à une capitalisation obligatoire, 24 restant en répartition (BFMTV, 22 nov. 2026).",R01;P40
 DLF,Q2,B,haute,"Maintien de l'âge légal à 62 ans et 9 mois, sans recul ; capitalisation publique par un livret pour chaque nouveau-né (11 oct. 2026).",R01
-RN,Q2,B,haute,"Départ entre 60 et 62 ans selon l'âge du premier emploi stable, 40 à 42 annuités (17 nov. 2026).",R01
-REC,Q2,D,moyenne,Relèvement de l'âge légal à 64 voire 65 ans d'ici 2030 (sept. 2026).,R01
+RN,Q2,C,haute,"Départ entre 60 et 62 ans selon l'âge du premier emploi stable, 40 à 42 annuités ; pilier de capitalisation obligatoire en comptes individuels gérés par la Caisse des dépôts, en complément de la répartition (17 nov. 2026).",R01;P35;P36
+REC,Q2,D,haute,"Bascule progressive vers une retraite par capitalisation pour les personnes nées après 1980, minimum vieillesse maintenu en répartition ; âge légal relevé à 64 puis 65 ans, puis indexé sur l'espérance de vie (Europe 1, 26 nov. 2026).",R01;P37;P38;P39
 LO,Q3,A,faible,"Revendique des embauches massives dans les services publics financées sur les profits ; aucune doctrine budgétaire, position inférée de la ligne du parti.",R01
 LFI,Q3,A,moyenne,"Programme de forte hausse des dépenses (hôpital chiffré, services publics) financée par l'impôt sur le capital ; désobéissance aux règles européennes bloquantes.",V01;R06
 PCF,Q3,A,faible,"Nationalisations (énergie) et extension des services publics ; position inférée du programme, sans trajectoire budgétaire publiée.",R05

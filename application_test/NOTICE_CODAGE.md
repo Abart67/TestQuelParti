@@ -1,6 +1,6 @@
 # Notice de codage des positions des partis
 
-*Générée automatiquement le 11/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
+*Générée automatiquement le 18/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
 
 ## Méthode de codage
 
@@ -37,30 +37,30 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B/C | ●●○ | Contre-budget RN (oct. 2026) : remplacement de l'IFI par un impôt sur la fortune financière ; exonérations ciblées (jeunes actifs) ; pas de hausse générale. | R02, P21 |
 | REC | D | ●●○ | Rejette l'impôt plancher sur les très hauts patrimoines (oct. 2025) ; programme 2022 centré sur des baisses d'impôts, notamment des entreprises. | R02 |
 
-### Q2. Âge de la retraite
+### Q2. Âge, financement et calcul des retraites
 
-*À quel âge et comment partir à la retraite ?*
+*Retraites : quel âge de départ, quel financement et quel mode de calcul des pensions ?*
 
-- **A** — Retraite à 60 ans à taux plein, financée par des cotisations supplémentaires sur les revenus du capital
-- **B** — Revenir à 62 ans, avec des départs anticipés pour les carrières longues et les métiers pénibles
-- **C** — Ne pas toucher à l'âge mais changer de système (retraite par points, départ au choix)
-- **D** — Travailler plus longtemps (vers 65 ans) et ajouter une part de capitalisation
+- **A** — Revenir à 60 ans à taux plein, sans décote, et financer uniquement la répartition par de nouvelles cotisations sociales
+- **B** — Revenir à 62 ans environ, garder la répartition comme seul régime obligatoire et adapter la durée de cotisation à la pénibilité
+- **C** — Garder un socle de répartition, y ajouter une capitalisation complémentaire et calculer la pension de façon plus individuelle
+- **D** — Relever l'âge à 63-65 ans, allonger la durée de cotisation et faire de la capitalisation obligatoire un pilier du système
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
-| LO | A | ●○○ | La retraite à 60 ans est une revendication de longue date de LO ; le dépliant 2026 porte surtout sur la hausse des pensions et un salaire minimum à 2 200 €. | R01 |
+| LO | A | ●●○ | Retour à 60 ans avec 37,5 annuités au plus et pension minimum de 2 000 € net indexée sur les prix (programme de campagne, 2026). | R01, P44 |
 | LFI | A | ●●● | Abrogation de la réforme de 2023 et retour à 60 ans à taux plein avec 40 annuités (programme, 6 nov. 2026). | R01 |
-| PCF | A | ●●○ | Opposé à la capitalisation, financement par cotisations sur les revenus financiers ; le retour à 60 ans lui est attribué par la presse mais n'apparaît pas dans ses discours 2026. | R01 |
-| ECO | A/B | ●●● | Retour immédiat à 62 ans puis objectif de 60 ans pour les carrières précoces et pénibles (sept. 2026). | R01 |
-| PP | B | ●●● | Retour à 62 ans après abrogation de la réforme de 2023 ; retour à 60 ans écarté (4 oct. 2026). | R01 |
-| LFH | C | ●●● | Pas d'âge légal : départ selon les points acquis et l'espérance de vie du métier, système à trois étages avec capitalisation publique (programme, chap. 16). | R01 |
+| PCF | A | ●●○ | Retour à 60 ans avec 40 annuités et pension minimum de 1 200 € ; refuse une capitalisation obligatoire, accepte un complément facultatif ; projet détaillé non présenté (oct.-déc. 2026). | R01, P41, P45 |
+| ECO | B | ●●● | Retour immédiat à 62 ans, puis objectif de 60 ans pour les carrières précoces et pénibles (sept. 2026) ; répartition seule. | R01 |
+| PP | B | ●●○ | Abrogation de la réforme de 2023, réforme fondée sur la durée de cotisation et la pénibilité ; retour à 62 ans selon Repère 2027 (4 oct. 2026), aucun âge fixé selon LCP. | R01, P42 |
+| LFH | C | ●●● | Abrogation de la réforme de 2023, âge de départ choisi : pension selon les points acquis et l'espérance de vie du métier, système à trois étages avec capitalisation publique à rendement fixe (programme, chap. 16). | R01, P43 |
 | REN | C | ●●● | Suppression de l'âge légal comme outil de pilotage, système universel par points avec décote et surcote, part de capitalisation (30 sept. 2026). | R01, V01 |
 | HOR | D | ●●● | Âge légal à 65 ans en moins de dix ans, 45 annuités, fonds collectif de capitalisation obligatoire (29 sept. 2026). | R01, P17 |
 | LR | D | ●●● | Âge minimal de 63 ans avec décote, taux plein à 65 ans, capitalisation pour 25 à 30 % de la retraite des nouveaux entrants (sept. 2026). | R01 |
-| NE | D | ●●● | Âge légal à 65 ans, 43,5 années de cotisation, système mixte évoluant vers la capitalisation (nov. 2026). | R01 |
+| NE | D | ●●● | Âge légal à 65 ans, 43,5 années de cotisation ; 3 points de cotisation sur 27 à 28 affectés à une capitalisation obligatoire, 24 restant en répartition (BFMTV, 22 nov. 2026). | R01, P40 |
 | DLF | B | ●●● | Maintien de l'âge légal à 62 ans et 9 mois, sans recul ; capitalisation publique par un livret pour chaque nouveau-né (11 oct. 2026). | R01 |
-| RN | B | ●●● | Départ entre 60 et 62 ans selon l'âge du premier emploi stable, 40 à 42 annuités (17 nov. 2026). | R01 |
-| REC | D | ●●○ | Relèvement de l'âge légal à 64 voire 65 ans d'ici 2030 (sept. 2026). | R01 |
+| RN | C | ●●● | Départ entre 60 et 62 ans selon l'âge du premier emploi stable, 40 à 42 annuités ; pilier de capitalisation obligatoire en comptes individuels gérés par la Caisse des dépôts, en complément de la répartition (17 nov. 2026). | R01, P35, P36 |
+| REC | D | ●●● | Bascule progressive vers une retraite par capitalisation pour les personnes nées après 1980, minimum vieillesse maintenu en répartition ; âge légal relevé à 64 puis 65 ans, puis indexé sur l'espérance de vie (Europe 1, 26 nov. 2026). | R01, P37, P38, P39 |
 
 ### Q3. Dépenses publiques et dette
 
@@ -433,6 +433,17 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P32** — Public Sénat, « Que proposent les candidats pour augmenter les salaires ? » (2026). <https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires>
 - **P33** — Pleinchamp, « Loi d'urgence agricole : l'Assemblée adopte le texte (acétamipride) » (2026-07-21). <https://www.pleinchamp.com/actualite/l-assemblee-nationale-adopte-la-loi-d-urgence-agricole-incluant-l-acetamipride-et-le-flupyradifurone>
 - **P34** — ÉlyséeScope, « Éric Zemmour retirera la France du commandement intégré de l'OTAN (programme défense) » (2026). <https://www.elyseescope.com/candidat/eric-zemmour/defense-q19->
+- **P35** — LCP, « Réforme des retraites : c'est quoi la capitalisation obligatoire que Marine Le Pen veut mettre en place ? » (2026-11). <https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut>
+- **P36** — franceinfo, « Âge de départ, part de capitalisation, possible référendum : que propose le Rassemblement national pour réformer les retraites ? » (2026-11). <https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html>
+- **P37** — Europe 1, « Objectif Élysée 2027 : Éric Zemmour veut mettre fin à la retraite par répartition au profit de la capitalisation » (2026-11-26). <https://www.europe1.fr/economie/objectif-elysee-2027-eric-zemmour-veut-mettre-fin-a-la-retraite-par-repartition-au-profit-de-la-capitalisation-1245697>
+- **P38** — Poligraph, « Éric Zemmour : faire passer progressivement le système de retraite de la répartition à la capitalisation » (2026-12-07). <https://poligraph.fr/elections/presidentielle-2027/mesures/eric-zemmour-faire-passer-progressivement-le-systeme-de-retraite-de-la-repartition-a-la-capitalisation>
+- **P39** — Capital, « Né après 1980 : Éric Zemmour veut basculer votre retraite vers la capitalisation et repousser l'âge à 65 ans » (2026-11-30). <https://www.capital.fr/votre-retraite/ne-apres-1980-eric-zemmour-veut-basculer-votre-retraite-vers-la-capitalisation-et-repousser-l-age-a-65-ans-1532263>
+- **P40** — Économie Matin, « Retraites : David Lisnard veut consacrer trois points de cotisation à la capitalisation » (2026-11-22). <https://www.economiematin.fr/?p=243853>
+- **P41** — Selectra, « Âge de départ à la retraite : les propositions des candidats » (2026-10). <https://selectra.info/finance/actualites/marche/age-depart-retraite-propositions-candidats>
+- **P42** — LCP, « Présidentielle 2027 : qui propose quoi sur les retraites ? » (2026). <https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864>
+- **P43** — Parlons-politique, « Retraites, impôts, vote : ce que les propositions de Villepin pourraient changer pour les citoyens en 2027 » (2026). <https://www.parlons-politique.fr/elections/retraites-impots-vote-ce-que-les-propositions-de-villepin-pourraient-changer-pour-les-citoyens-en-2027_32219/>
+- **P44** — ÉlyséeScope, « Nathalie Arthaud et la retraite : ses positions pour 2027 » (2026). <https://www.elyseescope.com/questions/nathalie-arthaud-retraite-2027>
+- **P45** — Économie Matin, « Retraites : position de Fabien Roussel sur la capitalisation » (2026). <https://www.economiematin.fr/?p=242325>
 - **R01** — Repère 2027, « Positions des candidats sur les retraites (relevé daté et sourcé) » (2026-12-07). <https://repere2027.fr/programmes/retraites/>
 - **R02** — Repère 2027, « Fiscalité des plus riches : positions des candidats » (2026-12-07). <https://repere2027.fr/programmes/fiscalite/>
 - **R03** — Repère 2027, « Positions des candidats sur l'immigration » (2026-12-07). <https://repere2027.fr/programmes/immigration/>

@@ -122,7 +122,7 @@ classification:
 #   - éloignement : même le parti le plus proche est loin (distance normalisée supérieure
 #     à `distance_max`).
 # Valeurs calibrées par simulation (`python scripts/calibrer_seuils.py`, décembre 2026) :
-# 96,5 % des profils cohérents bien classés, 89 % des profils contradictoires signalés
+# 96 % des profils cohérents bien classés, 90 % des profils contradictoires signalés
 # (recalibré après la fusion de Q9 et Q10 : 15 questions).
 # Une distance de 0,20 correspond à une proximité de 80 % avec le parti le plus proche.
 # À recalibrer avec les réponses réelles des premiers utilisateurs.

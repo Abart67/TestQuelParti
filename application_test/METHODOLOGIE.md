@@ -25,6 +25,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Décision | Question | Raison |
 |---|---|---|
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
+| Révisée | Retraites (Q2) | La question combine désormais trois indicateurs : âge de départ, financement (répartition seule, socle de répartition avec capitalisation complémentaire, capitalisation obligatoire comme pilier) et mécanismes d'ajustement (décote, pénibilité, points, espérance de vie). Le financement des dépenses publiques reste traité par Q3. Recodage : RN de B à C (pilier de capitalisation obligatoire, P35-P36), ECO de A/B à B ; sources ajoutées pour LO, PCF, PP, LFH, NE et REC (P37-P45). Une version à 5 modalités a été écartée : en réservant le pôle à REC, elle rapprochait HOR, LR et NE du centre et modifiait trois familles. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
 | Ajoutée | Agriculture et pesticides (Q10) | Enjeu documenté par des votes nominatifs (loi Duplomb, P28). |
@@ -181,9 +182,8 @@ bien classés.
 
 | Seuils | Cohérents bien classés | Contradictoires signalés | Réponses aléatoires signalées |
 |---|---|---|---|
-| **0,01 / 0,20 (retenu)** | **96,5 %** | **89 %** | 97 % |
-| 0,01 / 0,18 | 95 % | 95 % | 99 % |
-| 0,01 / 0,25 | 97 % | 69 % | 83 % |
+| **0,01 / 0,20 (retenu)** | **96 %** | **90 %** | 97 % |
+| 0,01 / 0,18 | 94 % | 96 % | 99 % |
 
 Ces seuils reposent sur des répondants simulés : ils devront être recalibrés avec les réponses
 réelles des premiers utilisateurs (« validation dynamique » de Germann et al., L04).
@@ -202,7 +202,7 @@ adjectifs sont dans `parametres.yaml`. Pas de tendance pour un profil hybride.
 - Pouvoir discriminant des questions (η², part des écarts entre partis expliquée par leur
   famille) : de 0,73 (impôts des plus riches) à 0,97 (prisons et sanctions).
 - Redondances (corrélation > 0,95 entre deux questions d'un même thème) : retraites / dépenses
-  publiques (0,97), retraites / travail (0,95), immigration / culture (0,98), transition et
+  publiques (0,98), immigration / culture (0,98), transition et
   énergie / pesticides (0,97). Avec 13 partis très structurés, presque toutes
   les questions sont corrélées (König et Jäckle, L08) ; ces questions restent utiles pour les
   répondants, dont les opinions sont moins alignées que celles des partis.

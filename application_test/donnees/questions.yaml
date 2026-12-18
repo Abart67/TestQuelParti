@@ -56,31 +56,35 @@ questions:
   - id: Q2
     theme: eco
     titre_court: Retraites
-    titre: Âge de la retraite
-    question: À quel âge et comment partir à la retraite ?
+    titre: Âge, financement et calcul des retraites
+    question: "Retraites : quel âge de départ, quel financement et quel mode de calcul des pensions ?"
     modalites:
       A:
-        libelle: Retraite à 60 ans à taux plein, financée par des cotisations supplémentaires sur les revenus du capital
+        libelle: Revenir à 60 ans à taux plein, sans décote, et financer uniquement la répartition par de nouvelles cotisations sociales
         detail: >-
-          Abroger la réforme de 2023 et rétablir la retraite à 60 ans avec 40 années de
-          cotisation, financée par des cotisations supplémentaires (notamment sur les revenus du
-          capital).
+          Abroger la réforme de 2023 et rétablir la retraite à 60 ans à taux plein, avec 37,5 à
+          40 années de cotisation et sans décote. La répartition reste le seul système, financée
+          par de nouvelles cotisations, avec une pension minimum relevée.
       B:
-        libelle: Revenir à 62 ans, avec des départs anticipés pour les carrières longues et les métiers pénibles
+        libelle: Revenir à 62 ans environ, garder la répartition comme seul régime obligatoire et adapter la durée de cotisation à la pénibilité
         detail: >-
-          Annuler le report à 64 ans et revenir à 62 ans, avec des départs anticipés pour les
-          carrières longues et les métiers pénibles.
+          Annuler le report de l'âge et revenir autour de 62 ans. La répartition reste le seul
+          régime obligatoire ; la durée de cotisation est adaptée aux métiers pénibles et aux
+          carrières longues, avec une pension minimum garantie.
       C:
-        libelle: Ne pas toucher à l'âge mais changer de système (retraite par points, départ au choix)
+        libelle: Garder un socle de répartition, y ajouter une capitalisation complémentaire et calculer la pension de façon plus individuelle
         detail: >-
-          Ne pas revenir en arrière mais refonder le système : retraite par points ou fondée sur
-          la durée de cotisation, sans âge légal, avec une pension plus faible si l'on part tôt et
-          plus élevée si l'on part tard.
+          Garder la répartition comme socle, avec un âge de départ maintenu, choisi ou supprimé.
+          Y ajouter une capitalisation complémentaire (fonds public ou comptes individuels).
+          Calculer la pension de façon plus individuelle : points, espérance de vie, décote ou
+          surcote.
       D:
-        libelle: Travailler plus longtemps (vers 65 ans) et ajouter une part de capitalisation
+        libelle: Relever l'âge à 63-65 ans, allonger la durée de cotisation et faire de la capitalisation obligatoire un pilier du système
         detail: >-
-          Relever progressivement l'âge légal autour de 65 ans et introduire une part de retraite
-          par capitalisation (épargne placée) pour garantir l'équilibre financier.
+          Relever l'âge légal entre 63 et 65 ans, voire l'indexer ensuite sur l'espérance de vie,
+          et allonger la durée de cotisation (43,5 à 45 ans). Faire de la capitalisation
+          obligatoire un pilier du système, d'une part minoritaire des cotisations jusqu'à une
+          bascule complète pour les jeunes générations.
 
   - id: Q3
     theme: eco
