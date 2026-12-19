@@ -91,31 +91,38 @@ questions:
 
   - id: Q3
     theme: eco
-    titre_court: Dépenses publiques
-    titre: Dépenses publiques et dette
-    question: Comment financer les services publics face à la dette ?
+    titre_court: Intervention de l'État
+    titre: Intervention de l'État
+    question: Jusqu'où l'État doit-il posséder ou gérer les banques, les transports, les grandes entreprises et les services ?
     modalites:
       A:
-        libelle: Relance massive et extension des services publics, quitte à creuser le déficit
+        libelle: Nationaliser grandes banques et grands groupes, renationaliser autoroutes et rail, et gérer les services publics en régie
         detail: >-
-          Embaucher massivement dans les services publics et augmenter les prestations, financé
-          par de forts prélèvements sur les plus aisés, quitte à creuser le déficit et à ne pas
-          respecter les règles budgétaires européennes.
+          Pôle financier public par nationalisation des grandes banques, nationalisation ou
+          expropriation de grands groupes privés, renationalisation des autoroutes et des
+          aéroports stratégiques, monopole public du rail, retour en régie publique et
+          interdiction de la gestion lucrative dans le médico-social.
       B:
-        libelle: Investissements publics ciblés (santé, école et transition écologique) en contenant la dette
+        libelle: Créer une banque publique d'investissement, reprendre les autoroutes à l'échéance et limiter la gestion lucrative des services
         detail: >-
-          Renforcer santé, école et transition écologique grâce à des recettes nouvelles ciblées,
-          prélevés sur les plus hauts revenus.
+          Caisse des dépôts et Bpifrance transformées en banque publique de la transition,
+          investissement public massif, reprise des concessions autoroutières à leur échéance,
+          foncières publiques régionales, développement des régies locales et limitation des
+          délégations lucratives dans les services essentiels.
       C:
-        libelle: Réduire le déficit par des économies ciblées, sans hausse d'impôts
+        libelle: Garder le périmètre actuel des entreprises publiques et des concessions, avec au plus la renationalisation des autoroutes
         detail: >-
-          Revenir sous 3 % de déficit en quelques années par des économies (agences, niches
-          fiscales, fraude, dépenses jugées inefficaces), en préservant les services essentiels.
+          Maintien du portefeuille de l'Agence des participations de l'État, des banques privées
+          et de l'équilibre actuel entre régie et délégation. Inflexions selon les partis :
+          renationalisation des autoroutes, regroupement d'agences de l'État, épargne privée
+          orientée vers les entreprises, partenariats public-privé.
       D:
-        libelle: Réduire fortement les dépenses publiques et le nombre de fonctionnaires
+        libelle: Privatiser les participations de l'État, ouvrir davantage transports et épargne au privé et déléguer les services au privé
         detail: >-
-          Engager 100 à 200 milliards d'euros d'économies, supprimer des postes de fonctionnaires
-          et des structures publiques, et recentrer l'État sur ses missions prioritaires.
+          Cession des participations publiques dans le secteur concurrentiel, retrait de l'État
+          de la sphère marchande, ouverture accrue des infrastructures au privé, fonds de
+          capitalisation orientés vers les marchés, délégation systématique des services au privé
+          dès qu'une concurrence existe.
 
   - id: Q4
     theme: eco

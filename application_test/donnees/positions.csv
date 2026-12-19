@@ -25,19 +25,19 @@ NE,Q2,D,haute,"Âge légal à 65 ans, 43,5 années de cotisation ; 3 points de c
 DLF,Q2,B,haute,"Maintien de l'âge légal à 62 ans et 9 mois, sans recul ; capitalisation publique par un livret pour chaque nouveau-né (11 oct. 2026).",R01
 RN,Q2,C,haute,"Départ entre 60 et 62 ans selon l'âge du premier emploi stable, 40 à 42 annuités ; pilier de capitalisation obligatoire en comptes individuels gérés par la Caisse des dépôts, en complément de la répartition (17 nov. 2026).",R01;P35;P36
 REC,Q2,D,haute,"Bascule progressive vers une retraite par capitalisation pour les personnes nées après 1980, minimum vieillesse maintenu en répartition ; âge légal relevé à 64 puis 65 ans, puis indexé sur l'espérance de vie (Europe 1, 26 nov. 2026).",R01;P37;P38;P39
-LO,Q3,A,faible,"Revendique des embauches massives dans les services publics financées sur les profits ; aucune doctrine budgétaire, position inférée de la ligne du parti.",R01
-LFI,Q3,A,moyenne,"Programme de forte hausse des dépenses (hôpital chiffré, services publics) financée par l'impôt sur le capital ; désobéissance aux règles européennes bloquantes.",V01;R06
-PCF,Q3,A,faible,"Nationalisations (énergie) et extension des services publics ; position inférée du programme, sans trajectoire budgétaire publiée.",R05
-ECO,Q3,B,faible,Plan budgétaire du parti chiffrant ses mesures et financé par la remise en cause d'exonérations ; position inférée.,R01
-PP,Q3,B,faible,"Investissements (révolution écologique, défense européenne) financés par des recettes nouvelles sur l'héritage ; pas de trajectoire de dette publiée.",R02;R05
-LFH,Q3,C,haute,"Trajectoire de déficit sous 3 % en 2031 inscrite dans une loi organique, par baisse des dépenses et extinction des niches (août et nov. 2026).",P22;P23
-REN,Q3,C,moyenne,"Exclut toute hausse d'impôts ; économies par les réformes de structure (assurance chômage, retraites, arrêts maladie).",R02;V01
-HOR,Q3,D,haute,Projet du 18 nov. 2026 : suppression de 250 000 postes de fonctionnaires et 100 à 200 Md€ d'économies.,P17;V01
-LR,Q3,D,moyenne,Économies massives et réduction des effectifs publics annoncées ; exclut toute hausse d'impôts.,V01;R02
-NE,Q3,D,haute,Programme de Nouvelle Énergie centré sur la baisse de la dépense publique et de la dette (« faire le ménage au sommet de l'État »).,R01;V01
-DLF,Q3,C,faible,Hausse de certains budgets régaliens financée notamment par la suppression de la contribution nette à l'UE ; position inférée.,R06;R04
-RN,Q3,C,moyenne,"Contre-budget d'oct. 2026 : économies sur la contribution européenne et l'immigration, mais plan d'urgence de 20 Md€ pour la santé.",R06;P21
-REC,Q3,D,moyenne,Programme 2022 de baisse des dépenses et des impôts ; plan de dépenses de 2024. Pas de chiffrage 2026 relevé.,R02
+LO,Q3,A,moyenne,"Expropriation des grands groupes privés, monopole public des transports, du crédit et des services essentiels (articles de doctrine, 2026).",P82
+LFI,Q3,A,haute,"Pôle public bancaire, renationalisation des autoroutes et des aéroports stratégiques, interdiction de la gestion lucrative dans le médico-social (programme 2027).",P114;P63
+PCF,Q3,A,haute,"Pôle financier public par nationalisation de grandes banques, renationalisation des autoroutes, monopole public ferroviaire, retour en régie publique des services.",P64
+ECO,Q3,B,moyenne,"Caisse des dépôts et Bpifrance transformées en banque publique de transition, reprise publique des concessions autoroutières à échéance, développement des régies publiques locales.",P67;P66
+PP,Q3,B,moyenne,"Plan d'investissement public de 200 Md€, mobilisation des fonds publics via la Caisse des dépôts, limitation des délégations lucratives dans les services publics essentiels (Acte I, octobre 2026).",P88;P93
+LFH,Q3,C,moyenne,"Foncières publiques régionales adossées au Fonds France (10 Md€) pour louer des terrains industriels, en coopération avec la Banque des Territoires ; pas de nationalisation ni de changement des concessions. S = +1,33, sous le seuil de B (+1,5) : cas limite.",P111;P115
+REN,Q3,C,moyenne,"Maintien du périmètre de l'Agence des participations de l'État et des concessions, mobilisation de l'épargne privée vers les entreprises.",P68
+HOR,Q3,C,moyenne,"Regroupement ou privatisation des agences de l'État faisant doublon, maintien des concessions privées, recours accru aux partenariats public-privé.",P112
+LR,Q3,C,moyenne,"Suppression d'opérateurs publics, mobilisation de l'épargne privée, ouverture accrue des services à la gestion privée (livret « Produire plus », février 2026).",P74
+NE,Q3,D,moyenne,"Retrait structurel de l'État de la sphère marchande, privatisation des entreprises et participations publiques du secteur concurrentiel, délégation privée systématique dès qu'une concurrence existe.",P113;P116
+DLF,Q3,C,moyenne,"Renationalisation des autoroutes, maintien du secteur privé concurrentiel.",P78
+RN,Q3,C,moyenne,Renationalisation des sociétés concessionnaires d'autoroutes ; secteur bancaire et industriel privé conservé.,P80;P21
+REC,Q3,D,moyenne,"Privatisation des participations de l'État dans le secteur concurrentiel, délégation accrue des services au privé, bascule progressive des retraites vers la capitalisation.",P117;P107
 LO,Q4,A,haute,"Minimum de 2 200 € net pour tous les salaires, pensions et allocations, refus de toute baisse des allocations chômage, interdiction des licenciements et partage du travail par la baisse des horaires sans perte de salaire, conditions de travail imposées par la loi.",P82;P83;P84;P85
 LFI,Q4,A,haute,"Abrogation de la loi El Khomri (2016) et des ordonnances de 2017, retour au principe de faveur (un accord d'entreprise ne peut être moins favorable que l'accord de branche, ni celui-ci que la loi), abrogation des réformes de l'assurance chômage et de l'obligation des 15 heures d'activité, garantie d'emploi, interdiction des licenciements boursiers, rétablissement strict des 35 heures et 32 heures dans les métiers pénibles (programme 2026).",P62;P63;P47;P98;P99
 PCF,Q4,A,haute,"Sécurité d'emploi et de formation contre la précarité, droit de veto des salariés sur les plans de licenciement, réduction vers les 32 heures sans perte de salaire, abrogation de la loi El Khomri et des ordonnances de 2017 et primauté de la loi et des branches sur les accords d'entreprise.",P64;P65;P99
