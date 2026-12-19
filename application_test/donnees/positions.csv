@@ -1,17 +1,17 @@
 parti,question,modalite,confiance,justification,sources
-LO,Q1,A,moyenne,Demande la confiscation des bénéfices des « profiteurs de guerre » (juin 2026) ; ligne historique d'expropriation des grandes fortunes. Pas de mesure détaillée sur l'ISF.,R02
-LFI,Q1,A,haute,"Programme 2027 : ISF rétabli avec volet climatique, garantie d'impôt de 2 % sur les centimillionnaires, héritage maximal de 12 M€, fin de la flat tax (6 nov. 2026).",R02
-PCF,Q1,A,haute,"Programme du PCF : ISF « triplé », suppression du prélèvement forfaitaire unique, progressivité des droits de succession fortement accentuée (sept. 2026).",R02
-ECO,Q1,A/B,moyenne,"« ISF climatique » annoncé en juillet 2026, sans taux ni seuil publiés : rétablissement d'un impôt sur la fortune mais ampleur inconnue.",R02
-PP,Q1,B,moyenne,"Position jugée ambiguë sur l'impôt minimum des très hauts patrimoines (« négociable », sept. 2025) ; alourdissement des successions pour financer une baisse de CSG.",R02
-LFH,Q1,A/B,haute,"Programme « Réussir à nouveau » (20 nov. 2026) : impôt unique sur le patrimoine au barème proche de 2016 (biens professionnels exonérés), successions taxées de 50 à 60 % au-delà de 1 et 5 M€, suppression de toutes les niches.",R02;P22
-REN,Q1,C,haute,Gabriel Attal exclut toute hausse d'impôts et s'oppose à un impôt plancher sur la fortune (juill.-sept. 2026).,R02
-HOR,Q1,C,haute,"Aucun nouvel impôt pendant le quinquennat (edouardphilippe.fr, 18 nov. 2026) ; doublement temporaire des plafonds de donation.",R02
-LR,Q1,C/D,moyenne,Bruno Retailleau exclut toute création d'impôt et s'oppose à l'impôt plancher sur la fortune (oct. 2026) ; orientation de baisse des prélèvements à droite.,R02;V01
-NE,Q1,D,moyenne,Programme de Nouvelle Énergie : suppression de la C3S et baisse générale des prélèvements ; pas de mesure de hausse.,R02;V01
-DLF,Q1,B,haute,"Rétablir un impôt sur les très grandes fortunes hors résidence principale, avec déduction des investissements productifs en France (10 oct. 2026).",R02
-RN,Q1,B/C,moyenne,Contre-budget RN (oct. 2026) : remplacement de l'IFI par un impôt sur la fortune financière ; exonérations ciblées (jeunes actifs) ; pas de hausse générale.,R02;P21
-REC,Q1,D,moyenne,"Rejette l'impôt plancher sur les très hauts patrimoines (oct. 2025) ; programme 2022 centré sur des baisses d'impôts, notamment des entreprises.",R02
+LO,Q1,A,moyenne,"Impôt fortement progressif sur les revenus élevés, expropriation des grandes fortunes, suppression de la TVA sur les produits de première nécessité (articles de doctrine économique, 2026).",P82;R02;P110
+LFI,Q1,A,haute,"Programme 2027 : révolution fiscale avec impôt sur le revenu à 14 tranches, ISF élargi avec volet climatique, suppression de la « flat tax » (PFU), plafonnement des héritages à 12 M€, baisse de la TVA sur les biens de première nécessité.",P63;R02;P108
+PCF,Q1,A,haute,"ISF « triplé » avec intégration des actifs financiers, suppression du prélèvement forfaitaire unique, taxation accrue des dividendes, progressivité renforcée de l'impôt sur le revenu, TVA réduite sur les produits de première nécessité.",P64;P65;R02
+ECO,Q1,B,moyenne,"« ISF climatique » sur les plus hauts patrimoines, taxation des superprofits, réforme des droits de succession, modulation écologique de la TVA ; réforme d'impôts existants sans suppression de la « flat tax » dans les sources consultées (juillet 2026).",P67;R02;P108
+PP,Q1,B,moyenne,"Taxation ciblée des 1 % plus gros héritages (15 Md€), soutien à un impôt plancher sur les ultra-riches type taxe Zucman, baisse de la CSG sur les bas salaires, mesures sur la TVA ciblées (Acte I, octobre 2026).",P88;P93;R02
+LFH,Q1,C,haute,"Programme « Réussir à nouveau » (novembre 2026) : impôt unique sur le patrimoine au barème de l'ISF de 2016, biens professionnels exonérés ; suppression des impôts de production ; TVA inchangée. Le rétablissement de l'ISF (+) est compensé par la baisse des impôts de production (−).",P61;P22;R02
+REN,Q1,C,haute,"Aucune hausse d'impôt, opposition à l'impôt plancher sur la fortune ; suppression de la CSG sur les revenus d'activité jusqu'à 3 000 € brut, « TVA sociale », loi de stabilité fiscale sur cinq ans, allègement des donations familiales.",P68;P70;R02
+HOR,Q1,C,haute,"Aucun nouvel impôt pendant le quinquennat (18 novembre 2026), baisse de 50 Md€ des impôts de production, maintien de la « flat tax » à 30 %, relèvement des abattements sur les donations et successions.",P71;R02
+LR,Q1,C,moyenne,"Aucune création d'impôt ni impôt plancher sur la fortune ; suppression accélérée de la CVAE, baisse de la C3S, relèvement des abattements successoraux, élargissement possible de la « flat tax » aux revenus fonciers. S = −2,13, à 0,12 du seuil de D : cas limite.",P73;P74;R02;V01
+NE,Q1,D,moyenne,"Suppression de la C3S et de l'IFI, suppression des droits de succession en ligne directe et des impôts de production, baisse générale des prélèvements.",P77;R02;V01
+DLF,Q1,C,moyenne,"Impôt sur les très grandes fortunes hors résidence principale, suppression de la TVA sur 50 produits de première nécessité, maintien du cadre général de l'impôt sur le revenu.",P78;R02
+RN,Q1,C,moyenne,"Contre-budget d'octobre 2026 : remplacement de l'IFI par un impôt sur la fortune financière, TVA sur l'énergie à 5,5 %, maintien de la « flat tax » à 30 %, rejet de la taxe Zucman.",P80;P21;R02
+REC,Q1,D,moyenne,"Suppression de l'IFI et des droits de succession en ligne directe, baisse de 30 Md€ des impôts de production (C3S, CVAE, CFE), suppression de la CSG sur tous les revenus d'activité (novembre 2026), rejet de l'impôt plancher.",P107;R02
 LO,Q2,A,moyenne,"Retour à 60 ans avec 37,5 annuités au plus et pension minimum de 2 000 € net indexée sur les prix (programme de campagne, 2026).",R01;P44
 LFI,Q2,A,haute,"Abrogation de la réforme de 2023 et retour à 60 ans à taux plein avec 40 annuités (programme, 6 nov. 2026).",R01
 PCF,Q2,A,moyenne,"Retour à 60 ans avec 40 annuités et pension minimum de 1 200 € ; refuse une capitalisation obligatoire, accepte un complément facultatif ; projet détaillé non présenté (oct.-déc. 2026).",R01;P41;P45

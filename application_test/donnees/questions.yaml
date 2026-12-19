@@ -24,34 +24,37 @@ themes:
 questions:
   - id: Q1
     theme: eco
-    titre_court: Impôts des plus riches
-    titre: Impôts des plus riches
-    question: Que faire des impôts sur les plus hauts revenus et les grands patrimoines ?
+    titre_court: Financement du budget
+    titre: Financement du budget
+    question: Comment répartir la charge fiscale entre patrimoine, revenus du capital, revenus du travail et consommation ?
     modalites:
       A:
-        libelle: Les augmenter fortement (impôt sur la fortune renforcé, gros héritages plafonnés)
+        libelle: Taxer fortement patrimoines, héritages et capital, rendre l'impôt sur le revenu plus progressif et baisser la TVA de base
         detail: >-
-          Rétablir un impôt sur la fortune élargi et renforcé, imposer les revenus du capital au
-          même barème que les salaires (fin de la « flat tax ») et taxer très fortement ou plafonner
-          les gros héritages. Les positions les plus radicales vont jusqu'à la confiscation des
-          grandes fortunes.
+          Impôt sur la fortune élargi (actifs financiers inclus), plafonnement ou forte taxation
+          des héritages, fin de la « flat tax » et revenus du capital au barème du travail,
+          surtaxe des dividendes et des superprofits, impôt sur le revenu à tranches multipliées,
+          TVA réduite ou supprimée sur les produits de première nécessité.
       B:
-        libelle: Les augmenter de façon ciblée, sur les très grandes fortunes seulement
+        libelle: Taxer davantage les très hauts patrimoines et les dividendes, rendre l'impôt plus progressif et baisser la CSG des bas salaires
         detail: >-
-          Faire davantage contribuer les très hauts patrimoines (impôt minimum sur les
-          centimillionnaires de type « taxe Zucman », impôt sur la fortune recentré) et supprimer
-          des niches fiscales, sans hausse générale des impôts.
+          Impôt minimum sur les ultra-riches (type « taxe Zucman ») ou impôt sur la fortune
+          rétabli et recentré, taxation ciblée des plus gros héritages, impôt sur les sociétés
+          progressif, baisse de la CSG réservée aux bas salaires, TVA réduite sur l'énergie ou
+          modulée selon l'écologie.
       C:
-        libelle: Ne pas les augmenter et garder les règles actuelles
+        libelle: Garder l'impôt sur la fortune immobilière, la flat tax et le barème actuels, avec des ajustements sur la CSG et la TVA
         detail: >-
-          Aucun nouvel impôt pendant le quinquennat : maintien du cadre actuel (flat tax, impôt sur
-          la fortune immobilière). Le redressement des comptes passe par les dépenses.
+          Maintien de l'impôt sur la fortune immobilière, de la « flat tax » à 30 % et du barème de
+          l'impôt sur le revenu. Ajustements selon les partis : impôt sur la fortune financière,
+          baisse de la CSG sur les salaires jusqu'à un plafond, TVA réduite sur l'énergie ou « TVA
+          sociale », impôts de production allégés sans réforme du capital.
       D:
-        libelle: Les baisser pour encourager l'investissement et la transmission
+        libelle: Supprimer l'impôt sur la fortune et les droits de succession, baisser les impôts de production, la CSG et l'impôt sur le revenu
         detail: >-
-          Réduire l'imposition du capital, des successions et des hauts revenus, supprimer
-          certains impôts pour favoriser l'épargne, l'investissement des entreprises et la
-          transmission familiale.
+          Suppression de l'impôt sur la fortune immobilière et des droits de succession en ligne
+          directe, forte baisse des impôts de production (CVAE, C3S, CFE), baisse ou suppression
+          de la CSG sur les revenus d'activité, baisse généralisée de la pression fiscale directe.
 
   - id: Q2
     theme: eco
