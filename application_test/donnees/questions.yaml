@@ -121,33 +121,33 @@ questions:
     question: Faut-il renforcer les protections des salariés ou donner plus de souplesse aux entreprises ?
     modalites:
       A:
-        libelle: Hausser les cotisations patronales, passer aux 32 heures, interdire les licenciements boursiers et renforcer l'assurance chômage
+        libelle: Imposer les 32 heures par la loi, interdire les licenciements économiques, rétablir la primauté de la loi et garantir un emploi
         detail: >-
-          Hausse des cotisations et fin des exonérations patronales, abrogation des réformes de
-          l'assurance chômage et garantie d'emploi, interdiction des licenciements dans les
-          entreprises bénéficiaires ou aidées, 32 heures sans perte de salaire, primauté de la loi
-          et des branches sur les accords d'entreprise.
+          Durée légale à 32 heures sans perte de salaire, interdiction des licenciements
+          économiques ou boursiers et droit de veto des salariés, abrogation de la loi El Khomri
+          et des ordonnances de 2017 (retour au principe de faveur : loi, puis branche, puis
+          entreprise), abrogation des réformes de l'assurance chômage et garantie d'emploi.
       B:
-        libelle: Moduler les cotisations contre la précarité, garantir l'emploi en transition et négocier la réduction du temps de travail
+        libelle: Redonner la priorité aux accords de branche, renforcer le poids des salariés dans l'entreprise et sécuriser les reconversions
         detail: >-
-          Bonus-malus sur les contrats courts ou exonérations conditionnées, garantie d'emploi
-          ciblée ou sécurité sociale professionnelle (revenu de transition jusqu'à deux ans),
-          réduction négociée du temps de travail, socle du code du travail et de la négociation
-          collective renforcé.
+          Priorité de l'accord de branche sur l'accord d'entreprise ou domaine réservé aux
+          partenaires sociaux, administrateurs salariés renforcés et retour des CHSCT, réduction
+          négociée du temps de travail, malus sur les contrats courts, sécurité sociale
+          professionnelle (revenu de transition jusqu'à deux ans) ou garantie d'emploi ciblée.
       C:
-        libelle: Garder les 35 heures légales et les règles du CDI, baisser les prélèvements sur les salaires et revoir l'assurance chômage
+        libelle: Garder les 35 heures, le CDI et la place actuelle de l'accord d'entreprise, avec des ajustements sur les heures et le chômage
         detail: >-
-          Maintien des 35 heures légales, du CDI et des règles de licenciement. Hausse du salaire
-          net par la baisse de prélèvements ciblés (CSG, cotisations salariales, exonération des
-          hausses de salaire ou des heures supplémentaires). Assurance chômage rétablie ou
-          plafonnée à 12-15 mois selon les partis.
+          Maintien des 35 heures légales, du CDI, du barème prud'homal et de la place de l'accord
+          d'entreprise issue des ordonnances de 2017. Ajustements selon les partis : heures
+          supplémentaires assouplies ou exonérées, minima de branche relevés au niveau du SMIC,
+          assurance chômage rétablie ou plafonnée à 12-15 mois.
       D:
-        libelle: Baisser fortement les cotisations, alléger le code du travail au profit de l'entreprise et réduire l'indemnisation du chômage
+        libelle: Refondre le code du travail en quelques principes, fixer le temps de travail dans l'entreprise et réduire l'indemnisation chômage
         detail: >-
-          Baisse massive des cotisations patronales, code du travail refondu ou allégé au profit
-          de l'accord d'entreprise et de la liberté contractuelle (contrat unique, ruptures moins
-          judiciarisées), indemnisation du chômage fortement réduite.
-
+          Code du travail refondu autour de principes généraux, temps de travail fixé par accord
+          d'entreprise ou par le contrat, contrat de travail unique et ruptures moins
+          judiciarisées, indemnisation du chômage nettement réduite (un an au plus, conditions
+          d'accès durcies).
   - id: Q5
     theme: soc
     titre_court: Immigration

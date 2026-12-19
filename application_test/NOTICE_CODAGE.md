@@ -91,10 +91,10 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 *Faut-il renforcer les protections des salariés ou donner plus de souplesse aux entreprises ?*
 
-- **A** — Hausser les cotisations patronales, passer aux 32 heures, interdire les licenciements boursiers et renforcer l'assurance chômage
-- **B** — Moduler les cotisations contre la précarité, garantir l'emploi en transition et négocier la réduction du temps de travail
-- **C** — Garder les 35 heures légales et les règles du CDI, baisser les prélèvements sur les salaires et revoir l'assurance chômage
-- **D** — Baisser fortement les cotisations, alléger le code du travail au profit de l'entreprise et réduire l'indemnisation du chômage
+- **A** — Imposer les 32 heures par la loi, interdire les licenciements économiques, rétablir la primauté de la loi et garantir un emploi
+- **B** — Redonner la priorité aux accords de branche, renforcer le poids des salariés dans l'entreprise et sécuriser les reconversions
+- **C** — Garder les 35 heures, le CDI et la place actuelle de l'accord d'entreprise, avec des ajustements sur les heures et le chômage
+- **D** — Refondre le code du travail en quelques principes, fixer le temps de travail dans l'entreprise et réduire l'indemnisation chômage
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
