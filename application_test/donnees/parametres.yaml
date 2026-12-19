@@ -58,7 +58,7 @@ charges_modalites:
     axe: eco
     valeur: 1.0       # pôle droit : libéralisme économique
     charge: 0         # neutralisée
-    justification: Privatiser l'audiovisuel public et laisser le marché financer la culture a une dimension économique libérale.
+    justification: Privatiser l'audiovisuel public et supprimer les aides à la presse a une dimension économique libérale.
 
 axes:
   eco:

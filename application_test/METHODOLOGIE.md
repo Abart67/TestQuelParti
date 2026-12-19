@@ -33,6 +33,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Recodée | Sécurité sociale (Q2) | Notation par trois indicateurs (âge et durée, financement, calcul et ajustements) selon la section 1.4, avec pour cadre de référence la trajectoire légale à 64 ans (suspendue par la LFSS 2026, non abrogée). Recodage : DLF de B à C (fonds souverain de capitalisation en complément de la répartition) ; PP confirmé en B (répartition seule, rééquilibrage fiscal) ; Horizons en D, cas limite. Sources ajoutées P118-P127. |
 | Remplacée | Impôts des plus riches → Financement du budget (Q1) | La question porte désormais sur la répartition de toute la charge fiscale (patrimoine, revenus du capital, revenus du travail, consommation), avec pour finalité revendiquée soit la consommation (A, B), soit l'investissement privé (C, D). Quatre indicateurs, notés selon la section 1.4. Recodage : ECO de A/B à A, LFH de A/B à C, DLF de B à C, RN de B/C à C, LR de C/D à D ; fin des positions intermédiaires. Sources ajoutées P107-P110. |
 | Remplacée | Dépenses publiques et dette → Intervention de l'État (Q3) | Périmètre du public et du privé : infrastructures de transport, banques et épargne, entreprises publiques, gestion des services (régie ou délégation). Quatre indicateurs, notés selon la section 1.4. LFH en C (S = +1,33, cas limite). Sources ajoutées P111-P117. |
+| Renommées | Fiscalité (Q1), Retraite (Q2) | « Financement du budget » devient « Fiscalité » et « Sécurité sociale » devient « Retraite » : titres plus directs pour le thème Économie (Travail, Retraite, Intervention de l'État, Fiscalité). |
+| Remplacée | Culture et audiovisuel public → Médias et information (Q8) | La question porte désormais sur l'information : audiovisuel public, propriété des médias et concentration, aides à la presse, gouvernance éditoriale et régulation. Le volet culture (intermittence, patrimoine) est retiré. Quatre indicateurs, notés selon la section 1.4. Recodage : ECO de A à B, PP de A/B à B, REN et HOR de B à C, LR de B/C à C, NE de C à D (cas limite) ; fin des positions intermédiaires. Sources ajoutées P128-P141. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -198,7 +200,7 @@ Lecture :
   et la taxe sur l'embauche de travailleurs extra-communautaires (RN) portent sur la nationalité
   des salariés, non sur le rapport de force entre salariés et employeurs.
 
-**Exemple : Q1 Financement du budget** (cadre de fin 2026 : impôt sur la fortune limité à
+**Exemple : Q1 Fiscalité** (cadre de fin 2026 : impôt sur la fortune limité à
 l'immobilier, « flat tax » à 30 %, barème de l'impôt sur le revenu à 5 tranches, TVA normale à
 20 %, CVAE résiduelle). Axe : + transfert de la charge fiscale vers le capital et les hauts
 revenus, pour soutenir la consommation ; − baisse des impôts sur le capital et la production,
@@ -238,7 +240,7 @@ Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Lectu
   Ces formes différentes sont toutes notées 0 sur le patrimoine ; seules les mesures en plus
   (hausse des successions pour LFH, TVA réduite pour le RN et DLF) écartent du 0.
 
-**Exemple : Q2 Sécurité sociale (retraites)** (cadre de référence : âge légal de 64 ans, trajectoire
+**Exemple : Q2 Retraite** (cadre de référence : âge légal de 64 ans, trajectoire
 de la réforme de 2023 ; la LFSS 2026 la suspend jusqu'en janvier 2028 sans l'abroger, l'âge
 restant à 62 ans et 9 mois pour la génération 1964 : P126, P127). Le gel est donc compté comme
 un changement, non comme le cadre. Axe : + répartition renforcée et départ plus tôt ; − départ
@@ -283,6 +285,48 @@ limite (à 0,16 du seuil de D). Lecture :
 - **Sources** : les médias du groupe Bolloré (CNews, Europe 1, Capital) ne sont pas retenus ;
   les positions de DLF et d'Horizons s'appuient sur Votons 2027, Civiqo, Poligraph, Public Sénat
   et LCP.
+
+**Exemple : Q8 Médias et information** (cadre de fin 2026 : France Télévisions et Radio France
+sociétés distinctes, la holding France Médias de la proposition de loi Lafon-Dati n'ayant pas
+été adoptée (P129, P130) ; seuils anti-concentration de la loi de 1986 ; régime actuel des aides
+directes et indirectes à la presse ; pouvoirs actuels de l'Arcom). Axe : + maîtrise publique de
+l'audiovisuel et régulation anti-concentration ; − privatisation de l'audiovisuel public et
+liberté capitalistique des médias. Indicateurs : (1) statut et périmètre de l'audiovisuel
+public (− holding unique ou cession d'une chaîne, −3 privatisation intégrale, + budget garanti
+ou sanctuarisé) ; (2) propriété des médias privés et concentration (− levée des plafonds,
++ abaissement des seuils et interdiction aux groupes industriels et financiers) ; (3) aides
+publiques et financement de la presse (− suppression des aides, + aides conditionnées à
+l'indépendance et taxe sur les plateformes) ; (4) gouvernance éditoriale et régulation
+(− moins de pouvoirs de sanction pour l'Arcom, + droit de veto des rédactions et refonte du
+régulateur).
+
+| Parti | Audiovisuel public | Concentration | Aides à la presse | Gouvernance et régulation | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3 | 3 / +3 | 2 / +3 | 3 / +3 | 2,75 | +3,00 | +5,75 | A |
+| LFI | 2 / +2 | 3 / +3 | 2 / +3 | 3 / +3 | 2,50 | +2,75 | +5,04 | A |
+| PCF | 2 / +2 | 3 / +3 | 2 / +3 | 3 / +3 | 2,50 | +2,75 | +5,04 | A |
+| ECO | 2 / +2 | 2 / +2 | 2 / +2 | 2 / +2 | 2,00 | +2,00 | +3,33 | B |
+| PP | 2 / +2 | 2 / +2 | 2 / +2 | 2 / +2 | 2,00 | +2,00 | +3,33 | B |
+| LFH | 2 / +2 | 1 / +1 | 1 / +1 | 1 / +1 | 1,25 | +1,25 | +1,77 | B |
+| REN | 1 / −1 | 0 / 0 | 0 / 0 | 0 / 0 | 0,25 | −0,25 | −0,27 | C |
+| HOR | 1 / −1 | 0 / 0 | 0 / 0 | 0 / 0 | 0,25 | −0,25 | −0,27 | C |
+| DLF | 1 / −1 | 0 / 0 | 1 / −1 | 1 / −1 | 0,75 | −0,75 | −0,94 | C |
+| LR | 2 / −2 | 0 / 0 | 1 / −1 | 1 / −1 | 1,00 | −1,00 | −1,33 | C |
+| NE | 2 / −2 | 1 / −1 | 2 / −2 | 1 / −1 | 1,50 | −1,50 | −2,25 | D |
+| RN | 3 / −3 | 0 / 0 | 2 / −2 | 2 / −2 | 1,75 | −1,75 | −2,77 | D |
+| REC | 3 / −3 | 1 / −1 | 2 / −2 | 2 / −2 | 2,00 | −2,00 | −3,33 | D |
+
+Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Nouvelle Énergie est
+un cas limite : son S est exactement sur le seuil de D (−2,25) ; la cession de France 2 seule
+(2 / −2) le fait basculer. Lecture :
+- **La modalité C** réunit les partis qui gardent les règles de concentration et d'aides à la
+  presse et rationalisent l'audiovisuel public sans le privatiser : holding (REN, LR), refus de
+  la privatisation jugée « dangereuse pour le débat public » (HOR, P13).
+- **La modalité D** organise le retrait de l'État : privatisation de France Télévisions et de
+  Radio France (RN, REC), cession de France 2 (NE), baisse ou suppression des aides à la presse.
+- **Sources** : pour LO et DLF, les programmes publiés en décembre 2026 ne détaillent pas les
+  quatre indicateurs ; leurs notes reposent sur leurs positions doctrinales recensées
+  (confiance « faible »). L'OJIM, observatoire marqué politiquement, n'est pas retenu.
 
 ## 2. Calculs
 

@@ -24,8 +24,8 @@ themes:
 questions:
   - id: Q1
     theme: eco
-    titre_court: Financement du budget
-    titre: Financement du budget
+    titre_court: Fiscalité
+    titre: Fiscalité
     question: Comment répartir la charge fiscale entre patrimoine, revenus du capital, revenus du travail et consommation ?
     modalites:
       A:
@@ -62,8 +62,8 @@ questions:
 
   - id: Q2
     theme: eco
-    titre_court: Sécurité sociale
-    titre: Sécurité sociale
+    titre_court: Retraite
+    titre: Retraite
     question: "Retraites : quel âge de départ, quel financement et quel mode de calcul des pensions ?"
     modalites:
       A:
@@ -251,30 +251,42 @@ questions:
 
   - id: Q8
     theme: soc
-    titre_court: Culture et audiovisuel public
-    titre: Culture et audiovisuel public
-    question: Quel rôle pour l'État dans la culture (intermittence, patrimoine...) et l'audiovisuel public ?
+    titre_court: Médias et information
+    titre: Médias et information
+    question: "Quel rôle pour l'État dans l'information : audiovisuel public, propriété des médias, aides à la presse et régulation ?"
     modalites:
       A:
-        libelle: Renforcement en faveur de l'éducation populaire et de l'intermittence, et d'un audiovisuel public étendu
+        libelle: Renforcer l'audiovisuel public, interdire aux milliardaires de posséder des médias et donner un droit de veto aux journalistes
         detail: >-
-          Augmenter les moyens de la culture (création, éducation populaire, intermittence) et
-          garantir à l'audiovisuel public un financement propre, stable et indépendant.
+          L'objectif est de sortir l'information de la logique financière et des groupes industriels
+          privés. Ces mouvements renforcent le service public audiovisuel, abaissent drastiquement
+          les seuils de concentration pour empêcher de grands groupes de détenir des médias,
+          réservent les aides aux titres indépendants et accordent aux rédactions un droit de veto
+          sur leur direction.
       B:
-        libelle: Maintien du budget actuel de l'audiovisuel public et des aides culturelles (équilibre entre intermittence et patrimoine)
+        libelle: Garantir un budget stable à l'audiovisuel public, limiter la concentration des médias et taxer les géants du web pour la presse
         detail: >-
-          Conserver un audiovisuel public fort mais réorganisé (rapprochements, économies, audit)
-          et des aides culturelles équilibrées entre création, grandes institutions et patrimoine.
+          Ce bloc maintient l'existence de groupes de presse privés tout en renforçant le pluralisme
+          et le financement public. Le socle commun garantit des ressources durables à l'audiovisuel
+          public (comme l'affectation de 4 % de l'impôt sur le revenu proposée par LFH), réforme la
+          loi de 1986 contre la concentration et taxe les plateformes numériques pour financer les
+          rédactions.
       C:
-        libelle: Privatisation partielle de l'audiovisuel public, baisse des subventions de l'intermittence en faveur du patrimoine historique
+        libelle: Garder les médias privés libres sans nouvelles lois anti-concentration, regrouper l'audiovisuel public et réduire ses budgets
         detail: >-
-          Diminuer les subventions à la création, recentrer l'argent public sur le patrimoine et
-          vendre certaines chaînes publiques (par exemple France 2).
+          Ce groupe refuse toute nouvelle loi limitant la propriété des groupes de presse privés et
+          conserve l'essentiel du cadre actuel de régulation. Il privilégie une rationalisation
+          budgétaire du secteur public : regroupement de l'audiovisuel public dans une holding
+          unique (France Médias) chez LR et économies de fonctionnement sans privatisation
+          intégrale.
       D:
-        libelle: Privatiser l'audiovisuel public et laisser le marché financer la culture pour alléger les impôts
+        libelle: Privatiser les chaînes publiques de télé et de radio, supprimer les aides à la presse et alléger le contrôle sur les médias
         detail: >-
-          Vendre l'essentiel de France Télévisions et de Radio France (en gardant éventuellement
-          l'audiovisuel extérieur) et compter davantage sur le marché et le mécénat.
+          Cette position organise le désengagement de l'État du secteur médiatique au profit des
+          acteurs privés. Elle prévoit la privatisation de l'audiovisuel public (France Télévisions
+          et Radio France chez le RN et Reconquête, ou cession de France 2 chez Nouvelle Énergie),
+          la réduction ou suppression des aides publiques à la presse et l'allègement de la
+          régulation de l'Arcom.
 
   - id: Q9
     theme: ecol
