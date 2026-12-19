@@ -111,14 +111,20 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
 5. **Note globale S = Ō × (1 + M̄ / 3)**, de −6 à +6 : l'objectif donne la direction et l'ampleur,
    la méthode l'amplifie (jusqu'à doubler pour des outils de rupture). Un objectif nul donne
    S = 0 (statu quo) quel que soit l'outil.
-6. **Coupures** : les partis sont rangés par S ; les 4 modalités sont des groupes contigus (A
-   pour les S les plus élevés, D pour les plus bas), séparés aux **trois plus grands écarts** de S
-   entre partis voisins. Chaque modalité a donc au moins un parti. Contrôle : la modalité C
-   contient le parti le plus proche de S = 0 ; sinon, la coupure fautive passe au plus grand écart
-   suivant qui respecte ce contrôle.
+6. **Affectation en deux niveaux (le second s'ajoute au premier, il ne le remplace pas)** :
+   - **Niveau 1, absolu : seuils fixes sur S**, identiques pour toutes les questions
+     (calibrés sur Q4, décembre 2026) : A si S ≥ +4 ; B si +1,5 ≤ S < +4 ; C si −2,25 < S < +1,5 ;
+     D si S ≤ −2,25. Un parti garde sa modalité quand les autres partis bougent.
+   - **Niveau 2, relatif : aucune modalité vide.** Si le niveau 1 laisse une modalité sans parti,
+     on prend la modalité voisine qui compte le plus de partis, on la coupe à son plus grand
+     écart de S entre partis voisins, et le groupe situé du côté de la modalité vide y passe. Le
+     classement par S reste respecté (jamais un parti de S plus élevé dans une modalité plus à
+     droite) et la modalité C garde le parti le plus proche de S = 0. Tout parti déplacé par le
+     niveau 2 est un cas limite relatif, signalé à l'utilisateur avec une confiance au plus
+     « moyenne ».
 7. **Stabilité** :
-   - cas limite : parti à moins de 0,5 du milieu d'une coupure, ou coupure dont l'écart dépasse
-     de moins de 0,25 l'écart suivant ; confiance au plus « moyenne », à signaler ;
+   - cas limite : parti à moins de 0,25 d'un seuil du niveau 1, ou déplacé par le niveau 2 ;
+     confiance au plus « moyenne », à signaler ;
    - un parti ne change de modalité que sur une nouvelle source ;
    - une seule lettre par parti : pas de position intermédiaire.
 

@@ -121,12 +121,26 @@ plus radicales effectivement défendues en 2027, pour que l'échelle utilise tou
 **Combinaison.** Les notes sont moyennées sur les indicateurs renseignés (M̄, Ō), puis combinées
 en une note globale **S = Ō × (1 + M̄ / 3)**, de −6 à +6 : l'objectif donne la direction et
 l'ampleur, la méthode l'amplifie (jusqu'à doubler pour des outils de rupture) ; un objectif nul
-donne S = 0 quel que soit l'outil. Les partis sont rangés par S et les 4 modalités sont séparées
-aux **trois plus grands écarts** entre partis voisins : chaque modalité compte au moins un parti,
-ce qui garantit la structure du modèle même si l'offre politique se déplace. La modalité C doit
-contenir le parti le plus proche de S = 0. Cas limite : parti à moins de 0,5 du milieu d'une
-coupure, ou coupure dont l'écart dépasse de moins de 0,25 l'écart suivant (confiance au plus
-« moyenne »).
+donne S = 0 quel que soit l'outil.
+
+L'affectation se fait en deux niveaux, le second s'ajoutant au premier sans le remplacer :
+
+1. **Niveau absolu, par seuils fixes sur S**, identiques pour toutes les questions et calibrés sur
+   Q4 : A si S ≥ +4 ; B si +1,5 ≤ S < +4 ; C si −2,25 < S < +1,5 ; D si S ≤ −2,25. Ainsi, la
+   position d'un parti ne dépend pas de la façon dont les autres partis se sont codés.
+   Les seuils ne sont pas symétriques (C va jusqu'à −2,25 à droite et +1,5 à gauche) parce
+   que B, réforme de gauche, n'a pas d'équivalent à droite : une réforme de droite reste donc
+   plus longtemps dans le statu quo qu'une réforme de gauche. Ce choix, tiré des écarts observés
+   sur Q4, est signalé ici pour qu'il soit discuté.
+2. **Niveau relatif, entre partis : aucune modalité vide.** Les 4 modalités doivent toujours
+   avoir un parti, faute de quoi le modèle perd sa structure. Si le niveau 1 en laisse une vide,
+   on coupe la modalité voisine la plus peuplée à son plus grand écart de S, et le groupe
+   situé du côté de la modalité vide y passe. L'ordre de S est toujours respecté, et la modalité C
+   garde le parti le plus proche de S = 0. Un parti déplacé par ce niveau est un cas limite
+   relatif (confiance au plus « moyenne »). C'est le même principe que pour la note O, dont le
+   ±3 est calibré sur les partis en présence.
+
+Cas limite : parti à moins de 0,25 d'un seuil, ou déplacé par le niveau 2.
 
 **Sources.** Les notes reposent sur les sources habituelles (programmes, déclarations,
 comparateurs, presse). Un consensus scientifique et journalistique (au moins deux sources de
@@ -161,9 +175,9 @@ primauté de l'accord d'entreprise sur les horaires, barème prud'homal, assuran
 | LR | 2 / −2 | 2 / −2 | 3 / −3 | 1 / −2 | 2,00 | −2,25 | −3,75 | D |
 | NE | 2 / −2 | 3 / −3 | 2 / −3 | 1 / −2 | 2,00 | −2,50 | −4,17 | D |
 
-Coupures aux trois plus grands écarts : entre PCF et ECO (écart 2,25), entre PP et RN (1,54),
-entre HOR et Reconquête (1,44) ; l'écart suivant (Renaissance-Horizons, 0,98) est nettement
-plus faible. Aucun cas limite. Le classement est identique au codage existant.
+Seuils fixes du niveau 1 : les 13 partis tombent dans la modalité indiquée sans passer par le
+niveau 2 (aucune modalité vide). Aucun parti à moins de 0,25 d'un seuil : pas de cas limite. Le
+classement est identique au codage existant.
 
 Lecture :
 - **La France humaniste** (Ō = +1,75) : confier la fixation du SMIC aux partenaires sociaux
