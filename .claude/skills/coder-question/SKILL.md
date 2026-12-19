@@ -29,7 +29,9 @@ En cas de doute, ces fichiers priment sur ce skill.
 - Références sans lien (loi, article de code, décret, décision) : chercher le texte officiel
   (Légifrance de préférence) et l'inscrire avec son lien exact.
 - Sous-agents (recherches parallèles) : **seulement après accord de l'utilisateur, demandé à
-  chaque fois**.
+  chaque fois**. Un agent par parti existe dans `.claude/agents/sources-<sigle>.md` (ex.
+  `sources-ne`) : il cherche et propose sans modifier de fichier ; l'appelant inscrit ses sources
+  avec `ajouter_sources.py` et arbitre le codage.
 
 ## Déroulé
 

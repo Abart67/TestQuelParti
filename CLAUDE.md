@@ -52,7 +52,8 @@ consulté avant toute recherche.
 5. **Synthèse** : suivre le gabarit de `application_test/METHODOLOGIE.md` § 1.4 (cadre, tableau,
    écarts, points à trancher).
 6. **Sous-agents** (recherches parallèles par parti) : seulement après accord explicite de
-   l'utilisateur, demandé à chaque fois.
+   l'utilisateur, demandé à chaque fois. Les 13 agents `.claude/agents/sources-<sigle>.md`
+   cherchent et proposent sans modifier de fichier ; Claude inscrit leurs sources et arbitre.
 
 Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec trois
 scripts : `couverture.py` (sources par parti pour une question), `calcul.py` (M̄, Ō, S,
