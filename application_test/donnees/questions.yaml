@@ -96,28 +96,28 @@ questions:
     question: Jusqu'où l'État doit-il posséder ou gérer les banques, les transports, les grandes entreprises et les services ?
     modalites:
       A:
-        libelle: Nationaliser grandes banques et grands groupes, renationaliser autoroutes et rail, et gérer les services publics en régie
+        libelle: Nationaliser autoroutes, banques et grandes entreprises, garder un rail 100 % public et sortir les services du profit
         detail: >-
           Pôle financier public par nationalisation des grandes banques, nationalisation ou
           expropriation de grands groupes privés, renationalisation des autoroutes et des
           aéroports stratégiques, monopole public du rail, retour en régie publique et
           interdiction de la gestion lucrative dans le médico-social.
       B:
-        libelle: Créer une banque publique d'investissement, reprendre les autoroutes à l'échéance et limiter la gestion lucrative des services
+        libelle: Garder l'économie privée mais renforcer les banques publiques, investir dans les entreprises et limiter la gestion privée
         detail: >-
           Caisse des dépôts et Bpifrance transformées en banque publique de la transition,
           investissement public massif, reprise des concessions autoroutières à leur échéance,
           foncières publiques régionales, développement des régies locales et limitation des
           délégations lucratives dans les services essentiels.
       C:
-        libelle: Garder le périmètre actuel des entreprises publiques et des concessions, avec au plus la renationalisation des autoroutes
+        libelle: Garder l'équilibre actuel ou reprendre seulement les autoroutes, placer l'épargne en bourse et confier des services au privé
         detail: >-
           Maintien du portefeuille de l'Agence des participations de l'État, des banques privées
           et de l'équilibre actuel entre régie et délégation. Inflexions selon les partis :
           renationalisation des autoroutes, regroupement d'agences de l'État, épargne privée
           orientée vers les entreprises, partenariats public-privé.
       D:
-        libelle: Privatiser les participations de l'État, ouvrir davantage transports et épargne au privé et déléguer les services au privé
+        libelle: Vendre les entreprises publiques au privé, ouvrir tous les services à la concurrence et confier la gestion aux entreprises
         detail: >-
           Cession des participations publiques dans le secteur concurrentiel, retrait de l'État
           de la sphère marchande, ouverture accrue des infrastructures au privé, fonds de
