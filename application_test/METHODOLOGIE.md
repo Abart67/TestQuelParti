@@ -177,6 +177,13 @@ justification écrite, et la confiance du parti sur la question est au plus « m
 (« faible » si plus de la moitié des indicateurs sont imputés). Une imputation cède dès
 qu'une source directe la contredit.
 
+**Gabarit de synthèse d'une question.** Chaque question est présentée dans le même ordre :
+(1) axe mesuré et indicateurs, avec leurs pôles ; (2) cadre de référence (0), chaque texte cité
+avec son lien Légifrance ou officiel ; (3) tableau M / O par parti et indicateur, notes imputées
+marquées d'un astérisque, M̄, Ō, S, modalité au niveau 1 puis 2, confiance ; (4) justification
+par parti avec les identifiants de sources ; (5) écarts avec la version précédente ou une fiche
+externe ; (6) points à trancher (cas limites, niveau 2, recoupements avec d'autres questions).
+
 **Exemple : Q4 Travail** (cadre de fin 2026 : 35 heures légales, ordonnances de 2017 et
 primauté de l'accord d'entreprise sur les horaires, barème prud'homal, assurance chômage à
 18 mois ; loi El Khomri et ordonnances : P104 à P106). Notes M / O par indicateur :

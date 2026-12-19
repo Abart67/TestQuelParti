@@ -11,7 +11,7 @@ fait dans `donnees/`, jamais dans `app.py`.
 | `donnees/questions.yaml` | Thèmes, questions, modalités (libellé court + détail) | Édition directe |
 | `donnees/partis.csv` | Sigle, nom, couleur, leader de référence, ordre d'affichage | Édition directe |
 | `donnees/positions.csv` | Une ligne par (parti, question) : modalité, confiance, justification, sources | Édition directe |
-| `donnees/sources.csv` | Références citées (id, type, titre, auteur ou média, date, url) | Édition directe |
+| `donnees/sources.csv` | Références citées (id, type, titre, auteur ou média, date, url, questions, partis) | Édition directe |
 | `donnees/parametres.yaml` | Poids des thèmes, charges croisées, libellés des axes, familles, seuils du profil hybride | Édition directe |
 | `donnees/validation/ches2024_france.csv` | Données CHES 2024 pour la validation externe | Ne pas modifier |
 | `moteur.py` | Tous les calculs (distance, axes, familles, profil hybride) | Seulement si la méthode change |
@@ -48,7 +48,9 @@ Pas de position intermédiaire pour un nouveau codage (une seule lettre, voir la
 classement) ; les `B/C` existants sont supprimés lors de la revue de leur question.
 
 **Ajouter une source** : nouvelle ligne dans `sources.csv` avec un id unique (`P..` presse,
-`R..` comparateur, `L..` littérature, `M..` programme), puis la citer dans `positions.csv`.
+`R..` comparateur, `L..` littérature, `M..` programme), en remplissant `questions` (ex. « Q6 ; Q7 »)
+et `partis` (sigles, ex. « NE ; LR »), puis la citer dans `positions.csv`. Écrire avec le module
+`csv` (titres avec virgules entre guillemets).
 Ordre de préférence : programme 2026-2027 > déclaration datée du dirigeant > vote du groupe >
 position passée.
 

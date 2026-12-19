@@ -33,3 +33,19 @@ consulté avant toute recherche.
   confiance du parti sur la question est au plus « moyenne » (« faible » si plus de la moitié
   des indicateurs sont imputés). Une imputation cède dès qu'une source directe la contredit.
   Détail dans `application_test/METHODOLOGIE.md` § 1.4.
+
+## Méthode de recherche et de synthèse (instruction globale)
+
+1. **Partir de la base** : filtrer `sources.csv` sur les colonnes `questions` et `partis`, dresser
+   la matrice parti × indicateur et repérer les cases vides. Ne chercher que ces trous.
+2. **Une recherche par parti** (programme, déclarations des responsables, réseaux sociaux) plutôt
+   qu'une par indicateur ; lire les pages elles-mêmes (le réseau de l'environnement est ouvert)
+   plutôt que les résumés du moteur de recherche. Textes officiels sur Légifrance, Sénat, Assemblée.
+3. **Fiches externes** (Gemini, etc.) : ne retenir une affirmation qu'avec un lien vérifiable ;
+   sans lien, la signaler comme non sourcée.
+4. **Messages des réseaux sociaux** fournis par l'utilisateur (liens ou captures) : les inscrire
+   avec leur date et coder dessus.
+5. **Synthèse** : suivre le gabarit de `application_test/METHODOLOGIE.md` § 1.4 (cadre, tableau,
+   écarts, points à trancher).
+6. **Sous-agents** (recherches parallèles par parti) : seulement après accord explicite de
+   l'utilisateur, demandé à chaque fois.
