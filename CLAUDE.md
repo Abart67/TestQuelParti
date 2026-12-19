@@ -23,7 +23,10 @@ consulté avant toute recherche.
 - **Déclarations élargies et positions imputées** : les déclarations des membres d'un parti
   (élus, porte-parole, responsables) comptent comme sources, pas seulement celles du candidat,
   y compris leurs prises de parole sur les réseaux sociaux (X, Facebook, Instagram, YouTube,
-  TikTok…), inscrites dans `sources.csv` avec le lien exact du message et sa date ;
+  TikTok…), inscrites dans `sources.csv` avec le lien exact du message et sa date. Les réseaux
+  sociaux sont une source prioritaire pour relever les prises de position et fonder une
+  imputation : les consulter (directement ou via la presse qui les cite) pour chaque parti dont
+  la position manque ;
   un programme publié prime sur une déclaration contraire. Quand rien n'est publié, une note
   peut être imputée par déduction logique ou par corrélation vraisemblable avec les autres
   positions sourcées du parti. Elle est justifiée par écrit, marquée « imputée », et la
