@@ -27,7 +27,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
 | Révisée | Retraites (Q2) | La question combine désormais trois indicateurs : âge de départ, financement (répartition seule, socle de répartition avec capitalisation complémentaire, capitalisation obligatoire comme pilier) et mécanismes d'ajustement (décote, pénibilité, points, espérance de vie). Le financement des dépenses publiques reste traité par Q3. Recodage : RN de B à C (pilier de capitalisation obligatoire, P35-P36), ECO de A/B à B ; sources ajoutées pour LO, PCF, PP, LFH, NE et REC (P37-P45). Une version à 5 modalités a été écartée : en réservant le pôle à REC, elle rapprochait HOR, LR et NE du centre et modifiait trois familles. |
 | Renommée | Sécurité sociale (Q2) | Titre de la question retraites renommé « Sécurité sociale ». |
-| Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les six sous-indicateurs sont regroupés en trois blocs corrélés : durée du travail et SMIC ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Recodage : ECO de A/B à B (32 heures limitées aux métiers pénibles, P49), DLF de C à B (SMIC à 1 600 € net, P56), REC de C à D (chômage plafonné à douze mois, P58) ; sources ajoutées P46-P59. |
+| Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les six sous-indicateurs sont regroupés en trois blocs corrélés : durée du travail et SMIC ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Recodage : ECO de A/B à B (32 heures limitées aux métiers pénibles, P49), DLF de C à B (SMIC à 1 600 € net, P56), REC de C à D (chômage plafonné à douze mois, P58), LFH de C à B (35 heures maintenues, négociation décentralisée de l'organisation du temps de travail, Charte des droits sociaux dans la Constitution, P60) ; sources ajoutées P46-P60. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
 | Ajoutée | Agriculture et pesticides (Q10) | Enjeu documenté par des votes nominatifs (loi Duplomb, P28). |
@@ -157,8 +157,8 @@ Zemmour de celui de la droite LR. Ward exige des distances euclidiennes : elle e
 appliquée aux réponses pondérées (racine des poids), les trois questions non codées de LO étant
 remplacées par la médiane.
 
-La France humaniste est rattachée au Centre libéral : sur les données, LFH est presque à égalité
-entre Place publique (83 % de proximité) et Renaissance (81 %) et Ward la place avec
+La France humaniste est rattachée au Centre libéral : sur les données, LFH est proche
+de Place publique (85 % de proximité) et de Renaissance (79 %) et Ward la place avec
 Renaissance. C'est un cas limite, à surveiller. Les noms des familles se modifient dans
 `parametres.yaml`.
 
@@ -186,8 +186,8 @@ bien classés.
 
 | Seuils | Cohérents bien classés | Contradictoires signalés | Réponses aléatoires signalées |
 |---|---|---|---|
-| **0,01 / 0,20 (retenu)** | **98 %** | **87 %** | 97 % |
-| 0,01 / 0,18 | 96 % | 93 % | 99 % |
+| **0,01 / 0,20 (retenu)** | **97 %** | **85 %** | 97 % |
+| 0,01 / 0,18 | 96 % | 91 % | 99 % |
 
 Ces seuils reposent sur des répondants simulés : ils devront être recalibrés avec les réponses
 réelles des premiers utilisateurs (« validation dynamique » de Germann et al., L04).
@@ -204,9 +204,10 @@ adjectifs sont dans `parametres.yaml`. Pas de tendance pour un profil hybride.
 
 - Chaque parti, pris comme répondant, est rattaché à sa propre famille, sans « hybride ».
 - Pouvoir discriminant des questions (η², part des écarts entre partis expliquée par leur
-  famille) : de 0,77 (laïcité, droits et mœurs, défense) à 1 (dépenses publiques, travail).
+  famille) : de 0,77 (laïcité, droits et mœurs, défense) à 1 (dépenses publiques).
 - Redondances (corrélation > 0,95 entre deux questions d'un même thème) : retraites / dépenses
-  publiques (0,98), retraites / travail (0,98), dépenses publiques / travail (0,96), immigration / culture (0,98), transition et
+  publiques (0,98), retraites / travail (0,96), dépenses publiques / travail (0,96), impôts des plus riches / travail
+  (0,96), immigration / culture (0,98), transition et
   énergie / pesticides (0,97). Avec 13 partis très structurés, presque toutes
   les questions sont corrélées (König et Jäckle, L08) ; ces questions restent utiles pour les
   répondants, dont les opinions sont moins alignées que celles des partis.

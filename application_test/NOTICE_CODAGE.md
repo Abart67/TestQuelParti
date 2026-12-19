@@ -53,7 +53,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | PCF | A | ●●○ | Retour à 60 ans avec 40 annuités et pension minimum de 1 200 € ; refuse une capitalisation obligatoire, accepte un complément facultatif ; projet détaillé non présenté (oct.-déc. 2026). | R01, P41, P45 |
 | ECO | B | ●●● | Retour immédiat à 62 ans, puis objectif de 60 ans pour les carrières précoces et pénibles (sept. 2026) ; répartition seule. | R01 |
 | PP | B | ●●○ | Abrogation de la réforme de 2023, réforme fondée sur la durée de cotisation et la pénibilité ; retour à 62 ans selon Repère 2027 (4 oct. 2026), aucun âge fixé selon LCP. | R01, P42 |
-| LFH | C | ●●● | Abrogation de la réforme de 2023, âge de départ choisi : pension selon les points acquis et l'espérance de vie du métier, système à trois étages avec capitalisation publique à rendement fixe (programme, chap. 16). | R01, P43 |
+| LFH | C | ●●● | Abrogation de la réforme de 2023, âge de départ choisi : pension selon les points acquis et l'espérance de vie du métier, système à trois étages avec capitalisation publique à rendement fixe (programme, chap. 16). | R01, P43, P60 |
 | REN | C | ●●● | Suppression de l'âge légal comme outil de pilotage, système universel par points avec décote et surcote, part de capitalisation (30 sept. 2026). | R01, V01 |
 | HOR | D | ●●● | Âge légal à 65 ans en moins de dix ans, 45 annuités, fonds collectif de capitalisation obligatoire (29 sept. 2026). | R01, P17 |
 | LR | D | ●●● | Âge minimal de 63 ans avec décote, taux plein à 65 ans, capitalisation pour 25 à 30 % de la retraite des nouveaux entrants (sept. 2026). | R01 |
@@ -103,7 +103,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | PCF | A | ●●○ | 32 heures sans perte de salaire, SMIC à 1 500 € net puis demande d'un SMIC à 2 200 € brut (nov. 2026), renforcement des droits des salariés. | P31, P48 |
 | ECO | B | ●●● | SMIC à 2 000 € brut dès 2027, 32 heures limitées aux métiers pénibles et de nuit, expérimentation de la semaine de 4 jours ; opposée à la baisse des protections chômage (plan « travailler mieux », 2026). | P32, P49 |
 | PP | B | ●●○ | SMIC à 1 600 € net en deux ans et conférence nationale sur les salaires ; pas de position publiée sur les 35 heures ni le licenciement, programme en cours d'élaboration. | V01, P50 |
-| LFH | C | ●○○ | Transfert de plus de 200 Md€ de cotisations vers une CSG à taux unique, jusqu'à 200 € net de plus par mois ; pas de position publiée sur la durée du travail, le contrat ou le chômage. | P22, P51 |
+| LFH | B | ●●○ | Maintien de la durée légale de 35 heures, avec davantage de latitude aux partenaires sociaux pour négocier l'organisation du temps de travail ; Charte des droits sociaux inscrite dans la Constitution, réservant la durée du travail et les salaires à la négociation collective (proposition 153) ; hausse du salaire net par transfert de cotisations vers la CSG ; pas de position publiée sur le chômage (programme, chap. 16). | P60, P22, P51 |
 | REN | C | ●●● | Proposition de loi durcissant les conditions d'affiliation à l'assurance chômage (sept. 2025) ; ne propose pas de réduire la durée légale ; suppression de la CSG sur les revenus du travail (programme 2026). | P19, P52 |
 | HOR | D | ●●● | Temps de travail fixé par accord d'entreprise au-delà de 35 heures, heures supplémentaires exonérées, indemnisation du chômage limitée à douze mois pour les moins de 50 ans (août-nov. 2026). | P17, P18, P53 |
 | LR | D | ●●● | Sortie des 35 heures par l'annualisation (1 623 h par an), suppression des cotisations au-delà, arrêt de l'allocation chômage après un troisième refus d'offre, plafonnement des aides (janv. 2026). | P16, P54 |
@@ -458,6 +458,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P57** — Public Sénat, « Assurance chômage : Le Pen dénonce un « nouveau coup de rabot » de la protection sociale » (). <https://www.publicsenat.fr/actualites/non-classe/assurance-chomage-le-pen-denonce-un-nouveau-coup-de-rabot-de-la-protection-sociale>
 - **P58** — Économie Matin, « Assurance chômage : Éric Zemmour veut exclure les ruptures conventionnelles » (2026-11). <https://www.economiematin.fr/?p=244723>
 - **P59** — ÉlyséeScope, « Éric Zemmour : travail (programme 2022 et positions 2027) » (2026). <https://www.elyseescope.com/candidat/eric-zemmour/travail-q12->
+- **P60** — La France humaniste, « Réussir à nouveau, chapitre 16 (Charte des droits sociaux, proposition 153) » (2026-11). <https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html>
 - **R01** — Repère 2027, « Positions des candidats sur les retraites (relevé daté et sourcé) » (2026-12-07). <https://repere2027.fr/programmes/retraites/>
 - **R02** — Repère 2027, « Fiscalité des plus riches : positions des candidats » (2026-12-07). <https://repere2027.fr/programmes/fiscalite/>
 - **R03** — Repère 2027, « Positions des candidats sur l'immigration » (2026-12-07). <https://repere2027.fr/programmes/immigration/>
