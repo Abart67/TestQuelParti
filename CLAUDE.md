@@ -49,3 +49,8 @@ consulté avant toute recherche.
    écarts, points à trancher).
 6. **Sous-agents** (recherches parallèles par parti) : seulement après accord explicite de
    l'utilisateur, demandé à chaque fois.
+
+Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec trois
+scripts : `couverture.py` (sources par parti pour une question), `calcul.py` (M̄, Ō, S,
+modalités de niveau 1 et 2, cas limites, plafond de confiance) et `ajouter_sources.py`
+(ajout sans doublon dans `sources.csv`).
