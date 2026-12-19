@@ -11,6 +11,10 @@ consulté avant toute recherche.
   « (page exacte à préciser) » dans le titre, à remplacer par le lien exact dès qu'il est connu.
   Les sources exclues du consensus (groupe Bolloré, organes de parti, sites liés à un candidat)
   sont aussi inscrites, mais ne fondent pas seules une note.
+- **Sources collées au fil de l'eau** : chaque lien donné par l'utilisateur est inscrit, même sans
+  rapport avec le dernier message. Claude le lit (ou lit ce qui en est accessible) et vérifie à
+  chaque fois s'il modifie une note, une modalité, un cadre de référence ou une question déjà
+  codée ; il le signale, et propose la mise à jour.
 - **Sources trouvées par Claude** : toute source pertinente trouvée lors d'une recherche (web,
   comparateurs, documents officiels) est inscrite définitivement dans `sources.csv` dans le même
   tour, sans attendre l'écriture de la question, puis commitée et poussée sur la branche de
