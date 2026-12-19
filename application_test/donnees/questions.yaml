@@ -26,31 +26,31 @@ questions:
     theme: eco
     titre_court: Financement du budget
     titre: Financement du budget
-    question: Comment répartir la charge fiscale entre patrimoine, revenus du capital, revenus du travail et consommation ?
+    question: Faut-il taxer le capital pour soutenir la consommation, ou l'alléger pour encourager l'investissement privé ?
     modalites:
       A:
-        libelle: Taxer fortement patrimoines, héritages et capital, rendre l'impôt sur le revenu plus progressif et baisser la TVA de base
+        libelle: Taxer fortement patrimoines, héritages et capital pour baisser la TVA de base et soutenir la consommation des plus modestes
         detail: >-
           Impôt sur la fortune élargi (actifs financiers inclus), plafonnement ou forte taxation
           des héritages, fin de la « flat tax » et revenus du capital au barème du travail,
           surtaxe des dividendes et des superprofits, impôt sur le revenu à tranches multipliées,
           TVA réduite ou supprimée sur les produits de première nécessité.
       B:
-        libelle: Taxer davantage les très hauts patrimoines et les dividendes, rendre l'impôt plus progressif et baisser la CSG des bas salaires
+        libelle: Taxer davantage très hauts patrimoines et dividendes pour baisser la CSG des bas salaires et soutenir leur consommation
         detail: >-
           Impôt minimum sur les ultra-riches (type « taxe Zucman ») ou impôt sur la fortune
           rétabli et recentré, taxation ciblée des plus gros héritages, impôt sur les sociétés
           progressif, baisse de la CSG réservée aux bas salaires, TVA réduite sur l'énergie ou
           modulée selon l'écologie.
       C:
-        libelle: Garder l'impôt sur la fortune immobilière, la flat tax et le barème actuels, avec des ajustements sur la CSG et la TVA
+        libelle: Garder l'équilibre actuel entre taxation du capital et de la consommation, avec des ajustements ciblés sur la CSG et la TVA
         detail: >-
           Maintien de l'impôt sur la fortune immobilière, de la « flat tax » à 30 % et du barème de
           l'impôt sur le revenu. Ajustements selon les partis : impôt sur la fortune financière,
           baisse de la CSG sur les salaires jusqu'à un plafond, TVA réduite sur l'énergie ou « TVA
           sociale », impôts de production allégés sans réforme du capital.
       D:
-        libelle: Supprimer l'impôt sur la fortune et les droits de succession, baisser les impôts de production, la CSG et l'impôt sur le revenu
+        libelle: Supprimer l'impôt sur la fortune et les successions, baisser les impôts de production pour relancer l'investissement privé
         detail: >-
           Suppression de l'impôt sur la fortune immobilière et des droits de succession en ligne
           directe, forte baisse des impôts de production (CVAE, C3S, CFE), baisse ou suppression
