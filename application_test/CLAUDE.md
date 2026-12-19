@@ -32,10 +32,10 @@ fait dans `donnees/`, jamais dans `app.py`.
 ## Tâches courantes
 
 **Travailler sur une question** (révision, recodage, nouvelle question), à chaque fois :
-1. présenter les indicateurs (indicateur principal, sous-indicateurs regroupés, sous-indicateur
-   qui fixe le côté, cadre de référence daté) et **demander leur confirmation** avant tout codage ;
-2. **renvoyer un tableau des positions codées** des 13 partis : code A à D par sous-indicateur
-   (« — » si les sources ne disent rien), M, O, R, modalité retenue, confiance, cas limites.
+1. présenter les indicateurs (indicateur principal, indicateurs thématiques, sens des pôles et
+   leviers de la note d'objectif, cadre de référence daté) et **demander leur confirmation** avant tout codage ;
+2. **renvoyer un tableau des positions codées** des 13 partis : M / O pour chaque indicateur
+   (« — » si les sources ne disent rien), M̄, Ō, S, modalité retenue, confiance, cas limites.
 
 **Changer la position d'un parti** (« passe LR en C sur Q8 ») : modifier la ligne
 `(parti, question)` de `positions.csv` ; mettre à jour **en même temps** `justification`
@@ -76,50 +76,55 @@ une famille sans ancre ou avec deux ancres, proposer à l'utilisateur un nouveau
 
 ## Règle générale de classement des modalités
 
-Valable pour toutes les questions. **Le classement porte avant tout sur les moyens plutôt que
-sur les buts** : deux partis qui visent le même objectif sont départagés par la façon d'y
-parvenir. Les noms des groupes servent au codage et ne s'affichent pas dans l'application.
+Valable pour toutes les questions, avec **4 modalités graduées** (A et D sont les pôles de l'axe
+du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'application.
 
-| Modalité | Groupe | Rapport au cadre actuel |
+| Modalité | Groupe | Logique |
 |---|---|---|
-| A | Rupture à gauche | Changer le cadre actuel |
-| B | Statu quo progressiste | Agir au sein du cadre actuel pour le réformer, recherche de compromis |
-| C | Statu quo conservateur | Agir au sein du cadre actuel pour le réformer, recherche de compromis |
-| D | Rupture à droite | Changer le cadre actuel |
-
-B et C ont la même méthode et ne diffèrent que par l'orientation (gauche pour B, droite pour C).
+| A | Rupture à gauche | Basculement complet du cadre vers le pôle A |
+| B | Réforme progressiste | Rééquilibrage institutionnel ou conventionnel vers le pôle A, dans le cadre |
+| C | Statu quo conservateur | Conservation du cadre actuel, avec des inflexions limitées dans un sens ou dans l'autre |
+| D | Rupture à droite | Changement structurel du cadre vers le pôle D |
 
 ### Mécanisme (une question à la fois)
 
-1. **Cadre de référence** : règles, institutions et traités en vigueur à la date du codage
-   (Légifrance), décrits dans la justification de la question. Il est établi par les textes,
-   jamais par un parti.
-2. **Côté** : sens de l'objectif par rapport au cadre (vers le pôle A = gauche, vers le pôle
-   D = droite). Si la question a un sous-indicateur principal (Q4 : hausse ou baisse des
-   cotisations), il décide ; sinon, la majorité des mesures du parti.
-3. **Méthode M (absolue, 0 à 3)** : 0 maintenir ; 1 ajuster des paramètres (taux, seuils,
-   durées, exonérations) ; 2 réformer une institution en gardant sa structure, abroger une
-   réforme récente, ou passer par la négociation et le compromis ; 3 changer le cadre
-   (interdiction générale, création ou suppression d'un système, hiérarchie des normes
-   changée, révision de la Constitution, sortie ou dérogation à un traité).
-   Un parti a plusieurs mesures : **M = médiane** de ses mesures sur la question ; en cas
-   d'égalité entre deux crans, la mesure du sous-indicateur principal départage.
-4. **Objectif O (relatif, 0 à 3, de chaque côté)** : 0 = le cadre actuel ; 3 = l'objectif le plus
-   éloigné du cadre parmi les partis de ce côté ; 1 et 2 = tiers de l'intervalle.
-5. **Note R = 2 × M + O** (0 à 9). Les moyens comptent double.
-6. **Coupure rupture / statu quo, de chaque côté** : au plus grand écart de R entre deux partis
-   voisins, si la coupure tombe entre 5 et 8 ; sans écart net dans cette bande, coupure à 7
-   (R ≥ 7 = rupture). Égalité de deux écarts : la coupure la plus proche de 7. Deux partis à
-   égalité de R restent dans le même groupe.
-7. **Contrôle de structure** : chacune des 4 modalités compte au moins un parti. Si un côté
-   compte moins de deux partis, la ligne B/C passe à la médiane des 13 partis au lieu du cadre ;
-   le signaler dans la justification.
-8. **Stabilité** :
-   - un parti change de groupe seulement si son R franchit la coupure d'au moins un point, ou
-     sur une nouvelle source ;
-   - R à un point de la coupure = cas limite, confiance au plus « moyenne », à signaler à
-     l'utilisateur ;
+1. **Indicateurs thématiques** : 3 à 5 domaines de la question, présentés à l'utilisateur et
+   confirmés avant tout codage (voir « Travailler sur une question »).
+2. **Cadre de référence** : droit en vigueur à la date du codage (Légifrance), établi par les
+   textes, jamais par un parti. C'est le **0** de l'échelle d'objectif.
+3. **Deux notes par parti et par indicateur** :
+   - **Méthode M (0 à 3)**, radicalité institutionnelle de l'outil : 0 aucun changement
+     législatif ; 1 ajustement ciblé ; 2 refonte législative large ; 3 rupture
+     constitutionnelle, abrogation totale ou interdiction directe.
+   - **Objectif O (−3 à +3)**, direction et ampleur du basculement voulu sur l'axe de la question
+     (+ vers le pôle A, − vers le pôle D ; Q4 : + pouvoir du travailleur, − pouvoir de
+     l'employeur). Paliers : ±1 ajustement paramétrique (un curseur bouge, l'architecture reste) ;
+     ±2 rééquilibrage structurel (les règles du jeu changent sans supprimer le camp adverse) ;
+     ±3 basculement de paradigme (un mécanisme central est supprimé). Le 0 est absolu (droit en
+     vigueur) ; le ±3 est **relatif** : calibré sur les propositions les plus radicales
+     effectivement défendues par les partis en présence.
+   - Chaque question précise ce que mesurent les pôles et les leviers concrets de O (Q4 : coût de
+     sortie de l'emploi, niveau de fixation de la norme, contrôle des décisions économiques et de
+     la rupture).
+4. **Moyennes** M̄ et Ō sur les indicateurs renseignés (« — » : les sources ne disent rien,
+   indicateur ignoré pour ce parti).
+5. **Note globale S = Ō × (1 + M̄ / 3)**, de −6 à +6 : l'objectif donne la direction et l'ampleur,
+   la méthode l'amplifie (jusqu'à doubler pour des outils de rupture). Un objectif nul donne
+   S = 0 (statu quo) quel que soit l'outil.
+6. **Coupures** : les partis sont rangés par S ; les 4 modalités sont des groupes contigus (A
+   pour les S les plus élevés, D pour les plus bas), séparés aux **trois plus grands écarts** de S
+   entre partis voisins. Chaque modalité a donc au moins un parti. Contrôle : la modalité C
+   contient le parti le plus proche de S = 0 ; sinon, la coupure fautive passe au plus grand écart
+   suivant qui respecte ce contrôle.
+7. **Stabilité** :
+   - cas limite : parti à moins de 0,5 du milieu d'une coupure, ou coupure dont l'écart dépasse
+     de moins de 0,25 l'écart suivant ; confiance au plus « moyenne », à signaler ;
+   - un parti ne change de modalité que sur une nouvelle source ;
    - une seule lettre par parti : pas de position intermédiaire.
+
+Repères indicatifs (Q4, décembre 2026) : A pour Ō = +3 et M̄ de 2,25 à 3 ; B pour Ō de +1,5 à +2
+et M̄ de 1,25 à 2 ; C pour Ō de −1,25 à +0,5 et M̄ de 0 à 0,75 ; D pour Ō de −2 à −2,5 et M̄ de
+1,5 à 2.
 
 ### Sources
 

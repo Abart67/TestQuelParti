@@ -18,8 +18,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
   l'autre de l'axe du thème. Quatre modalités par question : c'est le meilleur compromis entre
   finesse et lisibilité sur smartphone, et la réalité des positions l'a permis partout.
 - **Classement par les moyens plutôt que par les buts.** Pour toutes les questions, les
-  modalités vont de la rupture à gauche (A) à la rupture à droite (D), en passant par le statu
-  quo progressiste (B) et le statu quo conservateur (C). Le mécanisme est détaillé en 1.4.
+  modalités vont de la rupture à gauche (A) à la rupture à droite (D), en passant par la réforme
+  progressiste (B) et le statu quo conservateur (C). Le mécanisme est détaillé en 1.4.
 - **Thèmes inchangés** : Économie et social, Sociétal et culturel, Écologie, Régalien,
   International.
 
@@ -30,7 +30,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
 | Révisée | Retraites (Q2) | La question combine désormais trois indicateurs : âge de départ, financement (répartition seule, socle de répartition avec capitalisation complémentaire, capitalisation obligatoire comme pilier) et mécanismes d'ajustement (décote, pénibilité, points, espérance de vie). Le financement des dépenses publiques reste traité par Q3. Recodage : RN de B à C (pilier de capitalisation obligatoire, P35-P36), ECO de A/B à B ; sources ajoutées pour LO, PCF, PP, LFH, NE et REC (P37-P45). Une version à 5 modalités a été écartée : en réservant le pôle à REC, elle rapprochait HOR, LR et NE du centre et modifiait trois familles. |
 | Renommée | Sécurité sociale (Q2) | Titre de la question retraites renommé « Sécurité sociale ». |
-| Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), statu quo progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P88. |
+| Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
 | Ajoutée | Agriculture et pesticides (Q10) | Enjeu documenté par des votes nominatifs (loi Duplomb, P28). |
@@ -64,37 +64,69 @@ Avis de l'expert UX, appliqué et contrôlé par `scripts/valider.py` :
 
 ### 1.4 Règle de classement des modalités
 
-**Principe.** Le classement porte avant tout sur les moyens plutôt que sur les buts : deux
-partis qui visent le même objectif sont départagés par la façon d'y parvenir. Exemple : sur Q4,
-une même hausse du SMIC passe soit par la hausse des cotisations patronales, soit par la baisse
-des prélèvements sur les salaires ; le SMIC seul ne permet donc pas de classer.
+**Quatre modalités graduées**, de la rupture à gauche (A) à la rupture à droite (D) :
 
-| Modalité | Groupe | Rapport au cadre actuel |
+| Modalité | Groupe | Logique |
 |---|---|---|
-| A | Rupture à gauche | Changer le cadre actuel |
-| B | Statu quo progressiste | Agir au sein du cadre pour le réformer, recherche de compromis |
-| C | Statu quo conservateur | Agir au sein du cadre pour le réformer, recherche de compromis |
-| D | Rupture à droite | Changer le cadre actuel |
+| A | Rupture à gauche | Basculement complet du cadre vers le pôle A |
+| B | Réforme progressiste | Rééquilibrage institutionnel ou conventionnel vers le pôle A, dans le cadre |
+| C | Statu quo conservateur | Conservation du cadre actuel, inflexions limitées dans un sens ou dans l'autre |
+| D | Rupture à droite | Changement structurel du cadre vers le pôle D |
 
-**Deux indicateurs.** Pour chaque question, chaque parti reçoit :
+**Indicateurs thématiques.** Chaque question est découpée en 3 à 5 domaines, confirmés avant le
+codage. Pour Q4 : (1) temps de travail (durée légale, 32 heures, dépassement par accord,
+heures supplémentaires) ; (2) contrats et licenciement (CDI, contrats courts, licenciement
+économique, recours prud'homal, gouvernance interne : CHSCT, administrateurs salariés) ;
+(3) hiérarchie des normes et négociation salariale (loi, branche, entreprise, paritarisme ; loi
+El Khomri de 2016 et ordonnances de 2017 ; SMIC, indexation, minima de branche) ; (4) assurance
+chômage (durée, conditions, obligation d'activité, garantie d'emploi, sécurité sociale
+professionnelle).
 
-- une note de **méthode M** (0 maintenir, 1 ajuster des paramètres, 2 réformer une institution
-  en gardant sa structure ou par la négociation, 3 changer le cadre : interdiction générale,
-  création ou suppression d'un système, hiérarchie des normes, Constitution, traité). Elle est
-  **absolue** : le critère est surtout juridique, donc stable. Un parti ayant plusieurs mesures
-  reçoit la **médiane**, pour qu'une mesure isolée ne le fasse pas basculer ;
-- une note d'**objectif O**, **relative** : 0 est le cadre actuel, 3 l'objectif le plus éloigné
-  du cadre parmi les partis du même côté. Juger la radicalité relativement aux autres partis
-  garantit que chaque côté a son pôle, donc des modalités A et D structurées.
+**Deux notes par indicateur.**
 
-**Combinaison.** R = 2 × M + O : les moyens comptent double. Un simple ajustement de paramètres
-n'est jamais une rupture ; une réforme structurelle (M = 2) le devient seulement si son objectif
-est le plus éloigné (O = 3) ; un changement de cadre qui sert à conserver l'existant (M = 3,
-O = 0) reste un statu quo. De chaque côté, la coupure entre rupture et statu quo passe au plus
-grand écart de R entre deux partis voisins, dans la bande de 5 à 8 (à défaut, R ≥ 7). Chaque
-modalité doit compter au moins un parti. Un parti ne change de groupe que si son R franchit la
-coupure d'au moins un point ou sur une nouvelle source (hystérésis) ; un R à un point de la
-coupure est un cas limite.
+- **Méthode M (0 à 3)** : radicalité institutionnelle de l'outil par rapport au droit en vigueur
+  (0 aucun changement législatif ; 1 ajustement ciblé ; 2 refonte législative large ; 3 rupture
+  constitutionnelle, abrogation totale ou interdiction directe).
+- **Objectif O (−3 à +3)** : direction et ampleur du basculement voulu sur l'axe de la question.
+  Pour Q4, l'axe est le rapport de force voulu entre travailleurs (+3) et employeurs (−3), et non
+  plus la seule distance juridique au statu quo. O mesure à quel point la règle proposée modifie
+  le pouvoir de négociation réel d'un salarié face à un employeur, par trois leviers juridiques :
+  le coût de sortie de l'emploi (revenu garanti hors emploi, recours prud'homal), le niveau de
+  fixation de la norme (loi ou branche, qui protègent les salariés isolés, contre accord
+  d'entreprise ou contrat individuel) et le contrôle des décisions économiques et de la rupture
+  (interdiction de licencier, veto, sièges au conseil d'administration, contre contrat unique et
+  baisse des indemnités).
+
+Grille de O pour Q4 :
+
+| O | Palier | Exemples |
+|---|---|---|
+| +3 | Hégémonie des travailleurs | Contrôle ouvrier, interdiction des licenciements, hausse salariale et réduction horaire imposées par la loi, primauté absolue de la loi et de la branche |
+| +2 | Rééquilibrage fort en faveur des salariés | Cogestion significative, sécurisation des parcours, primauté de la branche, encadrement financier de la précarité |
+| +1 | Correction ciblée en faveur des salariés | Cadre général maintenu, avec garanties salariales ou maintien de droits contre un durcissement |
+| 0 | Statu quo de 2026 | Équilibre issu des ordonnances de 2017, 35 heures, barèmes en vigueur, assurance chômage à 18 mois |
+| −1 | Inflexion en faveur de l'employeur | Assouplissement ciblé des plafonds horaires, durcissement modéré de l'indemnisation chômage |
+| −2 | Rééquilibrage fort en faveur de l'employeur | Primauté étendue de l'accord d'entreprise sur les horaires, baisse nette de la durée d'indemnisation, allègement des règles d'embauche |
+| −3 | Primauté de l'employeur et du marché | Contrat unique sans recours prud'homal, code du travail réduit à 50 principes, liberté contractuelle individuelle |
+
+**Pourquoi une borne à 3.** Le 0 ancre l'échelle sur le droit positif : chaque proposition est un
+écart mesurable à l'existant. Trois paliers de chaque côté suffisent à distinguer trois natures
+de changement : l'ajustement paramétrique (±1 : un curseur bouge, l'architecture reste), le
+rééquilibrage structurel (±2 : les règles du jeu collectif changent sans supprimer le camp
+adverse) et le basculement de paradigme (±3 : un mécanisme central est supprimé). Deux niveaux
+mêleraient réformistes et partis de rupture ; cinq ou dix créeraient de faux écarts entre des
+propositions juridiquement proches. Le ±3 est relatif : il est calibré sur les propositions les
+plus radicales effectivement défendues en 2027, pour que l'échelle utilise toute son amplitude.
+
+**Combinaison.** Les notes sont moyennées sur les indicateurs renseignés (M̄, Ō), puis combinées
+en une note globale **S = Ō × (1 + M̄ / 3)**, de −6 à +6 : l'objectif donne la direction et
+l'ampleur, la méthode l'amplifie (jusqu'à doubler pour des outils de rupture) ; un objectif nul
+donne S = 0 quel que soit l'outil. Les partis sont rangés par S et les 4 modalités sont séparées
+aux **trois plus grands écarts** entre partis voisins : chaque modalité compte au moins un parti,
+ce qui garantit la structure du modèle même si l'offre politique se déplace. La modalité C doit
+contenir le parti le plus proche de S = 0. Cas limite : parti à moins de 0,5 du milieu d'une
+coupure, ou coupure dont l'écart dépasse de moins de 0,25 l'écart suivant (confiance au plus
+« moyenne »).
 
 **Sources.** Les notes reposent sur les sources habituelles (programmes, déclarations,
 comparateurs, presse). Un consensus scientifique et journalistique (au moins deux sources de
@@ -109,59 +141,45 @@ liés à un parti. Ce choix s'appuie sur des faits publics (décision du Conseil
 2024 sur le pluralisme de CNews, non-renouvellement de la fréquence de C8, grève du JDD en
 2023) ; il est appliqué selon un critère général pour rester neutre entre les camps.
 
-**Exemple : Q4 Travail** (cadre de décembre 2026 : 35 heures légales, primauté de l'accord
-d'entreprise sur les horaires, CDI et barème prud'homal, règles de l'assurance chômage de 2023
-à 2025, allègements généraux de cotisations ; côté décidé par la hausse ou la baisse des
-cotisations).
+**Exemple : Q4 Travail** (cadre de fin 2026 : 35 heures légales, ordonnances de 2017 et
+primauté de l'accord d'entreprise sur les horaires, barème prud'homal, assurance chômage à
+18 mois ; loi El Khomri et ordonnances : P104 à P106). Notes M / O par indicateur :
 
-| Parti | Côté | M | O | R | Modalité |
-|---|---|---|---|---|---|
-| LO, LFI, PCF | gauche | 3 | 3 | 9 | A |
-| ECO | gauche | 2 | 2 | 6 | B |
-| PP, LFH | gauche | 2 | 1 | 5 | B |
-| NE | droite | 3 | 3 | 9 | D |
-| LR, REC | droite | 2 | 3 | 7 | D (cas limites) |
-| HOR | droite | 1 | 2 | 4 | C |
-| REN, DLF, RN | droite | 1 | 1 | 3 | C |
+| Parti | Temps de travail | Contrats et licenciement | Hiérarchie et négociation salariale | Assurance chômage | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| LFI | 2 / +3 | 3 / +3 | 3 / +3 | 2 / +3 | 2,50 | +3,00 | +5,50 | A |
+| PCF | 2 / +3 | 2 / +3 | 3 / +3 | 2 / +3 | 2,25 | +3,00 | +5,25 | A |
+| ECO | 1 / +2 | 1 / +2 | 2 / +2 | 2 / +2 | 1,50 | +2,00 | +3,00 | B |
+| LFH | 2 / +1 | 1 / +2 | 3 / +2 | 2 / +2 | 2,00 | +1,75 | +2,92 | B |
+| PP | 1 / +1 | 1 / +1 | 2 / +2 | 1 / +2 | 1,25 | +1,50 | +2,12 | B |
+| RN | 0 / 0 | 0 / 0 | 1 / +1 | 1 / +1 | 0,50 | +0,50 | +0,58 | C |
+| DLF | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0,00 | 0,00 | 0,00 | C |
+| REN | 1 / −1 | 0 / 0 | 0 / 0 | 1 / −1 | 0,50 | −0,50 | −0,58 | C |
+| HOR | 1 / −2 | 0 / 0 | 1 / −1 | 1 / −2 | 0,75 | −1,25 | −1,56 | C |
+| REC | 1 / −2 | 1 / −2 | 2 / −2 | 2 / −2 | 1,50 | −2,00 | −3,00 | D |
+| LR | 2 / −2 | 2 / −2 | 3 / −3 | 1 / −2 | 2,00 | −2,25 | −3,75 | D |
+| NE | 2 / −2 | 3 / −3 | 2 / −3 | 1 / −2 | 2,00 | −2,50 | −4,17 | D |
 
-Coupures : entre 9 et 6 à gauche, entre 7 et 4 à droite. Aucune correction par le consensus.
-Le classement est identique au codage existant. Reconquête dépend de la lecture de ses mesures
-sur le chômage (réforme de structure, M = 2, ou paramètres, M = 1, qui la placerait en C).
+Coupures aux trois plus grands écarts : entre PCF et ECO (écart 2,25), entre PP et RN (1,54),
+entre HOR et Reconquête (1,44) ; l'écart suivant (Renaissance-Horizons, 0,98) est nettement
+plus faible. Aucun cas limite. Le classement est identique au codage existant.
 
-Hiérarchie des normes (loi El Khomri de 2016 et ordonnances de 2017, qui donnent la primauté à
-l'accord d'entreprise sur l'accord de branche, notamment pour le temps de travail ; P104 à P106) :
-- **LFI, PCF, ECO** abrogent la loi El Khomri et les ordonnances pour rétablir le principe de
-  faveur (P98, P99). Pour les Écologistes, la mesure ne change pas la médiane (M = 2) : B.
-- **Place publique** redonne la priorité aux accords de branche par la loi ordinaire, sans
-  abrogation en bloc (Acte I, octobre 2026, P93, P94). C'est un retour ciblé (M = 2) qui confirme
-  son côté, que la baisse de la CSG rendait incertain : B, confiance haute.
-- **Rassemblement national** : opposition de principe en 2016-2017 (« la loi et l'accord de
-  branche doivent prévaloir », P102, P103), mais pas d'abrogation dans le programme 2027 (P99,
-  P100) et annonce de la suppression de « milliers de normes inutiles » pour les entreprises
-  (P101). La hiérarchie des normes revient au cadre actuel ; seul le chômage (annulation de la
-  réforme de 2024) va vers la gauche. C, sans ambiguïté sur le côté.
-
-Tableau des positions codées (code par sous-indicateur ; « — » : les sources ne disent rien) :
-
-| Parti | Cotisations | Temps de travail | Contrat et licenciement | Hiérarchie des normes | Chômage | Modalité |
-|---|---|---|---|---|---|---|
-| LO | — | A | A | — | A | A |
-| LFI | — | B | A | A | A | A |
-| PCF | — | A | A | A | A | A |
-| ECO | B | B | B | A | B | B |
-| PP | C | B | B | B | B | B |
-| LFH | — | B | B | B | B | B |
-| REN | C | C | C | C | C | C |
-| HOR | C | C | C | C | C | C |
-| DLF | C | C | C (1) | C | — | C |
-| RN | C | C | C (1) | C | B | C |
-| LR | D | D | D | D | C | D |
-| NE | D | D | D | D | — | D |
-| REC | C | — | D | — | D | D |
-
-(1) La fin de la directive sur les travailleurs détachés (DLF), la priorité nationale et la taxe
-sur l'embauche de travailleurs extra-communautaires (RN) changent le cadre mais portent sur la
-nationalité des salariés, non sur le rapport de force entre salariés et employeurs : hors axe.
+Lecture :
+- **La France humaniste** (Ō = +1,75) : confier la fixation du SMIC aux partenaires sociaux
+  expose les salariés des branches faibles, mais la cogestion (30 % d'administrateurs
+  salariés), le retour des CHSCT et la sécurité sociale professionnelle de deux ans renforcent
+  le pouvoir collectif des travailleurs : +2 sur trois indicateurs.
+- **Le statu quo conservateur** s'étend de part et d'autre du 0 : le RN (+0,50 : annulation de la
+  réforme du chômage de 2024, minima de branche au moins au SMIC) et DLF (0) d'un côté,
+  Renaissance (−0,50) et Horizons (−1,25 : indemnisation plafonnée à 12 ou 15 mois, plafond des
+  220 heures supprimé, dépassement des 35 heures par accord d'entreprise) de l'autre.
+- **Les pôles** : LO, LFI et PCF (+3) verrouillent le rapport de force par la loi et
+  l'interdiction des licenciements ; LR et Nouvelle Énergie (−2,25 et −2,50) rendent l'arbitrage
+  à l'employeur et au contrat individuel (code du travail en 50 principes, contrat unique).
+- **Hors axe** : la fin de la directive sur les travailleurs détachés (DLF), la priorité nationale
+  et la taxe sur l'embauche de travailleurs extra-communautaires (RN) portent sur la nationalité
+  des salariés, non sur le rapport de force entre salariés et employeurs.
 
 ## 2. Calculs
 
