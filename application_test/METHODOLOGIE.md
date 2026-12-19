@@ -397,7 +397,7 @@ changement d'état civil et retour à la famille traditionnelle.
 | HOR | 0 / 0 | 1 / −1 | 0 / 0 | 1 / −1 | 0,50 | −0,50 | −0,58 | C |
 | RN | 1 / −1 | 1 / −1 | 0 / 0 | 1 / −1 | 0,75 | −0,75 | −0,94 | C |
 | LR | 1 / −1 | 2 / −2 | 0 / 0 | 1 / −1 | 1,00 | −1,00 | −1,33 | C |
-| NE | 1 / −1 | 2 / −2 | 0 / 0 | 2 / −2 | 1,25 | −1,25 | −1,77 | C |
+| NE | 0 / 0 | 2 / −2 | 0 / 0 | 2 / −2 | 1,00 | −1,00 | −1,33 | C |
 | DLF | 2 / −2 | 2 / −2 | 1 / −1 | 2 / −2 | 1,75 | −1,75 | −2,77 | D |
 | REC | 2 / −3 | 2 / −3 | 2 / −2 | 2 / −3 | 2,00 | −2,75 | −4,58 | D |
 
@@ -417,11 +417,15 @@ Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Cas l
   commerciale, je suis pour », BFMTV, avril 2024, P177-P178) : PP 2 / +2, et non +3, car la mesure
   ne figure pas dans son programme 2027 et ses modalités ne sont pas précisées. G. Attal veut
   seulement « en discuter » (mai 2026, P181) : REN 1 / +1.
+- **NE** : D. Lisnard refuse la GPA (« Tout n'est pas marchandise », mai 2026, P186) mais juge la
+  PMA de 2021 irréversible (P189) : 0 sur la bioéthique, contre −1 dans la fiche initiale ; S
+  passe de −1,77 à −1,33, au niveau de LR. Le retrait d'une aide municipale à un festival LGBT
+  (Cannes, déc. 2026, P182-P185) est une décision locale, sans effet sur les notes.
 - **REN** : son programme 2027 (P176) ne contient aucune mesure sur la PMA, la GPA ou l'IVG ; ses
   mesures familles (familles monoparentales, crèches) valent +1. Le congé de naissance qu'il
   proposait est en vigueur depuis juillet 2026.
-- **Sources** : pour LO, LFH, HOR, NE et DLF, aucune source datée n'a été trouvée sur ces
-  sujets ; leurs notes reprennent la fiche de codage, avec une confiance « faible ».
+- **Sources** : pour LO, LFH, HOR et DLF, aucune source datée n'a été trouvée sur ces
+  sujets (NE : seulement sur la bioéthique) ; leurs notes reprennent la fiche de codage, avec une confiance « faible ».
 
 ## 2. Calculs
 
