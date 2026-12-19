@@ -20,3 +20,11 @@ consulté avant toute recherche.
   cherche le texte officiel, de préférence sur Légifrance (version consolidée en vigueur), et
   l'inscrit dans `sources.csv` (type `document`) avec son lien exact. Si le texte cité est
   inexact ou dépassé, Claude le signale avec la référence correcte.
+- **Déclarations élargies et positions imputées** : les déclarations des membres d'un parti
+  (élus, porte-parole, responsables) comptent comme sources, pas seulement celles du candidat ;
+  un programme publié prime sur une déclaration contraire. Quand rien n'est publié, une note
+  peut être imputée par déduction logique ou par corrélation vraisemblable avec les autres
+  positions sourcées du parti. Elle est justifiée par écrit, marquée « imputée », et la
+  confiance du parti sur la question est au plus « moyenne » (« faible » si plus de la moitié
+  des indicateurs sont imputés). Une imputation cède dès qu'une source directe la contredit.
+  Détail dans `application_test/METHODOLOGIE.md` § 1.4.

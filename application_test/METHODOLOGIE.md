@@ -163,6 +163,16 @@ liés à un parti. Ce choix s'appuie sur des faits publics (décision du Conseil
 2024 sur le pluralisme de CNews, non-renouvellement de la fréquence de C8, grève du JDD en
 2023) ; il est appliqué selon un critère général pour rester neutre entre les camps.
 
+**Déclarations élargies et positions imputées.** Les déclarations des membres d'un parti
+(élus, porte-parole, responsables nationaux) valent comme sources sur sa position, pas
+seulement celles du candidat ; un programme publié prime sur une déclaration contraire.
+Quand rien n'est publié sur un indicateur, la note peut être imputée par déduction logique
+(une mesure qui en implique une autre) ou par corrélation avec les autres positions sourcées
+du parti, si la déduction est vraisemblable. Une note imputée est marquée « imputée », sa
+justification écrite, et la confiance du parti sur la question est au plus « moyenne »
+(« faible » si plus de la moitié des indicateurs sont imputés). Une imputation cède dès
+qu'une source directe la contredit.
+
 **Exemple : Q4 Travail** (cadre de fin 2026 : 35 heures légales, ordonnances de 2017 et
 primauté de l'accord d'entreprise sur les horaires, barème prud'homal, assurance chômage à
 18 mois ; loi El Khomri et ordonnances : P104 à P106). Notes M / O par indicateur :
