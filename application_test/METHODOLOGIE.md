@@ -30,6 +30,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
 | Révisée | Retraites (Q2) | La question combine désormais trois indicateurs : âge de départ, financement (répartition seule, socle de répartition avec capitalisation complémentaire, capitalisation obligatoire comme pilier) et mécanismes d'ajustement (décote, pénibilité, points, espérance de vie). Le financement des dépenses publiques reste traité par Q3. Recodage : RN de B à C (pilier de capitalisation obligatoire, P35-P36), ECO de A/B à B ; sources ajoutées pour LO, PCF, PP, LFH, NE et REC (P37-P45). Une version à 5 modalités a été écartée : en réservant le pôle à REC, elle rapprochait HOR, LR et NE du centre et modifiait trois familles. |
 | Renommée | Sécurité sociale (Q2) | Titre de la question retraites renommé « Sécurité sociale ». |
+| Recodée | Sécurité sociale (Q2) | Notation par trois indicateurs (âge et durée, financement, calcul et ajustements) selon la section 1.4, avec pour cadre de référence la trajectoire légale à 64 ans (suspendue par la LFSS 2026, non abrogée). Recodage : DLF de B à C (fonds souverain de capitalisation en complément de la répartition) ; PP confirmé en B (répartition seule, rééquilibrage fiscal) ; Horizons en D, cas limite. Sources ajoutées P118-P127. |
 | Remplacée | Impôts des plus riches → Financement du budget (Q1) | La question porte désormais sur la répartition de toute la charge fiscale (patrimoine, revenus du capital, revenus du travail, consommation), avec pour finalité revendiquée soit la consommation (A, B), soit l'investissement privé (C, D). Quatre indicateurs, notés selon la section 1.4. Recodage : ECO de A/B à A, LFH de A/B à C, DLF de B à C, RN de B/C à C, LR de C/D à D ; fin des positions intermédiaires. Sources ajoutées P107-P110. |
 | Remplacée | Dépenses publiques et dette → Intervention de l'État (Q3) | Périmètre du public et du privé : infrastructures de transport, banques et épargne, entreprises publiques, gestion des services (régie ou délégation). Quatre indicateurs, notés selon la section 1.4. LFH en C (S = +1,33, cas limite). Sources ajoutées P111-P117. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
@@ -236,6 +237,52 @@ Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Lectu
   professionnels (LFH), impôt sur les très grandes fortunes hors résidence principale (DLF).
   Ces formes différentes sont toutes notées 0 sur le patrimoine ; seules les mesures en plus
   (hausse des successions pour LFH, TVA réduite pour le RN et DLF) écartent du 0.
+
+**Exemple : Q2 Sécurité sociale (retraites)** (cadre de référence : âge légal de 64 ans, trajectoire
+de la réforme de 2023 ; la LFSS 2026 la suspend jusqu'en janvier 2028 sans l'abroger, l'âge
+restant à 62 ans et 9 mois pour la génération 1964 : P126, P127). Le gel est donc compté comme
+un changement, non comme le cadre. Axe : + répartition renforcée et départ plus tôt ; − départ
+plus tard et part croissante de capitalisation. Indicateurs et échelles :
+(1) âge et durée : +3 = 60 ans, +2 = 62 ans à 62 ans et 9 mois, +1 = 63 ans à 63 ans et demi,
+−1 à −2 = 65 ans, −3 = indexation sur l'espérance de vie ou durée la plus longue défendue
+(45 annuités) ; (2) financement : + nouvelles ressources pour la répartition seule (cotisations,
+rééquilibrage fiscal), 0 = fonds public qui ne touche pas à la répartition, −1 = capitalisation
+publique en complément, −2 = capitalisation collective obligatoire, −3 = capitalisation
+individuelle ou intégrale ; (3) calcul et ajustements (décote, pénibilité, réversion, points).
+
+| Parti | Âge et durée | Financement | Calcul et ajustements | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|
+| LFI | 2 / +3 | 2 / +3 | 2 / +3 | 2,00 | +3,00 | +5,00 | A |
+| PCF | 1 / +3 | 2 / +3 | 2 / +3 | 1,67 | +3,00 | +4,67 | A |
+| LO | 1 / +3 | — | 2 / +3 | 1,50 | +3,00 | +4,50 | A |
+| ECO | 2 / +2 | 2 / +2 | 1 / +2 | 1,67 | +2,00 | +3,11 | B |
+| PP | 2 / +2 | 1 / +2 | 1 / +1 | 1,33 | +1,67 | +2,41 | B |
+| DLF | 1 / +2 | 2 / −1 | 1 / +1 | 1,33 | +0,67 | +0,96 | C |
+| REN | 2 / 0 | 2 / −1 | 0 / 0 | 1,33 | −0,33 | −0,48 | C |
+| LFH | 1 / +2 | 2 / −1 | 3 / −2 | 2,00 | −0,33 | −0,56 | C |
+| RN | 1 / +2 | 3 / −2 | 2 / −2 | 2,00 | −0,67 | −1,11 | C |
+| HOR | 1 / −3 | 3 / −2 | 0 / 0 | 1,33 | −1,67 | −2,41 | D |
+| LR | 2 / −3 | 3 / −2 | 2 / −2 | 2,33 | −2,33 | −4,15 | D |
+| REC | 2 / −3 | 3 / −3 | 2 / −1 | 2,33 | −2,33 | −4,15 | D |
+| NE | 2 / −3 | 3 / −2 | 3 / −2 | 2,67 | −2,33 | −4,41 | D |
+
+Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Horizons est un cas
+limite (à 0,16 du seuil de D). Lecture :
+- **Le financement sépare des partis d'accord sur l'âge.** PP et DLF veulent tous deux revenir
+  sur les 64 ans. PP garde la répartition seule, financée par plus de cotisants et un
+  rééquilibrage fiscal entre travail, capital et héritage (+2 ; P121-P125) ; DLF ajoute un fonds
+  souverain de capitalisation alimenté par 10 000 € versés à chaque naissance, en complément de
+  la répartition (−1 ; P118-P120). PP est en B, DLF en C.
+- **La modalité C** réunit les partis qui gardent un socle de répartition en y ajoutant une
+  capitalisation complémentaire ou un calcul plus individuel : fonds public (DLF), capitalisation
+  publique en 3ᵉ étage et système à points (LFH, P43, P60), système universel par points (REN),
+  pilier de capitalisation en comptes individuels malgré un départ entre 60 et 62 ans (RN).
+- **La modalité D** fait de la capitalisation obligatoire un pilier et relève l'âge à 63-65 ans
+  ou plus. Horizons y entre par la durée la plus longue défendue (45 annuités) et un fonds
+  collectif de capitalisation obligatoire.
+- **Sources** : les médias du groupe Bolloré (CNews, Europe 1, Capital) ne sont pas retenus ;
+  les positions de DLF et d'Horizons s'appuient sur Votons 2027, Civiqo, Poligraph, Public Sénat
+  et LCP.
 
 ## 2. Calculs
 
