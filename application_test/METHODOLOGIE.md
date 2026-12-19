@@ -202,7 +202,9 @@ l'immobilier, « flat tax » à 30 %, barème de l'impôt sur le revenu à 5 tra
 20 %, CVAE résiduelle). Axe : + transfert de la charge fiscale vers le capital et les hauts
 revenus, pour soutenir la consommation ; − baisse des impôts sur le capital et la production,
 quitte à taxer la consommation, pour encourager l'investissement privé. Indicateurs :
-(1) patrimoine et héritage ; (2) revenus du capital et production (flat tax, dividendes, impôt
+(1) patrimoine et héritage, dont le 0 est tout impôt ciblé sur une partie du patrimoine qui
+épargne l'investissement dans les entreprises (IFI actuel, impôt sur la fortune financière, impôt
+unique exonérant les biens professionnels) ; (2) revenus du capital et production (flat tax, dividendes, impôt
 sur les sociétés, impôts de production) ; (3) impôt sur le revenu et CSG ; (4) TVA. Méthode :
 1 niche ou ajustement de taux, 2 réforme d'un impôt, 3 création ou suppression d'un impôt.
 
@@ -213,9 +215,9 @@ sur les sociétés, impôts de production) ; (3) impôt sur le revenu et CSG ; (
 | PCF | 3 / +3 | 2 / +3 | 3 / +3 | 2 / +3 | 2,50 | +3,00 | +5,50 | A |
 | ECO | 3 / +3 | 3 / +3 | — | 2 / +2 | 2,67 | +2,67 | +5,04 | A |
 | PP | 2 / +2 | 1 / +2 | 2 / +2 | 1 / +1 | 1,50 | +1,75 | +2,62 | B |
-| RN | 2 / +2 | 1 / 0 | 0 / 0 | 2 / +2 | 1,25 | +1,00 | +1,42 | C (cas limite) |
-| LFH | 3 / +2 | 2 / −1 | 1 / +1 | 0 / 0 | 1,50 | +0,50 | +0,75 | C |
-| DLF | 0 / 0 | 1 / −1 | 1 / +1 | 2 / +2 | 1,00 | +0,50 | +0,67 | C |
+| RN | 2 / 0 | 1 / 0 | 0 / 0 | 2 / +2 | 1,25 | +0,50 | +0,71 | C |
+| LFH | 3 / +1 | 2 / −1 | 1 / +1 | 0 / 0 | 1,50 | +0,25 | +0,38 | C |
+| DLF | 1 / 0 | 1 / −1 | 1 / +1 | 2 / +2 | 1,25 | +0,50 | +0,71 | C |
 | HOR | 1 / −1 | 2 / −2 | 1 / 0 | 0 / 0 | 1,00 | −0,75 | −1,00 | C |
 | REN | 1 / −1 | 1 / −1 | 1 / +1 | 2 / −2 | 1,25 | −0,75 | −1,06 | C |
 | REC | 2 / −3 | 2 / −2 | 3 / −1 | 0 / 0 | 1,75 | −1,50 | −2,38 | D |
@@ -228,12 +230,12 @@ Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Lectu
 - **Les Républicains** passent en D : allègement fort des successions, baisse massive des
   impôts de production et « TVA sociale », qui fait financer la protection sociale par la
   consommation.
-- **La France humaniste** reste en C : son impôt sur le patrimoine exonérant les biens
-  professionnels (+2) est compensé en partie par la suppression des impôts de production (−1).
-  Sa distinction entre capital productif et rente n'est pas un indicateur de la question.
-- **Le Rassemblement national** est un cas limite (S = +1,42, à 0,08 du seuil de B) : impôt
-  sur la fortune financière à la place de l'IFI et TVA réduite sur l'énergie, mais flat tax
-  maintenue et impôt sur le revenu inchangé.
+- **La modalité C** réunit les partis qui taxent une partie du patrimoine en épargnant
+  l'investissement dans les entreprises, sans hausse générale : IFI maintenu (REN, HOR), impôt
+  sur la fortune financière à la place de l'IFI (RN), impôt unique exonérant les biens
+  professionnels (LFH), impôt sur les très grandes fortunes hors résidence principale (DLF).
+  Ces formes différentes sont toutes notées 0 sur le patrimoine ; seules les mesures en plus
+  (hausse des successions pour LFH, TVA réduite pour le RN et DLF) écartent du 0.
 
 ## 2. Calculs
 

@@ -45,11 +45,13 @@ questions:
       C:
         libelle: Taxer une partie du patrimoine en épargnant l'investissement dans les entreprises, sans hausse générale d'impôts
         detail: >-
-          Maintien du cadre issu des réformes depuis 2017 : impôt sur la fortune immobilière,
-          « flat tax » à 30 %, barème de l'impôt sur le revenu, pas de hausse générale d'impôt.
-          Inflexions selon les partis : impôt sur la fortune financière, impôt sur le patrimoine
-          exonérant les biens professionnels, baisse de la CSG sous un plafond, TVA réduite sur
-          l'énergie ou certains produits, baisse des impôts de production.
+          Impôt ciblé sur une partie du patrimoine seulement, avec exonération des biens
+          professionnels et de l'investissement dans les entreprises : impôt sur la fortune
+          immobilière (cadre actuel), impôt sur la fortune financière épargnant l'immobilier et
+          l'outil productif, ou impôt unique sur le patrimoine exonérant les biens
+          professionnels. « Flat tax » à 30 % et barème de l'impôt sur le revenu maintenus, pas
+          de hausse générale d'impôt ; selon les partis, baisse de la CSG sous un plafond, TVA
+          réduite sur l'énergie ou certains produits, baisse des impôts de production.
       D:
         libelle: Baisser fortement les impôts sur l'héritage, le capital et la production, quitte à taxer la consommation, pour l'investissement
         detail: >-
