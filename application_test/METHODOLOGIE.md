@@ -23,7 +23,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 - **Thèmes inchangés** : Économie et social, Sociétal et culturel, Écologie, Régalien,
   International.
 
-### 1.2 Révision des questions (15 → 16, puis fusion en 15 questions)
+### 1.2 Révision des questions (15 → 16, puis fusion en 15, puis 14 questions)
 
 | Décision | Question | Raison |
 |---|---|---|
@@ -36,6 +36,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Renommées | Fiscalité (Q1), Retraite (Q2) | « Financement du budget » devient « Fiscalité » et « Sécurité sociale » devient « Retraite » : titres plus directs pour le thème Économie (Travail, Retraite, Intervention de l'État, Fiscalité). |
 | Remplacée | Culture et audiovisuel public → Médias et information (Q8) | La question porte désormais sur l'information : audiovisuel public, propriété des médias et concentration, aides à la presse, gouvernance éditoriale et régulation. Le volet culture (intermittence, patrimoine) est retiré. Quatre indicateurs, notés selon la section 1.4. Recodage : ECO de A à B, PP de A/B à B, REN et HOR de B à C, LR de B/C à C, NE de C à D (cas limite) ; fin des positions intermédiaires. Sources ajoutées P128-P141. |
 | Révisée | Immigration (Q5) | Quatre indicateurs (entrée, séjour et éloignement ; nationalité ; égalité des droits ; intégration et laïcité), notés selon la section 1.4. Cadre de référence : loi de 2024 dans sa version issue de la décision du Conseil constitutionnel (regroupement familial à 18 mois, pas de condition générale de résidence pour les prestations). Libellés réécrits. Recodage : ECO de A à B, LFH de B/C à C, LR de C/D à D ; fin des positions intermédiaires. Sources ajoutées P142-P162. |
+| Retirée | Laïcité et voile (Q6) | La laïcité est désormais portée par l'indicateur 4 de Q5 (modèle d'intégration, laïcité et identité nationale) : garder Q6 aurait compté deux fois le même sujet. Les numéros des autres questions sont conservés ; le questionnaire passe à 14 questions. |
+| Remplacée | Droits et mœurs → Famille et bioéthique (Q7) | Quatre indicateurs (bioéthique : PMA et GPA ; droits LGBTQI+ et état civil ; droits des femmes, IVG et violences ; égalité professionnelle et modèles familiaux), notés selon la section 1.4. Cadre corrigé : congé supplémentaire de naissance en vigueur depuis le 1er juillet 2026 (LFSS 2026). Recodage : PCF en B (cas limite, base commune du 40e Congrès : ni congé menstruel ni sanctions salariales), ECO de A à B, LFH et REN de B à C, HOR de B/C à C, DLF de C à D ; LR en C (moratoire sur les lois sociétales, sans abrogation écrite de la PMA de 2021). Sources ajoutées P163-P175. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -61,7 +63,7 @@ Avis de l'expert UX, appliqué et contrôlé par `scripts/valider.py` :
   carte de réponse crée deux zones tactiles imbriquées : toucher « plus » sélectionne aussi la
   réponse, une erreur fréquente sur mobile. Le déroulant est donc placé **une fois sous les
   réponses** et détaille les quatre modalités. Un seul geste, aucune sélection accidentelle.
-- **Durée.** 15 questions, environ 5 minutes, avec barre de progression et nom du thème. La
+- **Durée.** 14 questions, environ 5 minutes, avec barre de progression et nom du thème. La
   longueur du questionnaire est une cause connue de fatigue et d'abandon dans ces outils, au point
   que certains (Smartvote) proposent une version courte (Bachmann et al. 2024, L14).
 - **Lien questions-résultats.** La page Résultats montre les 3 points d'accord et de désaccord
@@ -365,9 +367,56 @@ Lecture :
   encadré) : LFH, REN, HOR.
 - **La modalité D** change structurellement le cadre : fin du droit du sol, suppression ou
   remplacement de l'AME, préférence nationale, expulsions systématiques.
-- **Recoupement avec Q6** : l'indicateur 4 (laïcité et intégration) touche au même sujet que Q6
-  « Laïcité et voile ». Sans lui, les 13 partis restent dans la même modalité ; il est gardé.
+- **Laïcité** : depuis le retrait de Q6 « Laïcité et voile », l'indicateur 4 (laïcité et
+  intégration) est le seul à porter la laïcité. Sans lui, les 13 partis resteraient dans la même
+  modalité.
 - **Sources** : WikiGlucksmann, site qui semble lié au candidat, n'est pas retenu.
+
+**Exemple : Q7 Famille et bioéthique** (cadre de fin 2026 : loi de bioéthique du 2 août 2021 :
+PMA ouverte et remboursée pour les couples de femmes et les femmes seules, PMA après décès du
+conjoint et méthode ROPA interdites ; GPA interdite, transcription limitée au parent biologique
+pour les enfants nés à l'étranger ; mariage et adoption ouverts aux couples de même sexe (2013) ;
+changement de mention de sexe démédicalisé mais devant le tribunal judiciaire (2016) ; thérapies
+de conversion pénalisées (loi du 31 janvier 2022) ; liberté garantie de recourir à l'IVG inscrite
+dans la Constitution (8 mars 2024), délai de 14 semaines ; contraception gratuite jusqu'à 26 ans ;
+index de l'égalité professionnelle dès 50 salariés, quotas de dirigeantes (loi Rixain de 2021) ;
+congé paternité de 28 jours et congé supplémentaire de naissance de 1 à 2 mois par parent depuis
+le 1er juillet 2026 (P172) ; allocations familiales modulées selon les ressources depuis 2015).
+Axe : + extension des droits reproductifs, familiaux et de genre ; − restriction de la PMA, du
+changement d'état civil et retour à la famille traditionnelle.
+
+| Parti | Bioéthique | LGBTQI+ et état civil | Femmes, IVG et violences | Égalité et famille | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 2 / +3 | 3 / +3 | 3 / +3 | 2 / +3 | 2,50 | +3,00 | +5,50 | A |
+| LFI | 2 / +2 | 3 / +3 | 3 / +3 | 2 / +3 | 2,50 | +2,75 | +5,04 | A |
+| PCF | 2 / +2 | 2 / +3 | 3 / +2 | 2 / +2 | 2,25 | +2,25 | +3,94 | B |
+| ECO | 2 / +2 | 2 / +3 | 2 / +2 | 2 / +2 | 2,00 | +2,25 | +3,75 | B |
+| PP | 1 / +1 | 2 / +2 | 2 / +2 | 2 / +2 | 1,75 | +1,75 | +2,77 | B |
+| LFH | 0 / 0 | 1 / +1 | 2 / +2 | 1 / +1 | 1,00 | +1,00 | +1,33 | C |
+| REN | 0 / 0 | 0 / 0 | 1 / +1 | 0 / 0 | 0,25 | +0,25 | +0,27 | C |
+| HOR | 0 / 0 | 1 / −1 | 0 / 0 | 1 / −1 | 0,50 | −0,50 | −0,58 | C |
+| RN | 1 / −1 | 1 / −1 | 0 / 0 | 1 / −1 | 0,75 | −0,75 | −0,94 | C |
+| LR | 1 / −1 | 2 / −2 | 0 / 0 | 1 / −1 | 1,00 | −1,00 | −1,33 | C |
+| NE | 1 / −1 | 2 / −2 | 0 / 0 | 2 / −2 | 1,25 | −1,25 | −1,77 | C |
+| DLF | 2 / −2 | 2 / −2 | 1 / −1 | 2 / −2 | 1,75 | −1,75 | −2,77 | D |
+| REC | 2 / −3 | 2 / −3 | 2 / −2 | 2 / −3 | 2,00 | −2,75 | −4,58 | D |
+
+Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Cas limites : PCF (à
+0,06 du seuil de A) et LFH (à 0,17 du seuil de B). Lecture :
+- **Le PCF en B** : la fiche de codage initiale (produite avec un autre outil d'IA selon le même
+  protocole) lui donnait +3 sur l'IVG et sur l'égalité (congé menstruel légal, sanctions et
+  suspension des aides). La base commune du 40e Congrès (juillet 2026, P163) ne contient aucune
+  de ces deux mesures ; elle maintient l'interdiction de la GPA et soutient une loi-cadre contre
+  les violences. Les notes sont ramenées à +2 sur ces deux indicateurs.
+- **LFI** refuse la GPA (P164) : +2 sur la bioéthique, malgré la PMA pour les personnes trans.
+- **LR en C** : le programme 2027 annonce un « moratoire sur les lois sociétales » sans promesse
+  écrite d'abroger la PMA de 2021 (P169) ; on ne lui attribue pas une abrogation qui ne figure
+  pas dans sa plateforme. Seule la proposition de loi sur la transition des mineurs (P171) le
+  place à −2 sur l'état civil.
+- **REN** : le congé de naissance qu'il proposait est en vigueur depuis juillet 2026 ; il est
+  noté 0.
+- **Sources** : pour LO, PP, LFH, HOR, NE et DLF, aucune source datée n'a été trouvée sur ces
+  sujets ; leurs notes reprennent la fiche de codage, avec une confiance « faible ».
 
 ## 2. Calculs
 

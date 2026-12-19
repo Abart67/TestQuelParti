@@ -201,62 +201,43 @@ questions:
           longs délais d'attente pour les aides sociales, l'expulsion systématique et une laïcité
           élargie.
 
-  - id: Q6
-    theme: soc
-    titre_court: Laïcité et voile
-    titre: Laïcité et signes religieux
-    question: Faut-il restreindre davantage le port de signes religieux comme le voile ?
-    modalites:
-      A:
-        libelle: Non, et revenir sur des règles jugées discriminatoires envers les musulmans
-        detail: >-
-          La laïcité impose la neutralité à l'État, pas aux citoyens : aucune nouvelle
-          interdiction et réexamen des textes jugés stigmatisants (par exemple certaines
-          dispositions de la loi « séparatisme » de 2021).
-      B:
-        libelle: Non, appliquer les règles actuelles sans en ajouter
-        detail: >-
-          Neutralité des agents publics et interdiction à l'école (loi de 2004), liberté dans le
-          reste de l'espace public, sans nouvelle interdiction.
-      C:
-        libelle: Oui, dans certains lieux (sport, sorties scolaires) ou pour les mineures
-        detail: >-
-          Étendre les interdictions à des situations ciblées : compétitions sportives,
-          accompagnement des sorties scolaires, université, ou voile des jeunes filles mineures.
-      D:
-        libelle: Oui, interdire le voile dans tout l'espace public
-        detail: >-
-          Interdire le voile islamique dans la rue et les lieux publics, avec amende, le cas
-          échéant par référendum.
-
   - id: Q7
     theme: soc
-    titre_court: Droits et mœurs
-    titre: Droits des minorités et évolutions sociétales
-    question: Faut-il étendre les droits des minorités et les évolutions sociales (PMA, droits LGBTQI+…) ?
+    titre_court: Famille et bioéthique
+    titre: Famille et bioéthique
+    question: Faut-il étendre ou restreindre les droits liés à la procréation, au genre, aux femmes et à la famille ?
     modalites:
       A:
-        libelle: Oui, en agissant pour transformer en profondeur les normes sociales et étendre les droits
+        libelle: Changer d'état civil librement en mairie, ouvrir la PMA aux personnes trans, créer un congé menstruel, imposer l'égalité salariale
         detail: >-
-          Traiter le racisme, le sexisme et les LGBTphobies comme des inégalités entre groupes à
-          combattre par des réformes profondes des institutions, et créer de
-          nouveaux droits (par exemple un changement d'état civil facilité).
+          Étendre au maximum les droits individuels. Changement de sexe à l'état civil libre et
+          gratuit en mairie, PMA ouverte à la méthode ROPA, après décès du conjoint et aux personnes
+          trans, droit à l'IVG renforcé, congé menstruel indemnisé, plan massif contre les violences
+          sexistes et égalité salariale imposée sous peine de sanctions financières et pénales.
       B:
-        libelle: Oui, en agissant principalement sur l'extension des droits et des recours de chaque personne
+        libelle: Élargir la PMA, faciliter le changement d'état civil, voter une loi-cadre contre les violences sexistes et un congé parental égal
         detail: >-
-          Renforcer les protections contre les discriminations (recours, sanctions) et consolider
-          les droits acquis (PMA pour toutes, IVG inscrite dans la Constitution).
+          Renforcer l'égalité sans bouleverser le droit de la famille. La PMA est élargie, le
+          changement d'état civil est simplifié, une loi-cadre renforce la lutte contre les
+          violences sexistes, le congé parental devient égal entre les parents et mieux payé, et
+          l'égalité salariale est mieux contrôlée. Selon les partis : congé menstruel encadré ou
+          négocié, filiations établies à l'étranger mieux transcrites.
       C:
-        libelle: Non, garder les droits actuels sans nouvelle évolution
+        libelle: Garder la PMA de 2021 et l'IVG dans la Constitution, refuser toute GPA et encadrer davantage les transitions des mineurs
         detail: >-
-          Ne pas revenir sur les droits acquis, mais refuser de nouvelles évolutions (GPA) et
-          encadrer strictement certaines pratiques comme la transition de genre des mineurs.
+          Garder les acquis récents sans aller plus loin. La PMA ouverte en 2021 et l'IVG inscrite
+          dans la Constitution sont maintenues, toute GPA est refusée. Selon les partis : pause sur
+          les nouvelles lois de société, transitions médicales des mineurs plus encadrées ou
+          interdites, politique familiale tournée vers la natalité, soutien aux familles
+          monoparentales, lutte contre les violences sexistes.
       D:
-        libelle: Non, revenir sur certaines évolutions récentes (PMA, délai légal de l'IVG, transition de genre des mineurs)
+        libelle: Réserver la PMA aux couples infertiles, interdire toute GPA et les transitions des mineurs, et soutenir la famille traditionnelle
         detail: >-
-          Restreindre des droits jugés contraires aux normes familiales et sociales
-          traditionnelles : PMA pour toutes, délai légal de l'IVG, transition de genre des
-          mineurs.
+          Revenir sur des évolutions récentes au nom de la filiation et de la famille
+          traditionnelle. PMA réservée aux couples hétérosexuels infertiles, aucune reconnaissance
+          des GPA faites à l'étranger, transitions et changements d'état civil interdits aux
+          mineurs, voire à tous, IVG limitée à son cadre actuel ou remise en cause, allocations
+          familiales de nouveau versées à tous.
 
   - id: Q8
     theme: soc
