@@ -165,7 +165,9 @@ liés à un parti. Ce choix s'appuie sur des faits publics (décision du Conseil
 
 **Déclarations élargies et positions imputées.** Les déclarations des membres d'un parti
 (élus, porte-parole, responsables nationaux) valent comme sources sur sa position, pas
-seulement celles du candidat ; un programme publié prime sur une déclaration contraire.
+seulement celles du candidat, y compris leurs prises de parole sur les réseaux sociaux (X,
+Facebook, Instagram, YouTube, TikTok…), citées avec le lien exact du message et sa date ; un
+programme publié prime sur une déclaration contraire.
 Quand rien n'est publié sur un indicateur, la note peut être imputée par déduction logique
 (une mesure qui en implique une autre) ou par corrélation avec les autres positions sourcées
 du parti, si la déduction est vraisemblable. Une note imputée est marquée « imputée », sa

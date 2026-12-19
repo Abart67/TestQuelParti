@@ -21,7 +21,9 @@ consulté avant toute recherche.
   l'inscrit dans `sources.csv` (type `document`) avec son lien exact. Si le texte cité est
   inexact ou dépassé, Claude le signale avec la référence correcte.
 - **Déclarations élargies et positions imputées** : les déclarations des membres d'un parti
-  (élus, porte-parole, responsables) comptent comme sources, pas seulement celles du candidat ;
+  (élus, porte-parole, responsables) comptent comme sources, pas seulement celles du candidat,
+  y compris leurs prises de parole sur les réseaux sociaux (X, Facebook, Instagram, YouTube,
+  TikTok…), inscrites dans `sources.csv` avec le lien exact du message et sa date ;
   un programme publié prime sur une déclaration contraire. Quand rien n'est publié, une note
   peut être imputée par déduction logique ou par corrélation vraisemblable avec les autres
   positions sourcées du parti. Elle est justifiée par écrit, marquée « imputée », et la
