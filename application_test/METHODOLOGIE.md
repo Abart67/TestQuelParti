@@ -126,9 +126,20 @@ cotisations).
 
 Coupures : entre 9 et 6 à gauche, entre 7 et 4 à droite. Aucune correction par le consensus.
 Le classement est identique au codage existant. Reconquête dépend de la lecture de ses mesures
-sur le chômage (réforme de structure, M = 2, ou paramètres, M = 1, qui la placerait en C) ; le
-côté du RN repose sur le sous-indicateur des cotisations (ses autres mesures vont en partie
-vers la gauche).
+sur le chômage (réforme de structure, M = 2, ou paramètres, M = 1, qui la placerait en C).
+
+Hiérarchie des normes (loi El Khomri de 2016, ordonnances de 2017), pour les deux côtés
+fragiles :
+- **Place publique** redonne la priorité aux accords de branche sur les accords d'entreprise
+  (programme 2027, P89). La mesure va vers la gauche et confirme son côté, que la baisse de la
+  CSG rendait incertain. Notée M = 3, elle ne change pas la médiane (M = 2) : PP reste en B
+  (R = 5 ou 6).
+- **Rassemblement national** : en 2017, Marine Le Pen proposait d'abroger la loi El Khomri et de
+  rétablir la primauté de la loi et de l'accord de branche (P90, P91), position non réaffirmée
+  dans les sources de 2024-2026 consultées. Ses mesures vont donc majoritairement vers la gauche
+  (hiérarchie des normes, chômage, minima de branche), mais le sous-indicateur principal, les
+  cotisations (exonération des hausses de salaire), le place à droite : C, cas limite. S'il
+  était à gauche, il serait en B (R ≤ 5).
 
 ## 2. Calculs
 
