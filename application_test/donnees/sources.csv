@@ -158,7 +158,7 @@ P133,comparateur,Privatiser l'audiovisuel public : position des partis pour 2027
 P134,presse,"Présidentielle 2027 : médias, journalistes, audiovisuel public… (page exacte à préciser)",Ouest-France,2026-12-13,https://ouest-france.fr
 P135,comparateur,Service public audiovisuel ; Concentration et propriété des médias : ce que proposent les candidats (page exacte à préciser),Komune,2026,https://komunemedia.fr
 P136,presse,Raphaël Glucksmann présidentielle 2027 (loi de 1986 et taxe sur les géants du numérique) (page exacte à préciser),L'Hémicycle,2026,https://lhemicycle.com
-P137,presse,Art et culture : les propositions des candidats (page exacte à préciser),L'Hémicycle,2026,https://lhemicycle.com
+P137,presse,Art et culture : les propositions des candidats à la présidentielle 2027,L'Hémicycle,2026,https://lhemicycle.com/en/theme/culture/
 P138,presse,Bruno Retailleau propose de réunir l'audiovisuel public en un seul pôle,Satellifacts,2026-10-13,
 P139,programme,David Lisnard veut-il privatiser les services publics ? (page exacte à préciser),Nouvelle Énergie,2026-11-27,https://www.unenouvelleenergie.fr
 P140,presse,David Lisnard veut privatiser France 2,Le Point,2026-12-12,
@@ -231,3 +231,32 @@ P206,programme,Famille et société (page exacte à préciser),Les Républicains
 P207,programme,Famille et bioéthique (page exacte à préciser),Nouvelle Énergie,2026,https://www.unenouvelleenergie.fr
 P208,programme,Famille et natalité (page exacte à préciser),Debout la France,2026,https://debout-la-france.fr
 P209,programme,Famille et identité (page exacte à préciser),Reconquête,2026,https://reconquete2027.com
+P210,comparateur,Éducation et culture : les mesures des candidats,Poligraph,2026,https://poligraph.fr/elections/presidentielle-2027/themes/education-culture
+P211,comparateur,"Jean-Luc Mélenchon : porter le budget consacré à l'art, à la culture et à la création à 1 % du PIB par an",Poligraph,2026-07,https://poligraph.fr/elections/presidentielle-2027/mesures/jean-luc-melenchon-porter-le-budget-consacre-a-l-art-a-la-culture-et-a-la-creation-a-1-du-pib-par-an-pour-mener-une-politique-culturelle
+P212,presse,"« Je porte une politique du sensible, et la culture c'est l'apprentissage du sensible » (Marine Tondelier)",News Tank Culture,2026,https://culture.newstank.fr/article/view/448040/porte-politique-sensible-culture-apprentissage-sensible-marine-tondelier.html
+P213,presse,Présidentielle 2027 : les promesses de Jean-Luc Mélenchon pour la culture (Avignon),La France Actu,2026-07,https://lafranceactu.com/politique-france-culture-jean-luc-melenchon-budget-avignon-2027/
+P214,comparateur,Culture : thème de l'élection présidentielle 2027,Quizz du Berger,2026,https://www.quizz-du-berger.com/theme/culture
+P215,comparateur,Que pensez-vous du budget alloué à la culture ?,Quizz du Berger,2026,https://www.quizz-du-berger.com/question-politique/que-pensez-vous-du-budget-alloue-a-la-culture
+P216,presse,"Présidentielle 2027 : le cinéma français interpelle les candidats (ARP, SPI, SRF, UPC ; intermittence)",Entrevue,2026,https://entrevue.fr/culture/presidentielle-2027-le-cinema-francais-interpelle-les-candidats/
+P217,presse,Subventions aux associations : le RN « n'aura pas la mémoire courte » en cas de victoire en 2027,Public Sénat,2026,https://www.publicsenat.fr/actualites/politique/subventions-aux-associations-le-rn-naura-pas-la-memoire-courte-en-cas-de-victoire-en-2027
+P218,comparateur,Programme du Rassemblement national pour 2027 (formation et culture),Primaire ouverte,2026,https://www.primaireouverte.fr/programmes/formation/rassemblement-national
+P219,presse,RN et culture : l'alerte de la directrice du TNS sur « le pire à venir »,France Jeunes,2026,https://france-jeunes.net/actualites/rn-culture-alerte-directrice-tns-sur-pire-venir/
+P220,comparateur,Plateforme Culture 2027 (propositions culturelles par candidat ; aucune pour Reconquête),Culture 2027,2026,https://www.culture2027.fr/
+P221,presse,Quelle place pour la culture dans le programme du RN ?,McInformactions,2026,https://www.mcinformactions.net/quelle-place-pour-la-culture-dans-le-programme-du-rn.html
+P222,document,Avis budgétaire PLF 2027 : patrimoines (programme 175),Assemblée nationale,2026,https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3291-tIII-a10.html
+P223,programme,Arts et culture : pour un service public du progrès humain (livret 2022),La France insoumise (Mélenchon 2027),2022,https://melenchon2027.fr/livrets-2022/arts/
+P224,comparateur,Glucksmann ou Mélenchon ? Programmes et désaccords 2027,Votons 2027,2026,https://votons-2027.fr/comparer/glucksmann-vs-melenchon
+P225,comparateur,Glucksmann et Mélenchon : programmes 2027 comparés,Voter en 2027,2026,https://voteren2027.fr/comparer/glucksmann-melenchon/
+P226,comparateur,Le programme de Raphaël Glucksmann pour 2027 (PDF ; exclu du consensus),WikiGlucksmann,2026,https://www.wikiglucksmann.fr/programme-raphael-glucksmann-2027.pdf
+P227,comparateur,Glucksmann ou Roussel ? Programmes et désaccords 2027,Votons 2027,2026,https://votons-2027.fr/comparer/glucksmann-vs-roussel
+P228,presse,"La culture, grande oubliée de la campagne présidentielle",France 24,2022-02-17,https://www.france24.com/fr/france/20220217-la-culture-grande-oubli%C3%A9e-de-la-campagne-pr%C3%A9sidentielle
+P229,presse,"Gabriel Attal présidentielle 2027 : programme, sondages et actualité",L'Hémicycle,2026,https://lhemicycle.com/candidat/gabriel-attal/
+P230,comparateur,Programme de Gabriel Attal pour la présidentielle 2027 (aucune mesure culturelle publiée),Voter en 2027,2026,https://voteren2027.fr/candidats/attal/
+P231,comparateur,Le Sénat vote une baisse de 90 millions d'euros pour le pass Culture individuel,Polradar,2026-12-07,https://polradar.fr/breves/senat-pass-culture-budget-2027/
+P232,presse,Présidentielle 2027 : programmes et alliances en débat,Libnanews,2026,https://libnanews.com/presidentielle-2027-programmes-et-alliances-en-debat/
+P233,presse,"Présidentielle 2027 : Attal, Retailleau et Lisnard vont se réunir pour préparer leur primaire",Entrevue,2026,https://entrevue.fr/politique/presidentielle-2027/presidentielle-2027-attal-retailleau-et-lisnard-vont-se-reunir/
+P234,comparateur,David Lisnard vs Gabriel Attal : programmes comparés pour 2027,Primaire ouverte,2026,https://www.primaireouverte.fr/comparer/david-lisnard/gabriel-attal
+P235,comparateur,"Culture : 3,6 milliards d'euros de crédits en 2027 et un pass Culture ramené à 137,5 millions",Comptes Publics,2026,https://comptespublics.fr/articles/culture-3-6-milliards-pass-culture-reforme
+P236,document,Rapport général du Sénat : mission Culture (synthèse),Sénat,2025,https://senat.fr/rap/l25-139-37/l25-139-37-syn.pdf
+P237,presse,Pass Culture 2026 (article 30338) (page exacte à préciser),Maire-info,2026,https://www.maire-info.com
+P238,document,Pass Culture : part collective 2026 (page exacte à préciser),Ministère de l'Éducation nationale,2026,https://www.education.gouv.fr

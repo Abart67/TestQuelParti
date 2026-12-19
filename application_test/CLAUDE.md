@@ -170,6 +170,12 @@ et M̄ de 1,25 à 2 ; C pour Ō de −1,25 à +0,5 et M̄ de 0 à 0,75 ; D pour 
   Les sources exclues du consensus (groupe Bolloré, organes de parti, sites liés à un candidat)
   sont aussi inscrites, mais ne fondent pas seules une note. Avant toute recherche sur une
   question, consulter d'abord `sources.csv`.
+- **Sources trouvées par Claude (instruction globale)** : toute source pertinente trouvée lors
+  d'une recherche (web, comparateurs, documents officiels) est inscrite définitivement dans
+  `sources.csv` dans le même tour, sans attendre l'écriture de la question, puis commitée et
+  poussée sur la branche de travail. Ce fichier tient lieu de mémoire entre les sessions. Les
+  résultats sans rapport avec le sujet sont écartés. Une page connue seulement par son domaine
+  est inscrite avec « (page exacte à préciser) ».
 - Signaler toute modification qui avantage ou désavantage systématiquement un camp (par
   exemple un poids changé sur un seul thème).
 
