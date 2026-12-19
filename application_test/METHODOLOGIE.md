@@ -17,6 +17,13 @@ position de parti est dans `NOTICE_CODAGE.md`.
   programmes (et non une échelle « pour / contre »). Les modalités sont ordonnées d'un pôle à
   l'autre de l'axe du thème. Quatre modalités par question : c'est le meilleur compromis entre
   finesse et lisibilité sur smartphone, et la réalité des positions l'a permis partout.
+- **Classement par les moyens plutôt que par les buts.** Pour toutes les questions, les
+  modalités sont rangées selon les moyens proposés : A, rupture à gauche (changer le cadre
+  actuel) ; B, statu quo progressiste (agir au sein du cadre actuel pour le réformer, recherche
+  de compromis) ; C, statu quo conservateur (même méthode, orientation à droite) ; D, rupture à
+  droite (changer le cadre actuel). Deux partis qui partagent un objectif sont départagés par la
+  façon de l'atteindre (exemple : Q4, où une même hausse du SMIC passe soit par la hausse des
+  cotisations, soit par leur baisse).
 - **Thèmes inchangés** : Économie et social, Sociétal et culturel, Écologie, Régalien,
   International.
 

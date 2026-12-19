@@ -67,6 +67,25 @@ une famille sans ancre ou avec deux ancres, proposer à l'utilisateur un nouveau
 
 **Renommer une famille ou changer une tendance** : `parametres.yaml` (`familles`, `axes`).
 
+## Règle générale de classement des modalités
+
+Valable pour toutes les questions. **Le classement porte avant tout sur les moyens plutôt que
+sur les buts** : deux partis qui visent le même objectif (hausse des salaires, baisse de
+l'immigration…) sont départagés par la façon d'y parvenir. Les quatre modalités suivent :
+
+| Modalité | Groupe | Rapport au cadre actuel |
+|---|---|---|
+| A | Rupture à gauche | Changer le cadre actuel |
+| B | Statu quo progressiste | Agir au sein du cadre actuel pour le réformer, recherche de compromis |
+| C | Statu quo conservateur | Agir au sein du cadre actuel pour le réformer, recherche de compromis |
+| D | Rupture à droite | Changer le cadre actuel |
+
+B et C ont la même méthode (réforme dans le cadre, compromis) ; elles ne se distinguent que par
+l'orientation, à gauche pour B et à droite pour C. A et D se distinguent de B et C par la
+volonté de changer le cadre lui-même (règles, institutions, régime en vigueur), et non par
+l'intensité de l'objectif. Les noms des groupes servent au codage : ils ne s'affichent pas dans
+l'application.
+
 ## Règles de neutralité
 
 - Décrire les positions par des faits datés et sourcés, sans qualificatif évaluatif.
