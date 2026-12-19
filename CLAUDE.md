@@ -1,0 +1,22 @@
+# Instructions globales (tout le dépôt, toutes les sessions)
+
+Ces règles valent pour tout travail dans ce dépôt, quelle que soit la question ou le fichier
+traité. Les consignes propres à l'application sont dans `application_test/CLAUDE.md`.
+`application_test/donnees/sources.csv` tient lieu de mémoire entre les sessions : il est
+consulté avant toute recherche.
+
+- **Base de sources cumulative** : toute source donnée par l'utilisateur est ajoutée à
+  `sources.csv`, même si elle ne sert pas tout de suite, pour constituer une base de
+  connaissance réutilisable. Si seule l'adresse du site est donnée, l'inscrire avec la mention
+  « (page exacte à préciser) » dans le titre, à remplacer par le lien exact dès qu'il est connu.
+  Les sources exclues du consensus (groupe Bolloré, organes de parti, sites liés à un candidat)
+  sont aussi inscrites, mais ne fondent pas seules une note.
+- **Sources trouvées par Claude** : toute source pertinente trouvée lors d'une recherche (web,
+  comparateurs, documents officiels) est inscrite définitivement dans `sources.csv` dans le même
+  tour, sans attendre l'écriture de la question, puis commitée et poussée sur la branche de
+  travail. Les résultats sans rapport avec le sujet sont écartés.
+- **Références sans lien** : quand l'utilisateur cite un texte sans lien (article de code, loi,
+  décret, arrêté, convention, décision du Conseil constitutionnel ou du Conseil d'État), Claude
+  cherche le texte officiel, de préférence sur Légifrance (version consolidée en vigueur), et
+  l'inscrit dans `sources.csv` (type `document`) avec son lien exact. Si le texte cité est
+  inexact ou dépassé, Claude le signale avec la référence correcte.
