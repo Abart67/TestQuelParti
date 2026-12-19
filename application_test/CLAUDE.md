@@ -163,6 +163,13 @@ et M̄ de 1,25 à 2 ; C pour Ō de −1,25 à +0,5 et M̄ de 0 à 0,75 ; D pour 
   l'utilisateur ou trouvée lors d'une recherche est intégrée systématiquement, et le codage
   des partis concernés est revu en conséquence (modalité, justification, confiance dans
   `positions.csv`, ou tableau de classement d'une question en cours de conception).
+- **Base de sources cumulative (instruction globale)** : toute source donnée par l'utilisateur
+  est ajoutée à `sources.csv`, même si elle ne sert pas tout de suite, pour constituer une base
+  de connaissance réutilisable. Si seule l'adresse du site est donnée, l'inscrire avec la mention
+  « (page exacte à préciser) » dans le titre, à remplacer par le lien exact dès qu'il est connu.
+  Les sources exclues du consensus (groupe Bolloré, organes de parti, sites liés à un candidat)
+  sont aussi inscrites, mais ne fondent pas seules une note. Avant toute recherche sur une
+  question, consulter d'abord `sources.csv`.
 - Signaler toute modification qui avantage ou désavantage systématiquement un camp (par
   exemple un poids changé sur un seul thème).
 
