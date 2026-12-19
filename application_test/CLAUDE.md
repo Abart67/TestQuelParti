@@ -31,6 +31,12 @@ fait dans `donnees/`, jamais dans `app.py`.
 
 ## Tâches courantes
 
+**Travailler sur une question** (révision, recodage, nouvelle question), à chaque fois :
+1. présenter les indicateurs (indicateur principal, sous-indicateurs regroupés, sous-indicateur
+   qui fixe le côté, cadre de référence daté) et **demander leur confirmation** avant tout codage ;
+2. **renvoyer un tableau des positions codées** des 13 partis : code A à D par sous-indicateur
+   (« — » si les sources ne disent rien), M, O, R, modalité retenue, confiance, cas limites.
+
 **Changer la position d'un parti** (« passe LR en C sur Q8 ») : modifier la ligne
 `(parti, question)` de `positions.csv` ; mettre à jour **en même temps** `justification`
 (fait daté, sans jugement), `sources` (ids séparés par `;`) et `confiance` :
