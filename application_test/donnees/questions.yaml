@@ -55,8 +55,8 @@ questions:
 
   - id: Q2
     theme: eco
-    titre_court: Retraites
-    titre: Âge, financement et calcul des retraites
+    titre_court: Sécurité sociale
+    titre: Sécurité sociale
     question: "Retraites : quel âge de départ, quel financement et quel mode de calcul des pensions ?"
     modalites:
       A:
@@ -116,32 +116,35 @@ questions:
 
   - id: Q4
     theme: eco
-    titre_court: Travail et chômage
-    titre: Travail et chômage
-    question: Que faire du temps de travail et de l'aide aux demandeurs d'emploi ?
+    titre_court: Travail
+    titre: Travail
+    question: Faut-il renforcer les protections des salariés ou donner plus de souplesse aux entreprises ?
     modalites:
       A:
-        libelle: Travailler moins (vers 32 heures), augmenter fortement le SMIC et étendre les protections des salariés
+        libelle: Passer aux 32 heures, relever fortement le SMIC, encadrer davantage les licenciements et revenir sur les réformes du chômage
         detail: >-
-          Réduire le temps de travail, augmenter fortement le salaire minimum, abroger les
-          réformes de l'assurance chômage et renforcer les droits des salariés face aux
-          licenciements.
+          Durée légale à 32 heures sans perte de salaire (d'abord dans les métiers pénibles et de
+          nuit), SMIC entre 1 500 et 2 000 € net, licenciements plus encadrés (interdiction des
+          licenciements boursiers), primauté du code du travail sur les accords d'entreprise,
+          abrogation des réformes de l'assurance chômage.
       B:
-        libelle: Maintenir les 35 heures et les protections actuelles, et augmenter les salaires par la négociation de branche
+        libelle: Garder les 35 heures et les protections actuelles du contrat de travail et du chômage, et augmenter les bas salaires
         detail: >-
-          Maintenir la durée légale, augmenter les salaires par la négociation de branche plutôt que par une
-          forte hausse du SMIC, réduire le temps de travail dans les métiers pénibles.
+          Maintien des 35 heures et des règles actuelles de licenciement et d'indemnisation du
+          chômage. Hausse des bas salaires par un coup de pouce au SMIC, la négociation salariale
+          ou une baisse des cotisations ; 32 heures envisagées seulement pour les métiers pénibles.
       C:
-        libelle: Garder les 35 heures mais durcir les règles du chômage et des aides
+        libelle: Garder la durée légale et le contrat actuel, mais durcir les règles de l'assurance chômage pour inciter à la reprise d'emploi
         detail: >-
-          Conditionner davantage les aides (RSA contre activité), raccourcir ou durcir
-          l'indemnisation du chômage pour inciter à la reprise d'emploi, alléger les charges sur
-          les salaires.
+          Maintien de la durée légale et du CDI, mais conditions d'affiliation et d'indemnisation
+          du chômage plus strictes et aides conditionnées à la reprise d'activité. Hausse du
+          salaire net par la baisse des prélèvements plutôt que par le SMIC.
       D:
-        libelle: Sortir des 35 heures et réduire fortement les aides
+        libelle: Sortir des 35 heures au profit d'accords d'entreprise, assouplir le contrat de travail et limiter l'indemnisation du chômage
         detail: >-
-          Supprimer ou assouplir la durée légale du travail, limiter fortement la durée
-          d'indemnisation du chômage et plafonner le cumul des aides sociales.
+          Fin de la durée légale de 35 heures (temps de travail fixé par accord d'entreprise ou
+          annualisé, heures supplémentaires exonérées), contrat unique ou licenciement assoupli,
+          indemnisation du chômage plafonnée autour de douze mois.
 
   - id: Q5
     theme: soc

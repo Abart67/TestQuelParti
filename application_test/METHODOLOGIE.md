@@ -26,6 +26,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
 |---|---|---|
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
 | Révisée | Retraites (Q2) | La question combine désormais trois indicateurs : âge de départ, financement (répartition seule, socle de répartition avec capitalisation complémentaire, capitalisation obligatoire comme pilier) et mécanismes d'ajustement (décote, pénibilité, points, espérance de vie). Le financement des dépenses publiques reste traité par Q3. Recodage : RN de B à C (pilier de capitalisation obligatoire, P35-P36), ECO de A/B à B ; sources ajoutées pour LO, PCF, PP, LFH, NE et REC (P37-P45). Une version à 5 modalités a été écartée : en réservant le pôle à REC, elle rapprochait HOR, LR et NE du centre et modifiait trois familles. |
+| Renommée | Sécurité sociale (Q2) | Titre de la question retraites renommé « Sécurité sociale ». |
+| Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les six sous-indicateurs sont regroupés en trois blocs corrélés : durée du travail et SMIC ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Recodage : ECO de A/B à B (32 heures limitées aux métiers pénibles, P49), DLF de C à B (SMIC à 1 600 € net, P56), REC de C à D (chômage plafonné à douze mois, P58) ; sources ajoutées P46-P59. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
 | Ajoutée | Agriculture et pesticides (Q10) | Enjeu documenté par des votes nominatifs (loi Duplomb, P28). |
@@ -87,7 +89,7 @@ Le poids d'un thème est réparti également entre ses questions, puis normalis�
 Pondérer par thème plutôt que par question évite qu'un thème pèse plus simplement parce qu'il
 compte plus de questions (effet de sélection des questions, L01). Un multiplicateur par question
 est possible (`multiplicateurs_questions`), avec une justification obligatoire. Aucun n'est
-appliqué : toutes les questions ont un pouvoir discriminant élevé (η² de 0,73 à 0,97).
+appliqué : toutes les questions ont un pouvoir discriminant élevé (η² de 0,77 à 1).
 
 ### 2.3 Une réponse qui compte sur un autre thème : les charges croisées
 
@@ -139,17 +141,19 @@ Classification ascendante hiérarchique en 5 familles. Comparaison des méthodes
 
 | Méthode | Silhouette | Corrélation cophénétique | Familles |
 |---|---|---|---|
-| Lien moyen | 0,353 | 0,844 | LO, LFI, PCF / ECO, PP / REN, HOR / LR, NE, DLF, RN, REC / **LFH seul** |
-| Lien complet | 0,353 | 0,841 | identique au lien moyen |
-| **Ward (retenue)** | **0,383** | 0,771 | LO, LFI, PCF / ECO, PP / LFH, REN / HOR, LR, NE / DLF, RN, REC |
+| Lien moyen | 0,378 | 0,842 | LO, LFI, PCF / ECO, PP / REN, HOR / LR, NE, DLF, RN, REC / **LFH seul** |
+| Lien complet | 0,378 | 0,840 | identique au lien moyen |
+| **Ward (retenue)** | **0,392** | 0,770 | LO, LFI, PCF / ECO, PP / LFH, REN / HOR, LR, NE, REC / DLF, RN |
 
 Ward est retenue : meilleure silhouette, aucune famille réduite à un seul parti (les liens moyen
 et complet isolent LFH), et une partition conforme à la littérature, qui distingue au sein des
 droites un pôle libéral et conservateur (Horizons, LR, Nouvelle Énergie) et un pôle
-national-souverainiste (DLF, RN, Reconquête). Le CHES 2024 place le RN nettement plus au centre
+national-souverainiste (DLF, RN). Le CHES 2024 place le RN nettement plus au centre
 économiquement (1,8 point de moins que LR sur une échelle de 10). Reconquête est un cas limite :
-elle est à 87 % de proximité du RN et à 85 % de LR, et Cagé et Piketty (L07) rapprochent
-l'électorat de Zemmour de celui de la droite LR. Ward exige des distances euclidiennes : elle est
+elle est à 88 % de proximité de Nouvelle Énergie et à 87 % du RN comme de LR. Depuis la révision
+de Q2 et Q4 (capitalisation intégrale des retraites, chômage plafonné à douze mois), Ward la range
+avec la droite libérale et conservatrice ; Cagé et Piketty (L07) rapprochent aussi l'électorat de
+Zemmour de celui de la droite LR. Ward exige des distances euclidiennes : elle est
 appliquée aux réponses pondérées (racine des poids), les trois questions non codées de LO étant
 remplacées par la médiane.
 
@@ -182,8 +186,8 @@ bien classés.
 
 | Seuils | Cohérents bien classés | Contradictoires signalés | Réponses aléatoires signalées |
 |---|---|---|---|
-| **0,01 / 0,20 (retenu)** | **96 %** | **90 %** | 97 % |
-| 0,01 / 0,18 | 94 % | 96 % | 99 % |
+| **0,01 / 0,20 (retenu)** | **98 %** | **87 %** | 97 % |
+| 0,01 / 0,18 | 96 % | 93 % | 99 % |
 
 Ces seuils reposent sur des répondants simulés : ils devront être recalibrés avec les réponses
 réelles des premiers utilisateurs (« validation dynamique » de Germann et al., L04).
@@ -200,9 +204,9 @@ adjectifs sont dans `parametres.yaml`. Pas de tendance pour un profil hybride.
 
 - Chaque parti, pris comme répondant, est rattaché à sa propre famille, sans « hybride ».
 - Pouvoir discriminant des questions (η², part des écarts entre partis expliquée par leur
-  famille) : de 0,73 (impôts des plus riches) à 0,97 (prisons et sanctions).
+  famille) : de 0,77 (laïcité, droits et mœurs, défense) à 1 (dépenses publiques, travail).
 - Redondances (corrélation > 0,95 entre deux questions d'un même thème) : retraites / dépenses
-  publiques (0,98), immigration / culture (0,98), transition et
+  publiques (0,98), retraites / travail (0,98), dépenses publiques / travail (0,96), immigration / culture (0,98), transition et
   énergie / pesticides (0,97). Avec 13 partis très structurés, presque toutes
   les questions sont corrélées (König et Jäckle, L08) ; ces questions restent utiles pour les
   répondants, dont les opinions sont moins alignées que celles des partis.
