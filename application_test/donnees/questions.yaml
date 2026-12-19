@@ -29,32 +29,34 @@ questions:
     question: Comment répartir la charge fiscale entre patrimoine, revenus du capital, revenus du travail et consommation ?
     modalites:
       A:
-        libelle: Taxer fortement patrimoines, héritages et capital, rendre l'impôt sur le revenu plus progressif et baisser la TVA de base
+        libelle: Taxer fortement patrimoine, héritages et revenus financiers (ISF, fin de flat tax) pour baisser la TVA et relancer la consommation
         detail: >-
-          Impôt sur la fortune élargi (actifs financiers inclus), plafonnement ou forte taxation
-          des héritages, fin de la « flat tax » et revenus du capital au barème du travail,
-          surtaxe des dividendes et des superprofits, impôt sur le revenu à tranches multipliées,
-          TVA réduite ou supprimée sur les produits de première nécessité.
+          Impôt sur la fortune rétabli et élargi (ISF climatique, actifs financiers inclus),
+          impôt minimum sur les milliardaires, suppression de la « flat tax » sur les revenus du
+          capital, impôt sur le revenu à tranches multipliées, plafonnement ou forte taxation des
+          héritages, TVA réduite ou supprimée sur les produits de première nécessité.
       B:
-        libelle: Taxer davantage les très hauts patrimoines et les dividendes, rendre l'impôt plus progressif et baisser la CSG des bas salaires
+        libelle: Taxer de façon ciblée les très hauts patrimoines et la rente, sans revenir à l'ancien ISF, pour alléger les impôts du travail
         detail: >-
-          Impôt minimum sur les ultra-riches (type « taxe Zucman ») ou impôt sur la fortune
-          rétabli et recentré, taxation ciblée des plus gros héritages, impôt sur les sociétés
-          progressif, baisse de la CSG réservée aux bas salaires, TVA réduite sur l'énergie ou
-          modulée selon l'écologie.
+          Contribution sur les ultra-riches (au-delà de 100 M€), taxation des superprofits, ISF
+          européen, impôt sur le patrimoine exonérant les biens professionnels ou impôt sur la
+          fortune financière, hausse ciblée des droits sur les gros héritages, baisse de la CSG ou
+          des impôts sur le travail, TVA réduite sur l'énergie.
       C:
-        libelle: Garder l'impôt sur la fortune immobilière, la flat tax et le barème actuels, avec des ajustements sur la CSG et la TVA
+        libelle: Garder la flat tax et l'impôt limité à l'immobilier, sans hausse d'impôt, pour orienter l'épargne vers l'investissement
         detail: >-
-          Maintien de l'impôt sur la fortune immobilière, de la « flat tax » à 30 % et du barème de
-          l'impôt sur le revenu. Ajustements selon les partis : impôt sur la fortune financière,
-          baisse de la CSG sur les salaires jusqu'à un plafond, TVA réduite sur l'énergie ou « TVA
-          sociale », impôts de production allégés sans réforme du capital.
+          Maintien du cadre issu des réformes depuis 2017 : impôt sur la fortune immobilière,
+          « flat tax » à 30 %, barème de l'impôt sur le revenu, pas de hausse générale d'impôt.
+          Inflexions selon les partis : impôt sur la fortune financière, impôt sur le patrimoine
+          exonérant les biens professionnels, baisse de la CSG sous un plafond, TVA réduite sur
+          l'énergie ou certains produits, baisse des impôts de production.
       D:
-        libelle: Supprimer l'impôt sur la fortune et les droits de succession, baisser les impôts de production, la CSG et l'impôt sur le revenu
+        libelle: Baisser fortement les impôts sur l'héritage, le capital et la production, quitte à taxer la consommation, pour l'investissement
         detail: >-
-          Suppression de l'impôt sur la fortune immobilière et des droits de succession en ligne
-          directe, forte baisse des impôts de production (CVAE, C3S, CFE), baisse ou suppression
-          de la CSG sur les revenus d'activité, baisse généralisée de la pression fiscale directe.
+          Suppression de l'impôt sur la fortune immobilière et quasi-suppression des droits de
+          succession en ligne directe, baisse massive des impôts de production (CVAE, C3S, CFE),
+          maintien ou élargissement de la « flat tax », « TVA sociale » pour financer la
+          protection sociale par la consommation, baisse des dépenses publiques.
 
   - id: Q2
     theme: eco

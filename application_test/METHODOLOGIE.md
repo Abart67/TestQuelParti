@@ -30,6 +30,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
 | Révisée | Retraites (Q2) | La question combine désormais trois indicateurs : âge de départ, financement (répartition seule, socle de répartition avec capitalisation complémentaire, capitalisation obligatoire comme pilier) et mécanismes d'ajustement (décote, pénibilité, points, espérance de vie). Le financement des dépenses publiques reste traité par Q3. Recodage : RN de B à C (pilier de capitalisation obligatoire, P35-P36), ECO de A/B à B ; sources ajoutées pour LO, PCF, PP, LFH, NE et REC (P37-P45). Une version à 5 modalités a été écartée : en réservant le pôle à REC, elle rapprochait HOR, LR et NE du centre et modifiait trois familles. |
 | Renommée | Sécurité sociale (Q2) | Titre de la question retraites renommé « Sécurité sociale ». |
+| Remplacée | Impôts des plus riches → Financement du budget (Q1) | La question porte désormais sur la répartition de toute la charge fiscale (patrimoine, revenus du capital, revenus du travail, consommation), avec pour finalité revendiquée soit la consommation (A, B), soit l'investissement privé (C, D). Quatre indicateurs, notés selon la section 1.4. Recodage : ECO de A/B à A, LFH de A/B à C, DLF de B à C, RN de B/C à C, LR de C/D à D ; fin des positions intermédiaires. Sources ajoutées P107-P110. |
+| Remplacée | Dépenses publiques et dette → Intervention de l'État (Q3) | Périmètre du public et du privé : infrastructures de transport, banques et épargne, entreprises publiques, gestion des services (régie ou délégation). Quatre indicateurs, notés selon la section 1.4. LFH en C (S = +1,33, cas limite). Sources ajoutées P111-P117. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -194,6 +196,44 @@ Lecture :
 - **Hors axe** : la fin de la directive sur les travailleurs détachés (DLF), la priorité nationale
   et la taxe sur l'embauche de travailleurs extra-communautaires (RN) portent sur la nationalité
   des salariés, non sur le rapport de force entre salariés et employeurs.
+
+**Exemple : Q1 Financement du budget** (cadre de fin 2026 : impôt sur la fortune limité à
+l'immobilier, « flat tax » à 30 %, barème de l'impôt sur le revenu à 5 tranches, TVA normale à
+20 %, CVAE résiduelle). Axe : + transfert de la charge fiscale vers le capital et les hauts
+revenus, pour soutenir la consommation ; − baisse des impôts sur le capital et la production,
+quitte à taxer la consommation, pour encourager l'investissement privé. Indicateurs :
+(1) patrimoine et héritage ; (2) revenus du capital et production (flat tax, dividendes, impôt
+sur les sociétés, impôts de production) ; (3) impôt sur le revenu et CSG ; (4) TVA. Méthode :
+1 niche ou ajustement de taux, 2 réforme d'un impôt, 3 création ou suppression d'un impôt.
+
+| Parti | Patrimoine | Capital et production | IR et CSG | TVA | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| LFI | 3 / +3 | 3 / +3 | 3 / +3 | 2 / +3 | 2,75 | +3,00 | +5,75 | A |
+| PCF | 3 / +3 | 2 / +3 | 3 / +3 | 2 / +3 | 2,50 | +3,00 | +5,50 | A |
+| ECO | 3 / +3 | 3 / +3 | — | 2 / +2 | 2,67 | +2,67 | +5,04 | A |
+| PP | 2 / +2 | 1 / +2 | 2 / +2 | 1 / +1 | 1,50 | +1,75 | +2,62 | B |
+| RN | 2 / +2 | 1 / 0 | 0 / 0 | 2 / +2 | 1,25 | +1,00 | +1,42 | C (cas limite) |
+| LFH | 3 / +2 | 2 / −1 | 1 / +1 | 0 / 0 | 1,50 | +0,50 | +0,75 | C |
+| DLF | 0 / 0 | 1 / −1 | 1 / +1 | 2 / +2 | 1,00 | +0,50 | +0,67 | C |
+| HOR | 1 / −1 | 2 / −2 | 1 / 0 | 0 / 0 | 1,00 | −0,75 | −1,00 | C |
+| REN | 1 / −1 | 1 / −1 | 1 / +1 | 2 / −2 | 1,25 | −0,75 | −1,06 | C |
+| REC | 2 / −3 | 2 / −2 | 3 / −1 | 0 / 0 | 1,75 | −1,50 | −2,38 | D |
+| LR | 1 / −2 | 2 / −2 | 1 / −1 | 2 / −2 | 1,50 | −1,75 | −2,62 | D |
+| NE | 2 / −3 | 2 / −3 | 2 / −2 | 1 / −1 | 1,75 | −2,25 | −3,56 | D |
+
+Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Lecture :
+- **Les Écologistes** passent en A : ISF climatique dès 2 M€, taxe Zucman et suppression de la
+  flat tax, socle fiscal commun avec LFI (décembre 2026).
+- **Les Républicains** passent en D : allègement fort des successions, baisse massive des
+  impôts de production et « TVA sociale », qui fait financer la protection sociale par la
+  consommation.
+- **La France humaniste** reste en C : son impôt sur le patrimoine exonérant les biens
+  professionnels (+2) est compensé en partie par la suppression des impôts de production (−1).
+  Sa distinction entre capital productif et rente n'est pas un indicateur de la question.
+- **Le Rassemblement national** est un cas limite (S = +1,42, à 0,08 du seuil de B) : impôt
+  sur la fortune financière à la place de l'IFI et TVA réduite sur l'énergie, mais flat tax
+  maintenue et impôt sur le revenu inchangé.
 
 ## 2. Calculs
 
