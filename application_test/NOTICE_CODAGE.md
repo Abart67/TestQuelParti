@@ -91,26 +91,26 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 *Faut-il renforcer les protections des salariés ou donner plus de souplesse aux entreprises ?*
 
-- **A** — Passer aux 32 heures, relever fortement le SMIC, encadrer davantage les licenciements et revenir sur les réformes du chômage
-- **B** — Garder les 35 heures et les protections actuelles du contrat de travail et du chômage, et augmenter les bas salaires
-- **C** — Garder la durée légale et le contrat actuel, mais durcir les règles de l'assurance chômage pour inciter à la reprise d'emploi
-- **D** — Sortir des 35 heures au profit d'accords d'entreprise, assouplir le contrat de travail et limiter l'indemnisation du chômage
+- **A** — Hausser les cotisations patronales, passer aux 32 heures, interdire les licenciements boursiers et renforcer l'assurance chômage
+- **B** — Moduler les cotisations contre la précarité, garantir l'emploi en transition et négocier la réduction du temps de travail
+- **C** — Garder les 35 heures légales et les règles du CDI, baisser les prélèvements sur les salaires et revoir l'assurance chômage
+- **D** — Baisser fortement les cotisations, alléger le code du travail au profit de l'entreprise et réduire l'indemnisation du chômage
 
 | Parti | Modalité | Confiance | Justification | Sources |
 |---|---|---|---|---|
-| LO | A | ●●○ | SMIC à 2 000 € net indexé sur les prix, réduction du temps de travail sans perte de salaire (campagne 2026-2027). | R01, P46 |
-| LFI | A | ●●● | SMIC à 1 700 € net, 32 heures pour les métiers pénibles et de nuit, abrogation des réformes de l'assurance chômage, interdiction des licenciements boursiers (programme du 7 nov. 2026). | P20, P31, P47 |
-| PCF | A | ●●○ | 32 heures sans perte de salaire, SMIC à 1 500 € net puis demande d'un SMIC à 2 200 € brut (nov. 2026), renforcement des droits des salariés. | P31, P48 |
-| ECO | B | ●●● | SMIC à 2 000 € brut dès 2027, 32 heures limitées aux métiers pénibles et de nuit, expérimentation de la semaine de 4 jours ; opposée à la baisse des protections chômage (plan « travailler mieux », 2026). | P32, P49 |
-| PP | B | ●●○ | SMIC à 1 600 € net en deux ans et conférence nationale sur les salaires ; pas de position publiée sur les 35 heures ni le licenciement, programme en cours d'élaboration. | V01, P50 |
-| LFH | B | ●●○ | Maintien de la durée légale de 35 heures, avec davantage de latitude aux partenaires sociaux pour négocier l'organisation du temps de travail ; Charte des droits sociaux inscrite dans la Constitution, réservant la durée du travail et les salaires à la négociation collective (proposition 153) ; hausse du salaire net par transfert de cotisations vers la CSG ; pas de position publiée sur le chômage (programme, chap. 16). | P60, P22, P51 |
-| REN | C | ●●● | Proposition de loi durcissant les conditions d'affiliation à l'assurance chômage (sept. 2025) ; ne propose pas de réduire la durée légale ; suppression de la CSG sur les revenus du travail (programme 2026). | P19, P52 |
-| HOR | D | ●●● | Temps de travail fixé par accord d'entreprise au-delà de 35 heures, heures supplémentaires exonérées, indemnisation du chômage limitée à douze mois pour les moins de 50 ans (août-nov. 2026). | P17, P18, P53 |
-| LR | D | ●●● | Sortie des 35 heures par l'annualisation (1 623 h par an), suppression des cotisations au-delà, arrêt de l'allocation chômage après un troisième refus d'offre, plafonnement des aides (janv. 2026). | P16, P54 |
-| NE | D | ●●● | Contrat de travail unique remplaçant CDI, CDD et intérim, droits croissant avec l'ancienneté (France 2, 10 déc. 2026) ; sortie du cadre des 35 heures selon une partie de la presse. | V01, P55 |
-| DLF | B | ●●○ | SMIC à 1 600 € net par une baisse des cotisations salariales (franceinfo, 22 nov. 2026) ; pas de position relevée sur les 35 heures, le licenciement ou le chômage. | P56 |
-| RN | B | ●●○ | Hausse de 10 % des salaires exonérée de cotisations patronales ; maintien des 35 heures ; opposé aux réformes réduisant l'assurance chômage (« coup de rabot », Marine Le Pen). | P21, P57 |
-| REC | D | ●●○ | Indemnisation du chômage plafonnée à douze mois et ruptures conventionnelles exclues de l'assurance chômage (CNEWS / Europe 1, nov. 2026) ; plus de 35 heures avec heures supplémentaires exonérées (programme 2022). | P58, P59 |
+| LO | A | ●●● | Minimum de 2 200 € net pour tous les salaires, pensions et allocations, refus de toute baisse des allocations chômage, interdiction des licenciements et partage du travail par la baisse des horaires sans perte de salaire, conditions de travail imposées par la loi. | P82, P83, P84, P85 |
+| LFI | A | ●●● | Abrogation des réformes de l'assurance chômage et de l'obligation des 15 heures d'activité, garantie d'emploi, interdiction des licenciements boursiers, rétablissement strict des 35 heures et 32 heures dans les métiers pénibles, abrogation des lois travail et retour au principe de faveur (programme 2026). | P62, P63, P47 |
+| PCF | A | ●●● | Sécurité d'emploi et de formation contre la précarité, droit de veto des salariés sur les plans de licenciement, réduction vers les 32 heures sans perte de salaire, primauté de la loi et des branches sur les accords d'entreprise. | P64, P65 |
+| ECO | B | ●●● | Bonus-malus renforcé sur les cotisations chômage contre l'abus de CDD, Sécurité sociale professionnelle (salaire garanti deux ans en reconversion), garantie d'emploi à 55 ans, réduction collective du temps de travail (32 heures, semaine de 4 jours) (livret « Travailler mieux », 2026). | P66, P67, P49 |
+| PP | B | ●●○ | Baisse de la CSG combinée à la hausse du salaire minimum, abrogation des réformes de l'assurance chômage, garantie d'emploi par les Territoires zéro chômeur, aides publiques conditionnées au maintien de l'emploi, maintien des 35 heures avec réduction négociée du temps de travail. | P88, P32 |
+| LFH | B | ●●● | Sécurité sociale professionnelle avec revenu de transition jusqu'à deux ans, « flexibilité négociée », retour des CHSCT, 30 % d'administrateurs salariés, 35 heures maintenues avec latitude aux partenaires sociaux, domaine réservé à la négociation collective inscrit dans la Constitution (proposition 153). | P60, P61 |
+| REN | C | ●●● | Suppression de la CSG sur les revenus d'activité jusqu'à 3 000 € brut, indemnisation chômage plafonnée à 15 mois, suppression du plafond de 220 heures supplémentaires, primauté de l'accord d'entreprise pour les horaires ; maintien du CDI et des barèmes prud'homaux (programme 2026). | P68, P69, P70 |
+| HOR | C | ●●● | Baisse des cotisations salariales, indemnisation chômage limitée à 12 mois pour les moins de 50 ans, durée fixée par accord d'entreprise au-delà de 35 heures avec exonération au-delà de 37 heures ; pas de modification annoncée du droit du licenciement (programme 2026). | P71, P72, P18 |
+| LR | D | ●●● | « Seuil zéro cotisation », assurance chômage recentrée sur le retour rapide à l'emploi, aides sociales plafonnées à 70 % du SMIC net, suppression de « 50 règles » et code du travail refondu autour de 50 principes, le reste renvoyé aux accords (2026). | P73, P74, P75, P76, P54 |
+| NE | D | ●●● | Forte baisse des cotisations patronales et salariales, contrat de travail unique fusionnant CDI et CDD avec indemnités progressives et fin de la judiciarisation des ruptures, liberté contractuelle sur la durée du travail (programme 2026). | P77, P55 |
+| DLF | C | ●●○ | 35 heures maintenues avec heures supplémentaires défiscalisées, allègement de cotisations pour les entreprises respectant l'égalité salariale, SMIC relevé par une baisse des cotisations salariales, suppression de la directive sur les travailleurs détachés ; rien sur le licenciement ni le chômage. | P78, P79, P56 |
+| RN | C | ●●○ | Exonération de cotisations patronales des hausses de salaire jusqu'à 10 % (jusqu'à 3 SMIC), interdiction des minima de branche inférieurs au SMIC, annulation de la réforme de l'assurance chômage de 2024, maintien des 35 heures. | P80, P81, P21 |
+| REC | D | ●●● | Indemnisation chômage limitée à un an, 3 mois de travail pour 1 mois indemnisé, taux ramené de 75 % à 50 %, ruptures conventionnelles exclues ; baisse des cotisations des entreprises et réduction des contraintes du code du travail (nov. 2026). | P86, P87, P58 |
 
 ## Sociétal et culturel
 
@@ -414,11 +414,8 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P13** — Euronews (AFP), « Liberté d'informer : les principaux candidats passent leur grand oral » (2026-12-07). <https://fr.euronews.com/2026/12/07/liberte-dinformer-les-principaux-candidats-a-la-presidentielle-passent-leur-grand-oral>
 - **P14** — La DH (Belga/AFP), « Liberté d'informer : 8 candidats à l'Élysée sur le gril » (2026-12-07). <https://www.dhnet.be/dernieres-depeches/2026/12/07/rapport-a-la-presse-liberte-dinformer-8-candidats-a-lelysee-sur-le-gril-3KRHLBCGP5DS5OGBSBMO4ML2N4/>
 - **P15** — Public Sénat, « Rapport Alloncle sur l'audiovisuel public : la droite sénatoriale salue une base de discussion » (2026). <https://www.publicsenat.fr/actualites/politique/rapport-alloncle-sur-laudiovisuel-public-la-droite-senatoriale-salue-une-base-de-discussion-la-gauche-denonce-une-etape-vers-la-privatisation>
-- **P16** — Public Sénat, « Bruno Retailleau veut supprimer les 35 heures et plafonner les aides sociales » (2026-01). <https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi>
 - **P17** — Public Sénat, « Capitalisation suppression de 250 000 postes de fonctionnaires fin des 35 heures : le projet d'Édouard Philippe » (2026-11). <https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et>
 - **P18** — LCP, « Chômage : Édouard Philippe veut abaisser la durée d'indemnisation à douze mois maximum » (2026-08). <https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum>
-- **P19** — Assemblée nationale, « Proposition de loi portant réforme de l'assurance chômage (G. Attal et al.) » (2025-09-16). <https://www.assemblee-nationale.fr/dyn/17/textes/l17b1791_proposition-loi.pdf>
-- **P20** — ÉlyséeScope, « Comparatif des programmes des candidats à la présidentielle 2027 » (2026-07). <https://www.elyseescope.com/le-radar/comparatif-des-programmes-des-candidats-a-la-presidentielle-2027>
 - **P21** — Votons 2027 (d'après rassemblementnational.fr), « Programme de Jordan Bardella / RN : 22 mesures » (2026). <https://votons-2027.fr/candidats/bardella/programme>
 - **P22** — LCP, « Dominique de Villepin veut une « nouvelle abolition des privilèges » et un « big bang » fiscal » (2026-08-28). <https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un>
 - **P23** — LCP, « Que retenir des 258 propositions du programme de Dominique de Villepin ? » (2026-11-20). <https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de>
@@ -429,7 +426,6 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P28** — Datan / Assemblée nationale, « Loi Duplomb sur l'agriculture : position des groupes (vote du 8 juillet 2025) » (2025-07-08). <https://datan.fr/votes/legislature-17/vote_2957>
 - **P29** — Assemblée nationale, « Scrutin n°7987 : présomption de légitime défense pour les forces de l'ordre » (2026-07-07). <https://www.assemblee-nationale.fr/dyn/17/scrutins/7987>
 - **P30** — Conseil national des barreaux, « Conclusions de la commission d'enquête sur l'indépendance du pouvoir judiciaire (présidée par U. Bernalicis LFI) » (2020). <https://www.cnb.avocat.fr/sites/default/files/note_conclusions_ri_an_obstacles_independance_pouvoir_judiciaire_14.01.2020.pdf>
-- **P31** — Public Sénat, « Emploi : les principales propositions des candidats à la présidentielle (2022) » (2022). <https://www.publicsenat.fr/actualites/politique/emploi-retrouvez-les-principales-propositions-des-candidats-a-la-presidentielle>
 - **P32** — Public Sénat, « Que proposent les candidats pour augmenter les salaires ? » (2026). <https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires>
 - **P33** — Pleinchamp, « Loi d'urgence agricole : l'Assemblée adopte le texte (acétamipride) » (2026-07-21). <https://www.pleinchamp.com/actualite/l-assemblee-nationale-adopte-la-loi-d-urgence-agricole-incluant-l-acetamipride-et-le-flupyradifurone>
 - **P34** — ÉlyséeScope, « Éric Zemmour retirera la France du commandement intégré de l'OTAN (programme défense) » (2026). <https://www.elyseescope.com/candidat/eric-zemmour/defense-q19->
@@ -444,21 +440,41 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P43** — Parlons-politique, « Retraites, impôts, vote : ce que les propositions de Villepin pourraient changer pour les citoyens en 2027 » (2026). <https://www.parlons-politique.fr/elections/retraites-impots-vote-ce-que-les-propositions-de-villepin-pourraient-changer-pour-les-citoyens-en-2027_32219/>
 - **P44** — ÉlyséeScope, « Nathalie Arthaud et la retraite : ses positions pour 2027 » (2026). <https://www.elyseescope.com/questions/nathalie-arthaud-retraite-2027>
 - **P45** — Économie Matin, « Retraites : position de Fabien Roussel sur la capitalisation » (2026). <https://www.economiematin.fr/?p=242325>
-- **P46** — ÉlyséeScope, « Nathalie Arthaud propose un SMIC à 2 000 euros net » (2026). <https://www.elyseescope.com/questions/nathalie-arthaud-propose-un-smic-a-2000-euros-net-pour-2027>
 - **P47** — LCP, « Présidentielle 2027 : ce qui change dans le nouveau programme de Jean-Luc Mélenchon » (2026-11). <https://lcp.fr/index.php/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841>
-- **P48** — ÉlyséeScope, « Le volet social du programme de Fabien Roussel (SMIC, retraite à 60 ans, 32 heures) » (2026). <https://www.elyseescope.com/questions/fabien-roussel-smic-retraite-a-60-ans-32-heures-le-volet-social-du-programm>
 - **P49** — L'Info durable, « Présidentielle : Tondelier présente ses mesures pour « travailler mieux » » (2026). <https://www.linfodurable.fr/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux-59648>
-- **P50** — L'Essentiel de l'éco, « Raphaël Glucksmann est-il vraiment de gauche ? (SMIC à 1 600 € net en deux ans) » (2026). <https://lessentieldeleco.fr/8543-raphael-glucksmann-est-il-vraiment-de-gauche/>
-- **P51** — Parlons-politique, « Villepin promet 200 euros de plus par mois : qui paiera le transfert ? » (2026). <https://www.parlons-politique.fr/elections/villepin-promet-200-euros-de-plus-par-mois-qui-paiera-le-transfert-et-quels-salaries-en-beneficieront-vraiment_33259/>
-- **P52** — Parlons-politique, « Salaire net en hausse, dépenses sociales sous pression : ce que le programme Attal pourrait changer » (2026). <https://www.parlons-politique.fr/elections/salaire-net-en-hausse-depenses-sociales-sous-pression-ce-que-le-programme-attal-pourrait-changer-pour-les-francais_32365/>
-- **P53** — Parlons-politique, « Retraites, temps de travail et économies : ce que le programme de Philippe changerait pour les actifs » (2026). <https://www.parlons-politique.fr/elections/retraites-temps-de-travail-et-economies-ce-que-le-programme-de-philippe-changerait-concretement-pour-les-actifs_32914/>
 - **P54** — Les Républicains, « Brochure Les Républicains (projet de Bruno Retailleau) » (2026-01). <https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf>
 - **P55** — 24matins, « Contrat unique, 35 heures : ce que propose vraiment David Lisnard » (2026-12). <https://www.24matins.fr/contrat-unique-35-heures-ce-que-propose-vraiment-david-lisnard-1425881>
 - **P56** — Économie Matin, « Smic à 1 600 euros nets : le projet de Nicolas Dupont-Aignan pour relever les salaires » (2026-11-22). <https://www.economiematin.fr/?p=243809>
-- **P57** — Public Sénat, « Assurance chômage : Le Pen dénonce un « nouveau coup de rabot » de la protection sociale » (). <https://www.publicsenat.fr/actualites/non-classe/assurance-chomage-le-pen-denonce-un-nouveau-coup-de-rabot-de-la-protection-sociale>
 - **P58** — Économie Matin, « Assurance chômage : Éric Zemmour veut exclure les ruptures conventionnelles » (2026-11). <https://www.economiematin.fr/?p=244723>
-- **P59** — ÉlyséeScope, « Éric Zemmour : travail (programme 2022 et positions 2027) » (2026). <https://www.elyseescope.com/candidat/eric-zemmour/travail-q12->
 - **P60** — La France humaniste, « Réussir à nouveau, chapitre 16 (Charte des droits sociaux, proposition 153) » (2026-11). <https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html>
+- **P61** — La France humaniste, « Justice sociale : 20 propositions » (2026). <https://lafrancehumaniste.fr/programme/justice-sociale.html>
+- **P62** — La France insoumise, « L'Avenir en commun : établir la garantie d'emploi » (2026). <https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/etablir-la-garantie-d-emploi/>
+- **P63** — La France insoumise, « Une économie au service des besoins, chapitre 2 (SMIC à 1 700 € net) » (2026). <https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/>
+- **P64** — PCF, « Objectif 1 : sécurité de l'emploi et de la formation » (2026). <https://www.pcf.fr/objectif_1>
+- **P65** — Swipe ton vote, « Parti communiste : programme économie » (2026). <https://swipetonvote.fr/partis/parti-communiste/programme/economie>
+- **P66** — Les Écologistes, « Livret Travailler mieux » (2026). <https://lesecologistes.fr/document/17eu3XNpFUHgWjSZ82G4Dp/livret-travail.pdf>
+- **P67** — Les Écologistes, « Manifeste : assurer des rémunérations dignes » (2026). <https://www.lesecologistes.fr/manifesto/6uRmJ3PTkLluMDuAKQmFRK/13-assurer-des-remunerations-dignes?status=todo>
+- **P68** — Renaissance, « Programme Gabriel Attal 2027 » (2026). <https://attalpresident.fr/programme>
+- **P69** — Renaissance, « Plan salaires et travail (droit au brut, suppression du plafond des 220 heures) » (2026). <https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail>
+- **P70** — Renaissance, « Urgences : augmenter les salaires » (2026). <https://attalpresident.fr/programme/urgences/augmenter-les-salaires>
+- **P71** — Horizons (Avec Édouard 2027), « Programme : travail et salaires » (2026). <https://www.edouardphilippe.fr/programme/travail>
+- **P72** — Poligraph, « Édouard Philippe : limiter l'indemnisation chômage à 12 mois pour les moins de 50 ans » (2026). <https://poligraph.fr/elections/presidentielle-2027/mesures/edouard-philippe-limiter-l-indemnisation-chomage-a-12-mois-au-maximum-pour-les-moins-de-50-ans-contre-18-mois-aujourd-hui-sur-le-modele>
+- **P73** — Les Républicains, « Nos propositions » (2026). <https://republicains.fr/nos-propositions/>
+- **P74** — Les Républicains, « Livret Produire plus » (2026-02). <https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf>
+- **P75** — Polradar, « Retailleau : un code du travail en 50 principes » (2026). <https://polradar.fr/mesures/retailleau-travail-code/>
+- **P76** — Poligraph, « Bruno Retailleau : recentrer l'assurance chômage sur le retour rapide à l'emploi » (2026). <https://poligraph.fr/elections/presidentielle-2027/mesures/bruno-retailleau-l-assurance-chomage-doit-etre-recentree-sur-la-securisation-des-transitions-professionnelles-et-le-retour-rapide-a-l>
+- **P77** — Nouvelle Énergie, « Réussir une nouvelle ambition française (contrat de travail unique) » (2026). <https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/>
+- **P78** — Debout la France, « Projet : économie et travail » (2026). <https://www.debout-la-france.fr/projet/economie-travail/>
+- **P79** — Polradar, « Dupont-Aignan : travailleurs détachés » (2026). <https://polradar.fr/mesures/dupont-aignan-travail-detaches/>
+- **P80** — Rassemblement national, « Programme du Rassemblement national (législatives 2024) » (2024-06). <https://rassemblementnational.fr/documents/202406-programme.pdf>
+- **P81** — Jordan Bardella, « Déclaration de Jordan Bardella sur les salaires (réseau X) » (2026). <https://x.com/J_Bardella/status/2119115748240936972>
+- **P82** — Lutte ouvrière, « Salaires, emploi : le chantage des patrons » (2026). <https://www.lutte-ouvriere.org/portail/journal/salaires-emploi-chantage-patrons-209750.html>
+- **P83** — Lutte ouvrière, « Temps de travail, salaires et lutte (Cercle Léon Trotsky) » (). <https://www.lutte-ouvriere.org/clt/documents-archives-cercle-leon-trotsky-article-temps-de-travail-salaires-et-lutte.html>
+- **P84** — Kohen Avocats, « Programme de Nathalie Arthaud 2027 : SMIC à 2 200 €, licenciements, Constitution » (2026). <https://kohenavocats.com/programme-nathalie-arthaud-lutte-ouvriere-2027-smic-2200-licenciements-secret-des-affaires-expropriation-constitution/>
+- **P85** — Swipe ton vote, « Lutte ouvrière : programme économie » (2026). <https://swipetonvote.fr/partis/lutte-ouvriere/programme/economie>
+- **P86** — Poligraph, « Éric Zemmour : exiger 3 mois de travail pour ouvrir droit à 1 mois d'indemnisation du chômage » (2026). <https://poligraph.fr/elections/presidentielle-2027/mesures/eric-zemmour-exiger-3-mois-de-travail-pour-ouvrir-droit-a-1-mois-d-indemnisation-du-chomage>
+- **P87** — Polradar, « Zemmour : indemnisation chômage limitée à un an » (2026). <https://polradar.fr/mesures/zemmour-chomage-indemnisation-un-an/>
+- **P88** — WikiGlucksmann, « Programme de Raphaël Glucksmann » (2026). <https://www.wikiglucksmann.fr/programme.html>
 - **R01** — Repère 2027, « Positions des candidats sur les retraites (relevé daté et sourcé) » (2026-12-07). <https://repere2027.fr/programmes/retraites/>
 - **R02** — Repère 2027, « Fiscalité des plus riches : positions des candidats » (2026-12-07). <https://repere2027.fr/programmes/fiscalite/>
 - **R03** — Repère 2027, « Positions des candidats sur l'immigration » (2026-12-07). <https://repere2027.fr/programmes/immigration/>

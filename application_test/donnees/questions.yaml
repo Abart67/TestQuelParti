@@ -121,30 +121,32 @@ questions:
     question: Faut-il renforcer les protections des salariés ou donner plus de souplesse aux entreprises ?
     modalites:
       A:
-        libelle: Passer aux 32 heures, relever fortement le SMIC, encadrer davantage les licenciements et revenir sur les réformes du chômage
+        libelle: Hausser les cotisations patronales, passer aux 32 heures, interdire les licenciements boursiers et renforcer l'assurance chômage
         detail: >-
-          Durée légale à 32 heures sans perte de salaire (d'abord dans les métiers pénibles et de
-          nuit), SMIC entre 1 500 et 2 000 € net, licenciements plus encadrés (interdiction des
-          licenciements boursiers), primauté du code du travail sur les accords d'entreprise,
-          abrogation des réformes de l'assurance chômage.
+          Hausse des cotisations et fin des exonérations patronales, abrogation des réformes de
+          l'assurance chômage et garantie d'emploi, interdiction des licenciements dans les
+          entreprises bénéficiaires ou aidées, 32 heures sans perte de salaire, primauté de la loi
+          et des branches sur les accords d'entreprise.
       B:
-        libelle: Garder les 35 heures et les protections actuelles du contrat de travail et du chômage, et augmenter les bas salaires
+        libelle: Moduler les cotisations contre la précarité, garantir l'emploi en transition et négocier la réduction du temps de travail
         detail: >-
-          Maintien des 35 heures et des règles actuelles de licenciement et d'indemnisation du
-          chômage. Hausse des bas salaires par un coup de pouce au SMIC, la négociation salariale
-          ou une baisse des cotisations ; 32 heures envisagées seulement pour les métiers pénibles.
+          Bonus-malus sur les contrats courts ou exonérations conditionnées, garantie d'emploi
+          ciblée ou sécurité sociale professionnelle (revenu de transition jusqu'à deux ans),
+          réduction négociée du temps de travail, socle du code du travail et de la négociation
+          collective renforcé.
       C:
-        libelle: Garder la durée légale et le contrat actuel, mais durcir les règles de l'assurance chômage pour inciter à la reprise d'emploi
+        libelle: Garder les 35 heures légales et les règles du CDI, baisser les prélèvements sur les salaires et revoir l'assurance chômage
         detail: >-
-          Maintien de la durée légale et du CDI, mais conditions d'affiliation et d'indemnisation
-          du chômage plus strictes et aides conditionnées à la reprise d'activité. Hausse du
-          salaire net par la baisse des prélèvements plutôt que par le SMIC.
+          Maintien des 35 heures légales, du CDI et des règles de licenciement. Hausse du salaire
+          net par la baisse de prélèvements ciblés (CSG, cotisations salariales, exonération des
+          hausses de salaire ou des heures supplémentaires). Assurance chômage rétablie ou
+          plafonnée à 12-15 mois selon les partis.
       D:
-        libelle: Sortir des 35 heures au profit d'accords d'entreprise, assouplir le contrat de travail et limiter l'indemnisation du chômage
+        libelle: Baisser fortement les cotisations, alléger le code du travail au profit de l'entreprise et réduire l'indemnisation du chômage
         detail: >-
-          Fin de la durée légale de 35 heures (temps de travail fixé par accord d'entreprise ou
-          annualisé, heures supplémentaires exonérées), contrat unique ou licenciement assoupli,
-          indemnisation du chômage plafonnée autour de douze mois.
+          Baisse massive des cotisations patronales, code du travail refondu ou allégé au profit
+          de l'accord d'entreprise et de la liberté contractuelle (contrat unique, ruptures moins
+          judiciarisées), indemnisation du chômage fortement réduite.
 
   - id: Q5
     theme: soc

@@ -122,10 +122,10 @@ classification:
 #   - éloignement : même le parti le plus proche est loin (distance normalisée supérieure
 #     à `distance_max`).
 # Valeurs calibrées par simulation (`python scripts/calibrer_seuils.py`, décembre 2026) :
-# 97 % des profils cohérents bien classés, 85 % des profils contradictoires signalés
-# (recalibré après la fusion de Q9 et Q10 : 15 questions).
+# 96 % des profils cohérents bien classés, 89 % des profils contradictoires signalés
+# (recalibré après la révision de Q4 Travail : cotisations à la place du SMIC).
 # Une distance de 0,20 correspond à une proximité de 80 % avec le parti le plus proche.
 # À recalibrer avec les réponses réelles des premiers utilisateurs.
 profil_hybride:
-  ecart_min: 0.01
+  ecart_min: 0.005
   distance_max: 0.20

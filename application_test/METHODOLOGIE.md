@@ -27,7 +27,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Ajoutée | Retraites (Q2) | Enjeu le plus clivant de 2023-2027 (60, 62, 64-65 ans, points) et très compréhensible (R01). |
 | Révisée | Retraites (Q2) | La question combine désormais trois indicateurs : âge de départ, financement (répartition seule, socle de répartition avec capitalisation complémentaire, capitalisation obligatoire comme pilier) et mécanismes d'ajustement (décote, pénibilité, points, espérance de vie). Le financement des dépenses publiques reste traité par Q3. Recodage : RN de B à C (pilier de capitalisation obligatoire, P35-P36), ECO de A/B à B ; sources ajoutées pour LO, PCF, PP, LFH, NE et REC (P37-P45). Une version à 5 modalités a été écartée : en réservant le pôle à REC, elle rapprochait HOR, LR et NE du centre et modifiait trois familles. |
 | Renommée | Sécurité sociale (Q2) | Titre de la question retraites renommé « Sécurité sociale ». |
-| Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les six sous-indicateurs sont regroupés en trois blocs corrélés : durée du travail et SMIC ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Recodage : ECO de A/B à B (32 heures limitées aux métiers pénibles, P49), DLF de C à B (SMIC à 1 600 € net, P56), REC de C à D (chômage plafonné à douze mois, P58), LFH de C à B (35 heures maintenues, négociation décentralisée de l'organisation du temps de travail, Charte des droits sociaux dans la Constitution, P60) ; sources ajoutées P46-P60. |
+| Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), statu quo progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P88. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
 | Ajoutée | Agriculture et pesticides (Q10) | Enjeu documenté par des votes nominatifs (loi Duplomb, P28). |
@@ -89,7 +89,7 @@ Le poids d'un thème est réparti également entre ses questions, puis normalis�
 Pondérer par thème plutôt que par question évite qu'un thème pèse plus simplement parce qu'il
 compte plus de questions (effet de sélection des questions, L01). Un multiplicateur par question
 est possible (`multiplicateurs_questions`), avec une justification obligatoire. Aucun n'est
-appliqué : toutes les questions ont un pouvoir discriminant élevé (η² de 0,77 à 1).
+appliqué : toutes les questions ont un pouvoir discriminant élevé (η² de 0,79 à 1).
 
 ### 2.3 Une réponse qui compte sur un autre thème : les charges croisées
 
@@ -141,25 +141,28 @@ Classification ascendante hiérarchique en 5 familles. Comparaison des méthodes
 
 | Méthode | Silhouette | Corrélation cophénétique | Familles |
 |---|---|---|---|
-| Lien moyen | 0,378 | 0,842 | LO, LFI, PCF / ECO, PP / REN, HOR / LR, NE, DLF, RN, REC / **LFH seul** |
-| Lien complet | 0,378 | 0,840 | identique au lien moyen |
-| **Ward (retenue)** | **0,392** | 0,770 | LO, LFI, PCF / ECO, PP / LFH, REN / HOR, LR, NE, REC / DLF, RN |
+| Lien moyen | 0,401 | 0,852 | LO, LFI, PCF / ECO, PP / REN, HOR / LR, NE, DLF, RN, REC / **LFH seul** |
+| Lien complet | 0,401 | 0,852 | identique au lien moyen |
+| **Ward (retenue)** | **0,429** | 0,846 | LO, LFI, PCF / ECO, PP, LFH / REN, HOR / LR, NE, REC / DLF, RN |
 
 Ward est retenue : meilleure silhouette, aucune famille réduite à un seul parti (les liens moyen
 et complet isolent LFH), et une partition conforme à la littérature, qui distingue au sein des
-droites un pôle libéral et conservateur (Horizons, LR, Nouvelle Énergie) et un pôle
+droites un pôle libéral et conservateur (LR, Nouvelle Énergie, Reconquête) et un pôle
 national-souverainiste (DLF, RN). Le CHES 2024 place le RN nettement plus au centre
 économiquement (1,8 point de moins que LR sur une échelle de 10). Reconquête est un cas limite :
-elle est à 88 % de proximité de Nouvelle Énergie et à 87 % du RN comme de LR. Depuis la révision
+elle est à 88 % de proximité de Nouvelle Énergie comme du RN, et à 87 % de LR. Depuis la révision
 de Q2 et Q4 (capitalisation intégrale des retraites, chômage plafonné à douze mois), Ward la range
 avec la droite libérale et conservatrice ; Cagé et Piketty (L07) rapprochent aussi l'électorat de
 Zemmour de celui de la droite LR. Ward exige des distances euclidiennes : elle est
 appliquée aux réponses pondérées (racine des poids), les trois questions non codées de LO étant
 remplacées par la médiane.
 
-La France humaniste est rattachée au Centre libéral : sur les données, LFH est proche
-de Place publique (85 % de proximité) et de Renaissance (79 %) et Ward la place avec
-Renaissance. C'est un cas limite, à surveiller. Les noms des familles se modifient dans
+La France humaniste est rattachée à la gauche réformiste et écologiste : sur les données, LFH
+est proche de Place publique (85 % de proximité), puis de Renaissance (79 %) et des Écologistes
+(74 %). Depuis la révision de Q4 (sécurité sociale professionnelle, P60), Ward la place avec
+Place publique et les Écologistes ; les liens moyen et complet l'isolent. C'est un cas limite,
+à surveiller. Horizons est désormais rangé avec Renaissance (84 % de proximité, contre 83 %
+avec LR). Les noms des familles se modifient dans
 `parametres.yaml`.
 
 ### 2.6 Rattachement du répondant : cohérence garantie
@@ -173,7 +176,7 @@ linkage*) entre le répondant et chaque famille.
 
 Deux critères, sur l'échelle de distance de 0 à 1 :
 
-- **équidistance** : la deuxième famille est presque aussi proche (écart < 0,01) ;
+- **équidistance** : la deuxième famille est presque aussi proche (écart < 0,005) ;
 - **éloignement** : même le parti le plus proche est loin (distance > 0,20, soit une
   proximité inférieure à 80 %). C'est le cas typique des positions contradictoires : avec des
   partis très structurés, un mélange de positions extrêmes opposées ne correspond à aucun parti.
@@ -186,8 +189,9 @@ bien classés.
 
 | Seuils | Cohérents bien classés | Contradictoires signalés | Réponses aléatoires signalées |
 |---|---|---|---|
-| **0,01 / 0,20 (retenu)** | **97 %** | **85 %** | 97 % |
-| 0,01 / 0,18 | 96 % | 91 % | 99 % |
+| **0,005 / 0,20 (retenu)** | **96 %** | **89 %** | 97 % |
+| 0,01 / 0,20 (précédent) | 96 % | 89 % | 97 % |
+| 0,005 / 0,18 | 95 % | 93 % | 99 % |
 
 Ces seuils reposent sur des répondants simulés : ils devront être recalibrés avec les réponses
 réelles des premiers utilisateurs (« validation dynamique » de Germann et al., L04).
@@ -204,11 +208,10 @@ adjectifs sont dans `parametres.yaml`. Pas de tendance pour un profil hybride.
 
 - Chaque parti, pris comme répondant, est rattaché à sa propre famille, sans « hybride ».
 - Pouvoir discriminant des questions (η², part des écarts entre partis expliquée par leur
-  famille) : de 0,77 (laïcité, droits et mœurs, défense) à 1 (dépenses publiques).
-- Redondances (corrélation > 0,95 entre deux questions d'un même thème) : retraites / dépenses
-  publiques (0,98), retraites / travail (0,96), dépenses publiques / travail (0,96), impôts des plus riches / travail
-  (0,96), immigration / culture (0,98), transition et
-  énergie / pesticides (0,97). Avec 13 partis très structurés, presque toutes
+  famille) : de 0,79 (droits et mœurs) à 1 (travail).
+- Redondances (corrélation > 0,95 entre deux questions d'un même thème) : sécurité sociale /
+  dépenses publiques (0,98), impôts des plus riches / travail (0,97), immigration / culture
+  (0,98), transition et énergie / pesticides (0,97). Avec 13 partis très structurés, presque toutes
   les questions sont corrélées (König et Jäckle, L08) ; ces questions restent utiles pour les
   répondants, dont les opinions sont moins alignées que celles des partis.
 
