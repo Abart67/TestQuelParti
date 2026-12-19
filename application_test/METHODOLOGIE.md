@@ -128,18 +128,40 @@ Coupures : entre 9 et 6 à gauche, entre 7 et 4 à droite. Aucune correction par
 Le classement est identique au codage existant. Reconquête dépend de la lecture de ses mesures
 sur le chômage (réforme de structure, M = 2, ou paramètres, M = 1, qui la placerait en C).
 
-Hiérarchie des normes (loi El Khomri de 2016, ordonnances de 2017), pour les deux côtés
-fragiles :
-- **Place publique** redonne la priorité aux accords de branche sur les accords d'entreprise
-  (programme 2027, P89). La mesure va vers la gauche et confirme son côté, que la baisse de la
-  CSG rendait incertain. Notée M = 3, elle ne change pas la médiane (M = 2) : PP reste en B
-  (R = 5 ou 6).
-- **Rassemblement national** : en 2017, Marine Le Pen proposait d'abroger la loi El Khomri et de
-  rétablir la primauté de la loi et de l'accord de branche (P90, P91), position non réaffirmée
-  dans les sources de 2024-2026 consultées. Ses mesures vont donc majoritairement vers la gauche
-  (hiérarchie des normes, chômage, minima de branche), mais le sous-indicateur principal, les
-  cotisations (exonération des hausses de salaire), le place à droite : C, cas limite. S'il
-  était à gauche, il serait en B (R ≤ 5).
+Hiérarchie des normes (loi El Khomri de 2016 et ordonnances de 2017, qui donnent la primauté à
+l'accord d'entreprise sur l'accord de branche, notamment pour le temps de travail ; P104 à P106) :
+- **LFI, PCF, ECO** abrogent la loi El Khomri et les ordonnances pour rétablir le principe de
+  faveur (P98, P99). Pour les Écologistes, la mesure ne change pas la médiane (M = 2) : B.
+- **Place publique** redonne la priorité aux accords de branche par la loi ordinaire, sans
+  abrogation en bloc (Acte I, octobre 2026, P93, P94). C'est un retour ciblé (M = 2) qui confirme
+  son côté, que la baisse de la CSG rendait incertain : B, confiance haute.
+- **Rassemblement national** : opposition de principe en 2016-2017 (« la loi et l'accord de
+  branche doivent prévaloir », P102, P103), mais pas d'abrogation dans le programme 2027 (P99,
+  P100) et annonce de la suppression de « milliers de normes inutiles » pour les entreprises
+  (P101). La hiérarchie des normes revient au cadre actuel ; seul le chômage (annulation de la
+  réforme de 2024) va vers la gauche. C, sans ambiguïté sur le côté.
+
+Tableau des positions codées (code par sous-indicateur ; « — » : les sources ne disent rien) :
+
+| Parti | Cotisations | Temps de travail | Contrat et licenciement | Hiérarchie des normes | Chômage | Modalité |
+|---|---|---|---|---|---|---|
+| LO | — | A | A | — | A | A |
+| LFI | — | B | A | A | A | A |
+| PCF | — | A | A | A | A | A |
+| ECO | B | B | B | A | B | B |
+| PP | C | B | B | B | B | B |
+| LFH | — | B | B | B | B | B |
+| REN | C | C | C | C | C | C |
+| HOR | C | C | C | C | C | C |
+| DLF | C | C | C (1) | C | — | C |
+| RN | C | C | C (1) | C | B | C |
+| LR | D | D | D | D | C | D |
+| NE | D | D | D | D | — | D |
+| REC | C | — | D | — | D | D |
+
+(1) La fin de la directive sur les travailleurs détachés (DLF), la priorité nationale et la taxe
+sur l'embauche de travailleurs extra-communautaires (RN) changent le cadre mais portent sur la
+nationalité des salariés, non sur le rapport de force entre salariés et employeurs : hors axe.
 
 ## 2. Calculs
 
