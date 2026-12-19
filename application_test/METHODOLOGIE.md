@@ -18,12 +18,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
   l'autre de l'axe du thème. Quatre modalités par question : c'est le meilleur compromis entre
   finesse et lisibilité sur smartphone, et la réalité des positions l'a permis partout.
 - **Classement par les moyens plutôt que par les buts.** Pour toutes les questions, les
-  modalités sont rangées selon les moyens proposés : A, rupture à gauche (changer le cadre
-  actuel) ; B, statu quo progressiste (agir au sein du cadre actuel pour le réformer, recherche
-  de compromis) ; C, statu quo conservateur (même méthode, orientation à droite) ; D, rupture à
-  droite (changer le cadre actuel). Deux partis qui partagent un objectif sont départagés par la
-  façon de l'atteindre (exemple : Q4, où une même hausse du SMIC passe soit par la hausse des
-  cotisations, soit par leur baisse).
+  modalités vont de la rupture à gauche (A) à la rupture à droite (D), en passant par le statu
+  quo progressiste (B) et le statu quo conservateur (C). Le mécanisme est détaillé en 1.4.
 - **Thèmes inchangés** : Économie et social, Sociétal et culturel, Écologie, Régalien,
   International.
 
@@ -65,6 +61,74 @@ Avis de l'expert UX, appliqué et contrôlé par `scripts/valider.py` :
 - **Lien questions-résultats.** La page Résultats montre les 3 points d'accord et de désaccord
   avec le parti le plus proche ; la page de chaque parti explique son codage (« Pourquoi ce
   codage ? »).
+
+### 1.4 Règle de classement des modalités
+
+**Principe.** Le classement porte avant tout sur les moyens plutôt que sur les buts : deux
+partis qui visent le même objectif sont départagés par la façon d'y parvenir. Exemple : sur Q4,
+une même hausse du SMIC passe soit par la hausse des cotisations patronales, soit par la baisse
+des prélèvements sur les salaires ; le SMIC seul ne permet donc pas de classer.
+
+| Modalité | Groupe | Rapport au cadre actuel |
+|---|---|---|
+| A | Rupture à gauche | Changer le cadre actuel |
+| B | Statu quo progressiste | Agir au sein du cadre pour le réformer, recherche de compromis |
+| C | Statu quo conservateur | Agir au sein du cadre pour le réformer, recherche de compromis |
+| D | Rupture à droite | Changer le cadre actuel |
+
+**Deux indicateurs.** Pour chaque question, chaque parti reçoit :
+
+- une note de **méthode M** (0 maintenir, 1 ajuster des paramètres, 2 réformer une institution
+  en gardant sa structure ou par la négociation, 3 changer le cadre : interdiction générale,
+  création ou suppression d'un système, hiérarchie des normes, Constitution, traité). Elle est
+  **absolue** : le critère est surtout juridique, donc stable. Un parti ayant plusieurs mesures
+  reçoit la **médiane**, pour qu'une mesure isolée ne le fasse pas basculer ;
+- une note d'**objectif O**, **relative** : 0 est le cadre actuel, 3 l'objectif le plus éloigné
+  du cadre parmi les partis du même côté. Juger la radicalité relativement aux autres partis
+  garantit que chaque côté a son pôle, donc des modalités A et D structurées.
+
+**Combinaison.** R = 2 × M + O : les moyens comptent double. Un simple ajustement de paramètres
+n'est jamais une rupture ; une réforme structurelle (M = 2) le devient seulement si son objectif
+est le plus éloigné (O = 3) ; un changement de cadre qui sert à conserver l'existant (M = 3,
+O = 0) reste un statu quo. De chaque côté, la coupure entre rupture et statu quo passe au plus
+grand écart de R entre deux partis voisins, dans la bande de 5 à 8 (à défaut, R ≥ 7). Chaque
+modalité doit compter au moins un parti. Un parti ne change de groupe que si son R franchit la
+coupure d'au moins un point ou sur une nouvelle source (hystérésis) ; un R à un point de la
+coupure est un cas limite.
+
+**Sources.** Les notes reposent sur les sources habituelles (programmes, déclarations,
+comparateurs, presse). Un consensus scientifique et journalistique (au moins deux sources de
+recherche, d'expertise publique ou de presse de référence, indépendantes et d'orientations
+différentes) corrige une note seulement à la marge : quand un parti décrit sa mesure ou le
+cadre de façon nettement contraire à la réalité objective (écart d'au moins deux crans). Le
+cadre de référence est établi par les textes en vigueur, jamais par un parti. Sont exclus du
+consensus les médias sanctionnés par le régulateur pour manquement au pluralisme ou dont
+l'ingérence de l'actionnaire est documentée, quelle que soit leur orientation (à ce jour, le
+groupe Bolloré : CNews, Europe 1, JDD, Paris Match, titres de Prisma Media), et les organes
+liés à un parti. Ce choix s'appuie sur des faits publics (décision du Conseil d'État de février
+2024 sur le pluralisme de CNews, non-renouvellement de la fréquence de C8, grève du JDD en
+2023) ; il est appliqué selon un critère général pour rester neutre entre les camps.
+
+**Exemple : Q4 Travail** (cadre de décembre 2026 : 35 heures légales, primauté de l'accord
+d'entreprise sur les horaires, CDI et barème prud'homal, règles de l'assurance chômage de 2023
+à 2025, allègements généraux de cotisations ; côté décidé par la hausse ou la baisse des
+cotisations).
+
+| Parti | Côté | M | O | R | Modalité |
+|---|---|---|---|---|---|
+| LO, LFI, PCF | gauche | 3 | 3 | 9 | A |
+| ECO | gauche | 2 | 2 | 6 | B |
+| PP, LFH | gauche | 2 | 1 | 5 | B |
+| NE | droite | 3 | 3 | 9 | D |
+| LR, REC | droite | 2 | 3 | 7 | D (cas limites) |
+| HOR | droite | 1 | 2 | 4 | C |
+| REN, DLF, RN | droite | 1 | 1 | 3 | C |
+
+Coupures : entre 9 et 6 à gauche, entre 7 et 4 à droite. Aucune correction par le consensus.
+Le classement est identique au codage existant. Reconquête dépend de la lecture de ses mesures
+sur le chômage (réforme de structure, M = 2, ou paramètres, M = 1, qui la placerait en C) ; le
+côté du RN repose sur le sous-indicateur des cotisations (ses autres mesures vont en partie
+vers la gauche).
 
 ## 2. Calculs
 

@@ -38,7 +38,8 @@ fait dans `donnees/`, jamais dans `app.py`.
 - `moyenne` : position plus ancienne, indirecte ou déduite d'un vote de groupe ;
 - `faible` : position inférée de la ligne du parti, sans déclaration précise.
 Modalité vide = parti sans position : la question est ignorée pour lui.
-Position intermédiaire : `B/C` (deux lettres voisines uniquement).
+Pas de position intermédiaire pour un nouveau codage (une seule lettre, voir la règle générale de
+classement) ; les `B/C` existants sont supprimés lors de la revue de leur question.
 
 **Ajouter une source** : nouvelle ligne dans `sources.csv` avec un id unique (`P..` presse,
 `R..` comparateur, `L..` littérature, `M..` programme), puis la citer dans `positions.csv`.
@@ -70,8 +71,8 @@ une famille sans ancre ou avec deux ancres, proposer à l'utilisateur un nouveau
 ## Règle générale de classement des modalités
 
 Valable pour toutes les questions. **Le classement porte avant tout sur les moyens plutôt que
-sur les buts** : deux partis qui visent le même objectif (hausse des salaires, baisse de
-l'immigration…) sont départagés par la façon d'y parvenir. Les quatre modalités suivent :
+sur les buts** : deux partis qui visent le même objectif sont départagés par la façon d'y
+parvenir. Les noms des groupes servent au codage et ne s'affichent pas dans l'application.
 
 | Modalité | Groupe | Rapport au cadre actuel |
 |---|---|---|
@@ -80,11 +81,61 @@ l'immigration…) sont départagés par la façon d'y parvenir. Les quatre modal
 | C | Statu quo conservateur | Agir au sein du cadre actuel pour le réformer, recherche de compromis |
 | D | Rupture à droite | Changer le cadre actuel |
 
-B et C ont la même méthode (réforme dans le cadre, compromis) ; elles ne se distinguent que par
-l'orientation, à gauche pour B et à droite pour C. A et D se distinguent de B et C par la
-volonté de changer le cadre lui-même (règles, institutions, régime en vigueur), et non par
-l'intensité de l'objectif. Les noms des groupes servent au codage : ils ne s'affichent pas dans
-l'application.
+B et C ont la même méthode et ne diffèrent que par l'orientation (gauche pour B, droite pour C).
+
+### Mécanisme (une question à la fois)
+
+1. **Cadre de référence** : règles, institutions et traités en vigueur à la date du codage
+   (Légifrance), décrits dans la justification de la question. Il est établi par les textes,
+   jamais par un parti.
+2. **Côté** : sens de l'objectif par rapport au cadre (vers le pôle A = gauche, vers le pôle
+   D = droite). Si la question a un sous-indicateur principal (Q4 : hausse ou baisse des
+   cotisations), il décide ; sinon, la majorité des mesures du parti.
+3. **Méthode M (absolue, 0 à 3)** : 0 maintenir ; 1 ajuster des paramètres (taux, seuils,
+   durées, exonérations) ; 2 réformer une institution en gardant sa structure, abroger une
+   réforme récente, ou passer par la négociation et le compromis ; 3 changer le cadre
+   (interdiction générale, création ou suppression d'un système, hiérarchie des normes
+   changée, révision de la Constitution, sortie ou dérogation à un traité).
+   Un parti a plusieurs mesures : **M = médiane** de ses mesures sur la question ; en cas
+   d'égalité entre deux crans, la mesure du sous-indicateur principal départage.
+4. **Objectif O (relatif, 0 à 3, de chaque côté)** : 0 = le cadre actuel ; 3 = l'objectif le plus
+   éloigné du cadre parmi les partis de ce côté ; 1 et 2 = tiers de l'intervalle.
+5. **Note R = 2 × M + O** (0 à 9). Les moyens comptent double.
+6. **Coupure rupture / statu quo, de chaque côté** : au plus grand écart de R entre deux partis
+   voisins, si la coupure tombe entre 5 et 8 ; sans écart net dans cette bande, coupure à 7
+   (R ≥ 7 = rupture). Égalité de deux écarts : la coupure la plus proche de 7. Deux partis à
+   égalité de R restent dans le même groupe.
+7. **Contrôle de structure** : chacune des 4 modalités compte au moins un parti. Si un côté
+   compte moins de deux partis, la ligne B/C passe à la médiane des 13 partis au lieu du cadre ;
+   le signaler dans la justification.
+8. **Stabilité** :
+   - un parti change de groupe seulement si son R franchit la coupure d'au moins un point, ou
+     sur une nouvelle source ;
+   - R à un point de la coupure = cas limite, confiance au plus « moyenne », à signaler à
+     l'utilisateur ;
+   - une seule lettre par parti : pas de position intermédiaire.
+
+### Sources
+
+- **Notes M et O** : sources habituelles (programmes, déclarations datées, comparateurs,
+  presse), dans l'ordre de préférence de la section « Ajouter une source ».
+- **Correction par le consensus, à la marge** : seulement si un parti décrit sa mesure ou le
+  cadre de façon nettement contraire à la réalité objective (exemple fictif : présenter la
+  sortie des 35 heures comme un simple ajustement). Déclenchement : écart d'au moins deux crans
+  sur M ou O entre l'auto-description et au moins deux sources de niveau 1 ou 2, indépendantes,
+  d'orientations différentes et convergentes. Effet : la note s'aligne sur ce consensus,
+  la justification le signale, confiance « moyenne ». Un écart d'un cran ne déclenche rien.
+- **Niveaux** : 1 = recherche et expertise publique (CHES, Manifesto Project, Cevipof, articles
+  universitaires, COR, Cour des comptes, OFCE, IPP, Conseil d'État, Conseil constitutionnel,
+  constitutionnalistes) ; 2 = presse de référence et vérification des faits, d'orientations
+  différentes (AFP, Le Monde, Le Figaro, Les Échos, Libération, La Croix, L'Opinion, franceinfo,
+  Public Sénat, LCP…) ; 3 = comparateurs (faits seulement) ; 4 = partis et programmes (faits
+  sur le parti lui-même).
+- **Exclus du consensus** : médias sanctionnés par le régulateur pour manquement au pluralisme
+  ou dont l'ingérence de l'actionnaire est documentée, quelle que soit leur orientation (à ce
+  jour : groupe Bolloré, dont CNews, Europe 1, JDD, Paris Match, titres de Prisma Media comme
+  Capital), et organes de presse liés à un parti. Pour les faits, leur préférer une source
+  équivalente quand elle existe.
 
 ## Règles de neutralité
 
