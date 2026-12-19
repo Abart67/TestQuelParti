@@ -35,6 +35,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Remplacée | Dépenses publiques et dette → Intervention de l'État (Q3) | Périmètre du public et du privé : infrastructures de transport, banques et épargne, entreprises publiques, gestion des services (régie ou délégation). Quatre indicateurs, notés selon la section 1.4. LFH en C (S = +1,33, cas limite). Sources ajoutées P111-P117. |
 | Renommées | Fiscalité (Q1), Retraite (Q2) | « Financement du budget » devient « Fiscalité » et « Sécurité sociale » devient « Retraite » : titres plus directs pour le thème Économie (Travail, Retraite, Intervention de l'État, Fiscalité). |
 | Remplacée | Culture et audiovisuel public → Médias et information (Q8) | La question porte désormais sur l'information : audiovisuel public, propriété des médias et concentration, aides à la presse, gouvernance éditoriale et régulation. Le volet culture (intermittence, patrimoine) est retiré. Quatre indicateurs, notés selon la section 1.4. Recodage : ECO de A à B, PP de A/B à B, REN et HOR de B à C, LR de B/C à C, NE de C à D (cas limite) ; fin des positions intermédiaires. Sources ajoutées P128-P141. |
+| Révisée | Immigration (Q5) | Quatre indicateurs (entrée, séjour et éloignement ; nationalité ; égalité des droits ; intégration et laïcité), notés selon la section 1.4. Cadre de référence : loi de 2024 dans sa version issue de la décision du Conseil constitutionnel (regroupement familial à 18 mois, pas de condition générale de résidence pour les prestations). Libellés réécrits. Recodage : ECO de A à B, LFH de B/C à C, LR de C/D à D ; fin des positions intermédiaires. Sources ajoutées P142-P162. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -327,6 +328,46 @@ un cas limite : son S est exactement sur le seuil de D (−2,25) ; la cession de
 - **Sources** : pour LO et DLF, les programmes publiés en décembre 2026 ne détaillent pas les
   quatre indicateurs ; leurs notes reposent sur leurs positions doctrinales recensées
   (confiance « faible »). L'OJIM, observatoire marqué politiquement, n'est pas retenu.
+
+**Exemple : Q5 Immigration** (cadre de fin 2026 : CESEDA et loi du 26 janvier 2024 dans sa
+version issue de la décision du Conseil constitutionnel n° 2023-863 DC (P142, P143) : contrat
+d'engagement républicain et niveau de français pour les titres de séjour, régularisation au cas
+par cas dans les métiers en tension, regroupement familial après 18 mois de résidence (le passage
+à 24 mois a été censuré), pas de condition générale de résidence pour les prestations non
+contributives (la condition de 5 ans a été censurée ; restent 5 ans de titre de séjour pour le
+RSA et 10 ans pour l'ASPA), AME maintenue ; nationalité acquise à 18 ans par le droit du sol
+avec 5 ans de résidence depuis 11 ans, droit du sol restreint à Mayotte (lois de 2018 et 2025),
+naturalisation après 5 ans ; lois de 1905, 2004, 2010 et 2021). Axe : + accueil ouvert et
+égalité des droits ; − fermeture, préférence nationale et assimilation. Indicateurs :
+(1) entrée, séjour et éloignement ; (2) accès à la nationalité ; (3) égalité des droits
+sociaux, civiques et professionnels ; (4) modèle d'intégration, laïcité et identité nationale.
+
+| Parti | Entrée et séjour | Nationalité | Égalité des droits | Intégration et laïcité | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| LFI | 3 / +3 | 3 / +3 | 3 / +3 | 2 / +3 | 2,75 | +3,00 | +5,75 | A |
+| PCF | 2 / +3 | 3 / +3 | 3 / +3 | 2 / +2 | 2,50 | +2,75 | +5,04 | A |
+| ECO | 2 / +2 | 2 / +2 | 2 / +2 | 2 / +2 | 2,00 | +2,00 | +3,33 | B |
+| PP | 2 / +2 | 1 / +1 | 2 / +2 | 1 / +1 | 1,50 | +1,50 | +2,25 | B |
+| LFH | 1 / −1 | 0 / 0 | 1 / +1 | 1 / 0 | 0,75 | 0,00 | 0,00 | C |
+| REN | 2 / −2 | 0 / 0 | 0 / 0 | 0 / 0 | 0,50 | −0,50 | −0,58 | C |
+| HOR | 2 / −2 | 1 / −1 | 1 / −1 | 0 / 0 | 1,00 | −1,00 | −1,33 | C |
+| RN | 2 / −2 | 2 / −2 | 3 / −2 | 1 / −1 | 2,00 | −1,75 | −2,92 | D |
+| DLF | 2 / −2 | 3 / −2 | 2 / −2 | 1 / −1 | 2,00 | −1,75 | −2,92 | D |
+| LR | 2 / −2 | 3 / −3 | 2 / −2 | 2 / −2 | 2,25 | −2,25 | −3,94 | D |
+| NE | 3 / −3 | 3 / −3 | 2 / −2 | 2 / −2 | 2,50 | −2,50 | −4,58 | D |
+| REC | 3 / −3 | 3 / −3 | 3 / −3 | 2 / −2 | 2,75 | −2,75 | −5,27 | D |
+
+Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas, aucun cas limite.
+Lecture :
+- **La modalité C** garde le droit du sol, l'AME et la loi de 1905 et resserre seulement le
+  pilotage des flux (quotas votés au Parlement, immigration par points, regroupement familial
+  encadré) : LFH, REN, HOR.
+- **La modalité D** change structurellement le cadre : fin du droit du sol, suppression ou
+  remplacement de l'AME, préférence nationale, expulsions systématiques.
+- **Recoupement avec Q6** : l'indicateur 4 (laïcité et intégration) touche au même sujet que Q6
+  « Laïcité et voile ». Sans lui, les 13 partis restent dans la même modalité ; il est gardé.
+- **Sources** : WikiGlucksmann, site qui semble lié au candidat, n'est pas retenu.
 
 ## 2. Calculs
 

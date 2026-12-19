@@ -169,28 +169,37 @@ questions:
     question: Quelle politique d'immigration la France doit-elle mener ?
     modalites:
       A:
-        libelle: Ouvrir largement (régularisations, mêmes droits pour tous les résidents)
+        libelle: Régulariser tous les sans-papiers, rétablir le droit du sol dès la naissance, accorder le droit de vote local et accueillir
         detail: >-
-          Faciliter les voies légales d'entrée, régulariser les sans-papiers qui travaillent ou
-          étudient, garantir l'égalité des droits sociaux et accorder le droit de vote local aux
-          étrangers.
+          L'objectif est d'ouvrir l'accueil et d'établir l'égalité complète des droits entre
+          Français et étrangers. Ces partis proposent la régularisation générale des sans-papiers,
+          la fermeture des centres de rétention, le retour du droit du sol automatique dès la
+          naissance, le droit de vote des étrangers aux élections locales et une application souple
+          de la laïcité.
       B:
-        libelle: Accueillir dignement et régulariser au cas par cas
+        libelle: Régulariser les travailleurs sans-papiers, garantir le droit du sol et les aides sociales sans délai, et organiser l'accueil
         detail: >-
-          Garantir le droit d'asile et l'aide médicale d'État, régulariser les travailleurs des
-          métiers en tension, investir dans l'apprentissage du français et l'insertion.
+          Ce positionnement renforce les droits et l'accompagnement des personnes étrangères sans
+          prôner l'ouverture totale des frontières. Il repose sur l'abrogation des restrictions de
+          2024 en vigueur, la régularisation des travailleurs sans-papiers, le maintien du droit du
+          sol, l'accès garanti à l'aide médicale et aux prestations sociales sans délai de carence,
+          et des cours de langue dès l'arrivée.
       C:
-        libelle: Réduire (regroupement familial limité, expulsions effectives) et choisir selon les besoins économiques (quotas)
+        libelle: Garder le droit du sol et l'aide médicale actuels, tout en réduisant et encadrant l'immigration par des quotas ou plafonds
         detail: >-
-          Fixer des quotas votés par le Parlement selon les besoins économiques, réduire fortement le regroupement familial,
-          conditionner les titres de séjour à l'intégration et exécuter les obligations de
-          quitter le territoire.
+          Ce groupe conserve les grands piliers du droit actuel : il refuse de supprimer le droit du
+          sol sur l'Hexagone et maintient le principe de l'Aide médicale de l'État ainsi que la loi
+          de 1905. En parallèle, il resserre le pilotage administratif et économique des flux
+          migratoires par des quotas ou plafonds annuels votés au Parlement et un encadrement du
+          regroupement familial.
       D:
-        libelle: Réduire drastiquement et réserver certains droits aux Français (« Préférence nationale »)
+        libelle: Supprimer le droit du sol et l'aide médicale, réserver les aides et emplois aux Français, expulser et imposer l'assimilation
         detail: >-
-          « Préférence nationale » pour certaines aides et le logement social, suppression du droit
-          du sol et de l'aide médicale d'État, révision de la Constitution par référendum, voire
-          organisation du départ d'étrangers (« remigration »).
+          Cette position transforme radicalement le droit des étrangers pour réduire l'immigration
+          et affirmer l'identité nationale. Le socle commun prévoit la fin du droit du sol, le
+          remplacement ou la suppression de l'Aide médicale de l'État, la priorité nationale ou de
+          longs délais d'attente pour les aides sociales, l'expulsion systématique et une laïcité
+          élargie.
 
   - id: Q6
     theme: soc
