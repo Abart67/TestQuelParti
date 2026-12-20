@@ -393,27 +393,31 @@ questions:
     question: Comment la justice doit-elle sanctionner la délinquance ?
     modalites:
       A:
-        libelle: Moins de prison, agir d'abord sur les causes sociales de la délinquance
+        libelle: Interdire les peines de prison de moins de 3 mois, fermer des prisons, remplacer les centres éducatifs fermés par des éducateurs
         detail: >-
-          Réduire fortement le recours à la prison, jugée inefficace et inégalitaire, et agir en
-          priorité sur le logement, l'emploi et l'éducation.
+          Rompre avec le cadre en vigueur : interdire les peines de prison de moins de 3 mois (la
+          règle actuelle interdit celles d'un mois ou moins), fermer des prisons et remplacer les
+          centres éducatifs fermés par des éducateurs en milieu ouvert, comme dans la justice des
+          mineurs d'avant 2021.
       B:
-        libelle: Développer les peines alternatives et limiter la surpopulation carcérale
+        libelle: Plafonner les détenus aux places, développer TIG et probation, aménager les peines de moins de 6 mois (bracelet électronique)
         detail: >-
-          Travaux d'intérêt général, justice restaurative, fin des courtes peines de prison et
-          mécanisme limitant le nombre de détenus plutôt que de construire des prisons.
+          Réformer dans le cadre actuel : mécanisme limitant le nombre de détenus au nombre de
+          places plutôt que construire des prisons, travaux d'intérêt général, probation et
+          justice restaurative, aménagement des peines de moins de six mois (bracelet) et excuse
+          de minorité maintenue.
       C:
-        libelle: Faire exécuter vraiment les peines, avec plus de moyens pour la justice
+        libelle: Faire exécuter toutes les peines prononcées (fin des aménagements automatiques, juge de l'application des peines supprimé)
         detail: >-
-          Recruter des magistrats, exécuter rapidement les peines prononcées, créer des
-          structures adaptées (centres éducatifs, courtes peines encadrées) et renforcer la
-          réinsertion.
+          Exécuter toute peine prononcée : supprimer le juge de l'application des peines et les
+          aménagements automatiques, sans changer le barème des peines, avec plus de magistrats
+          pour juger plus vite.
       D:
-        libelle: Durcir fortement (peines planchers, majorité pénale abaissée, plus de prisons)
+        libelle: Rétablir les peines planchers, prison dès le premier délit, majorité pénale abaissée, des dizaines de milliers de places de prison
         detail: >-
-          Peines minimales obligatoires, perpétuité réelle, majorité pénale à 15 ou 16 ans,
-          suppression des réductions de peine automatiques et construction massive de places de
-          prison.
+          Changer le barème de la peine : peines minimales obligatoires, prison dès le premier
+          délit, perpétuité réelle, majorité pénale à 15 ou 16 ans, fin de l'excuse de minorité
+          et construction de dizaines de milliers de places de prison.
 
   - id: Q12
     theme: reg

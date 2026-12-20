@@ -41,6 +41,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Ajoutée | Culture (Q6) | Mesure la dimension culturelle du clivage gauche-droite, à la demande de l'utilisateur. Quatre indicateurs (héritage et identité ; arbitrage budgétaire entre création et patrimoine ; œuvres à thèmes critiques ; langue), notés selon la section 1.4, avec un étalonnage par pôle (le ±3 de chaque indicateur est la proposition la plus avancée de chaque camp). Classement : LFI en A ; ECO, PCF, LO, PP et LFH en B ; REN et HOR en C ; LR, NE, RN, DLF et REC en D. Cas limites : LFH (B) et LR (D). L'école, d'abord retenue comme troisième indicateur, relèvera d'une autre question. Sources ajoutées P210-P555. Le questionnaire repasse à 15 questions. |
 | Reformulée | Immigration (Q5) | Libellé de B réécrit pour mieux le distinguer de A : « Régulariser sur critères (travail, ancienneté), autoriser les demandeurs d'asile à travailler, proposer des cours de français » (A garde la régularisation générale, le droit du sol dès la naissance et le droit de vote local). Codage inchangé. |
 | Révisée | Sécurité (Q12) | Remplace « Police et surveillance ». Question : « Quelle priorité pour la sécurité ? ». Trois indicateurs pondérés (doctrine et moyens 1, usage de la force 1, surveillance 0,75) et un ajustement pour le contrôle de la police (IGPN), notés selon la section 1.4 au cadre du 20 décembre 2026 (présomption d'usage légitime de l'arme et loi Ripost en vigueur). Classement : LO, LFI et ECO en A ; PCF et PP en B ; LFH, REN et HOR en C ; NE, DLF, LR, REC et RN en D. Fin des positions intermédiaires (PCF, ECO, REN, HOR, NE). Sources ajoutées P556-P851. |
+| Révisée | Prisons et sanctions (Q11) | Question : « Comment la justice doit-elle sanctionner la délinquance ? ». Cinq indicateurs pondérés (réponse pénale et alternatives 1 ; sévérité des peines 1 ; exécution et aménagements 0,5 ; prison et détention 0,75 ; mineurs 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec un étalonnage par pôle de M et de O. Classement par type de levier : A (interdire les courtes peines, fermer des prisons) pour LO et LFI ; B (plafond de détenus, alternatives) pour ECO, PCF et PP ; C (faire exécuter les peines prononcées) pour LFH et REN ; D (durcir le barème, construire des places) pour HOR, NE, DLF, LR, RN et REC. Fin des positions intermédiaires (LFI, REN). PP reste en B par un ajustement de +0,5. Sources ajoutées P857-P1026. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -609,6 +610,75 @@ aucune modalité vide, aucun cas limite. Lecture :
 - Un premier codage, au cadre du 31 décembre 2025 (avant la loi), donnait D à sept partis et
   laissait B presque vide ; le cadre du droit en vigueur, retenu par l'utilisateur, distingue
   l'opposition à la réforme de son soutien.
+
+**Exemple : Q11 Prisons et sanctions** (cadre au 20 décembre 2026 : loi du 23 mars 2019, qui
+interdit la peine de prison ferme d'un mois ou moins et aménage en principe les peines jusqu'à six
+mois ; peines planchers supprimées en 2014 ; réductions de peine liées aux efforts du détenu
+depuis la loi de décembre 2021 ; code de la justice pénale des mineurs en vigueur depuis le
+30 septembre 2021, loi Attal du 23 juin 2025 en partie censurée par la décision 2025-886 DC ;
+91 511 détenus au 1er novembre 2026, densité de 144,3 %). Les textes de la niche du groupe LR du
+26 novembre 2026 (peines planchers dès la première condamnation, responsabilité pénale à 16 ans)
+ont été retirés avant l'examen des amendements : aucun vote ne fonde de note. Une proposition de
+loi RN-UDR sur les peines planchers a été rejetée au Sénat le 10 décembre 2026 (326 voix contre
+18). Axe : + prévention et peines alternatives, − exécution, prison et peines planchers. Les
+quatre groupes suivent le type de levier :
+- **A** : interdire les courtes peines de prison, fermer des prisons, remplacer les centres
+  éducatifs fermés par des éducateurs ;
+- **B** : plafonner le nombre de détenus, développer TIG, probation et justice restaurative, dans
+  le cadre de la loi de 2019 ;
+- **C** : faire exécuter toutes les peines prononcées (fin des aménagements automatiques, juge de
+  l'application des peines supprimé), sans changer le barème ;
+- **D** : durcir le barème (peines planchers, prison dès le premier délit, majorité pénale
+  abaissée) et construire des dizaines de milliers de places.
+
+Indicateurs et poids : réponse pénale et alternatives (1) ; sévérité des peines (1) ; exécution
+et aménagements (0,5) ; prison et détention (0,75) ; mineurs (1). Le poids de 0,5 sur
+l'exécution fait de ce levier un marqueur intermédiaire plutôt que de durcissement ; ce choix
+favorise légèrement les partis dont la ligne est « exécuter sans durcir le barème » (LFH, REN).
+Hors champ : juges, indépendance du parquet, fouilles et régimes d'exception (question sur
+l'autorité de l'État), police (Q12), expulsion des détenus étrangers (Q5).
+
+**Étalonnage par pôle de M et de O** (choisi pour cette question, comme en Q6) : sur chaque
+indicateur, la proposition la plus avancée de chaque camp vaut 3 pour M et ±3 pour O. À gauche,
+ce sont la régulation carcérale contraignante et le retour à la justice des mineurs d'avant 2021 ;
+à droite, les propositions de DLF et de REC. Sans cet étalonnage, les mesures de gauche
+(aménagements, plafond de détenus) obtiennent un M plus bas que les mesures de droite
+(abrogation, révision constitutionnelle) à conviction égale, et seule LO atteignait A. L'étalonnage
+joue sur le classement d'un camp ; il est signalé comme tel.
+
+| Parti | Réponse pénale | Sévérité | Exécution | Prison | Mineurs | M̄ | Ō | Aj. | S | Modalité |
+|---|---|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3 | 3 / +3 | 3 / +3* | 3 / +3 | 3 / +3 | 3,00 | +3,00 | 0 | +6,00 | A |
+| LFI | 2 / +3 | 0 / +2 | 2 / +2 | 3 / +3 | 3 / +3 | 1,94 | +2,65 | 0 | +4,36 | A |
+| ECO | 2 / +3 | 0 / +1* | 3 / +3 | 3 / +3 | 2 / +2 | 1,82 | +2,29 | 0 | +3,69 | B |
+| PCF | 1 / +2 | 0 / +1 | 1 / +2 | 2 / +2 | 2 / +2 | 1,18 | +1,76 | 0 | +2,46 | B |
+| PP | 1 / +2 | 0 / +1* | 0 / 0* | 1 / +1 | 0 / +1* | 0,41 | +1,12 | +0,5 | +1,84 | B |
+| LFH | 1 / −1 | 0 / 0* | 1 / −1 | 1 / +1* | 1 / +1* | 0,76 | +0,06 | 0 | +0,07 | C |
+| REN | 1 / −1* | 1 / −1 | 2 / −3 | 0 / −1* | 2 / −2 | 1,18 | −1,47 | 0 | −2,05 | C (cas limite) |
+| HOR | 2 / −2 | 2 / −1 | 2 / −3 | 1 / −2 | 1 / −1 | 1,59 | −1,65 | 0 | −2,52 | D |
+| NE | 2 / −2 | 2 / −2 | 2 / −2 | 1 / −2 | 3 / −3 | 2,06 | −2,24 | 0 | −3,77 | D |
+| RN | 2 / −2 | 2 / −3 | 2 / −2 | 1 / −2 | 3 / −3 | 2,06 | −2,47 | 0 | −4,17 | D |
+| REC | 2 / −2* | 2 / −3 | 3 / −3 | 2 / −3 | 3 / −3 | 2,35 | −2,76 | 0 | −4,93 | D |
+| LR | 2 / −2 | 3 / −3 | 3 / −3 | 1 / −3 | 3 / −3 | 2,41 | −2,76 | 0 | −4,99 | D |
+| DLF | 3 / −3 | 3 / −3 | 2 / −2 | 2 / −3 | 3 / −3 | 2,71 | −2,88 | 0 | −5,48 | D |
+
+\* note imputée : pour LO, la non-reconnaissance des institutions répressives vaut, sur décision
+de l'utilisateur, 3 pour l'objectif et les moyens, comme en Q12 ; pour ECO, PP, LFH, REN et REC,
+l'absence de texte précis a conduit à imputer la note à partir des positions établies du parti.
+Ajustement de PP : +0,5 (justice restaurative, TIG et lutte contre la surpopulation établis par
+l'Acte I du 15 octobre 2026, sans texte précis sur les peines). Niveau 1 : aucune modalité vide ;
+seul REN est un cas limite (0,20 du seuil de D). Lecture :
+- **A et B** défendent tous deux des alternatives à la prison ; A s'en distingue par l'interdiction
+  des courtes peines (amendements LFI de mars et avril 2026), le retour à la justice des
+  mineurs d'avant 2021 et l'arrêt des centres éducatifs fermés (plan Enfance du 19 novembre 2026).
+- **C** : REN et LFH veulent exécuter les peines prononcées (suppression du juge de l'application
+  des peines pour REN, « plus de peine sans exécution » pour LFH) sans peines planchers.
+- **D** : les peines planchers de HOR visent les violences graves et les atteintes aux
+  dépositaires de l'autorité publique, sans règle de récidive, d'où une note de sévérité plus basse
+  que celles de LR, NE, DLF, RN et REC. HOR reste en D par ses 30 000 places et la suppression du
+  juge de l'application des peines. DLF vise l'ordonnance de 1945, déjà remplacée en 2021.
+- Un premier classement par seuils sur S, sans étalonnage, donnait LO seule en A, LFH seule en C
+  et sept partis en D, sans correspondre à la doctrine ; il a été écarté.
 
 ## 2. Calculs
 
