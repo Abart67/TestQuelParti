@@ -58,6 +58,11 @@ En cas de doute, ces fichiers priment sur ce skill.
    **Ajustement d'arbitrage** : indicateur générique de chaque question, de −1 à +1, 0 par défaut,
    ajouté à Ō (hors moyennes) sur décision explicite de l'utilisateur (`aj=+0,5` dans le fichier de
    notes) ; l'inscrire dans la justification du parti avec son motif.
+   **Pondération des indicateurs** : poids de chaque indicateur (1 par défaut), fixés par
+   l'utilisateur question par question ; ligne `poids: 1 1 0,75` en tête du fichier de notes ;
+   M̄ et Ō deviennent des moyennes pondérées. Demander les poids pour chaque nouvelle question,
+   les rappeler dans le tableau de synthèse, et ne pas modifier ceux des questions déjà révisées
+   sans instruction.
 5. **Synthèse au gabarit** (METHODOLOGIE § 1.4) : axe et indicateurs ; cadre avec liens ;
    tableau M/O, M̄, Ō, S, niveau 1 puis 2, confiance ; justification par parti avec identifiants
    de sources ; écarts avec la version précédente ou la fiche externe (affirmations sans lien

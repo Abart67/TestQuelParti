@@ -113,7 +113,11 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
      sortie de l'emploi, niveau de fixation de la norme, contrôle des décisions économiques et de
      la rupture).
 4. **Moyennes** M̄ et Ō sur les indicateurs renseignés (« — » : les sources ne disent rien,
-   indicateur ignoré pour ce parti).
+   indicateur ignoré pour ce parti). **Pondération** : chaque indicateur a un poids (1 par défaut,
+   fixé par l'utilisateur question par question, par exemple 1 ; 1 ; 0,75) ; M̄ et Ō sont alors
+   des moyennes pondérées, Σ(poids × note) / Σ(poids des indicateurs renseignés). Les poids
+   valent pour tous les partis d'une question et sont inscrits dans son exemple de
+   `METHODOLOGIE.md`.
 5. **Note globale S = (Ō + ajustement) × (1 + M̄ / 3)**, de −6 à +6 : l'objectif donne la direction
    et l'ampleur, la méthode l'amplifie (jusqu'à doubler pour des outils de rupture). Un objectif nul donne
    S = 0 (statu quo) quel que soit l'outil.

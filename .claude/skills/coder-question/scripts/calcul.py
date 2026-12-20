@@ -6,6 +6,8 @@ Entrée : un fichier texte, une ligne par parti, champs séparés par des espace
   - une note imputée finit par « * » (ex. 1/+2*) ;
   - « — » ou « - » : rien dans les sources (exclu des moyennes) ;
   - « aj=+0,5 » (ou « aj=-1 ») : ajustement d'arbitrage, de −1 à +1 (0 par défaut), ajouté à Ō ;
+  - une ligne « poids: 1 1 0,75 » (un poids par indicateur, dans l'ordre des colonnes, 1 par défaut) :
+    M̄ et Ō deviennent des moyennes pondérées, Σ(poids × note) / Σ(poids des indicateurs renseignés) ;
   - lignes vides et lignes commençant par « # » ignorées.
 Exemple :
     LFI 2/+3 2/+3 2/+2 1/+1
@@ -26,12 +28,17 @@ ORDRE = "ABCD"
 
 
 def lire(chemin):
-    partis = []
+    partis, poids = [], []
     for ligne in open(chemin, encoding="utf-8"):
         ligne = ligne.strip()
         if not ligne or ligne.startswith("#"):
             continue
         champs = ligne.split()
+        if champs[0].lower().rstrip(":") == "poids":
+            poids = [float(c.replace(",", ".")) for c in champs[1:]]
+            if any(w <= 0 for w in poids):
+                sys.exit("poids : chaque poids doit être strictement positif")
+            continue
         sigle, notes, aj = champs[0], [], 0.0
         for c in champs[1:]:
             if c.lower().startswith("aj="):
@@ -46,7 +53,7 @@ def lire(chemin):
             m, o = c.rstrip("*").replace("−", "-").split("/")
             notes.append((int(m), int(o), imp))
         partis.append((sigle, notes, aj))
-    return partis
+    return partis, poids
 
 
 def niveau1(s):
@@ -102,14 +109,17 @@ def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     res = []
-    for sigle, notes, aj in lire(sys.argv[1]):
+    partis, poids = lire(sys.argv[1])
+    for sigle, notes, aj in partis:
+        w = [poids[i] if i < len(poids) else 1.0 for i in range(len(notes))]
         ok = [n for n in notes if n is not None]
+        wok = [w[i] for i, n in enumerate(notes) if n is not None]
         if not ok:
             res.append({"sigle": sigle, "notes": notes, "S": 0.0, "Mb": 0.0, "Ob": 0.0,
                         "mod1": "C", "vide": True, "imp": 0, "n": 0, "aj": aj})
             continue
-        mb = sum(n[0] for n in ok) / len(ok)
-        ob = sum(n[1] for n in ok) / len(ok)
+        mb = sum(wi * n[0] for wi, n in zip(wok, ok)) / sum(wok)
+        ob = sum(wi * n[1] for wi, n in zip(wok, ok)) / sum(wok)
         s = max(-3.0, min(3.0, ob + aj)) * (1 + mb / 3)
         res.append({"sigle": sigle, "notes": notes, "Mb": mb, "Ob": ob, "S": s, "aj": aj,
                     "mod1": niveau1(round(s, 6)), "vide": False,
@@ -142,6 +152,8 @@ def main():
         m2 = r["mod2"] + (", cas limite (niveau 2)" if r["deplace"] else "")
         print("| " + " | ".join([r["sigle"]] + cells + [fmt(r["Mb"], False), fmt(r["Ob"])] + ([fmt(r["aj"])] if avec_aj else []) + [fmt(r["S"]), m1, m2, plafond]) + " |")
     print()
+    if poids:
+        print("Poids des indicateurs : " + " ; ".join(f"Ind. {i + 1} = {fmt(x, False)}" for i, x in enumerate(poids)))
     for k in ORDRE:
         print(f"{k} : " + ", ".join(r["sigle"] for r in res if r["mod2"] == k))
 

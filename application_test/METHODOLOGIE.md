@@ -123,6 +123,15 @@ s'applique que sur décision explicite de l'utilisateur, pour tenir compte d'un 
 indicateurs ne saisissent pas. Tout ajustement non nul est inscrit dans la justification du parti
 (« Ajustement : −0,5 (motif) ») et dans le tableau de la question ; sans mention, il vaut 0.
 
+**Pondération des indicateurs.** Chaque indicateur d'une question porte un poids, **1 par défaut**,
+fixé par l'utilisateur pour cette question (par exemple 1 ; 1 ; 0,75 pour doctrine, force,
+surveillance). M̄ et Ō sont des moyennes pondérées : M̄ = Σ(poids × M) / Σ(poids des indicateurs
+renseignés), et de même pour Ō. Un indicateur sans source (« — ») sort du numérateur et du
+dénominateur. Les poids sont identiques pour tous les partis d'une question. Une question sans
+poids indiqué garde des poids égaux à 1, donc le calcul des questions déjà révisées ne change
+pas tant que l'utilisateur ne fixe pas de poids pour elles. Le script `calcul.py` les lit sur une
+ligne `poids: 1 1 0,75`.
+
 Grille de O pour Q4 :
 
 | O | Palier | Exemples |
