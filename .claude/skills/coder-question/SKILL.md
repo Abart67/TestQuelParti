@@ -50,7 +50,9 @@ En cas de doute, ces fichiers priment sur ce skill.
    2 refonte large, 3 rupture constitutionnelle / abrogation / interdiction) et O (−3 à +3 ;
    ±1 paramétrique, ±2 structurel, ±3 paradigme, relatif aux propositions les plus radicales
    effectivement défendues). « — » si les sources ne disent rien et qu'aucune imputation n'est
-   vraisemblable. Calcul : écrire les notes dans un fichier texte puis
+   vraisemblable. O mesure la radicalité des représentations idéologiques et des valeurs, M
+   l'outil : les déclarations des responsables (discours, tribunes, réseaux sociaux) renseignent
+   O même sans mesure (déclaration sans proposition : 0 / ±1). Calcul : écrire les notes dans un fichier texte puis
    `python3 .claude/skills/coder-question/scripts/calcul.py notes.txt`
    (format et seuils dans l'en-tête du script).
 5. **Synthèse au gabarit** (METHODOLOGIE § 1.4) : axe et indicateurs ; cadre avec liens ;
