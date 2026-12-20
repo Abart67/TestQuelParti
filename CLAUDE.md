@@ -38,6 +38,16 @@ consulté avant toute recherche.
   des indicateurs sont imputés). Une imputation cède dès qu'une source directe la contredit.
   Détail dans `application_test/METHODOLOGIE.md` § 1.4.
 
+- **Toujours une position** : chaque parti reçoit une modalité, par ordre de priorité : programme
+  sourcé, puis prises de position publiques, sinon imputation argumentée (vote du groupe
+  parlementaire, déduction, corrélation), avec un niveau de confiance. Les scrutins publics
+  (open data de l'Assemblée et du Sénat, CLAIR.vote) servent à imputer quand les sources manquent.
+- **Pas de singleton** : aucune modalité ne garde un seul parti ; chercher le médoïde, comparer
+  des algorithmes de classification et soumettre les alternatives à l'utilisateur
+  (`application_test/METHODOLOGIE.md` § 1.4).
+- **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
+  questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
+
 ## Méthode de recherche et de synthèse (instruction globale)
 
 1. **Partir de la base** : filtrer `sources.csv` sur les colonnes `questions` et `partis`, dresser

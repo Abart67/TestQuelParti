@@ -135,6 +135,11 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
      droite) et la modalité C garde le parti le plus proche de S = 0. Tout parti déplacé par le
      niveau 2 est un cas limite relatif, signalé à l'utilisateur avec une confiance au plus
      « moyenne ».
+   - **Pas de singleton** : aucune modalité ne garde un seul parti. Chercher les partis les plus
+     proches (médoïde, distance sur les notes M/O pondérées), comparer plusieurs algorithmes de
+     classification (Jenks sur S, hiérarchique, k-médoïdes avec au moins deux partis par groupe)
+     et **toujours soumettre les découpages possibles à l'utilisateur**. Voir
+     `METHODOLOGIE.md` § 1.4.
 7. **Stabilité** :
    - cas limite : parti à moins de 0,25 d'un seuil du niveau 1, ou déplacé par le niveau 2 ;
      confiance au plus « moyenne », à signaler ;

@@ -42,6 +42,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Reformulée | Immigration (Q5) | Libellé de B réécrit pour mieux le distinguer de A : « Régulariser sur critères (travail, ancienneté), autoriser les demandeurs d'asile à travailler, proposer des cours de français » (A garde la régularisation générale, le droit du sol dès la naissance et le droit de vote local). Codage inchangé. |
 | Révisée | Sécurité (Q12) | Remplace « Police et surveillance ». Question : « Quelle priorité pour la sécurité ? ». Trois indicateurs pondérés (doctrine et moyens 1, usage de la force 1, surveillance 0,75) et un ajustement pour le contrôle de la police (IGPN), notés selon la section 1.4 au cadre du 20 décembre 2026 (présomption d'usage légitime de l'arme et loi Ripost en vigueur). Classement : LO, LFI et ECO en A ; PCF et PP en B ; LFH, REN et HOR en C ; NE, DLF, LR, REC et RN en D. Fin des positions intermédiaires (PCF, ECO, REN, HOR, NE). Sources ajoutées P556-P851. |
 | Révisée | Prisons et sanctions (Q11) | Question : « Comment la justice doit-elle sanctionner la délinquance ? ». Cinq indicateurs pondérés (réponse pénale et alternatives 1 ; sévérité des peines 1 ; exécution et aménagements 0,5 ; prison et détention 0,75 ; mineurs 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec un étalonnage par pôle de M et de O. Classement par type de levier : A (interdire les courtes peines, fermer des prisons) pour LO et LFI ; B (plafond de détenus, alternatives) pour ECO, PCF et PP ; C (faire exécuter les peines prononcées) pour LFH et REN ; D (durcir le barème, construire des places) pour HOR, NE, DLF, LR, RN et REC. Fin des positions intermédiaires (LFI, REN). PP reste en B par un ajustement de +0,5. Sources ajoutées P857-P1026. |
+| Révisée | Exécutif et Justice (Q13) | Remplace « Juges et État de droit ». Question : « Quel équilibre entre exécutif et justice ? ». Quatre indicateurs pondérés (parquet 1 ; juges constitutionnels et européens 1 ; statut des magistrats 0,75 ; pouvoirs d'exception 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec des imputations appuyées sur des votes de groupe (Sénat et Assemblée). Classement sans singleton (classification hiérarchique, lien complet) : LO, LFI et ECO en A ; LFH, PCF et PP en B ; REN et HOR en C ; NE, DLF, RN, REC et LR en D. Fin des positions intermédiaires (PCF, PP) ; LO codé par imputation. Sources ajoutées P1027-P1121. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -134,6 +135,31 @@ dénominateur. Les poids sont identiques pour tous les partis d'une question. Un
 poids indiqué garde des poids égaux à 1, donc le calcul des questions déjà révisées ne change
 pas tant que l'utilisateur ne fixe pas de poids pour elles. Le script `calcul.py` les lit sur une
 ligne `poids: 1 1 0,75`.
+
+**Toujours une position.** Chaque parti reçoit une modalité, selon cet ordre de priorité :
+programme sourcé, puis prises de position publiques (y compris réseaux sociaux), sinon imputation
+argumentée (vote du groupe parlementaire, déduction logique, corrélation avec les autres positions
+du parti). Toute imputation est marquée « * » et justifiée ; la confiance reflète la part
+d'imputation.
+
+**Votes parlementaires.** Les scrutins publics (open data de l'Assemblée nationale et du Sénat,
+CLAIR.vote) servent à imputer une note quand les sources directes manquent. Un vote de groupe ne
+vaut que pour le parti qui forme ce groupe (DR pour LR, RDPI ou EPR pour REN, Écologiste pour ECO,
+CRCE-K ou GDR pour le PCF) ; un parti sans groupe propre (PP, LFH, NE, DLF, REC, LO) n'est
+renseigné qu'à titre d'indice. Les groupes que CLAIR attribue aux votes anciens sont ceux des
+sénateurs aujourd'hui.
+
+**Pas de singleton.** Aucune modalité ne compte un seul parti. Si le classement en laisse un, on
+cherche les partis les plus proches de lui (médoïde, distance euclidienne sur les notes M et O
+pondérées), puis on compare plusieurs algorithmes de classification en quatre groupes : seuils
+naturels de Jenks sur S, classification hiérarchique (Ward, lien moyen, lien complet) sur les
+vecteurs de notes, k-médoïdes avec au moins deux partis par groupe. Les découpages possibles sont
+soumis à l'utilisateur, qui choisit. Le classement par S est respecté autant que possible ; tout
+parti déplacé par rapport aux seuils est un cas limite.
+
+**Impact des nouvelles sources.** À chaque ajout dans `sources.csv`, les autres questions
+concernées par la source sont signalées en une ligne (« impact sur Q5, Q15 »), avec le
+changement de note éventuel.
 
 Grille de O pour Q4 :
 
@@ -680,6 +706,64 @@ seul REN est un cas limite (0,20 du seuil de D). Lecture :
 - Un premier classement par seuils sur S, sans étalonnage, donnait LO seule en A, LFH seule en C
   et sept partis en D, sans correspondre à la doctrine ; il a été écarté.
 
+**Exemple : Q13 Exécutif et Justice** (cadre au 20 décembre 2026 : procureurs nommés après avis
+simple du CSM, article 65 de la Constitution ; instructions individuelles du ministre interdites
+depuis la loi du 25 juillet 2013, article 30 du code de procédure pénale ; subordination
+hiérarchique du parquet jugée conforme à la Constitution le 8 décembre 2017 ; question prioritaire
+de constitutionnalité depuis 2008 ; primauté des traités sur la loi, article 55 ; CEDH ratifiée en
+1974 ; magistrats libres de se syndiquer ; Cour de justice de la République depuis 1993 ;
+état d'urgence de la loi de 1955 et loi SILT de 2017). Axe : + indépendance de la justice face au
+pouvoir politique, − autorité de l'exécutif et du peuple sur les juges. Les quatre groupes suivent
+ce gradient :
+- **A** : justice totalement indépendante, qui peut bloquer les décisions du gouvernement contraires
+  aux droits fondamentaux (parquet détaché, fin de la Cour de justice de la République et des
+  régimes d'exception) ;
+- **B** : le gouvernement fixe les orientations pénales mais ne choisit plus seul les procureurs
+  (avis conforme du CSM, procureur général élu) et perd ses pleins pouvoirs de crise (article 16) ;
+- **C** : juges indépendants pour juger, mais le gouvernement peut peser sur le choix des affaires
+  via le procureur (instructions individuelles, syndicats de magistrats interdits, référendum si
+  une réforme est bloquée) ;
+- **D** : le gouvernement et le peuple ont le dernier mot, y compris face à la CEDH et au Conseil
+  constitutionnel (article 55 révisé, « censurer la censure », article 11 élargi).
+
+Indicateurs et poids : parquet (1) ; juges constitutionnels et européens (1) ; statut et discipline
+des magistrats (0,75) ; pouvoirs d'exception (1). Hors champ : police et contrôle de la police (Q12),
+peines (Q11). Charge croisée : −0,5 sur l'axe international (section 2.3).
+
+| Parti | Parquet | Juges const. et europ. | Statut | Exception | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3* | 3 / +3* | 3 / +3* | 3 / +3* | 3,00 | +3,00 | +6,00 | A |
+| LFI | 2 / +3 | 1 / +1* | 2 / +2 | 3 / +3 | 2,00 | +2,27 | +3,78 | A (cas limite) |
+| ECO | 3 / +3 | 1 / +1 | 0 / +1* | 3 / +3 | 1,87 | +2,07 | +3,35 | A (cas limite) |
+| LFH | 3 / +3 | 0 / +2* | 1 / +1 | 0 / +1 | 1,00 | +1,80 | +2,40 | B |
+| PCF | 2 / +2 | 0 / +1 | 1 / +1 | 1 / +1* | 1,00 | +1,27 | +1,69 | B (cas limite) |
+| PP | 1 / +1* | 1 / +1 | 0 / 0* | 0 / +1* | 0,53 | +0,80 | +0,94 | B (cas limite) |
+| REN | 1 / −1* | 2 / −1 | 1 / −1 | 1 / −1 | 1,27 | −1,00 | −1,42 | C |
+| NE | 1 / −1* | 3 / −3 | 2 / −2 | 1 / −1* | 1,73 | −1,73 | −2,73 | D |
+| DLF | 1 / −1* | 3 / −3 | 2 / −2 | 1 / −1* | 1,73 | −1,73 | −2,73 | D |
+| RN | 1 / −1* | 3 / −3 | 2 / −2 | 1 / −2* | 1,73 | −2,00 | −3,16 | D |
+| HOR | 2 / −3 | 0 / −1* | 2 / −3 | 2 / −2 | 1,47 | −2,20 | −3,28 | C (cas limite) |
+| REC | 2 / −2* | 3 / −3 | 2 / −3 | 1 / −2* | 2,00 | −2,47 | −4,11 | D |
+| LR | 2 / −2* | 3 / −3 | 3 / −3 | 3 / −3 | 2,73 | −2,73 | −5,22 | D |
+
+\* note imputée : pour LO, faute de toute source, par la règle appliquée en Q11 et Q12 ; pour les
+autres partis, à partir de leurs positions voisines ou des votes de leur groupe. Votes utilisés :
+Sénat, 16/07/2013, fin des instructions individuelles (SER, CRCE et UCI pour, LR contre) ; Sénat,
+20/10/2025, prééminence des lois de la République (LR, UCI et Indépendants pour, SER, GEST et
+CRCE-K contre, RDPI abstenu) ; Sénat, 06/11/2025, révision limitée à l'article 89 (gauche et RDPI
+pour, LR, UCI et Indépendants contre) ; Assemblée, 18/07/2023, loi organique sur le corps judiciaire
+(LFI contre, Écologistes abstenus) ; Assemblée, 07/12/2023, proposition de loi constitutionnelle
+« souveraineté » (RN et LR pour l'article 7). Lecture :
+- Les seuils fixes donnaient LO seule en A. Règle « pas de singleton » : les seuils de Jenks, la
+  classification hiérarchique et les k-médoïdes font tous entrer LFI et ECO dans le groupe de LO
+  (LFI est le plus proche de LO) et regroupent LFH, PCF et PP en B. Ils divergent à droite ;
+  l'utilisateur a retenu le lien complet (C : REN, HOR ; D : NE, DLF, RN, REC, LR). Jenks donnait
+  C : REN, NE, DLF, RN, HOR et D : REC, LR ; les k-médoïdes D : HOR, LR.
+- HOR a un S de groupe D mais se distingue du bloc D par l'absence de mise en cause de la CEDH et
+  du Conseil constitutionnel ; il rejoint REN sur le maintien de l'architecture constitutionnelle.
+- L'avis conforme du CSM est porté par ECO (A), par LFH (alignement sur les juges) et par le PS ;
+  il n'est pas sourcé pour PP.
+
 ## 2. Calculs
 
 ### 2.1 Codage ordinal et distance
@@ -728,7 +812,7 @@ souveraineté nationale et rejet de l'intégration européenne (Hooghe et Marks 
 | Question | Axe touché | Charge | Effet |
 |---|---|---|---|
 | Q5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souverainisme ». |
-| Q13 Juges et État de droit | International | −0,5 | Faire primer le droit national sur le droit européen tire vers le même pôle. |
+| Q13 Exécutif et Justice | International | −0,5 | Faire primer le droit national sur le droit européen tire vers le même pôle. |
 
 Une charge négative inverse le sens de lecture de la question sur l'axe touché.
 

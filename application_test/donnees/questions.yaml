@@ -457,32 +457,42 @@ questions:
 
   - id: Q13
     theme: reg
-    titre_court: Juges et État de droit
-    titre: Juges et État de droit
-    question: Qui doit avoir le dernier mot entre les juges et le pouvoir politique ?
+    titre_court: Exécutif et Justice
+    titre: Exécutif et Justice
+    question: Quel équilibre entre exécutif et justice ?
     modalites:
       A:
-        libelle: Les juges, en rendant les procureurs indépendants du gouvernement
+        libelle: Indépendance totale de la justice qui peut bloquer toutes les décisions du gouvernement jugées contraires aux droits fondamentaux
         detail: >-
-          Couper le lien entre le gouvernement et les procureurs (nomination par le Conseil
-          supérieur de la magistrature ou procureur indépendant) et renforcer les moyens de la
-          justice.
+          Procureurs détachés du ministre de la Justice et nommés sans lui, ministres jugés par
+          les tribunaux ordinaires (suppression de la Cour de justice de la République), fin de
+          l'état d'urgence permanent et des procédures d'exception, magistrats du parquet et du
+          siège sous un même statut.
       B:
-        libelle: Garder l'équilibre actuel entre juges et gouvernement fixant les grandes orientations pénales
+        libelle: Le gouvernement fixe les orientations pénales, mais ne choisit plus seul les procureurs et voit ses pouvoirs de crise limités
         detail: >-
-          Juges indépendants, gouvernement fixant les grandes orientations pénales sans intervenir
-          dans les dossiers, respect des décisions du Conseil constitutionnel et des cours
-          européennes.
+          Procureurs nommés sur avis conforme du Conseil supérieur de la magistrature, ou
+          procureur général de la Nation élu pour six ans chargé de la politique pénale ;
+          Conseil supérieur de la magistrature remplacé par un Conseil supérieur de la justice ;
+          suppression des pleins pouvoirs que l'article 16 donne au président en cas de crise
+          grave ; Conseil constitutionnel réformé. Ces mesures ne sont pas toutes portées par
+          chaque parti.
       C:
-        libelle: Permettre au gouvernement d'intervenir dans des affaires judiciaires sensibles, limitation du droit syndical des magistrat
+        libelle: Des juges indépendants pour juger, mais le gouvernement peut peser sur le choix des affaires à juger via le procureur
         detail: >-
-          Permettre au ministre de la Justice de donner des instructions aux procureurs dans des
-          affaires précises et encadrer le syndicalisme des magistrats.
+          Procureurs toujours placés sous l'autorité du ministre, qui pourrait de nouveau leur
+          donner des instructions dans une affaire précise (interdites depuis 2013) ; syndicats de
+          magistrats interdits ; justiciables pouvant saisir directement le Conseil supérieur de
+          la magistrature, ouvert aux associations de victimes ; référendum si une réforme de la
+          justice est bloquée. Ces mesures ne sont pas toutes portées par chaque parti.
       D:
-        libelle: Renforcement de l'exécutif face aux contraintes juridiques qui limitent l'action du grouvernement
+        libelle: Le gouvernement et le peuple (référendum) ont le dernier mot sur les juges, y compris face à la CEDH et au Conseil constitutionnel
         detail: >-
-          limiter le pouvoir du Conseil constitutionnel et des juges lorsqu'ils bloquent des lois
-          ou des décisions gouvernementales, et permettre au référendum de passer outre les blocages juridiques."
+          Primat du droit national sur la Convention européenne des droits de l'homme et les
+          traités (révision de l'article 55, sortie de la CEDH en dernier recours) ; une loi
+          censurée par le Conseil constitutionnel peut être adoptée à nouveau par référendum ou
+          par le Parlement ; référendum élargi (article 11) ; syndicats de magistrats interdits,
+          discipline des juges confiée à une instance ouverte aux citoyens.
 
   - id: Q14
     theme: int
