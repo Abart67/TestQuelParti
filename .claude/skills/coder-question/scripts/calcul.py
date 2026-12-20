@@ -5,12 +5,13 @@ Entrée : un fichier texte, une ligne par parti, champs séparés par des espace
     SIGLE  M/O  M/O  M/O ...
   - une note imputée finit par « * » (ex. 1/+2*) ;
   - « — » ou « - » : rien dans les sources (exclu des moyennes) ;
+  - « aj=+0,5 » (ou « aj=-1 ») : ajustement d'arbitrage, de −1 à +1 (0 par défaut), ajouté à Ō ;
   - lignes vides et lignes commençant par « # » ignorées.
 Exemple :
     LFI 2/+3 2/+3 2/+2 1/+1
     NE  1/-2 1/-2 1/-2 1/-2*
 
-Score : S = Ō × (1 + M̄/3). Seuils (niveau 1) : A si S ≥ 4 ; B si 1,5 ≤ S < 4 ;
+Score : S = (Ō + aj) × (1 + M̄/3), avec Ō + aj borné à ±3. Seuils (niveau 1) : A si S ≥ 4 ; B si 1,5 ≤ S < 4 ;
 C si −2,25 < S < 1,5 ; D si S ≤ −2,25.
 Niveau 2 : aucune modalité vide ; on coupe la voisine la plus peuplée à son plus grand écart
 de S, le groupe du côté de la modalité vide y passe ; C garde le parti le plus proche de 0.
@@ -31,15 +32,20 @@ def lire(chemin):
         if not ligne or ligne.startswith("#"):
             continue
         champs = ligne.split()
-        sigle, notes = champs[0], []
+        sigle, notes, aj = champs[0], [], 0.0
         for c in champs[1:]:
+            if c.lower().startswith("aj="):
+                aj = float(c[3:].replace(",", ".").replace("−", "-"))
+                if abs(aj) > 1:
+                    sys.exit(f"{sigle} : ajustement hors de [−1 ; +1]")
+                continue
             if c in ("—", "-", "–"):
                 notes.append(None)
                 continue
             imp = c.endswith("*")
             m, o = c.rstrip("*").replace("−", "-").split("/")
             notes.append((int(m), int(o), imp))
-        partis.append((sigle, notes))
+        partis.append((sigle, notes, aj))
     return partis
 
 
@@ -96,16 +102,16 @@ def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     res = []
-    for sigle, notes in lire(sys.argv[1]):
+    for sigle, notes, aj in lire(sys.argv[1]):
         ok = [n for n in notes if n is not None]
         if not ok:
             res.append({"sigle": sigle, "notes": notes, "S": 0.0, "Mb": 0.0, "Ob": 0.0,
-                        "mod1": "C", "vide": True, "imp": 0, "n": 0})
+                        "mod1": "C", "vide": True, "imp": 0, "n": 0, "aj": aj})
             continue
         mb = sum(n[0] for n in ok) / len(ok)
         ob = sum(n[1] for n in ok) / len(ok)
-        s = ob * (1 + mb / 3)
-        res.append({"sigle": sigle, "notes": notes, "Mb": mb, "Ob": ob, "S": s,
+        s = max(-3.0, min(3.0, ob + aj)) * (1 + mb / 3)
+        res.append({"sigle": sigle, "notes": notes, "Mb": mb, "Ob": ob, "S": s, "aj": aj,
                     "mod1": niveau1(round(s, 6)), "vide": False,
                     "imp": sum(1 for n in ok if n[2]), "n": len(ok)})
     res.sort(key=lambda r: -r["S"])
@@ -114,7 +120,8 @@ def main():
         if r["vide"]:
             r["mod2"], r["deplace"] = "—", False
     nb = max(len(r["notes"]) for r in res)
-    tete = ["Parti"] + [f"Ind. {i + 1}" for i in range(nb)] + ["M̄", "Ō", "S", "Niv. 1", "Niv. 2", "Plafond confiance"]
+    avec_aj = any(r["aj"] for r in res)
+    tete = ["Parti"] + [f"Ind. {i + 1}" for i in range(nb)] + ["M̄", "Ō"] + (["Aj."] if avec_aj else []) + ["S", "Niv. 1", "Niv. 2", "Plafond confiance"]
     print("| " + " | ".join(tete) + " |")
     print("|" + "---|" * len(tete))
     for r in res:
@@ -122,7 +129,7 @@ def main():
         for n in r["notes"] + [None] * (nb - len(r["notes"])):
             cells.append("—" if n is None else f"{n[0]}/{n[1]:+d}{'*' if n[2] else ''}".replace("-", "−").replace("+0", "0"))
         if r["vide"]:
-            print("| " + " | ".join([r["sigle"]] + cells + ["—"] * 5 + ["non codable"]) + " |")
+            print("| " + " | ".join([r["sigle"]] + cells + ["—"] * (5 + avec_aj) + ["non codable"]) + " |")
             continue
         limite = r["deplace"] or any(abs(r["S"] - t) < 0.25 for t in SEUILS)
         if r["imp"] * 2 > r["n"]:
@@ -133,7 +140,7 @@ def main():
             plafond = "haute"
         m1 = r["mod1"] + (", cas limite" if limite and not r["deplace"] else "")
         m2 = r["mod2"] + (", cas limite (niveau 2)" if r["deplace"] else "")
-        print("| " + " | ".join([r["sigle"]] + cells + [fmt(r["Mb"], False), fmt(r["Ob"]), fmt(r["S"]), m1, m2, plafond]) + " |")
+        print("| " + " | ".join([r["sigle"]] + cells + [fmt(r["Mb"], False), fmt(r["Ob"])] + ([fmt(r["aj"])] if avec_aj else []) + [fmt(r["S"]), m1, m2, plafond]) + " |")
     print()
     for k in ORDRE:
         print(f"{k} : " + ", ".join(r["sigle"] for r in res if r["mod2"] == k))

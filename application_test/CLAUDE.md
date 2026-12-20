@@ -114,9 +114,12 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
      la rupture).
 4. **Moyennes** M̄ et Ō sur les indicateurs renseignés (« — » : les sources ne disent rien,
    indicateur ignoré pour ce parti).
-5. **Note globale S = Ō × (1 + M̄ / 3)**, de −6 à +6 : l'objectif donne la direction et l'ampleur,
-   la méthode l'amplifie (jusqu'à doubler pour des outils de rupture). Un objectif nul donne
+5. **Note globale S = (Ō + ajustement) × (1 + M̄ / 3)**, de −6 à +6 : l'objectif donne la direction
+   et l'ampleur, la méthode l'amplifie (jusqu'à doubler pour des outils de rupture). Un objectif nul donne
    S = 0 (statu quo) quel que soit l'outil.
+   **Ajustement d'arbitrage** (indicateur générique de chaque question, hors des moyennes) : de −1 à
+   +1, **0 par défaut**, ajouté à Ō sur décision explicite de l'utilisateur ; tout ajustement non
+   nul est justifié dans `positions.csv` (« Ajustement : −0,5 (motif) »).
 6. **Affectation en deux niveaux (le second s'ajoute au premier, il ne le remplace pas)** :
    - **Niveau 1, absolu : seuils fixes sur S**, identiques pour toutes les questions
      (calibrés sur Q4, décembre 2026) : A si S ≥ +4 ; B si +1,5 ≤ S < +4 ; C si −2,25 < S < +1,5 ;

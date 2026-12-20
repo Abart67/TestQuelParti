@@ -115,6 +115,14 @@ type 0 / ±1 : l'outil est nul, l'orientation est lisible (exemples en Q6 : « s
 rente mémorielle », G. Attal, REN 0 / −1 ; défense des œuvres déprogrammées, D. de Villepin, LFH
 0 / +1). Un programme publié prime sur une déclaration contraire.
 
+**Indicateur générique « ajustement ».** Chaque question comporte, en plus de ses indicateurs
+thématiques, un ajustement d'arbitrage : un point de correction de −1 à +1 (pas de 0,5), **0 par
+défaut**, ajouté à Ō avant le calcul du score : S = (Ō + ajustement) × (1 + M̄ / 3), avec
+Ō + ajustement borné à ±3. Il n'entre pas dans les moyennes (il ne dilue donc aucun score) et ne
+s'applique que sur décision explicite de l'utilisateur, pour tenir compte d'un élément que les
+indicateurs ne saisissent pas. Tout ajustement non nul est inscrit dans la justification du parti
+(« Ajustement : −0,5 (motif) ») et dans le tableau de la question ; sans mention, il vaut 0.
+
 Grille de O pour Q4 :
 
 | O | Palier | Exemples |
@@ -494,8 +502,9 @@ radicale tous camps confondus. Les autres questions gardent l'étalonnage commun
 | RN | 2 / −2 | 2 / −3 | 2 / −3 | 2 / −2 | 2,00 | −2,50 | −4,17 | D |
 | REC | 2 / −3 | 2 / −3 | 2 / −3 | 2 / −3* | 2,00 | −3,00 | −5,00 | D |
 
-\* note imputée (section 1.4, « Déclarations élargies et positions imputées »). Seuils fixes du
-niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Cas limites : LFH (à 0,06 du seuil de
+\* note imputée (section 1.4, « Déclarations élargies et positions imputées »). Ajustement
+d'arbitrage : 0 pour les 13 partis. Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2
+ne joue pas. Cas limites : LFH (à 0,06 du seuil de
 C) et LR (à 0,23 du seuil de C). Lecture :
 - **A et B** se distinguent par la nature des mesures : LFI refonde le récit national
   (« Nouvelle France », créolisation, P544), porte la culture à 1 % du PIB, étend le régime des

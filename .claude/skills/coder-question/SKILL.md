@@ -55,6 +55,9 @@ En cas de doute, ces fichiers priment sur ce skill.
    O même sans mesure (déclaration sans proposition : 0 / ±1). Calcul : écrire les notes dans un fichier texte puis
    `python3 .claude/skills/coder-question/scripts/calcul.py notes.txt`
    (format et seuils dans l'en-tête du script).
+   **Ajustement d'arbitrage** : indicateur générique de chaque question, de −1 à +1, 0 par défaut,
+   ajouté à Ō (hors moyennes) sur décision explicite de l'utilisateur (`aj=+0,5` dans le fichier de
+   notes) ; l'inscrire dans la justification du parti avec son motif.
 5. **Synthèse au gabarit** (METHODOLOGIE § 1.4) : axe et indicateurs ; cadre avec liens ;
    tableau M/O, M̄, Ō, S, niveau 1 puis 2, confiance ; justification par parti avec identifiants
    de sources ; écarts avec la version précédente ou la fiche externe (affirmations sans lien
