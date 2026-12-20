@@ -44,6 +44,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Révisée | Prisons et sanctions (Q11) | Question : « Comment la justice doit-elle sanctionner la délinquance ? ». Cinq indicateurs pondérés (réponse pénale et alternatives 1 ; sévérité des peines 1 ; exécution et aménagements 0,5 ; prison et détention 0,75 ; mineurs 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec un étalonnage par pôle de M et de O. Classement par type de levier : A (interdire les courtes peines, fermer des prisons) pour LO et LFI ; B (plafond de détenus, alternatives) pour ECO, PCF et PP ; C (faire exécuter les peines prononcées) pour LFH et REN ; D (durcir le barème, construire des places) pour HOR, NE, DLF, LR, RN et REC. Fin des positions intermédiaires (LFI, REN). PP reste en B par un ajustement de +0,5. Sources ajoutées P857-P1026. |
 | Révisée | Exécutif et Justice (Q13) | Remplace « Juges et État de droit ». Question : « Quel équilibre entre exécutif et justice ? ». Quatre indicateurs pondérés (parquet 1 ; juges constitutionnels et européens 1 ; statut des magistrats 0,75 ; pouvoirs d'exception 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec des imputations appuyées sur des votes de groupe (Sénat et Assemblée). Classement sans singleton (classification hiérarchique, lien complet) : LO, LFI et ECO en A ; LFH, PCF et PP en B ; REN et HOR en C ; NE, DLF, RN, REC et LR en D. Fin des positions intermédiaires (PCF, PP) ; LO codé par imputation. Sources ajoutées P1027-P1121. |
 | Ajoutée | Éducation (Q16) | Thème régalien. Question : « Quelles priorités pour la politique éducative ? ». Mesure l'opposition entre une école ouverte et égalitaire et une école d'autorité et de sélection. Quatre indicateurs pondérés (autorité et discipline 1 ; sélection et orientation 1 ; mixité et école privée 1 ; contenus et transmission 0,75, recoupement avec Q6 et Q7), notés au cadre du 20 décembre 2026. Charges croisées : 0,5 sur l'axe sociétal, 0,25 sur l'axe économique. Découpage de Jenks sur S, sans singleton : LO, LFI et ECO en A ; PCF, PP et LFH en B ; REN et HOR en C ; RN, NE, REC, LR et DLF en D. Sources ajoutées P1122-P1136. |
+| Révisée | Mix énergétique (Q9) | Remplace « Transition écologique et énergie » : Q9 ne garde que le volet énergie ; le rôle de l'État dans la transition (Q10) et son financement (Q17) deviennent des questions distinctes. Question : « Quel mix énergétique pour la France ? ». Quatre indicateurs pondérés (nucléaire 1 ; renouvelables 1 ; sobriété et consommation 0,75 ; sortie des fossiles 0,75), notés au cadre du 20 décembre 2026 (PPE3). Nationalisations et marché de l'électricité renvoyés à Q17. Découpage de Jenks sur S, sans singleton : ECO et LFI en A ; LO, PP, LFH, REN et PCF en B ; HOR, LR et NE en C ; DLF, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1137-P1156. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -773,6 +774,53 @@ pour, LR, UCI et Indépendants contre) ; Assemblée, 18/07/2023, loi organique s
 - L'avis conforme du CSM est porté par ECO (A), par LFH (alignement sur les juges) et par le PS ;
   il n'est pas sourcé pour PP.
 
+
+**Exemple : Q9 Mix énergétique** (cadre au 20 décembre 2026 : programmation pluriannuelle de
+l'énergie 2026-2035 fixée par le décret n° 2026-76 du 12 février 2026, sans loi préalable : six
+EPR2, premier en service visé en 2038 ; éolien en mer 15 GW en 2035 ; éolien terrestre 35 à 40 GW
+en 2035, renouvellement des parcs privilégié ; rythme des aides à l'éolien terrestre et au solaire
+plafonné jusqu'au 31 décembre 2028 ; nucléaire 68 % et renouvelables 27 % de l'électricité
+produite en 2025). Axe : + sortie du nucléaire et renouvelables, − tout nucléaire et arrêt des
+renouvelables. Les quatre groupes suivent ce gradient, la place des renouvelables séparant B, C
+et D :
+- **A** : sortie progressive du nucléaire (pas de nouveaux réacteurs) et 100 % de renouvelables ;
+- **B** : nucléaire et renouvelables développés ensemble contre les fossiles ;
+- **C** : nucléaire d'abord, renouvelables sans aides publiques, là où elles sont rentables ;
+- **D** : tout nucléaire, moratoire sur les nouveaux projets éoliens et solaires.
+
+Indicateurs et poids : nucléaire (1) ; renouvelables (1) ; sobriété et consommation (0,75,
+recoupe Q10) ; sortie des fossiles (0,75 : électrification, voiture thermique, zones à faibles
+émissions). Hors champ : nationalisation d'EDF, de TotalEnergies et d'Engie, sortie du marché
+européen de l'électricité (État contre marché et souveraineté, Q17 et axe économique). Pas de
+charge croisée.
+
+| Parti | Nucléaire | Renouvelables | Sobriété | Fossiles | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| ECO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| LFI | 3 / +3 | 3 / +3 | 2 / +3 | 2 / +3 | 2,57 | +3,00 | +5,57 | A |
+| PP | 1 / −1 | 2 / +2 | 1 / +1 | 2 / +2 | 1,50 | +0,93 | +1,39 | B (cas limite) |
+| LO | 0 / 0* | 0 / +1* | 0 / +1* | 0 / +1* | 0,00 | +0,71 | +0,71 | B (cas limite) |
+| LFH | 1 / −1 | 1 / +1 | 1 / +1 | 1 / +1 | 1,00 | +0,43 | +0,57 | B (cas limite) |
+| REN | 2 / −2 | 1 / +1 | 1 / 0 | 2 / +1 | 1,50 | −0,07 | −0,11 | B (cas limite) |
+| PCF | 2 / −2 | 1 / +1 | 1 / −1 | 1 / +1 | 1,29 | −0,29 | −0,41 | B (cas limite) |
+| HOR | 3 / −3 | 1 / −1 | 1 / 0 | 1 / +1 | 1,57 | −0,93 | −1,41 | C |
+| LR | 2 / −2 | 2 / −2 | 1 / −1 | 0 / 0* | 1,36 | −1,36 | −1,97 | C |
+| NE | 2 / −2 | 2 / −2 | 1 / −1 | 1 / 0 | 1,57 | −1,36 | −2,07 | C (cas limite) |
+| DLF | 3 / −3 | 2 / −2 | 1 / 0 | 2 / −2 | 2,07 | −1,86 | −3,14 | D |
+| REC | 3 / −3 | 2 / −2* | 0 / −1* | 1 / −2 | 1,64 | −2,07 | −3,21 | D |
+| RN | 2 / −3 | 3 / −3 | 1 / −1 | 1 / −1* | 1,86 | −2,14 | −3,47 | D |
+
+\* note imputée : LO, sans position sur le mix ; LR, aucune mesure sur les fossiles ; REC, arrêt
+des nouveaux projets éoliens de 2022 non reformulé ; RN, fossiles. Lecture :
+- Découpages comparés. Seuils : PP seul en B (singleton). Jenks : B = LO, PP, LFH, REN, PCF ;
+  C = HOR, LR, NE ; D = DLF, RN, REC. Ward et lien complet : B = LO, PP, LFH ; C = PCF, REN, HOR ;
+  D = toute la droite. Lien moyen : LO seul. k-médoïdes : C = HOR, LR, NE, RN ; D = DLF, REC.
+  L'utilisateur a retenu Jenks, qui garde la différence entre la fin des subventions aux
+  renouvelables (C) et le moratoire (D).
+- Sensibilité : avec des poids 1, 1, 0,5, 0,5, les seuils donnent le découpage de Ward ; avec
+  1, 1, 1, 1 ou 1,5, 1, 0,75, 0,75, PP reste seul en B.
+- Le PCF, favorable à de nouveaux EPR, rejoint B par la place qu'il donne aussi aux renouvelables ;
+  sa position sur la nationalisation de l'énergie est traitée dans Q17.
 
 **Exemple : Q16 Éducation** (cadre au 20 décembre 2026 : collège unique depuis la loi Haby de
 1975 ; instruction obligatoire de 3 à 16 ans et obligation de formation jusqu'à 18 ans depuis la

@@ -326,39 +326,36 @@ questions:
 
   - id: Q9
     theme: ecol
-    titre_court: Transition écologique et énergie
-    titre: Transition écologique et énergie
-    question: Comment mener la transition écologique, et quelle place donner au nucléaire et aux renouvelables ?
+    titre_court: Mix énergétique
+    titre: Mix énergétique
+    question: Quel mix énergétique pour la France ?
     modalites:
       A:
-        libelle: Planifier la sortie du productivisme et de la surconsommation, sortir du nucléaire et viser 100 % de renouvelables
+        libelle: Sortir progressivement du nucléaire (pas de nouveaux réacteurs) et viser 100 % d'énergies renouvelables
         detail: >-
-          Planification écologique par l'État, réduction de la consommation d'énergie et de
-          ressources, transformation profonde des modes de vie et de production. Côté énergie :
-          pas de nouveaux réacteurs, fermeture progressive des centrales existantes et
-          développement massif de l'éolien, du solaire et des économies d'énergie.
+          Arrêt du programme de six EPR2, fermeture des réacteurs à soixante ans au plus,
+          développement massif de l'éolien (dont 45 GW en mer en 2050) et du solaire, sobriété et
+          efficacité énergétiques, sortie planifiée du pétrole et du gaz avant 2050.
       B:
-        libelle: Réguler fortement et investir massivement dans le cadre du marché, avec nucléaire et renouvelables développés ensemble
+        libelle: Développer ensemble nucléaire et renouvelables pour sortir du pétrole et du gaz (nouveaux EPR, solaire et éolien)
         detail: >-
-          Règles environnementales strictes (fiscalité verte, aides conditionnées) et grands
-          investissements publics dans les infrastructures durables, dans le cadre de l'économie
-          de marché. Côté énergie : construire de nouveaux réacteurs (EPR) tout en développant
-          fortement l'éolien et le solaire pour sortir du pétrole et du gaz.
+          Six EPR2 au moins (nouveaux réacteurs, ou évaluation avant les suivants), prolongation
+          des réacteurs existants, renouvelables doublées, électrification des usages et part des
+          fossiles réduite (30 % en 2035). Ces mesures ne sont pas toutes portées par chaque parti.
       C:
-        libelle: Décarboner par l'innovation et le nucléaire sans nouvelles contraintes, renouvelables seulement là où elles sont rentables
+        libelle: Miser d'abord sur le nucléaire et ne développer les renouvelables que sans aides publiques, là où elles sont rentables
         detail: >-
-          Miser sur le progrès technologique, l'électrification et le nucléaire pour atteindre la
-          neutralité carbone, sans décroissance ni nouvelles normes. Côté énergie : prolonger et
-          relancer le nucléaire, arrêter les subventions publiques à l'éolien et au solaire, n'en
-          développer que là où ils sont efficaces.
+          Prolongation des réacteurs jusqu'à 80 ans, six à quatorze EPR, réacteurs de quatrième
+          génération ; fin des subventions à l'éolien et au solaire, jugés matures ou incompatibles
+          avec le nucléaire ; objectifs climatiques sans contrainte sur les moyens. Ces mesures ne
+          sont pas toutes portées par chaque parti.
       D:
-        libelle: Alléger les normes pour préserver le pouvoir d'achat, tout miser sur le nucléaire et stopper l'éolien
+        libelle: Tout miser sur le nucléaire et arrêter les nouveaux projets éoliens et solaires (moratoire, fin des aides)
         detail: >-
-          L'objectif climatique n'est plus prioritaire : alléger ou supprimer les normes jugées
-          punitives (zones à faibles émissions, interdictions automobiles et immobilières,
-          contraintes sur les entreprises) et laisser le marché fixer le rythme de la transition.
-          Côté énergie : moratoire sur les nouveaux projets éoliens et solaires, démantèlement
-          progressif des parcs éoliens, relance massive du nucléaire et de l'hydroélectricité.
+          Moratoire sur tout nouveau projet éolien ou solaire et fin de leurs aides, démantèlement
+          progressif des parcs éoliens, au moins 70 % de nucléaire, relance de l'hydroélectricité ;
+          maintien des voitures thermiques après 2035 et suppression des zones à faibles émissions.
+          Ces mesures ne sont pas toutes portées par chaque parti.
 
   - id: Q10
     theme: ecol
