@@ -48,6 +48,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Remplacée | Agriculture et pesticides → Rôle de l'État dans la transition (Q10) | Les pesticides et les normes agricoles deviennent un indicateur d'une question plus large : « Quel rôle pour l'État dans la transition écologique ? ». Cinq indicateurs pondérés (planification et objectifs 1 ; normes sur les entreprises et l'agriculture 1 ; modes de vie et consommation 1 ; climat face au pouvoir d'achat 0,75 ; qui paie, pollueurs et grandes fortunes 0,75), notés au cadre du 20 décembre 2026 (loi d'urgence agricole promulguée le 18 août 2026, ZFE et ZAN maintenus par la décision du 21 mai 2026). Charges croisées : 0,5 sur l'axe sociétal et 0,5 sur l'axe économique. Classement sans singleton par k-médoïdes : ECO et LFI en A ; LO, PCF, PP et LFH en B ; REN, HOR et DLF en C ; LR, NE, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1157-P1180. |
 | Fusionnée dans Q10 | Financement de la transition | Question envisagée en Q17 (qui paie, investissement public, taxes sur les usages polluants, aides aux ménages), codée puis écartée : son classement recoupait celui de Q10 (corrélation de rang 0,97, onze partis sur treize dans la même modalité ; 0,86 avec Q1). Seul l'indicateur « qui paie » est repris dans Q10 (poids 0,75) ; les libellés de Q10 sont inchangés. Avec lui, Ward, Jenks et k-médoïdes donnent le même découpage. Sources P1181-P1188. |
 | Révisée | Union européenne (Q15) | Question inchangée : « Quel avenir pour la France dans l'Union européenne ? ». Quatre indicateurs pondérés (traités et règles communes 1 ; primauté du droit 0,75, recoupe Q13 ; décisions et élargissement 1 ; budget et dette communs 1, hors défense renvoyée à Q14), notés au cadre du 20 décembre 2026. Libellés A et B réécrits : A = sortir de l'UE ou la réduire à une coopération entre nations ; B = renégocier les traités et suspendre les règles qui bloquent. Découpage de Jenks, confirmé par les k-médoïdes : DLF, RN et REC en A ; LO, LFI, PCF, LR et NE en B ; LFH et HOR en C ; ECO, PP et REN en D. LO arrimée à LFI par convention pour cette question. Positions intermédiaires supprimées. Sources ajoutées P1228-P1333. |
+| Révisée | Défense et alliances (Q14) | Question reformulée : « Quelles priorités pour la France dans les alliances militaires ? ». Quatre indicateurs pondérés (OTAN 1 ; défense européenne 1 ; effort militaire 0,75 ; Ukraine et Russie 0,75), notés au cadre du 20 décembre 2026. Libellés réécrits : A = sortir de l'OTAN sans augmenter le budget militaire ; B = quitter le commandement intégré et garder une défense nationale ; C = défense européenne commune et soutien armé à l'Ukraine ; D = rester pleinement dans l'OTAN et réarmer. K-médoïdes : LO, LFI, PCF en A ; DLF, RN, REC en B ; ECO, PP, LFH, REN en C ; HOR, LR, NE en D. Positions intermédiaires supprimées. Sources ajoutées P1334-P1389. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -955,6 +956,46 @@ financier 2028-2034 (28/04/2026). Lecture :
   sépare (+0,25 contre −0,50), une charge de −1 pousse la gauche radicale au niveau de
   Renaissance (+0,60). L'utilisateur retient provisoirement −0,5, à fixer à la fin du thème
   international.
+
+**Exemple : Q14 Défense et alliances** (cadre au 20 décembre 2026 : France hors du commandement intégré de l'OTAN de 1966 à 2009 ; engagement des alliés à 5 % du PIB en 2035 (sommet de 2025) ; loi de programmation militaire 2024-2030 et actualisation en cours ; ReArm Europe voté au Parlement européen le 16/12/2025 ; accord de coalition LFI-Écologistes approuvé le 13/12/2026). Axe : + sortir de l'OTAN et refuser le réarmement, − rester dans l'OTAN et réarmer. Les quatre groupes ne suivent pas un gradient unique : B oppose défense nationale et C défense européenne.
+- **A** : sortir de l'OTAN, ne pas augmenter le budget militaire ;
+- **B** : quitter le commandement intégré, défense nationale, pas de défense européenne intégrée ;
+- **C** : défense européenne commune et soutien armé à l'Ukraine ;
+- **D** : rester pleinement dans l'OTAN, réarmer, coopérer entre États.
+
+Indicateurs et poids : OTAN (1) ; défense européenne (1) ; effort militaire (0,75) ; Ukraine et Russie (0,75).
+
+| Parti | OTAN | Déf. eur. | Effort | Ukraine | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3 | 2 / +3 | 3 / +3 | 2 / +2 | 2,50 | +2,79 | +5,11 | A |
+| PCF | 3 / +3 | 2 / +2 | 3 / +3 | 2 / +2 | 2,50 | +2,50 | +4,58 | A |
+| DLF | 3 / +2 | 3 / +3 | 2 / −1 | 3 / +3 | 2,79 | +1,86 | +3,58 | B |
+| RN | 2 / +1 | 3 / +2 | 2 / −1 | 3 / +2 | 2,50 | +1,07 | +1,96 | B |
+| LFI | 3 / +2 | 2 / 0 | 2 / +2 | 2 / 0 | 2,29 | +1,00 | +1,76 | A (k-médoïdes) |
+| REC | 2 / +1 | 3 / +3 | 2 / −2 | 2 / +1 | 2,29 | +0,93 | +1,64 | B |
+| ECO | 2 / +1 | 3 / −2 | 1 / 0* | 3 / −3 | 2,29 | −0,93 | −1,64 | C |
+| NE | 2 / −2 | 2 / 0 | 2 / −2 | 2 / −2 | 2,00 | −1,43 | −2,38 | D |
+| LFH | 2 / −1 | 3 / −2 | 2 / −2 | 2 / −2 | 2,29 | −1,71 | −3,02 | C |
+| LR | 3 / −2 | 2 / −1 | 3 / −3 | 2 / −2 | 2,50 | −1,93 | −3,54 | D |
+| PP | 2 / −1 | 3 / −3 | 2 / −2 | 3 / −3 | 2,50 | −2,21 | −4,06 | C |
+| REN | 2 / −2 | 3 / −3 | 3 / −3 | 3 / −3 | 2,71 | −2,71 | −5,17 | C |
+| HOR | 3 / −3 | 2 / −2 | 3 / −3 | 3 / −3 | 2,71 | −2,71 | −5,17 | D |
+
+\* note imputée. Lecture :
+- Découpages comparés. K-médoïdes retenus (choix de l'utilisateur) : A = LO, LFI, PCF ; B = DLF, RN, REC ;
+  C = ECO, PP, LFH, REN ; D = HOR, LR, NE. Jenks : A = LO, PCF, DLF ; B = LFI, RN, REC ;
+  C = ECO, LFH, LR, NE ; D = PP, REN, HOR. Les seuils mettent LFI et REC en B et LR en D, avec
+  ECO seule en C. Ward, lien moyen et lien complet laissent ECO seule, ce qui est exclu (pas de
+  singleton).
+- Les modalités C et D s'opposent sur la défense nationale ou européenne, pas sur l'attachement à
+  l'OTAN : tous restent dans l'Alliance. REN, proche de D par son effort militaire, est en C par
+  sa défense européenne.
+- Reconquête : programme Défense du 17/02/2022 (source datée, pas de texte 2026) ; confiance
+  moyenne. LR : tribune du 14/07/2026, source de parti corroborée par Poliscope ; confiance
+  moyenne. Le JDD (groupe Bolloré) et Civiqo n'ont pas pu être lus.
+- Une fiche externe (Gemini) prêtait au RN un vote contre ReArm Europe : le RN a voté pour le
+  16/12/2025.
+- Charge croisée de Q14 vers l'axe international : à fixer à la fin du thème (avec Q5).
 
 **Exemple : Q16 Éducation** (cadre au 20 décembre 2026 : collège unique depuis la loi Haby de
 1975 ; instruction obligatoire de 3 à 16 ans et obligation de formation jusqu'à 18 ans depuis la

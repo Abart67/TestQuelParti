@@ -507,28 +507,28 @@ questions:
     theme: int
     titre_court: Défense et OTAN
     titre: Défense et alliances
-    question: Quelle place pour la France dans les alliances militaires ?
+    question: Quelles priorités pour la France dans les alliances militaires ?
     modalites:
       A:
-        libelle: Sortir de l'OTAN et refuser le réarmement
+        libelle: Sortir de l'OTAN et ne pas augmenter le budget militaire (paix négociée en Ukraine, non-alignement)
         detail: >-
-          Privilégier la paix et la diplomatie, quitter l'OTAN, refuser les logiques de blocs et
-          l'« économie de guerre ».
+          Quitter l'OTAN, refuser les logiques de blocs et l'« économie de guerre », privilégier la
+          diplomatie et une paix négociée en Ukraine.
       B:
-        libelle: Indépendance nationale (quitter le commandement intégré de l'OTAN)
+        libelle: Quitter le commandement intégré de l'OTAN et garder une défense nationale (pas d'armée ni d'achats d'armes européens communs)
         detail: >-
-          Défense nationale autonome, sortie du commandement militaire intégré de l'OTAN, voire de
-          l'Alliance, et refus de l'alignement sur les grandes puissances.
+          Rester dans l'Alliance mais en retirer le commandement militaire intégré, conserver une
+          défense et une industrie d'armement nationales, refuser l'intégration européenne en défense.
       C:
-        libelle: Construire une défense européenne autonome, en restant dans l'OTAN
+        libelle: Bâtir une défense européenne commune (achats et emprunts communs, industrie européenne) et soutenir militairement l'Ukraine
         detail: >-
-          Rester dans l'OTAN sans alignement automatique, bâtir un pilier européen de défense et
-          soutenir l'Ukraine dans un cadre européen.
+          Construire un pilier européen de défense (conseil de sécurité européen, achats et emprunts
+          communs), armer l'Ukraine et accroître l'effort militaire dans un cadre européen.
       D:
-        libelle: Renforcer l'Alliance atlantique et les alliances occidentales
+        libelle: Rester pleinement dans l'OTAN et réarmer la France (budget vers 3 % du PIB, alliances de défense entre États européens)
         detail: >-
-          Participation pleine à l'OTAN, vocation de l'Ukraine à rejoindre l'Alliance,
-          coopération militaire étroite avec les alliés occidentaux.
+          Participation pleine à l'OTAN, effort de défense national élevé, coopération entre États
+          européens et avec les alliés occidentaux plutôt qu'une défense européenne intégrée.
 
   - id: Q15
     theme: int
