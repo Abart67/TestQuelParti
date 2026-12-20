@@ -177,7 +177,7 @@ questions:
           naissance, le droit de vote des étrangers aux élections locales et une application souple
           de la laïcité.
       B:
-        libelle: Régulariser les travailleurs sans-papiers, garantir le droit du sol et les aides sociales sans délai, et organiser l'accueil
+        libelle: Régulariser sur critères (travail, ancienneté), autoriser les demandeurs d'asile à travailler, proposer des cours de français
         detail: >-
           Ce positionnement renforce les droits et l'accompagnement des personnes étrangères sans
           prôner l'ouverture totale des frontières. Il repose sur l'abrogation des restrictions de
@@ -417,32 +417,39 @@ questions:
 
   - id: Q12
     theme: reg
-    titre_court: Police et surveillance
-    titre: Police et surveillance
-    question: Quels pouvoirs donner à la police et aux outils de surveillance ?
+    titre_court: Sécurité
+    titre: Sécurité
+    question: Quelle priorité pour la sécurité ?
     modalites:
       A:
-        libelle: Favoriser la prévention, le désarmement partiel, le contrôle indépendant et l'interdiction de la reconnaissance faciale
+        libelle: Abroger la présomption d'usage de l'arme, interdire LBD et vidéosurveillance par IA, dissoudre certaines unités
         detail: >-
-          Dissoudre certaines unités (BAC, BRAV-M), interdire les lanceurs de balles de défense et
-          la reconnaissance faciale, remplacer l'IGPN par une autorité indépendante, récépissé
-          lors des contrôles d'identité.
+          Rompre avec le cadre en vigueur : abroger la présomption d'usage légitime de l'arme et
+          l'article L435-1 du code de la sécurité intérieure (loi de 2017 sur le tir des forces de
+          l'ordre), interdire les LBD et les grenades, interdire la vidéosurveillance
+          algorithmique et la reconnaissance faciale, dissoudre la BRAV-M (voire la BAC),
+          remplacer l'IGPN par une autorité indépendante.
       B:
-        libelle: Favoriser la prévention tout en augmentant les effectifs et les moyens matériels. Encadrement strict de la reconnaissance faciale
+        libelle: Rétablir la police de proximité, maintien de l'ordre par la désescalade, interdire les LBD, encadrer la vidéosurveillance IA
         detail: >-
-          Plus d'agents de proximité dans les quartiers, vidéosurveillance et techniques algorithmiques strictement encadrées
-          par la loi, récépissé lors des contrôles.
+          Revenir sur la présomption et la loi Ripost sans refondre la police : police de
+          proximité et médiation, maintien de l'ordre fondé sur la désescalade, fin des LBD et des
+          armes mutilantes en manifestation, vidéosurveillance encadrée par la loi, contrôle
+          externe renforcé (Défenseur des droits).
       C:
-        libelle: Augmenter les effectifs (Police Nationale et Municipales) et développer la reconnaissance faciale ciblée (terrorisme, banditisme)
+        libelle: Garder la présomption d'usage de l'arme, la vidéosurveillance par IA, renforcer les effectifs et les polices municipales
         detail: >-
-          Hausse des effectifs, vidéoprotection, reconnaissance faciale ciblée (banditisme,
-          terrorisme), polices municipales renforcées.
+          Conserver le cadre adopté en 2026 : présomption d'usage légitime de l'arme validée par
+          le Conseil constitutionnel, vidéosurveillance algorithmique sans reconnaissance faciale
+          (expérimentation prolongée jusqu'en 2030, ou pérennisée), IGPN maintenue ; renforcer les
+          effectifs, la présence sur la voie publique et les polices municipales.
       D:
-        libelle: Présumer la légitime défense des policiers, étendre la surveillance algorithmique et armer la police municipale
+        libelle: Inscrire au code pénal la légitime défense présumée des policiers, imposer des polices municipales armées, renforcer les BAC
         detail: >-
-          Présomption de légitime défense pour les forces de l'ordre, vidéosurveillance par
-          intelligence artificielle et reconnaissance faciale généralisées, polices municipales
-          armées.
+          Ajouter de nouveaux outils à la loi de 2026 : légitime défense présumée inscrite au code
+          pénal, polices municipales armées ou rendues obligatoires, unités d'intervention
+          renforcées (BAC, CRS, réserves), analyse vidéo par IA et drones généralisés, moins de
+          contrôles internes sur les agents.
 
   - id: Q13
     theme: reg

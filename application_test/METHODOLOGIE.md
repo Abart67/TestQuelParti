@@ -39,6 +39,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Retirée | Laïcité et voile (Q6) | La laïcité est désormais portée par l'indicateur 4 de Q5 (modèle d'intégration, laïcité et identité nationale) : garder Q6 aurait compté deux fois le même sujet. Les numéros des autres questions sont conservés ; le questionnaire passe à 14 questions. |
 | Remplacée | Droits et mœurs → Famille et bioéthique (Q7) | Quatre indicateurs (bioéthique : PMA et GPA ; droits LGBTQI+ et état civil ; droits des femmes, IVG et violences ; égalité professionnelle et modèles familiaux), notés selon la section 1.4. Cadre corrigé : congé supplémentaire de naissance en vigueur depuis le 1er juillet 2026 (LFSS 2026). Recodage : PCF en B (cas limite, base commune du 40e Congrès : ni congé menstruel ni sanctions salariales), ECO de A à B, LFH et REN de B à C, HOR de B/C à C, DLF de C à D ; LR en C (moratoire sur les lois sociétales, sans abrogation écrite de la PMA de 2021). Sources ajoutées P163-P181. |
 | Ajoutée | Culture (Q6) | Mesure la dimension culturelle du clivage gauche-droite, à la demande de l'utilisateur. Quatre indicateurs (héritage et identité ; arbitrage budgétaire entre création et patrimoine ; œuvres à thèmes critiques ; langue), notés selon la section 1.4, avec un étalonnage par pôle (le ±3 de chaque indicateur est la proposition la plus avancée de chaque camp). Classement : LFI en A ; ECO, PCF, LO, PP et LFH en B ; REN et HOR en C ; LR, NE, RN, DLF et REC en D. Cas limites : LFH (B) et LR (D). L'école, d'abord retenue comme troisième indicateur, relèvera d'une autre question. Sources ajoutées P210-P555. Le questionnaire repasse à 15 questions. |
+| Reformulée | Immigration (Q5) | Libellé de B réécrit pour mieux le distinguer de A : « Régulariser sur critères (travail, ancienneté), autoriser les demandeurs d'asile à travailler, proposer des cours de français » (A garde la régularisation générale, le droit du sol dès la naissance et le droit de vote local). Codage inchangé. |
+| Révisée | Sécurité (Q12) | Remplace « Police et surveillance ». Question : « Quelle priorité pour la sécurité ? ». Trois indicateurs pondérés (doctrine et moyens 1, usage de la force 1, surveillance 0,75) et un ajustement pour le contrôle de la police (IGPN), notés selon la section 1.4 au cadre du 20 décembre 2026 (présomption d'usage légitime de l'arme et loi Ripost en vigueur). Classement : LO, LFI et ECO en A ; PCF et PP en B ; LFH, REN et HOR en C ; NE, DLF, LR, REC et RN en D. Fin des positions intermédiaires (PCF, ECO, REN, HOR, NE). Sources ajoutées P556-P851. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -537,6 +539,76 @@ C) et LR (à 0,23 du seuil de C). Lecture :
   (P444) ; le programme d'É. Zemmour la maintenait : le programme prévaut.
 - **ECO** : Les Écologistes se sont ralliés à J.-L. Mélenchon le 13 décembre 2026 (P465) ; le
   codage reste celui de leur programme.
+
+**Exemple : Q12 Sécurité** (cadre au 20 décembre 2026 : article L435-1 du code de la sécurité
+intérieure, issu de la loi du 28 février 2017 ; « présomption d'usage légitime de l'arme »
+votée par l'Assemblée le 7 juillet 2026 (313 contre 199) et par le Sénat le 20 novembre 2026
+(205 contre 110), validée sous deux réserves par le Conseil constitutionnel le 17 décembre 2026 ;
+loi Ripost (juillet 2026 ; décision 2026-915 DC du 14 août 2026), qui prolonge la vidéosurveillance
+algorithmique jusqu'au 31 décembre 2030 sans reconnaissance faciale ; projet de loi sur les polices
+municipales adopté par le Sénat le 10 février 2026, sans vote final à l'Assemblée ; IGPN
+rattachée au directeur général de la police nationale). Mesure : rapport gradué entre la remise
+en cause de l'institution policière telle qu'elle existe (+) et son soutien, voire son
+renforcement (−) ; les marqueurs penchent soit vers les populations, soit vers l'institution et
+les agents de terrain (armement, latitude dans l'usage de la force). La présomption est le
+marqueur central. Le cadre est celui du droit en vigueur après les lois de 2026, ce qui donne les
+quatre groupes suivants :
+- **A, rupture à gauche** : rompre avec le cadre existant avant même ces lois (abroger la loi
+  de 2017, interdire LBD et vidéosurveillance algorithmique, dissoudre des unités) ;
+- **B, statu quo progressiste** : s'opposer aux réformes de 2026 en gardant le cadre antérieur
+  ou en le réformant sans le transformer ;
+- **C, statu quo conservateur** : soutenir au moins la réforme sans reprendre les doctrines les
+  plus radicales ;
+- **D, rupture à droite** : la loi de 2026 n'est qu'une étape ; la rupture va plus loin ou porte
+  sur d'autres sujets de sécurité.
+
+Indicateurs et poids : doctrine policière et moyens (1) ; usage de la force et armement (1) ;
+surveillance (0,75). Le contrôle de la police (attitude face à l'IGPN et à la doctrine actuelle
+de contrôle interne) sert d'ajustement, appliqué seulement quand une source le fonde. Hors
+champ : peines et sévérité (question justice), pouvoirs de police étendus (fouilles, valeur
+probante des procès-verbaux) et régimes d'exception (question sur l'autorité de l'État),
+drogues.
+
+| Parti | Doctrine et moyens | Force et armement | Surveillance | M̄ | Ō | Aj. | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 3 / +3 | 3 / +3* | 3 / +3* | 3,00 | +3,00 | 0 | +6,00 | A |
+| LFI | 3 / +3 | 3 / +3 | 2 / +3 | 2,73 | +3,00 | +1 | +5,73 | A |
+| ECO | 3 / +2 | 3 / +2 | 2 / +3 | 2,73 | +2,27 | +1 | +5,73 | A |
+| PCF | 2 / +1 | 2 / +1 | 1 / +1 | 1,73 | +1,00 | +0,5 | +2,36 | B |
+| PP | 2 / +1 | 2 / +1 | 1 / +1 | 1,73 | +1,00 | +0,5 | +2,36 | B |
+| LFH | 2 / +1 | 0 / +1 | 0 / +1 | 0,73 | +1,00 | 0 | +1,24 | C |
+| REN | 2 / −1 | 1 / −1 | 2 / −1 | 1,64 | −1,00 | 0 | −1,55 | C |
+| HOR | 2 / −1 | 0 / −1 | 2 / −2 | 1,27 | −1,27 | 0 | −1,81 | C |
+| NE | 3 / −2 | 0 / −1 | 3 / −2 | 1,91 | −1,64 | 0 | −2,68 | D |
+| DLF | 3 / −2 | 2 / −2 | 2 / 0 | 2,36 | −1,45 | −0,5 | −3,49 | D |
+| LR | 2 / −2 | 2 / −2 | 2 / −1 | 2,00 | −1,73 | −0,5 | −3,71 | D |
+| REC | 2 / −2 | 3 / −3 | 1 / −1 | 2,09 | −2,09 | −0,5 | −4,40 | D |
+| RN | 2 / −2 | 2 / −3 | 2 / −2 | 2,00 | −2,36 | −0,5 | −4,77 | D |
+
+\* note imputée : pour LO, la non-reconnaissance de l'institution policière vaut, sur décision
+de l'utilisateur, 3 pour l'objectif et les moyens (sources : textes de LO de 2017 et 2020, P796,
+P795 ; positions trotskystes européennes, P824-P831). Ajustements (contrôle de la police) :
++1 pour LFI et ECO (IGPN remplacée par une autorité indépendante rattachée au Défenseur des
+droits, P623, P834, P457) ; +0,5 pour PCF (« institution indépendante » de recours, P766) et
+PP (Défenseur des droits doté d'injonctions contraignantes, P535) ; −0,5 pour DLF (« contrôles
+administratifs tatillons », P842), LR (l'action d'un policier « ne doit pas être présumée
+fautive », P821), REC (fin des subventions aux associations qui « stigmatisent l'action de la
+police », P704) et RN (police « particulièrement surveillée », réforme de l'IGPN, P840, P839) ;
+0 pour REN, la défense de l'IGPN venant du gouvernement et non du parti (P835). Niveau 1 :
+aucune modalité vide, aucun cas limite. Lecture :
+- **A et B** demandent tous deux la fin des LBD ; A s'en distingue par l'abrogation de la
+  présomption et de la loi de 2017, l'interdiction de la vidéosurveillance algorithmique et la
+  dissolution d'unités. LO refuse le désarmement de la police, revendication jugée « pacifiste »,
+  et lui oppose l'organisation des travailleurs (P796).
+- **C** : REN et HOR ont soutenu la présomption d'usage légitime de l'arme ; HOR a écarté la
+  version « légitime défense » du code pénal (P686). LFH, sans élu, critique le durcissement du
+  maintien de l'ordre sans proposition sur la présomption.
+- **D** : LR (proposition de loi n° 691), DLF, RN et REC veulent la légitime défense présumée
+  au code pénal ; NE porte sa rupture sur la doctrine d'intervention, la vidéo par IA et les
+  drones (P846, P848). DLF s'oppose à la surveillance de masse (P568, P567).
+- Un premier codage, au cadre du 31 décembre 2025 (avant la loi), donnait D à sept partis et
+  laissait B presque vide ; le cadre du droit en vigueur, retenu par l'utilisateur, distingue
+  l'opposition à la réforme de son soutien.
 
 ## 2. Calculs
 
