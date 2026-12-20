@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="685" font-family="Helvetica,Arial,sans-serif"><rect width="100%" height="100%" fill="white"/>
+<text x="20" y="24" font-size="14" fill="#333">Position des partis sur chaque axe (−1 = pôle gauche, +1 = pôle droit)</text>
+<text x="20" y="58" font-size="15" font-weight="bold" fill="#222">Économie</text>
+<text x="70" y="76" font-size="12" fill="#666">← Redistribution</text><text x="930" y="76" font-size="12" fill="#666" text-anchor="end">Libéralisme économique →</text>
+<line x1="70" y1="125" x2="930" y2="125" stroke="#bbb" stroke-width="3"/>
+<line x1="70.0" y1="120" x2="70.0" y2="130" stroke="#999"/><text x="70.0" y="225" font-size="10" fill="#aaa" text-anchor="middle">−1</text>
+<line x1="285.0" y1="120" x2="285.0" y2="130" stroke="#999"/><text x="285.0" y="225" font-size="10" fill="#aaa" text-anchor="middle">−0,5</text>
+<line x1="500.0" y1="120" x2="500.0" y2="130" stroke="#999"/><text x="500.0" y="225" font-size="10" fill="#aaa" text-anchor="middle">0</text>
+<line x1="715.0" y1="120" x2="715.0" y2="130" stroke="#999"/><text x="715.0" y="225" font-size="10" fill="#aaa" text-anchor="middle">0,5</text>
+<line x1="930.0" y1="120" x2="930.0" y2="130" stroke="#999"/><text x="930.0" y="225" font-size="10" fill="#aaa" text-anchor="middle">1</text>
+<text x="70.0" y="109" font-size="12" font-weight="bold" fill="#7a0019" text-anchor="middle">LO</text>
+<text x="70.0" y="94" font-size="12" font-weight="bold" fill="#c9242b" text-anchor="middle">LFI</text>
+<circle cx="70.0" cy="125" r="6" fill="#7a0019" stroke="white" stroke-width="1.5"/>
+<circle cx="70.0" cy="125" r="3" fill="#c9242b"/>
+<text x="86.8627450980392" y="151" font-size="12" font-weight="bold" fill="#e0544a" text-anchor="middle">PCF</text>
+<circle cx="86.8627450980392" cy="125" r="6" fill="#e0544a" stroke="white" stroke-width="1.5"/>
+<text x="272.3529411764706" y="109" font-size="12" font-weight="bold" fill="#2e9e5b" text-anchor="middle">ECO</text>
+<circle cx="272.3529411764706" cy="125" r="6" fill="#2e9e5b" stroke="white" stroke-width="1.5"/>
+<text x="356.66666666666663" y="151" font-size="12" font-weight="bold" fill="#d6568a" text-anchor="middle">PP</text>
+<circle cx="356.66666666666663" cy="125" r="6" fill="#d6568a" stroke="white" stroke-width="1.5"/>
+<text x="559.0196078431372" y="109" font-size="12" font-weight="bold" fill="#8a6bbf" text-anchor="middle">LFH</text>
+<circle cx="559.0196078431372" cy="125" r="6" fill="#8a6bbf" stroke="white" stroke-width="1.5"/>
+<text x="643.3333333333333" y="151" font-size="12" font-weight="bold" fill="#d99a00" text-anchor="middle">REN</text>
+<circle cx="643.3333333333333" cy="125" r="6" fill="#d99a00" stroke="white" stroke-width="1.5"/>
+<text x="660.1960784313726" y="109" font-size="12" font-weight="bold" fill="#16213e" text-anchor="middle">RN</text>
+<text x="660.1960784313726" y="94" font-size="12" font-weight="bold" fill="#3b3b6d" text-anchor="middle">DLF</text>
+<circle cx="660.1960784313726" cy="125" r="6" fill="#16213e" stroke="white" stroke-width="1.5"/>
+<circle cx="660.1960784313726" cy="125" r="3" fill="#3b3b6d"/>
+<text x="710.7843137254902" y="151" font-size="12" font-weight="bold" fill="#3f86c0" text-anchor="middle">HOR</text>
+<circle cx="710.7843137254902" cy="125" r="6" fill="#3f86c0" stroke="white" stroke-width="1.5"/>
+<text x="862.5490196078431" y="109" font-size="12" font-weight="bold" fill="#1f4e9c" text-anchor="middle">LR</text>
+<circle cx="862.5490196078431" cy="125" r="6" fill="#1f4e9c" stroke="white" stroke-width="1.5"/>
+<text x="930.0" y="151" font-size="12" font-weight="bold" fill="#5b7fb5" text-anchor="middle">NE</text>
+<text x="930.0" y="166" font-size="12" font-weight="bold" fill="#666666" text-anchor="middle">REC</text>
+<circle cx="930.0" cy="125" r="6" fill="#5b7fb5" stroke="white" stroke-width="1.5"/>
+<circle cx="930.0" cy="125" r="3" fill="#666666"/>
+<text x="20" y="273" font-size="15" font-weight="bold" fill="#222">Sociétal</text>
+<text x="70" y="291" font-size="12" fill="#666">← Progressisme</text><text x="930" y="291" font-size="12" fill="#666" text-anchor="end">Conservatisme →</text>
+<line x1="70" y1="340" x2="930" y2="340" stroke="#bbb" stroke-width="3"/>
+<line x1="70.0" y1="335" x2="70.0" y2="345" stroke="#999"/><text x="70.0" y="440" font-size="10" fill="#aaa" text-anchor="middle">−1</text>
+<line x1="285.0" y1="335" x2="285.0" y2="345" stroke="#999"/><text x="285.0" y="440" font-size="10" fill="#aaa" text-anchor="middle">−0,5</text>
+<line x1="500.0" y1="335" x2="500.0" y2="345" stroke="#999"/><text x="500.0" y="440" font-size="10" fill="#aaa" text-anchor="middle">0</text>
+<line x1="715.0" y1="335" x2="715.0" y2="345" stroke="#999"/><text x="715.0" y="440" font-size="10" fill="#aaa" text-anchor="middle">0,5</text>
+<line x1="930.0" y1="335" x2="930.0" y2="345" stroke="#999"/><text x="930.0" y="440" font-size="10" fill="#aaa" text-anchor="middle">1</text>
+<text x="70.0" y="324" font-size="12" font-weight="bold" fill="#c9242b" text-anchor="middle">LFI</text>
+<circle cx="70.0" cy="340" r="6" fill="#c9242b" stroke="white" stroke-width="1.5"/>
+<text x="133.7037037037037" y="366" font-size="12" font-weight="bold" fill="#7a0019" text-anchor="middle">LO</text>
+<circle cx="133.7037037037037" cy="340" r="6" fill="#7a0019" stroke="white" stroke-width="1.5"/>
+<text x="229.25925925925924" y="324" font-size="12" font-weight="bold" fill="#e0544a" text-anchor="middle">PCF</text>
+<circle cx="229.25925925925924" cy="340" r="6" fill="#e0544a" stroke="white" stroke-width="1.5"/>
+<text x="324.8148148148148" y="324" font-size="12" font-weight="bold" fill="#2e9e5b" text-anchor="middle">ECO</text>
+<circle cx="324.8148148148148" cy="340" r="6" fill="#2e9e5b" stroke="white" stroke-width="1.5"/>
+<text x="356.66666666666663" y="366" font-size="12" font-weight="bold" fill="#d6568a" text-anchor="middle">PP</text>
+<circle cx="356.66666666666663" cy="340" r="6" fill="#d6568a" stroke="white" stroke-width="1.5"/>
+<text x="484.0740740740741" y="324" font-size="12" font-weight="bold" fill="#8a6bbf" text-anchor="middle">LFH</text>
+<circle cx="484.0740740740741" cy="340" r="6" fill="#8a6bbf" stroke="white" stroke-width="1.5"/>
+<text x="643.3333333333333" y="324" font-size="12" font-weight="bold" fill="#d99a00" text-anchor="middle">REN</text>
+<text x="643.3333333333333" y="309" font-size="12" font-weight="bold" fill="#3f86c0" text-anchor="middle">HOR</text>
+<circle cx="643.3333333333333" cy="340" r="6" fill="#d99a00" stroke="white" stroke-width="1.5"/>
+<circle cx="643.3333333333333" cy="340" r="3" fill="#3f86c0"/>
+<text x="802.5925925925925" y="324" font-size="12" font-weight="bold" fill="#1f4e9c" text-anchor="middle">LR</text>
+<circle cx="802.5925925925925" cy="340" r="6" fill="#1f4e9c" stroke="white" stroke-width="1.5"/>
+<text x="866.2962962962962" y="366" font-size="12" font-weight="bold" fill="#5b7fb5" text-anchor="middle">NE</text>
+<text x="866.2962962962962" y="381" font-size="12" font-weight="bold" fill="#3b3b6d" text-anchor="middle">DLF</text>
+<text x="866.2962962962962" y="396" font-size="12" font-weight="bold" fill="#16213e" text-anchor="middle">RN</text>
+<circle cx="866.2962962962962" cy="340" r="6" fill="#5b7fb5" stroke="white" stroke-width="1.5"/>
+<circle cx="866.2962962962962" cy="340" r="3" fill="#3b3b6d"/>
+<text x="930.0" y="324" font-size="12" font-weight="bold" fill="#666666" text-anchor="middle">REC</text>
+<circle cx="930.0" cy="340" r="6" fill="#666666" stroke="white" stroke-width="1.5"/>
+<text x="20" y="488" font-size="15" font-weight="bold" fill="#222">Régalien</text>
+<text x="70" y="506" font-size="12" fill="#666">← Prévention et contre-pouvoirs</text><text x="930" y="506" font-size="12" fill="#666" text-anchor="end">Autorité →</text>
+<line x1="70" y1="555" x2="930" y2="555" stroke="#bbb" stroke-width="3"/>
+<line x1="70.0" y1="550" x2="70.0" y2="560" stroke="#999"/><text x="70.0" y="655" font-size="10" fill="#aaa" text-anchor="middle">−1</text>
+<line x1="285.0" y1="550" x2="285.0" y2="560" stroke="#999"/><text x="285.0" y="655" font-size="10" fill="#aaa" text-anchor="middle">−0,5</text>
+<line x1="500.0" y1="550" x2="500.0" y2="560" stroke="#999"/><text x="500.0" y="655" font-size="10" fill="#aaa" text-anchor="middle">0</text>
+<line x1="715.0" y1="550" x2="715.0" y2="560" stroke="#999"/><text x="715.0" y="655" font-size="10" fill="#aaa" text-anchor="middle">0,5</text>
+<line x1="930.0" y1="550" x2="930.0" y2="560" stroke="#999"/><text x="930.0" y="655" font-size="10" fill="#aaa" text-anchor="middle">1</text>
+<text x="70.0" y="539" font-size="12" font-weight="bold" fill="#7a0019" text-anchor="middle">LO</text>
+<text x="70.0" y="524" font-size="12" font-weight="bold" fill="#c9242b" text-anchor="middle">LFI</text>
+<circle cx="70.0" cy="555" r="6" fill="#7a0019" stroke="white" stroke-width="1.5"/>
+<circle cx="70.0" cy="555" r="3" fill="#c9242b"/>
+<text x="141.66666666666666" y="581" font-size="12" font-weight="bold" fill="#2e9e5b" text-anchor="middle">ECO</text>
+<circle cx="141.66666666666666" cy="555" r="6" fill="#2e9e5b" stroke="white" stroke-width="1.5"/>
+<text x="356.66666666666663" y="539" font-size="12" font-weight="bold" fill="#e0544a" text-anchor="middle">PCF</text>
+<text x="356.66666666666663" y="524" font-size="12" font-weight="bold" fill="#d6568a" text-anchor="middle">PP</text>
+<circle cx="356.66666666666663" cy="555" r="6" fill="#e0544a" stroke="white" stroke-width="1.5"/>
+<circle cx="356.66666666666663" cy="555" r="3" fill="#d6568a"/>
+<text x="500.0" y="539" font-size="12" font-weight="bold" fill="#8a6bbf" text-anchor="middle">LFH</text>
+<circle cx="500.0" cy="555" r="6" fill="#8a6bbf" stroke="white" stroke-width="1.5"/>
+<text x="643.3333333333333" y="539" font-size="12" font-weight="bold" fill="#d99a00" text-anchor="middle">REN</text>
+<circle cx="643.3333333333333" cy="555" r="6" fill="#d99a00" stroke="white" stroke-width="1.5"/>
+<text x="715.0" y="581" font-size="12" font-weight="bold" fill="#3f86c0" text-anchor="middle">HOR</text>
+<circle cx="715.0" cy="555" r="6" fill="#3f86c0" stroke="white" stroke-width="1.5"/>
+<text x="930.0" y="581" font-size="12" font-weight="bold" fill="#1f4e9c" text-anchor="middle">LR</text>
+<text x="930.0" y="596" font-size="12" font-weight="bold" fill="#5b7fb5" text-anchor="middle">NE</text>
+<text x="930.0" y="611" font-size="12" font-weight="bold" fill="#3b3b6d" text-anchor="middle">DLF</text>
+<text x="930.0" y="626" font-size="12" font-weight="bold" fill="#16213e" text-anchor="middle">RN</text>
+<text x="930.0" y="641" font-size="12" font-weight="bold" fill="#666666" text-anchor="middle">REC</text>
+<circle cx="930.0" cy="555" r="6" fill="#1f4e9c" stroke="white" stroke-width="1.5"/>
+<circle cx="930.0" cy="555" r="3" fill="#5b7fb5"/>
+</svg>
