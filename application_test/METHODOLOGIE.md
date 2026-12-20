@@ -891,9 +891,9 @@ Lecture :
 - Découpages comparés (avec le cinquième indicateur). Les seuils donnent C = PCF, REN et
   D = HOR, DLF, LR, NE, REC, RN ; le lien moyen et le lien complet laissent REN seul. Ward, Jenks et
   les k-médoïdes donnent le même découpage, retenu par l'utilisateur sur les k-médoïdes avant la
-  fusion (à quatre indicateurs, Jenks et Ward différaient). Il séparent les partis qui s'opposent aux contraintes sans programme de
+  fusion (à quatre indicateurs, Jenks et Ward différaient). Il sépare les partis qui s'opposent aux contraintes sans programme de
   dérégulation chiffré (C : REN, HOR, DLF) de ceux qui dérégulent activement (D : LR, NE, RN, REC).
-- Reconquête : le programme européen de 2024 (abroger le Pacte vert) fonde ses quatre notes. Les
+- Reconquête : le programme européen de 2024 (abroger le Pacte vert) fonde ses notes. Les
   sources qui lui prêtent un scepticisme climatique (Greenpeace, Reporterre, ÉlyséeScope) sont
   hors consensus ou sans citation datée : elles ne servent pas à coder. Le vote de S. Knafo en
   faveur de la loi climat 2040 va dans le sens inverse.
