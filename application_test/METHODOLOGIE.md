@@ -45,7 +45,8 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Révisée | Exécutif et Justice (Q13) | Remplace « Juges et État de droit ». Question : « Quel équilibre entre exécutif et justice ? ». Quatre indicateurs pondérés (parquet 1 ; juges constitutionnels et européens 1 ; statut des magistrats 0,75 ; pouvoirs d'exception 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec des imputations appuyées sur des votes de groupe (Sénat et Assemblée). Classement sans singleton (classification hiérarchique, lien complet) : LO, LFI et ECO en A ; LFH, PCF et PP en B ; REN et HOR en C ; NE, DLF, RN, REC et LR en D. Fin des positions intermédiaires (PCF, PP) ; LO codé par imputation. Sources ajoutées P1027-P1121. |
 | Ajoutée | Éducation (Q16) | Thème régalien. Question : « Quelles priorités pour la politique éducative ? ». Mesure l'opposition entre une école ouverte et égalitaire et une école d'autorité et de sélection. Quatre indicateurs pondérés (autorité et discipline 1 ; sélection et orientation 1 ; mixité et école privée 1 ; contenus et transmission 0,75, recoupement avec Q6 et Q7), notés au cadre du 20 décembre 2026. Charges croisées : 0,5 sur l'axe sociétal, 0,25 sur l'axe économique. Découpage de Jenks sur S, sans singleton : LO, LFI et ECO en A ; PCF, PP et LFH en B ; REN et HOR en C ; RN, NE, REC, LR et DLF en D. Sources ajoutées P1122-P1136. |
 | Révisée | Mix énergétique (Q9) | Remplace « Transition écologique et énergie » : Q9 ne garde que le volet énergie ; le rôle de l'État dans la transition (Q10) et son financement (Q17) deviennent des questions distinctes. Question : « Quel mix énergétique pour la France ? ». Quatre indicateurs pondérés (nucléaire 1 ; renouvelables 1 ; sobriété et consommation 0,75 ; sortie des fossiles 0,75), notés au cadre du 20 décembre 2026 (PPE3). Nationalisations et marché de l'électricité renvoyés à Q17. Découpage de Jenks sur S, sans singleton : ECO et LFI en A ; LO, PP, LFH, REN et PCF en B ; HOR, LR et NE en C ; DLF, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1137-P1156. |
-| Remplacée | Agriculture et pesticides → Rôle de l'État dans la transition (Q10) | Les pesticides et les normes agricoles deviennent un indicateur d'une question plus large : « Quel rôle pour l'État dans la transition écologique ? ». Quatre indicateurs pondérés (planification et objectifs 1 ; normes sur les entreprises et l'agriculture 1 ; modes de vie et consommation 1 ; climat face au pouvoir d'achat 0,75), notés au cadre du 20 décembre 2026 (loi d'urgence agricole promulguée le 18 août 2026, ZFE et ZAN maintenus par la décision du 21 mai 2026). Charges croisées : 0,5 sur l'axe sociétal et 0,5 sur l'axe économique. Classement sans singleton par k-médoïdes : ECO et LFI en A ; LO, PCF, PP et LFH en B ; REN, HOR et DLF en C ; LR, NE, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1157-P1180. |
+| Remplacée | Agriculture et pesticides → Rôle de l'État dans la transition (Q10) | Les pesticides et les normes agricoles deviennent un indicateur d'une question plus large : « Quel rôle pour l'État dans la transition écologique ? ». Cinq indicateurs pondérés (planification et objectifs 1 ; normes sur les entreprises et l'agriculture 1 ; modes de vie et consommation 1 ; climat face au pouvoir d'achat 0,75 ; qui paie, pollueurs et grandes fortunes 0,75), notés au cadre du 20 décembre 2026 (loi d'urgence agricole promulguée le 18 août 2026, ZFE et ZAN maintenus par la décision du 21 mai 2026). Charges croisées : 0,5 sur l'axe sociétal et 0,5 sur l'axe économique. Classement sans singleton par k-médoïdes : ECO et LFI en A ; LO, PCF, PP et LFH en B ; REN, HOR et DLF en C ; LR, NE, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1157-P1180. |
+| Fusionnée dans Q10 | Financement de la transition | Question envisagée en Q17 (qui paie, investissement public, taxes sur les usages polluants, aides aux ménages), codée puis écartée : son classement recoupait celui de Q10 (corrélation de rang 0,97, onze partis sur treize dans la même modalité ; 0,86 avec Q1). Seul l'indicateur « qui paie » est repris dans Q10 (poids 0,75) ; les libellés de Q10 sont inchangés. Avec lui, Ward, Jenks et k-médoïdes donnent le même découpage. Sources P1181-P1188. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -855,25 +856,26 @@ quatre groupes suivent ce gradient :
 
 Indicateurs et poids : planification et objectifs (1) ; normes sur les entreprises et
 l'agriculture, pesticides compris (1) ; modes de vie et consommation, hors ZFE et voitures
-thermiques déjà comptés en Q9 (1) ; climat face au pouvoir d'achat et à la croissance (0,75, hors
-fiscalité, renvoyée à Q17). Charges croisées : 0,5 sur l'axe sociétal (modes de vie) et 0,5 sur
+thermiques déjà comptés en Q9 (1) ; climat face au pouvoir d'achat et à la croissance (0,75) ; qui paie : taxation
+des superprofits et des grandes fortunes, ou refus de tout impôt nouveau (0,75, repris de la
+question « Financement » écartée ; la fiscalité générale reste dans Q1). Charges croisées : 0,5 sur l'axe sociétal (modes de vie) et 0,5 sur
 l'axe économique (État face au marché).
 
-| Parti | Planification | Normes | Modes de vie | Climat / pouvoir d'achat | M̄ | Ō | S | Modalité |
-|---|---|---|---|---|---|---|---|---|
-| ECO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
-| LFI | 3 / +3 | 3 / +3 | 3 / +3 | 2 / +2 | 2,80 | +2,80 | +5,41 | A |
-| LO | 2 / +3 | 1 / +2* | 0 / +1* | 1 / +1* | 1,00 | +1,80 | +2,40 | B |
-| PP | 2 / +2 | 1 / +2 | 1 / +1 | 1 / +1 | 1,27 | +1,53 | +2,18 | B |
-| LFH | 2 / +2 | 2 / +1 | 1 / +1* | 1 / +1 | 1,53 | +1,27 | +1,91 | B |
-| PCF | 2 / +2* | 1 / +2 | 1 / −1* | 1 / −1 | 1,27 | +0,60 | +0,85 | B (cas limite) |
-| REN | 1 / +1 | 1 / −1 | 1 / 0* | 1 / 0 | 1,00 | 0,00 | 0,00 | C (cas limite) |
-| HOR | 1 / −1 | 2 / −2 | 2 / −2 | 2 / −1 | 1,73 | −1,53 | −2,42 | C (cas limite) |
-| DLF | 2 / −1 | 1 / −1 | 2 / −3 | 2 / −2 | 1,73 | −1,73 | −2,73 | C (cas limite) |
-| NE | 2 / −2 | 2 / −3 | 1 / −2 | 2 / −2 | 1,73 | −2,27 | −3,58 | D |
-| LR | 2 / −2 | 3 / −3 | 2 / −2 | 1 / −2 | 2,07 | −2,27 | −3,83 | D |
-| REC | 3 / −3 | 3 / −3 | 2 / −2 | 2 / −3 | 2,53 | −2,73 | −5,04 | D |
-| RN | 2 / −3 | 3 / −3 | 2 / −3 | 2 / −3 | 2,27 | −3,00 | −5,27 | D |
+| Parti | Planif. | Normes | Modes de vie | Climat / pouv. d'achat | Qui paie | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|---|
+| ECO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| LFI | 3 / +3 | 3 / +3 | 3 / +3 | 2 / +2 | 3 / +3 | 2,83 | +2,83 | +5,51 | A |
+| LO | 2 / +3 | 1 / +2* | 0 / +1* | 1 / +1* | 3 / +3 | 1,33 | +2,00 | +2,89 | B |
+| PP | 2 / +2 | 1 / +2 | 1 / +1 | 1 / +1 | 3 / +3 | 1,56 | +1,78 | +2,70 | B |
+| LFH | 2 / +2 | 2 / +1 | 1 / +1* | 1 / +1 | 2 / +1 | 1,61 | +1,22 | +1,88 | B |
+| PCF | 2 / +2* | 1 / +2 | 1 / −1* | 1 / −1 | 2 / +2 | 1,39 | +0,83 | +1,22 | B (cas limite) |
+| REN | 1 / +1 | 1 / −1 | 1 / 0* | 1 / 0 | 2 / −1 | 1,17 | −0,17 | −0,23 | C |
+| HOR | 1 / −1 | 2 / −2 | 2 / −2 | 2 / −1 | 2 / −2 | 1,78 | −1,61 | −2,57 | C (cas limite) |
+| DLF | 2 / −1 | 1 / −1 | 2 / −3 | 2 / −2 | 2 / −1 | 1,78 | −1,61 | −2,57 | C (cas limite) |
+| LR | 2 / −2 | 3 / −3 | 2 / −2 | 1 / −2 | 2 / −2 | 2,06 | −2,22 | −3,74 | D |
+| NE | 2 / −2 | 2 / −3 | 1 / −2 | 2 / −2 | 2 / −3 | 1,78 | −2,39 | −3,80 | D |
+| REC | 3 / −3 | 3 / −3 | 2 / −2 | 2 / −3 | 2 / −2 | 2,44 | −2,61 | −4,74 | D |
+| RN | 2 / −3 | 3 / −3 | 2 / −3 | 2 / −3 | 3 / −3 | 2,39 | −3,00 | −5,39 | D |
 
 \* note imputée : pour LO, par la règle appliquée en Q11 à Q13 ; pour PCF, planification par
 corrélation avec la gauche hors LFI et modes de vie par déduction de la priorité donnée à la
@@ -881,12 +883,15 @@ production ; pour REN et LFH, modes de vie sans proposition. Votes utilisés : A
 loi d'urgence agricole (RN 122 pour, DR 48, UDR 17, EPR 51 pour et 15 contre, HOR 24 pour et 3 contre ;
 LFI, SOC, ECOS et GDR contre) ; Assemblée, 08/07/2025, loi Duplomb ; Assemblée, 14/04/2026, loi de
 simplification supprimant les ZFE ; Parlement européen, 16 et 17/12/2025 (allègement du devoir de
-vigilance et de la déforestation : Knafo, RN et LR pour), 10/02/2026 (loi climat 2040 : Knafo pour,
+vigilance et de la déforestation : Knafo, RN et LR pour), 27/10/2026 (Assemblée, suppression de
+la surtaxe sur les grandes entreprises : RN, EPR, HOR et UDR majoritairement pour, gauche contre),
+10/02/2026 (loi climat 2040 : Knafo pour,
 RN et LR contre) et 15/12/2026 (normes CO2 des voitures : Knafo, RN, LFI et Écologistes contre).
 Lecture :
-- Découpages comparés. Les seuils donnent C = PCF, REN et D = HOR, DLF, NE, LR, REC, RN (stables
-  aux poids). Jenks : C = HOR, LR, NE, DLF et D = RN, REC. Ward : C = HOR, DLF. Les k-médoïdes,
-  retenus par l'utilisateur, séparent les partis qui s'opposent aux contraintes sans programme de
+- Découpages comparés (avec le cinquième indicateur). Les seuils donnent C = PCF, REN et
+  D = HOR, DLF, LR, NE, REC, RN ; le lien moyen et le lien complet laissent REN seul. Ward, Jenks et
+  les k-médoïdes donnent le même découpage, retenu par l'utilisateur sur les k-médoïdes avant la
+  fusion (à quatre indicateurs, Jenks et Ward différaient). Il séparent les partis qui s'opposent aux contraintes sans programme de
   dérégulation chiffré (C : REN, HOR, DLF) de ceux qui dérégulent activement (D : LR, NE, RN, REC).
 - Reconquête : le programme européen de 2024 (abroger le Pacte vert) fonde ses quatre notes. Les
   sources qui lui prêtent un scepticisme climatique (Greenpeace, Reporterre, ÉlyséeScope) sont
