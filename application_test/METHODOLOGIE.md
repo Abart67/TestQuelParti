@@ -106,6 +106,15 @@ professionnelle).
   (interdiction de licencier, veto, sièges au conseil d'administration, contre contrat unique et
   baisse des indemnités).
 
+**Ce que mesure O, et d'où il vient.** M mesure l'outil institutionnel ; O mesure la
+radicalité des représentations idéologiques et des valeurs portées par le parti sur l'axe de la
+question. Les programmes, mais aussi les prises de position et déclarations des responsables
+(discours, tribunes, entretiens, messages sur les réseaux sociaux, datés et sourcés), renseignent
+et précisent O, même sans proposition législative. Une déclaration sans mesure donne une note du
+type 0 / ±1 : l'outil est nul, l'orientation est lisible (exemples en Q6 : « se débarrasser de la
+rente mémorielle », G. Attal, REN 0 / −1 ; défense des œuvres déprogrammées, D. de Villepin, LFH
+0 / +1). Un programme publié prime sur une déclaration contraire.
+
 Grille de O pour Q4 :
 
 | O | Palier | Exemples |

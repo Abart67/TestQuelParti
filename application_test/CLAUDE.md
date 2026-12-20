@@ -105,6 +105,10 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
      ±3 basculement de paradigme (un mécanisme central est supprimé). Le 0 est absolu (droit en
      vigueur) ; le ±3 est **relatif** : calibré sur les propositions les plus radicales
      effectivement défendues par les partis en présence.
+   - **O mesure la radicalité des représentations idéologiques et des valeurs** ; M mesure
+     l'outil. Les déclarations et prises de position des responsables (discours, tribunes,
+     réseaux sociaux) renseignent et précisent O même sans mesure : une déclaration sans
+     proposition donne 0 / ±1. Un programme publié prime sur une déclaration contraire.
    - Chaque question précise ce que mesurent les pôles et les leviers concrets de O (Q4 : coût de
      sortie de l'emploi, niveau de fixation de la norme, contrôle des décisions économiques et de
      la rupture).
