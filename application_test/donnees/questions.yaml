@@ -359,29 +359,41 @@ questions:
 
   - id: Q10
     theme: ecol
-    titre_court: Agriculture et pesticides
-    titre: Agriculture et pesticides
-    question: Quelle politique agricole face aux pesticides et aux normes environnementales ?
+    titre_court: Rôle de l'État
+    titre: Rôle de l'État dans la transition
+    question: Quel rôle pour l'État dans la transition écologique ?
     modalites:
       A:
-        libelle: Sortir rapidement des pesticides vers l'agroécologie et au bio en garantissant des prix planchers aux agriculteurs
+        libelle: Planifier la transition et contraindre les modes de production et de consommation (règle verte, pesticides dangereux interdits)
         detail: >-
-          Interdire les pesticides les plus dangereux, accélérer le passage à l'agroécologie et au
-          bio, garantir des prix planchers et réorienter les aides européennes (PAC).
+          Planification écologique par la loi, « règle verte » inscrite dans la Constitution,
+          interdiction immédiate des pesticides les plus dangereux (glyphosate, néonicotinoïdes) et
+          de leur importation, crime d'écocide, publicité des produits les plus émetteurs proscrite,
+          vols intérieurs courts interdits, devoir de vigilance et comptabilité carbone obligatoire
+          des entreprises. Ces mesures ne sont pas toutes portées par chaque parti.
       B:
-        libelle: Réduire fortement les pesticides selon un calendrier avec un accompagnement financier des agriculteurs
+        libelle: Fixer des objectifs et les financer par l'investissement public et des normes progressives, sans bouleverser les modes de vie
         detail: >-
-          Objectifs chiffrés (par exemple moitié moins de pesticides d'ici 2030), accompagnement
-          financier des agriculteurs et recherche d'alternatives.
+          Objectifs chiffrés et calendrier de baisse des pesticides (moitié moins d'ici 2030, sortie
+          des pesticides de synthèse en 2050), fonds publics et prêts à taux zéro, prix du carbone
+          encadré, normes sur les entreprises accompagnées d'aides, zéro artificialisation nette
+          maintenu ; pas d'interdiction nouvelle pour les ménages. Ces mesures ne sont pas toutes
+          portées par chaque parti.
       C:
-        libelle: Pas plus de normes que ce qu'impose l'Europe et n'interdire un produit que s'il existe une alternative
+        libelle: "Garder les objectifs climatiques sans nouvelle contrainte : innovation et aides plutôt qu'interdictions, pas de surtransposition"
         detail: >-
-          Aligner la France sur les règles européennes (« pas de surtransposition »).
+          Aucune règle française plus stricte que les règles européennes (« zéro surtransposition »),
+          pas de nouvelle interdiction sans alternative, simplification des normes de construction,
+          aides à l'équipement plutôt qu'interdictions de circuler, objectifs de réduction des
+          émissions maintenus. Ces mesures ne sont pas toutes portées par chaque parti.
       D:
-        libelle: Alléger les normes jugées excessives et réautoriser certains pesticides interdits pour préserver la production
+        libelle: "Laisser le marché fixer le rythme : supprimer les normes jugées punitives (ZFE, Pacte vert) et rouvrir des pesticides interdits"
         detail: >-
-          Lever les contraintes jugées excessives (stockage de l'eau, élevage) et réautoriser des
-          produits interdits en France, comme l'acétamipride, pour préserver la production.
+          Suppression des zones à faibles émissions et de l'interdiction des voitures thermiques en
+          2035, abrogation des règlements du Pacte vert, du reporting de durabilité et du devoir de
+          vigilance, fin du plan Ecophyto, réintroduction dérogatoire de pesticides interdits
+          (acétamipride, flupyradifurone, loi d'urgence agricole de 2026), abandon de l'objectif de
+          25 % de bio. Ces mesures ne sont pas toutes portées par chaque parti.
 
   - id: Q11
     theme: reg

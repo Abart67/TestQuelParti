@@ -45,6 +45,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Révisée | Exécutif et Justice (Q13) | Remplace « Juges et État de droit ». Question : « Quel équilibre entre exécutif et justice ? ». Quatre indicateurs pondérés (parquet 1 ; juges constitutionnels et européens 1 ; statut des magistrats 0,75 ; pouvoirs d'exception 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec des imputations appuyées sur des votes de groupe (Sénat et Assemblée). Classement sans singleton (classification hiérarchique, lien complet) : LO, LFI et ECO en A ; LFH, PCF et PP en B ; REN et HOR en C ; NE, DLF, RN, REC et LR en D. Fin des positions intermédiaires (PCF, PP) ; LO codé par imputation. Sources ajoutées P1027-P1121. |
 | Ajoutée | Éducation (Q16) | Thème régalien. Question : « Quelles priorités pour la politique éducative ? ». Mesure l'opposition entre une école ouverte et égalitaire et une école d'autorité et de sélection. Quatre indicateurs pondérés (autorité et discipline 1 ; sélection et orientation 1 ; mixité et école privée 1 ; contenus et transmission 0,75, recoupement avec Q6 et Q7), notés au cadre du 20 décembre 2026. Charges croisées : 0,5 sur l'axe sociétal, 0,25 sur l'axe économique. Découpage de Jenks sur S, sans singleton : LO, LFI et ECO en A ; PCF, PP et LFH en B ; REN et HOR en C ; RN, NE, REC, LR et DLF en D. Sources ajoutées P1122-P1136. |
 | Révisée | Mix énergétique (Q9) | Remplace « Transition écologique et énergie » : Q9 ne garde que le volet énergie ; le rôle de l'État dans la transition (Q10) et son financement (Q17) deviennent des questions distinctes. Question : « Quel mix énergétique pour la France ? ». Quatre indicateurs pondérés (nucléaire 1 ; renouvelables 1 ; sobriété et consommation 0,75 ; sortie des fossiles 0,75), notés au cadre du 20 décembre 2026 (PPE3). Nationalisations et marché de l'électricité renvoyés à Q17. Découpage de Jenks sur S, sans singleton : ECO et LFI en A ; LO, PP, LFH, REN et PCF en B ; HOR, LR et NE en C ; DLF, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1137-P1156. |
+| Remplacée | Agriculture et pesticides → Rôle de l'État dans la transition (Q10) | Les pesticides et les normes agricoles deviennent un indicateur d'une question plus large : « Quel rôle pour l'État dans la transition écologique ? ». Quatre indicateurs pondérés (planification et objectifs 1 ; normes sur les entreprises et l'agriculture 1 ; modes de vie et consommation 1 ; climat face au pouvoir d'achat 0,75), notés au cadre du 20 décembre 2026 (loi d'urgence agricole promulguée le 18 août 2026, ZFE et ZAN maintenus par la décision du 21 mai 2026). Charges croisées : 0,5 sur l'axe sociétal et 0,5 sur l'axe économique. Classement sans singleton par k-médoïdes : ECO et LFI en A ; LO, PCF, PP et LFH en B ; REN, HOR et DLF en C ; LR, NE, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1157-P1180. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -242,6 +243,19 @@ du parti, si la déduction est vraisemblable. Une note imputée est marquée « 
 justification écrite, et la confiance du parti sur la question est au plus « moyenne »
 (« faible » si plus de la moitié des indicateurs sont imputés). Une imputation cède dès
 qu'une source directe la contredit.
+
+**Ordre des preuves et marquage des imputations.** Pour chaque indicateur, on s'arrête au premier
+niveau disponible : (N1) programme publié, du parti ou du candidat ; (N2) déclaration datée du
+candidat ; (N3) déclaration datée d'un responsable (élu, porte-parole, eurodéputé) ; (N4) votes des
+élus (Assemblée, Sénat, Parlement européen par HowTheyVote.eu) : M = 1, ou 2 si plusieurs votes
+concordent, O selon le sens du vote, 0 pour une abstention ; (N5) déduction logique depuis une
+position sourcée sur un indicateur voisin ; (N6) corrélation avec les deux ou trois partis les plus
+proches sur les questions déjà codées. N4 à N6 sont des imputations, marquées « * ». Un programme
+reste valable (N1) tant qu'aucune déclaration récente ne le contredit, même s'il date d'une autre
+élection (par exemple les européennes de 2024). Une source hors consensus (groupe Bolloré, site
+militant, comparateur sans citation datée ni lien) ne fonde jamais seule une note : elle peut
+orienter une déduction (N5). Si un vote et une déclaration récente se contredisent, la déclaration
+l'emporte et l'écart est signalé.
 
 **Gabarit de synthèse d'une question.** Chaque question est présentée dans le même ordre :
 (1) axe mesuré et indicateurs, avec leurs pôles ; (2) cadre de référence (0), chaque texte cité
@@ -807,11 +821,12 @@ charge croisée.
 | LR | 2 / −2 | 2 / −2 | 1 / −1 | 0 / 0* | 1,36 | −1,36 | −1,97 | C |
 | NE | 2 / −2 | 2 / −2 | 1 / −1 | 1 / 0 | 1,57 | −1,36 | −2,07 | C (cas limite) |
 | DLF | 3 / −3 | 2 / −2 | 1 / 0 | 2 / −2 | 2,07 | −1,86 | −3,14 | D |
-| REC | 3 / −3 | 2 / −2* | 0 / −1* | 1 / −2 | 1,64 | −2,07 | −3,21 | D |
+| REC | 3 / −3 | 3 / −3 | 1 / −2 | 2 / −3 | 2,36 | −2,79 | −4,97 | D |
 | RN | 2 / −3 | 3 / −3 | 1 / −1 | 1 / −1* | 1,86 | −2,14 | −3,47 | D |
 
-\* note imputée : LO, sans position sur le mix ; LR, aucune mesure sur les fossiles ; REC, arrêt
-des nouveaux projets éoliens de 2022 non reformulé ; RN, fossiles. Lecture :
+\* note imputée : LO, sans position sur le mix ; LR, aucune mesure sur les fossiles ; RN, fossiles.
+Les notes de REC sont sourcées par son programme européen de 2024 (arrêt de tous les financements de
+l'éolien, abrogation du Pacte vert, gaz de schiste), repris par Votons 2027 le 01/06/2026. Lecture :
 - Découpages comparés. Seuils : PP seul en B (singleton). Jenks : B = LO, PP, LFH, REN, PCF ;
   C = HOR, LR, NE ; D = DLF, RN, REC. Ward et lien complet : B = LO, PP, LFH ; C = PCF, REN, HOR ;
   D = toute la droite. Lien moyen : LO seul. k-médoïdes : C = HOR, LR, NE, RN ; D = DLF, REC.
@@ -821,6 +836,65 @@ des nouveaux projets éoliens de 2022 non reformulé ; RN, fossiles. Lecture :
   1, 1, 1, 1 ou 1,5, 1, 0,75, 0,75, PP reste seul en B.
 - Le PCF, favorable à de nouveaux EPR, rejoint B par la place qu'il donne aussi aux renouvelables ;
   sa position sur la nationalisation de l'énergie est traitée dans Q17.
+
+**Exemple : Q10 Rôle de l'État dans la transition** (cadre au 20 décembre 2026 : loi d'urgence
+agricole adoptée définitivement le 22 juillet 2026, validée par le Conseil constitutionnel le
+14 août 2026 avec des réserves, promulguée le 18 août 2026 ; elle réintroduit par dérogation
+l'acétamipride et le flupyradifurone, interdits depuis 2018 ; la loi Duplomb avait été censurée sur
+ce point le 7 août 2025 ; suppression des zones à faibles émissions et assouplissement du zéro
+artificialisation nette censurés comme cavaliers législatifs par la décision n° 2026-903 DC du
+21 mai 2026). Axe : + l'État planifie et contraint, − le marché et l'innovation fixent le rythme. Les
+quatre groupes suivent ce gradient :
+- **A** : planifier et contraindre les modes de production et de consommation ;
+- **B** : fixer des objectifs et les financer par l'investissement public et des normes
+  progressives, sans bouleverser les modes de vie ;
+- **C** : garder les objectifs climatiques sans nouvelle contrainte (innovation et aides plutôt
+  qu'interdictions, pas de surtransposition) ;
+- **D** : laisser le marché fixer le rythme (suppression des ZFE et du Pacte vert, pesticides
+  interdits rouverts).
+
+Indicateurs et poids : planification et objectifs (1) ; normes sur les entreprises et
+l'agriculture, pesticides compris (1) ; modes de vie et consommation, hors ZFE et voitures
+thermiques déjà comptés en Q9 (1) ; climat face au pouvoir d'achat et à la croissance (0,75, hors
+fiscalité, renvoyée à Q17). Charges croisées : 0,5 sur l'axe sociétal (modes de vie) et 0,5 sur
+l'axe économique (État face au marché).
+
+| Parti | Planification | Normes | Modes de vie | Climat / pouvoir d'achat | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| ECO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| LFI | 3 / +3 | 3 / +3 | 3 / +3 | 2 / +2 | 2,80 | +2,80 | +5,41 | A |
+| LO | 2 / +3 | 1 / +2* | 0 / +1* | 1 / +1* | 1,00 | +1,80 | +2,40 | B |
+| PP | 2 / +2 | 1 / +2 | 1 / +1 | 1 / +1 | 1,27 | +1,53 | +2,18 | B |
+| LFH | 2 / +2 | 2 / +1 | 1 / +1* | 1 / +1 | 1,53 | +1,27 | +1,91 | B |
+| PCF | 2 / +2* | 1 / +2 | 1 / −1* | 1 / −1 | 1,27 | +0,60 | +0,85 | B (cas limite) |
+| REN | 1 / +1 | 1 / −1 | 1 / 0* | 1 / 0 | 1,00 | 0,00 | 0,00 | C (cas limite) |
+| HOR | 1 / −1 | 2 / −2 | 2 / −2 | 2 / −1 | 1,73 | −1,53 | −2,42 | C (cas limite) |
+| DLF | 2 / −1 | 1 / −1 | 2 / −3 | 2 / −2 | 1,73 | −1,73 | −2,73 | C (cas limite) |
+| NE | 2 / −2 | 2 / −3 | 1 / −2 | 2 / −2 | 1,73 | −2,27 | −3,58 | D |
+| LR | 2 / −2 | 3 / −3 | 2 / −2 | 1 / −2 | 2,07 | −2,27 | −3,83 | D |
+| REC | 3 / −3 | 3 / −3 | 2 / −2 | 2 / −3 | 2,53 | −2,73 | −5,04 | D |
+| RN | 2 / −3 | 3 / −3 | 2 / −3 | 2 / −3 | 2,27 | −3,00 | −5,27 | D |
+
+\* note imputée : pour LO, par la règle appliquée en Q11 à Q13 ; pour PCF, planification par
+corrélation avec la gauche hors LFI et modes de vie par déduction de la priorité donnée à la
+production ; pour REN et LFH, modes de vie sans proposition. Votes utilisés : Assemblée, 20/07/2026,
+loi d'urgence agricole (RN 122 pour, DR 48, UDR 17, EPR 51 pour et 15 contre, HOR 24 pour et 3 contre ;
+LFI, SOC, ECOS et GDR contre) ; Assemblée, 08/07/2025, loi Duplomb ; Assemblée, 14/04/2026, loi de
+simplification supprimant les ZFE ; Parlement européen, 16 et 17/12/2025 (allègement du devoir de
+vigilance et de la déforestation : Knafo, RN et LR pour), 10/02/2026 (loi climat 2040 : Knafo pour,
+RN et LR contre) et 15/12/2026 (normes CO2 des voitures : Knafo, RN, LFI et Écologistes contre).
+Lecture :
+- Découpages comparés. Les seuils donnent C = PCF, REN et D = HOR, DLF, NE, LR, REC, RN (stables
+  aux poids). Jenks : C = HOR, LR, NE, DLF et D = RN, REC. Ward : C = HOR, DLF. Les k-médoïdes,
+  retenus par l'utilisateur, séparent les partis qui s'opposent aux contraintes sans programme de
+  dérégulation chiffré (C : REN, HOR, DLF) de ceux qui dérégulent activement (D : LR, NE, RN, REC).
+- Reconquête : le programme européen de 2024 (abroger le Pacte vert) fonde ses quatre notes. Les
+  sources qui lui prêtent un scepticisme climatique (Greenpeace, Reporterre, ÉlyséeScope) sont
+  hors consensus ou sans citation datée : elles ne servent pas à coder. Le vote de S. Knafo en
+  faveur de la loi climat 2040 va dans le sens inverse.
+- Debout la France garde des objectifs d'émissions, un plan pluriannuel de l'énergie et des aides
+  plutôt que des interdictions, mais supprime les ZFE et l'interdiction des thermiques en 2035 :
+  il est en C par les k-médoïdes, alors que son S le place sous le seuil D.
 
 **Exemple : Q16 Éducation** (cadre au 20 décembre 2026 : collège unique depuis la loi Haby de
 1975 ; instruction obligatoire de 3 à 16 ans et obligation de formation jusqu'à 18 ans depuis la
@@ -931,6 +1005,8 @@ souveraineté nationale et rejet de l'intégration européenne (Hooghe et Marks 
 |---|---|---|---|
 | Q5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souverainisme ». |
 | Q13 Exécutif et Justice | International | −0,5 | Faire primer le droit national sur le droit européen tire vers le même pôle. |
+| Q10 Rôle de l'État dans la transition | Sociétal | +0,5 | Les contraintes sur les modes de vie tirent vers le pôle « progressisme », leur refus vers le pôle « conservatisme » (active). |
+| Q10 Rôle de l'État dans la transition | Économique | +0,5 | Planification et normes contre marché et innovation (active). |
 | Q16 Éducation | Sociétal | +0,5 | L'école d'autorité et de transmission nationale tire vers le pôle « conservatisme » (active). |
 | Q16 Éducation | Économique | +0,25 | Le libre choix de l'école et l'autonomie tirent vers le pôle « libéralisme » (active). |
 

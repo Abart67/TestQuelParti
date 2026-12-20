@@ -48,6 +48,10 @@ consulté avant toute recherche.
 - **Classification à chaque classement** : pour chaque question, proposer en plus des seuils les
   découpages de Jenks sur S, de la classification hiérarchique et des k-médoïdes, avec un test de
   sensibilité aux poids ; l'utilisateur choisit.
+- **Ordre des preuves pour imputer** : programme publié, déclaration datée du candidat, déclaration
+  d'un responsable, votes des élus (Assemblée, Sénat, Parlement européen via HowTheyVote.eu),
+  déduction, corrélation ; une source hors consensus ne fonde jamais seule une note
+  (`application_test/METHODOLOGIE.md` § 1.4).
 - **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
   questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
 
