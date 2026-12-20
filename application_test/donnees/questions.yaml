@@ -548,3 +548,43 @@ questions:
         detail: >-
           Approfondir l'intégration politique et budgétaire : décisions à la majorité, budget et
           emprunts communs, « États-Unis d'Europe ».
+
+  - id: Q16
+    theme: reg
+    titre_court: Éducation
+    titre: Éducation
+    question: Quelles priorités pour la politique éducative ?
+    modalites:
+      A:
+        libelle: Même parcours pour tous jusqu'à 18 ans, sans sélection à l'université (fin de Parcoursup) et privé intégré au public
+        detail: >-
+          Scolarité obligatoire jusqu'à 18 ans, collège unique sans groupes de niveau, Parcoursup
+          supprimé et accès de droit à l'université, écoles privées intégrées à un service public
+          de l'éducation ou privées de financement public si elles ne respectent pas la mixité
+          (abrogation de la loi Carle), fin de l'uniforme et des réformes du « choc des savoirs ».
+          Ces mesures ne sont pas toutes portées par chaque parti.
+      B:
+        libelle: Plus de moyens et une mixité sociale imposée aussi au privé, dans le cadre du collège unique et de la carte scolaire
+        detail: >-
+          Recrutement et revalorisation des enseignants, moyens attribués selon l'indice de position
+          sociale des établissements, obligation de mixité sociale pour les écoles privées sous
+          contrat avec un financement public modulé, école inclusive ; pas d'uniforme ni de
+          sélection nouvelle. Parcoursup abrogé (PCF) ou maintenu. Ces mesures ne sont pas toutes
+          portées par chaque parti.
+      C:
+        libelle: Plus d'exigence et d'autorité dans l'école actuelle (groupes de niveau, barème des sanctions, établissements autonomes)
+        detail: >-
+          Groupes de besoins en 6e et 5e, redoublement facilité, brevet exigé pour entrer au lycée,
+          barème national des sanctions et conseil de discipline dès le primaire, sanctions pour les
+          parents, autonomie des chefs d'établissement, savoirs fondamentaux ; collège unique,
+          Parcoursup et financement du privé inchangés. Ces mesures ne sont pas toutes portées par
+          chaque parti.
+      D:
+        libelle: Retour à l'autorité et à la sélection au mérite (fin du collège unique, classes de niveau, uniforme, histoire de France)
+        detail: >-
+          Fin du collège unique et classes de niveau, examen d'entrée au collège ou au lycée
+          (certificat d'études, brevet), uniforme obligatoire et vouvoiement, internats ou
+          établissements pour élèves perturbateurs, allocations suspendues en cas d'absentéisme,
+          histoire de France et œuvres classiques, Parcoursup remplacé par une affectation selon
+          les résultats, libre choix de l'école et carte scolaire assouplie. Ces mesures ne sont
+          pas toutes portées par chaque parti.

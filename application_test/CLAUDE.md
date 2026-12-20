@@ -140,6 +140,9 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
      classification (Jenks sur S, hiérarchique, k-médoïdes avec au moins deux partis par groupe)
      et **toujours soumettre les découpages possibles à l'utilisateur**. Voir
      `METHODOLOGIE.md` § 1.4.
+   - **Classification à chaque classement** : même sans singleton, proposer en plus des seuils
+     les découpages de Jenks sur S, hiérarchique (Ward, moyen, complet) et k-médoïdes sur les
+     vecteurs M/O pondérés, avec un test de sensibilité aux poids ; l'utilisateur choisit.
 7. **Stabilité** :
    - cas limite : parti à moins de 0,25 d'un seuil du niveau 1, ou déplacé par le niveau 2 ;
      confiance au plus « moyenne », à signaler ;

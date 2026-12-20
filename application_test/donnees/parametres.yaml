@@ -41,6 +41,14 @@ charges_croisees:
     axe: int
     charge: 0       # neutralisée (valeur précédente : -0.5)
     justification: La primauté du droit national sur le droit européen et la CEDH relève de la souveraineté (L05).
+  - question: Q16     # éducation : autorité et transmission
+    axe: soc
+    charge: 0.5
+    justification: L'autorité scolaire (uniforme, sanctions) et les contenus (laïcité, éducation à la sexualité, histoire nationale) relèvent aussi du clivage progressisme / conservatisme ; recoupement partiel avec Q6 et Q7.
+  - question: Q16     # éducation : libre choix de l'école et place du privé
+    axe: eco
+    charge: 0.25
+    justification: L'indicateur « mixité et école privée » (libre choix, autonomie, carte scolaire, frais d'inscription) oppose égalité et logique de marché ; un indicateur sur quatre.
 
 # Charges par modalité (généralisation des charges croisées) :
 # quand une réponse est exactement la modalité indiquée, un point supplémentaire est ajouté à

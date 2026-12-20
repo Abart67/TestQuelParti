@@ -45,6 +45,9 @@ consulté avant toute recherche.
 - **Pas de singleton** : aucune modalité ne garde un seul parti ; chercher le médoïde, comparer
   des algorithmes de classification et soumettre les alternatives à l'utilisateur
   (`application_test/METHODOLOGIE.md` § 1.4).
+- **Classification à chaque classement** : pour chaque question, proposer en plus des seuils les
+  découpages de Jenks sur S, de la classification hiérarchique et des k-médoïdes, avec un test de
+  sensibilité aux poids ; l'utilisateur choisit.
 - **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
   questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
 

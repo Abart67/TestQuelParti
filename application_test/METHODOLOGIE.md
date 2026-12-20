@@ -23,7 +23,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 - **Thèmes inchangés** : Économie et social, Sociétal et culturel, Écologie, Régalien,
   International.
 
-### 1.2 Révision des questions (15 → 16, puis fusion en 15, puis 14, puis 15 questions)
+### 1.2 Révision des questions (15 → 16, puis fusion en 15, puis 14, puis 15, puis 16 questions)
 
 | Décision | Question | Raison |
 |---|---|---|
@@ -43,6 +43,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Révisée | Sécurité (Q12) | Remplace « Police et surveillance ». Question : « Quelle priorité pour la sécurité ? ». Trois indicateurs pondérés (doctrine et moyens 1, usage de la force 1, surveillance 0,75) et un ajustement pour le contrôle de la police (IGPN), notés selon la section 1.4 au cadre du 20 décembre 2026 (présomption d'usage légitime de l'arme et loi Ripost en vigueur). Classement : LO, LFI et ECO en A ; PCF et PP en B ; LFH, REN et HOR en C ; NE, DLF, LR, REC et RN en D. Fin des positions intermédiaires (PCF, ECO, REN, HOR, NE). Sources ajoutées P556-P851. |
 | Révisée | Prisons et sanctions (Q11) | Question : « Comment la justice doit-elle sanctionner la délinquance ? ». Cinq indicateurs pondérés (réponse pénale et alternatives 1 ; sévérité des peines 1 ; exécution et aménagements 0,5 ; prison et détention 0,75 ; mineurs 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec un étalonnage par pôle de M et de O. Classement par type de levier : A (interdire les courtes peines, fermer des prisons) pour LO et LFI ; B (plafond de détenus, alternatives) pour ECO, PCF et PP ; C (faire exécuter les peines prononcées) pour LFH et REN ; D (durcir le barème, construire des places) pour HOR, NE, DLF, LR, RN et REC. Fin des positions intermédiaires (LFI, REN). PP reste en B par un ajustement de +0,5. Sources ajoutées P857-P1026. |
 | Révisée | Exécutif et Justice (Q13) | Remplace « Juges et État de droit ». Question : « Quel équilibre entre exécutif et justice ? ». Quatre indicateurs pondérés (parquet 1 ; juges constitutionnels et européens 1 ; statut des magistrats 0,75 ; pouvoirs d'exception 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec des imputations appuyées sur des votes de groupe (Sénat et Assemblée). Classement sans singleton (classification hiérarchique, lien complet) : LO, LFI et ECO en A ; LFH, PCF et PP en B ; REN et HOR en C ; NE, DLF, RN, REC et LR en D. Fin des positions intermédiaires (PCF, PP) ; LO codé par imputation. Sources ajoutées P1027-P1121. |
+| Ajoutée | Éducation (Q16) | Thème régalien. Question : « Quelles priorités pour la politique éducative ? ». Mesure l'opposition entre une école ouverte et égalitaire et une école d'autorité et de sélection. Quatre indicateurs pondérés (autorité et discipline 1 ; sélection et orientation 1 ; mixité et école privée 1 ; contenus et transmission 0,75, recoupement avec Q6 et Q7), notés au cadre du 20 décembre 2026. Charges croisées : 0,5 sur l'axe sociétal, 0,25 sur l'axe économique. Découpage de Jenks sur S, sans singleton : LO, LFI et ECO en A ; PCF, PP et LFH en B ; REN et HOR en C ; RN, NE, REC, LR et DLF en D. Sources ajoutées P1122-P1136. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -156,6 +157,14 @@ naturels de Jenks sur S, classification hiérarchique (Ward, lien moyen, lien co
 vecteurs de notes, k-médoïdes avec au moins deux partis par groupe. Les découpages possibles sont
 soumis à l'utilisateur, qui choisit. Le classement par S est respecté autant que possible ; tout
 parti déplacé par rapport aux seuils est un cas limite.
+
+**Un traitement par classification à chaque classement.** Pour chaque question classée, en plus
+des seuils sur S, on calcule et on soumet à l'utilisateur les découpages en quatre groupes donnés
+par les seuils naturels de Jenks sur S (groupes d'au moins deux partis), la classification
+hiérarchique (Ward, lien moyen, lien complet) et les k-médoïdes sur les vecteurs de notes M et O
+pondérés (chaque note multipliée par la racine de son poids), avec les distances aux plus proches
+voisins des partis disputés. L'utilisateur choisit le découpage ; un test de sensibilité aux poids
+des indicateurs l'accompagne.
 
 **Impact des nouvelles sources.** À chaque ajout dans `sources.csv`, les autres questions
 concernées par la source sont signalées en une ligne (« impact sur Q5, Q15 »), avec le
@@ -764,6 +773,67 @@ pour, LR, UCI et Indépendants contre) ; Assemblée, 18/07/2023, loi organique s
 - L'avis conforme du CSM est porté par ECO (A), par LFH (alignement sur les juges) et par le PS ;
   il n'est pas sourcé pour PP.
 
+
+**Exemple : Q16 Éducation** (cadre au 20 décembre 2026 : collège unique depuis la loi Haby de
+1975 ; instruction obligatoire de 3 à 16 ans et obligation de formation jusqu'à 18 ans depuis la
+loi du 26 juillet 2019 ; Parcoursup depuis 2018 ; groupes de besoins validés par le Conseil d'État
+le 27 février 2026, facultatifs et limités à la 6e et à la 5e à la rentrée 2026 ; brevet non exigé
+pour entrer en seconde, annonce du 17 janvier 2025 ; téléphone interdit au collège, et au lycée à
+la rentrée 2026 ; expérimentation de l'uniforme close en 2026 ; écoles privées sous contrat
+financées par l'État, loi Debré de 1959 et loi Carle de 2009). Axe : + école commune, égalitaire
+et ouverte, − école d'autorité, de sélection au mérite et de libre choix. Les quatre groupes
+suivent ce gradient :
+- **A** : même parcours pour tous jusqu'à 18 ans, sans sélection à l'université, privé intégré au
+  public ou privé de financement s'il ne respecte pas la mixité ;
+- **B** : plus de moyens et une mixité sociale imposée aussi au privé, dans le cadre du collège
+  unique et de la carte scolaire ;
+- **C** : plus d'exigence et d'autorité dans l'école actuelle (groupes de niveau, barème des
+  sanctions, établissements autonomes) ;
+- **D** : retour à l'autorité et à la sélection au mérite (fin du collège unique, classes de
+  niveau, uniforme, histoire de France, libre choix de l'école).
+
+Indicateurs et poids :
+- autorité et discipline (1) : cœur du pôle « autoritaire », propre à l'école, l'indicateur le plus
+  clivant ;
+- sélection et orientation (1) : pôle « élitiste » (collège unique, Parcoursup, groupes de niveau,
+  examens d'entrée), le mieux sourcé ;
+- mixité et école privée (1) : seul indicateur qui sépare la gauche en interne (intégration du
+  privé contre simple obligation de mixité) et le centre de NE (carte scolaire supprimée) ;
+- contenus et transmission (0,75) : recoupe Q6 (histoire, culture) et Q7 (éducation à la
+  sexualité, laïcité) ; poids réduit pour limiter le double compte ; partis peu engagés (M = 1).
+
+Charges croisées (section 2.3) : 0,5 sur l'axe sociétal (autorité et contenus touchent aux
+valeurs) ; 0,25 sur l'axe économique (un indicateur sur quatre relève d'une logique de marché).
+
+| Parti | Autorité | Sélection | Mixité et privé | Contenus | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | 1 / +3 | 3 / +3* | 3 / +3* | 1 / +2* | 2,07 | +2,80 | +4,73 | A |
+| LFI | 2 / +3 | 3 / +3 | 2 / +3 | 1 / +2 | 2,07 | +2,80 | +4,73 | A |
+| ECO | 1 / +2 | 2 / +2 | 3 / +3 | 1 / +2 | 1,80 | +2,27 | +3,63 | A (cas limite) |
+| PCF | 0 / +1* | 2 / +2 | 1 / +2* | 1 / +1 | 1,00 | +1,53 | +2,04 | B |
+| LFH | 0 / +1 | 1 / +1 | 2 / +2 | 1 / +1 | 1,00 | +1,27 | +1,69 | B (cas limite) |
+| PP | 0 / +1 | 0 / +1* | 2 / +2 | 0 / +1 | 0,53 | +1,27 | +1,49 | B (cas limite) |
+| HOR | 1 / −1 | 1 / −1 | 0 / 0* | 1 / −1 | 0,73 | −0,73 | −0,91 | C |
+| REN | 2 / −2 | 2 / −2 | 0 / 0* | 1 / −1 | 1,27 | −1,27 | −1,80 | C |
+| RN | 2 / −3 | 3 / −2 | 0 / −1* | 1 / −2 | 1,53 | −2,00 | −3,02 | D |
+| NE | 1 / −2 | 2 / −3 | 3 / −3 | 1 / −2 | 1,80 | −2,53 | −4,05 | D |
+| REC | 2 / −2 | 3 / −3 | 1 / −2* | 2 / −3 | 2,00 | −2,47 | −4,11 | D |
+| LR | 2 / −2 | 3 / −3 | 2 / −3 | 1 / −2 | 2,07 | −2,53 | −4,28 | D |
+| DLF | 3 / −3 | 3 / −3 | 1 / −1 | 2 / −3 | 2,27 | −2,47 | −4,33 | D |
+
+\* note imputée : pour LO, par la règle appliquée en Q11 à Q13 ; pour PCF, par corrélation avec la
+gauche hors LFI ; pour REN, HOR et RN, aucune proposition sur le privé ; pour REC, par corrélation
+avec LR et NE (libre choix de l'école). Lecture :
+- Découpages comparés. Seuils : A = LO, LFI ; B = ECO, PCF, LFH ; C = PP, HOR, REN ; D = droite.
+  Jenks, Ward, lien moyen et k-médoïdes s'accordent sur A = LO, LFI, ECO et B = PCF, PP, LFH
+  (ECO est à 1,73 de LO et 2,60 de LFH ; PP à 1,32 de LFH). Ward, lien moyen et k-médoïdes mettent
+  RN avec REN et HOR (distance RN-REN 1,94, due à la note imputée sur le privé) ; le lien complet
+  laisse HOR seul. L'utilisateur a retenu Jenks : C = REN, HOR ; D = RN, NE, REC, LR, DLF.
+- Sensibilité : avec des poids 1, 1, 1, 1 ou 1, 1, 0,75, 0,75, l'ordre des S et le découpage ne
+  changent pas ; avec le privé à 0,5, LFH passe sous le seuil de B.
+- La sélection à l'université sépare A de B pour PP et LFH, mais pas pour le PCF, qui veut abroger
+  Parcoursup ; le PCF reste en B par sa position sur le privé et l'absence de mesure sur l'autorité.
+
 ## 2. Calculs
 
 ### 2.1 Codage ordinal et distance
@@ -813,10 +883,12 @@ souveraineté nationale et rejet de l'intégration européenne (Hooghe et Marks 
 |---|---|---|---|
 | Q5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souverainisme ». |
 | Q13 Exécutif et Justice | International | −0,5 | Faire primer le droit national sur le droit européen tire vers le même pôle. |
+| Q16 Éducation | Sociétal | +0,5 | L'école d'autorité et de transmission nationale tire vers le pôle « conservatisme » (active). |
+| Q16 Éducation | Économique | +0,25 | Le libre choix de l'école et l'autonomie tirent vers le pôle « libéralisme » (active). |
 
 Une charge négative inverse le sens de lecture de la question sur l'axe touché.
 
-**État actuel : ces deux charges sont neutralisées (0)** dans `parametres.yaml`, en attendant une décision ; −0,5 est la valeur qui avait été validée. Le mécanisme a été généralisé : `charges_modalites` permet à une modalité précise d'ajouter un point de valeur fixe à la moyenne d'un axe (par exemple Q8-D vers l'axe économique, aussi à 0 pour l'instant). Avec les charges à 0, l'axe International corrèle à 0,82 avec la position sur l'UE du CHES (voir 3.2).
+Les deux charges de Q16 (éducation), ajoutées le 20 décembre 2026, sont actives ; elles relèvent du recoupement entre école, valeurs et marché, pas du clivage transnational. **État actuel : les charges de Q5 et Q13 sont neutralisées (0)** dans `parametres.yaml`, en attendant une décision ; −0,5 est la valeur qui avait été validée. Le mécanisme a été généralisé : `charges_modalites` permet à une modalité précise d'ajouter un point de valeur fixe à la moyenne d'un axe (par exemple Q8-D vers l'axe économique, aussi à 0 pour l'instant). Avec les charges à 0, l'axe International corrèle à 0,82 avec la position sur l'UE du CHES (voir 3.2).
 
 Contrôle
 empirique sur les partis présents dans le CHES 2024 (corrélation de rang de l'axe International) :
