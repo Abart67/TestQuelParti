@@ -38,7 +38,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Révisée | Immigration (Q5) | Quatre indicateurs (entrée, séjour et éloignement ; nationalité ; égalité des droits ; intégration et laïcité), notés selon la section 1.4. Cadre de référence : loi de 2024 dans sa version issue de la décision du Conseil constitutionnel (regroupement familial à 18 mois, pas de condition générale de résidence pour les prestations). Libellés réécrits. Recodage : ECO de A à B, LFH de B/C à C, LR de C/D à D ; fin des positions intermédiaires. Sources ajoutées P142-P162. |
 | Retirée | Laïcité et voile (Q6) | La laïcité est désormais portée par l'indicateur 4 de Q5 (modèle d'intégration, laïcité et identité nationale) : garder Q6 aurait compté deux fois le même sujet. Les numéros des autres questions sont conservés ; le questionnaire passe à 14 questions. |
 | Remplacée | Droits et mœurs → Famille et bioéthique (Q7) | Quatre indicateurs (bioéthique : PMA et GPA ; droits LGBTQI+ et état civil ; droits des femmes, IVG et violences ; égalité professionnelle et modèles familiaux), notés selon la section 1.4. Cadre corrigé : congé supplémentaire de naissance en vigueur depuis le 1er juillet 2026 (LFSS 2026). Recodage : PCF en B (cas limite, base commune du 40e Congrès : ni congé menstruel ni sanctions salariales), ECO de A à B, LFH et REN de B à C, HOR de B/C à C, DLF de C à D ; LR en C (moratoire sur les lois sociétales, sans abrogation écrite de la PMA de 2021). Sources ajoutées P163-P181. |
-| Ajoutée | Culture (Q6) | Mesure la dimension culturelle du clivage gauche-droite, à la demande de l'utilisateur. Quatre indicateurs (héritage et identité ; arbitrage budgétaire entre création et patrimoine ; éducation ; langue), notés selon la section 1.4, avec un étalonnage par pôle (le ±3 de chaque indicateur est la proposition la plus avancée de chaque camp). Classement : LFI en A ; ECO, PCF, LO, PP et LFH en B ; REN et HOR en C ; LR, NE, RN, DLF et REC en D. Cas limites : LFH (B) et LR (D). Sources ajoutées P210-P548. Le questionnaire repasse à 15 questions. |
+| Ajoutée | Culture (Q6) | Mesure la dimension culturelle du clivage gauche-droite, à la demande de l'utilisateur. Quatre indicateurs (héritage et identité ; arbitrage budgétaire entre création et patrimoine ; œuvres à thèmes critiques ; langue), notés selon la section 1.4, avec un étalonnage par pôle (le ±3 de chaque indicateur est la proposition la plus avancée de chaque camp). Classement : LFI en A ; ECO, PCF, LO, PP et LFH en B ; REN et HOR en C ; LR, NE, RN, DLF et REC en D. Cas limites : LFH (B) et LR (D). L'école, d'abord retenue comme troisième indicateur, relèvera d'une autre question. Sources ajoutées P210-P555. Le questionnaire repasse à 15 questions. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -465,51 +465,56 @@ admises dans un bâtiment public si elles ont un caractère culturel ou festif ;
 résolution de l'Assemblée nationale de 2024 sur le 17 octobre 1961 ; mission Culture du budget 2027
 d'environ 3,65 Md€ ; intermittence à 507 heures ; pass Culture réformé en 2025 (50 € à 17 ans,
 150 € à 18 ans) ; mécénat à 60 % jusqu'à 2 M€ puis 40 %, 66 % pour les particuliers ; 1 %
-artistique ; éducation à la vie affective, relationnelle et sexuelle (article L312-16, programme
-du 3 février 2025) ; expérimentation de l'uniforme terminée en 2026 ; loi Toubon ; circulaire du
-21 novembre 2017 sur l'écriture inclusive ; loi Molac de 2021, partiellement censurée (décision
-2021-818 DC) ; interdiction de l'écriture inclusive votée au Sénat le 30 octobre 2023, non
-adoptée par l'Assemblée). Axe : + société sécularisée et plurielle, priorité à la création et à
-l'intermittence, genre intégré dans l'enseignement, langue féminisée ; − héritage chrétien et
-récit national, priorité au patrimoine, autorité et uniforme, écriture inclusive interdite.
+artistique ; loi du 7 juillet 2016 relative à la liberté de la création (« La création artistique
+est libre », liberté de programmation, délit d'entrave) ; loi Toubon ; circulaire du 21 novembre
+2017 sur l'écriture inclusive ; loi Molac de 2021, partiellement censurée (décision 2021-818 DC) ;
+interdiction de l'écriture inclusive votée au Sénat le 30 octobre 2023, non adoptée par
+l'Assemblée). Axe : + récit national pluriel, priorité à la création et à l'intermittence, soutien
+aux œuvres à thèmes critiques (genre, racisme, colonisation), langue féminisée ; − héritage chrétien
+et roman national, priorité au patrimoine, aides retirées aux œuvres jugées idéologiques, écriture
+inclusive interdite. L'école, d'abord envisagée comme indicateur, relèvera d'une autre question.
 
 **Étalonnage par pôle** (choisi pour cette question) : sur chaque indicateur, la proposition la
 plus avancée de chaque camp vaut ±3, au lieu d'un ±3 unique fixé par la proposition la plus
 radicale tous camps confondus. Les autres questions gardent l'étalonnage commun de la section 1.4.
 
-| Parti | Héritage et identité | Arbitrage budgétaire | Éducation | Langue | M̄ | Ō | S | Modalité |
+| Parti | Héritage et identité | Arbitrage budgétaire | Œuvres à thèmes critiques | Langue | M̄ | Ō | S | Modalité |
 |---|---|---|---|---|---|---|---|---|
 | LFI | 2 / +3 | 2 / +3 | 2 / +3 | 1 / +2 | 1,75 | +2,75 | +4,35 | A |
 | ECO | 1 / +2 | 2 / +2 | 1 / +3 | 2 / +3 | 1,50 | +2,50 | +3,75 | B |
-| PCF | 2 / +2 | 2 / +2 | 2 / +2 | 1 / +1 | 1,75 | +1,75 | +2,77 | B |
-| LO | 1 / +2 | 1 / +2 | 1 / +2 | 1 / +2 | 1,00 | +2,00 | +2,67 | B |
+| PCF | 2 / +2 | 2 / +2 | 1 / +2 | 1 / +1 | 1,50 | +1,75 | +2,62 | B |
 | PP | 1 / +2 | 1 / +2 | 1 / +2 | 1 / +1* | 1,00 | +1,75 | +2,33 | B |
-| LFH | 1 / +2 | 2 / +2 | 1 / +1* | 0 / 0* | 1,00 | +1,25 | +1,67 | B |
-| REN | 0 / −1 | 1 / −1 | 1 / −1 | 0 / 0 | 0,50 | −0,75 | −0,88 | C |
-| HOR | 0 / −1 | 1 / −1 | 1 / −1 | 0 / 0 | 0,50 | −0,75 | −0,88 | C |
+| LO | 1 / +2 | 1 / +2 | 0 / +1* | 1 / +2 | 0,75 | +1,75 | +2,19 | B |
+| LFH | 1 / +2 | 2 / +2 | 0 / +1 | 0 / 0* | 0,75 | +1,25 | +1,56 | B |
+| REN | 0 / −1 | 1 / −1 | 0 / 0 | 0 / 0 | 0,25 | −0,50 | −0,54 | C |
+| HOR | 0 / −1 | 1 / −1 | 0 / 0* | 0 / 0 | 0,25 | −0,50 | −0,54 | C |
 | LR | 1 / −2 | 1 / −2 | 1 / −1* | 2 / −2 | 1,25 | −1,75 | −2,48 | D |
-| NE | 1 / −2 | 1 / −2 | 1 / −2 | 1 / −2* | 1,00 | −2,00 | −2,67 | D |
-| RN | 2 / −2 | 2 / −3 | 2 / −2 | 2 / −2 | 2,00 | −2,25 | −3,75 | D |
-| DLF | 2 / −3 | 2 / −2 | 2 / −3 | 2 / −3 | 2,00 | −2,75 | −4,58 | D |
+| NE | 1 / −2 | 1 / −2 | 2 / −2 | 1 / −2* | 1,25 | −2,00 | −2,83 | D |
+| DLF | 2 / −3 | 2 / −2 | 1 / −2* | 2 / −3 | 1,75 | −2,50 | −3,96 | D |
+| RN | 2 / −2 | 2 / −3 | 2 / −3 | 2 / −2 | 2,00 | −2,50 | −4,17 | D |
 | REC | 2 / −3 | 2 / −3 | 2 / −3 | 2 / −3* | 2,00 | −3,00 | −5,00 | D |
 
 \* note imputée (section 1.4, « Déclarations élargies et positions imputées »). Seuils fixes du
-niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Cas limites : LFH (à 0,17 du seuil de
+niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Cas limites : LFH (à 0,06 du seuil de
 C) et LR (à 0,23 du seuil de C). Lecture :
-- **A et B** se distinguent par la nature des mesures : LFI change le récit national
-  (« Nouvelle France », créolisation, P544), porte la culture à 1 % du PIB et étend le régime des
-  intermittents (P538) ; B ajoute les mémoires coloniales au récit républicain et maintient le
-  régime des intermittents.
+- **A et B** se distinguent par la nature des mesures : LFI refonde le récit national
+  (« Nouvelle France », créolisation, P544), porte la culture à 1 % du PIB, étend le régime des
+  intermittents et fonde la programmation sur la diversité des récits (P538) ; B ajoute les
+  mémoires coloniales au récit républicain, garantit l'intermittence et défend la liberté de
+  programmation.
+- **B et C** : C ne touche pas au régime des intermittents mais refuse de l'étendre (avis
+  défavorable de J.-R. Cazeneuve, REN, P509) ou constate son déficit (É. Philippe, P273) ; B veut
+  garantir les revenus des artistes au-delà de l'intermittence.
 - **LO en B** : position anticolonialiste et révolutionnaire, mais sans outil législatif culturel
-  propre (M = 1) ; le recodage en A aurait exigé une rupture sur le budget que ses textes ne
+  propre (M faible) ; le recodage en A aurait exigé une rupture sur le budget que ses textes ne
   formulent pas.
-- **C et D** : HOR et REN gardent la loi de 1905 et financent le patrimoine par le mécénat
-  (National Trust, P503 ; droit d'entrée pour les touristes, P500) ; D change le cadre (priorité
-  budgétaire au patrimoine, interdiction légale de l'écriture inclusive).
+- **LFH** : D. de Villepin défend les œuvres déprogrammées sans proposer de loi (0 / +1, P550),
+  application de la règle selon laquelle les déclarations renseignent O ; à 0 / 0, LFH serait en C.
+- **D** change le cadre : priorité budgétaire au patrimoine, aides retirées ou conditionnées
+  (Cannes, P182 ; CNC, P537), interdiction légale de l'écriture inclusive.
 - **HOR** : le manifeste d'Horizons rejette « l'esprit de repentance » (P540) ; les coupes
   culturelles de la région Pays de la Loire (P541) contredisent la ligne nationale de
-  É. Philippe et ne changent pas la note budgétaire. Le volet culture de son programme est
-  attendu en janvier 2027.
+  É. Philippe. Le volet culture de son programme est attendu en janvier 2027 (P555).
 - **REC** : en 2022, M. Maréchal, alors vice-présidente, voulait supprimer l'intermittence
   (P444) ; le programme d'É. Zemmour la maintenait : le programme prévaut.
 - **ECO** : Les Écologistes se sont ralliés à J.-L. Mélenchon le 13 décembre 2026 (P465) ; le

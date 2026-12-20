@@ -208,43 +208,44 @@ questions:
     question: Quelle politique culturelle défendre ?
     modalites:
       A:
-        libelle: Refonder le récit national sur la créolisation, relever fortement le budget culturel, intégrer le genre dans l'enseignement
+        libelle: Refonder un récit national multiculturel, accroître le budget culturel (intermittence, éduc. pop.), soutenir la création inclusive
         detail: >-
-          Changer le cadre de l'histoire et de l'identité nationales. Société assumée
-          comme créolisée (« Nouvelle France »), reconnaissance officielle des crimes
-          coloniaux, dépense culturelle portée à 1 % du PIB, régime des intermittents
-          amélioré et étendu à d'autres métiers discontinus, gratuité des musées et des
-          bibliothèques, dimension du genre intégrée dans les enseignements et éducation à
-          la sexualité renforcée, écriture inclusive acceptée.
+          Changer le cadre de l'histoire et de l'identité nationales. Récit national
+          multiculturel (« Nouvelle France », créolisation), reconnaissance officielle des
+          crimes coloniaux, dépense culturelle portée à 1 % du PIB, régime des
+          intermittents amélioré et étendu à d'autres métiers discontinus, éducation
+          populaire, gratuité des musées et des bibliothèques, soutien public aux œuvres
+          qui traitent du genre, du racisme ou de la colonisation et diversité des récits
+          garantie, écriture inclusive acceptée.
       B:
-        libelle: Ajouter les mémoires coloniales au récit républicain, maintenir le statut d'intermittent, appliquer l'éducation à la sexualité
+        libelle: Ajouter les mémoires coloniales au récit républicain, garantir le statut d'intermittent, protéger la liberté de programmation
         detail: >-
           Élargir la place des mémoires et de la création sans sortir du cadre actuel.
-          Travail de mémoire et restitutions sur la colonisation, laïcité de 1905
-          strictement appliquée, régime des intermittents maintenu et revenus des artistes
-          mieux garantis, éducation à la vie affective et sexuelle appliquée dans toutes
-          les écoles, lutte contre les stéréotypes de genre. Selon les partis : statut des
-          artistes-auteurs, part individuelle du pass Culture réaffectée à l'école,
-          féminisation des titres, écriture inclusive, langues régionales.
+          Travail de mémoire et restitutions sur la colonisation, régime des intermittents
+          garanti et revenus des artistes mieux protégés, liberté de création et de
+          programmation défendue contre les pressions politiques. Selon les partis :
+          statut des artistes-auteurs, revenu garanti des artistes, part individuelle du
+          pass Culture réaffectée à l'école, féminisation des titres, écriture inclusive,
+          langues régionales.
       C:
-        libelle: Garder la laïcité de 1905 et le récit national commun, financer le patrimoine par le mécénat, renforcer l'autorité à l'école
+        libelle: Préserver le récit national commun actuel, financer le patrimoine par le mécénat, laisser la programmation artistique libre
         detail: >-
-          Garder le cadre actuel avec des inflexions limitées. Loi de 1905 et
-          jurisprudence sur les crèches inchangées, mémoire de l'esclavage entretenue sans
-          renommer les lieux, refus de la repentance, crédits de la culture stables,
-          nouveaux financements du patrimoine (mécénat, fondations, droit d'entrée pour
-          les touristes), autorité renforcée à l'école, éducation à la sexualité
-          maintenue, circulaires sur l'écriture inclusive conservées. Selon les partis :
-          uniforme au choix des établissements.
+          Garder le cadre actuel avec des inflexions limitées. Récit national commun sans
+          repentance, mémoire de l'esclavage entretenue sans renommer les lieux, loi de
+          1905 et jurisprudence sur les crèches inchangées, crédits de la culture stables,
+          régime des intermittents inchangé, nouveaux financements du patrimoine (mécénat,
+          fondations, droit d'entrée pour les touristes), programmation laissée aux
+          institutions, circulaires sur l'écriture inclusive conservées.
       D:
-        libelle: Défendre le roman national contre la repentance, donner la priorité au patrimoine, interdire l'écriture inclusive par la loi
+        libelle: Défendre le roman national contre la repentance, prioriser le patrimoine, retirer les aides aux œuvres jugées idéologiques
         detail: >-
           Changer le cadre au nom de l'héritage national. Refus de la repentance et des
-          déboulonnages, histoire chronologique et humanités, priorité budgétaire au
-          patrimoine plutôt qu'à la création, éducation à la sexualité retirée ou
-          recentrée contre la « théorie du genre », écriture inclusive interdite par la
-          loi et loi Toubon appliquée strictement. Selon les partis : crèches de Noël et
-          racines chrétiennes défendues, uniforme obligatoire, pass Culture réduit.
+          déboulonnages, priorité budgétaire au patrimoine plutôt qu'à la création, aides
+          publiques retirées ou conditionnées pour les œuvres jugées « idéologiques » ou «
+          woke », écriture inclusive interdite par la loi et loi Toubon appliquée
+          strictement. Selon les partis : crèches de Noël et racines chrétiennes
+          défendues, aides du cinéma conditionnées à la promotion de la culture française,
+          pass Culture réduit.
 
   - id: Q7
     theme: soc
