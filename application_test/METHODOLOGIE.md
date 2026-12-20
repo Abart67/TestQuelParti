@@ -47,6 +47,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Révisée | Mix énergétique (Q9) | Remplace « Transition écologique et énergie » : Q9 ne garde que le volet énergie ; le rôle de l'État dans la transition (Q10) et son financement (Q17) deviennent des questions distinctes. Question : « Quel mix énergétique pour la France ? ». Quatre indicateurs pondérés (nucléaire 1 ; renouvelables 1 ; sobriété et consommation 0,75 ; sortie des fossiles 0,75), notés au cadre du 20 décembre 2026 (PPE3). Nationalisations et marché de l'électricité renvoyés à Q17. Découpage de Jenks sur S, sans singleton : ECO et LFI en A ; LO, PP, LFH, REN et PCF en B ; HOR, LR et NE en C ; DLF, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1137-P1156. |
 | Remplacée | Agriculture et pesticides → Rôle de l'État dans la transition (Q10) | Les pesticides et les normes agricoles deviennent un indicateur d'une question plus large : « Quel rôle pour l'État dans la transition écologique ? ». Cinq indicateurs pondérés (planification et objectifs 1 ; normes sur les entreprises et l'agriculture 1 ; modes de vie et consommation 1 ; climat face au pouvoir d'achat 0,75 ; qui paie, pollueurs et grandes fortunes 0,75), notés au cadre du 20 décembre 2026 (loi d'urgence agricole promulguée le 18 août 2026, ZFE et ZAN maintenus par la décision du 21 mai 2026). Charges croisées : 0,5 sur l'axe sociétal et 0,5 sur l'axe économique. Classement sans singleton par k-médoïdes : ECO et LFI en A ; LO, PCF, PP et LFH en B ; REN, HOR et DLF en C ; LR, NE, RN et REC en D. Positions intermédiaires supprimées. Sources ajoutées P1157-P1180. |
 | Fusionnée dans Q10 | Financement de la transition | Question envisagée en Q17 (qui paie, investissement public, taxes sur les usages polluants, aides aux ménages), codée puis écartée : son classement recoupait celui de Q10 (corrélation de rang 0,97, onze partis sur treize dans la même modalité ; 0,86 avec Q1). Seul l'indicateur « qui paie » est repris dans Q10 (poids 0,75) ; les libellés de Q10 sont inchangés. Avec lui, Ward, Jenks et k-médoïdes donnent le même découpage. Sources P1181-P1188. |
+| Révisée | Union européenne (Q15) | Question inchangée : « Quel avenir pour la France dans l'Union européenne ? ». Quatre indicateurs pondérés (traités et règles communes 1 ; primauté du droit 0,75, recoupe Q13 ; décisions et élargissement 1 ; budget et dette communs 1, hors défense renvoyée à Q14), notés au cadre du 20 décembre 2026. Libellés A et B réécrits : A = sortir de l'UE ou la réduire à une coopération entre nations ; B = renégocier les traités et suspendre les règles qui bloquent. Découpage de Jenks, confirmé par les k-médoïdes : DLF, RN et REC en A ; LO, LFI, PCF, LR et NE en B ; LFH et HOR en C ; ECO, PP et REN en D. LO arrimée à LFI par convention pour cette question. Positions intermédiaires supprimées. Sources ajoutées P1228-P1333. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -900,6 +901,60 @@ Lecture :
 - Debout la France garde des objectifs d'émissions, un plan pluriannuel de l'énergie et des aides
   plutôt que des interdictions, mais supprime les ZFE et l'interdiction des thermiques en 2035 :
   il est en C par les k-médoïdes, alors que son S le place sous le seuil D.
+
+**Exemple : Q15 Union européenne** (cadre au 20 décembre 2026 : traité de Lisbonne et article 88-1
+de la Constitution ; premier emprunt commun avec le plan de relance de 2020 ; proposition de cadre
+financier 2028-2034 d'environ 2 000 milliards d'euros en discussion ; contribution française
+inscrite au projet de loi de finances 2027 ; négociations d'adhésion de l'Ukraine et de la Moldavie
+ouvertes ; Sénat, 20/10/2025, proposition de loi constitutionnelle sur la prééminence des lois de
+la République ; accord de coalition LFI-Écologistes approuvé le 13/12/2026). Axe : + rompre avec
+l'UE ou la réduire, − aller vers une Europe fédérale. Les quatre groupes suivent ce gradient :
+- **A** : sortir de l'UE ou la réduire à une coopération entre nations ;
+- **B** : rester, mais renégocier les traités et suspendre les règles qui bloquent les choix
+  nationaux ;
+- **C** : garder les institutions et renforcer l'Europe sur des projets communs ;
+- **D** : aller vers une Europe fédérale.
+
+Indicateurs et poids : traités et règles communes (1) ; primauté du droit (0,75, recoupe Q13) ;
+décisions et élargissement (1) ; budget et dette communs (1, sur le principe budgétaire seulement :
+les emprunts de défense relèvent de Q14).
+
+| Parti | Traités | Primauté | Décisions | Budget | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| DLF | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| RN | 2 / +1 | 3 / +3 | 2 / +2 | 3 / +3 | 2,47 | +2,20 | +4,01 | A (cas limite) |
+| REC | 3 / +2 | 3 / +3 | 3 / +3 | 1 / +1 | 2,47 | +2,20 | +4,01 | A (cas limite) |
+| LR | 2 / +1 | 3 / +3 | 2 / +2 | 2 / +1 | 2,20 | +1,67 | +2,89 | B |
+| PCF | 2 / +2 | 1 / +1* | 1 / +1* | 1 / +1* | 1,27 | +1,27 | +1,80 | B |
+| LO | 3 / +1* | 2 / +2* | 2 / +1* | 2 / 0* | 2,27 | +0,93 | +1,64 | B (convention) |
+| LFI | 3 / +1 | 2 / +2 | 2 / +1 | 2 / 0 | 2,27 | +0,93 | +1,64 | B (cas limite) |
+| NE | 2 / +1 | 2 / +2 | 1 / +1 | 1 / 0 | 1,47 | +0,93 | +1,39 | B (cas limite) |
+| LFH | 1 / 0 | 1 / 0 | 2 / −1 | 2 / −1 | 1,53 | −0,53 | −0,81 | C |
+| HOR | 2 / −1 | 1 / −1* | 2 / −1 | 2 / −2 | 1,80 | −1,27 | −2,03 | C (cas limite) |
+| REN | 3 / −3 | 1 / −1* | 2 / −2 | 3 / −3 | 2,33 | −2,33 | −4,15 | D |
+| ECO | 3 / −3 | 1 / 0 | 3 / −3 | 3 / −3 | 2,60 | −2,40 | −4,48 | D |
+| PP | 3 / −3 | 1 / −1* | 3 / −3 | 3 / −3 | 2,60 | −2,60 | −4,85 | D |
+
+\* note imputée. Lutte ouvrière, qui combat « l'Europe des capitalistes » sans réclamer le retour
+aux États souverains, est arrimée à LFI par convention décidée par l'utilisateur pour cette
+question : elle en reprend les notes, toutes imputées, et sa confiance est faible. Votes utilisés
+(Parlement européen, HowTheyVote.eu) : révision des traités (22/11/2023), conséquences
+institutionnelles de l'élargissement (22/10/2025), stratégie d'élargissement (11/03/2026), cadre
+financier 2028-2034 (28/04/2026). Lecture :
+- Découpages comparés. Jenks et k-médoïdes : A = DLF, RN, REC ; B = LO, LFI, PCF, LR, NE ;
+  C = LFH, HOR ; D = ECO, PP, REN. Les seuils mettent NE en C. Ward et le lien complet mettent LR
+  en A, ce qui contredit son attachement déclaré au projet européen ; le lien moyen laisse des
+  partis seuls. Sensibilité : avec la primauté à 0,5, seul DLF reste en A.
+- L'accord LFI-Écologistes rapproche LFI d'une révision négociée des traités (pas de
+  « désobéissance », fin de l'unanimité fiscale, budget européen à 2 %), sans changer sa modalité.
+- Une fiche externe (Gemini) classait LO, LFI et le PCF en A et prêtait au RN un vote contre
+  l'emprunt de défense ReArm : les sources lues contredisent ces deux points (LO refuse le retour
+  aux États souverains ; le RN a voté pour ReArm le 16/12/2025).
+- Simulations sur l'axe international : sur Q15 seule, la gauche critique et la droite
+  souverainiste du groupe B sont confondues (−0,33). Une charge de −0,5 de Q5 (immigration) les
+  sépare (+0,25 contre −0,50), une charge de −1 pousse la gauche radicale au niveau de
+  Renaissance (+0,60). L'utilisateur retient provisoirement −0,5, à fixer à la fin du thème
+  international.
 
 **Exemple : Q16 Éducation** (cadre au 20 décembre 2026 : collège unique depuis la loi Haby de
 1975 ; instruction obligatoire de 3 à 16 ans et obligation de formation jusqu'à 18 ans depuis la

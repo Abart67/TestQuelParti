@@ -537,26 +537,34 @@ questions:
     question: Quel avenir pour la France dans l'Union européenne ?
     modalites:
       A:
-        libelle: Rompre avec les traités (désobéir, voire en sortir par référendum)
+        libelle: Sortir de l'UE ou la réduire à une coopération entre nations (référendum de sortie, Commission supprimée, contribution réduite)
         detail: >-
-          S'affranchir unilatéralement des règles européennes jugées bloquantes (budget,
-          concurrence) et, selon les positions, organiser un référendum sur l'appartenance à l'UE.
+          Référendum sur l'appartenance à l'Union avec sortie possible, ou maintien dans une
+          « Europe des nations » réduite : Commission remplacée par un secrétariat placé sous le
+          Conseil, initiative des lois rendue aux États, refus de tout élargissement, primauté du
+          droit national inscrite dans la Constitution, forte baisse de la contribution française.
+          Ces mesures ne sont pas toutes portées par chaque parti.
       B:
-        libelle: Une Europe des nations où le droit français prime
+        libelle: Rester dans l'UE mais renégocier les traités et suspendre les règles qui bloquent les choix nationaux (primauté constitutionnelle)
         detail: >-
-          Rester dans l'UE mais stopper les transferts de souveraineté, faire primer la
-          Constitution française sur le droit européen et réduire la contribution au budget
-          européen.
+          Pas de sortie de l'Union ni de l'euro, mais renégociation des traités et des règles
+          budgétaires ; suspension ou non-application des règles jugées contraires à la
+          Constitution ou au programme voté (droit d'objection, référendum d'arbitrage) ;
+          contribution renégociée, élargissement freiné. Ces mesures ne sont pas toutes portées
+          par chaque parti.
       C:
-        libelle: Réorienter l'UE sans changer ses institutions
+        libelle: Garder les institutions actuelles et renforcer l'Europe sur des projets communs (marché unique, industrie, défense)
         detail: >-
-          Garder le cadre actuel en orientant l'UE vers la protection commerciale, la
-          réindustrialisation et des projets communs (défense, énergie), sans saut fédéral.
+          Achever le marché unique et l'union des marchés de capitaux, préférence européenne dans
+          les achats publics, coopérations entre pays volontaires (conseil de sécurité européen),
+          adhésion graduelle de l'Ukraine, sans saut fédéral ni remise en cause des traités.
       D:
-        libelle: Aller vers une Europe fédérale
+        libelle: Aller vers une Europe fédérale (vote à la majorité au lieu du veto, budget et emprunts communs, nouveau traité)
         detail: >-
-          Approfondir l'intégration politique et budgétaire : décisions à la majorité, budget et
-          emprunts communs, « États-Unis d'Europe ».
+          Nouveau traité de refondation, vote à la majorité qualifiée à la place des vetos
+          nationaux, Parlement européen doté de l'initiative législative, budget fortement accru
+          avec des ressources propres et des emprunts communs, « États-Unis d'Europe » avec un
+          noyau de pays volontaires. Ces mesures ne sont pas toutes portées par chaque parti.
 
   - id: Q16
     theme: reg
