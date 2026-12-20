@@ -226,7 +226,7 @@ P201,comparateur,"Positions comparées sur la PMA, la GPA, l'IVG et l'état civi
 P202,programme,Livrets Égalité femmes-hommes et Droits des personnes LGBTQI+ (page exacte à préciser),La France insoumise (Mélenchon 2027),2026,https://melenchon2027.fr,Q7,LFI
 P203,programme,Projet 2027 : égalité et droits humains (page exacte à préciser),Les Écologistes,2026,https://lesecologistes.fr,Q7,ECO
 P204,programme,Cohésion sociale et familles (page exacte à préciser),La France humaniste,2026,https://lafrancehumaniste.fr,Q7,LFH
-P205,programme,Politique familiale et natalité (page exacte à préciser),Horizons (Avec Édouard 2027),2026,https://edouardphilippe.fr,Q7,HOR
+P205,programme,Programme : famille et natalité,Horizons (Avec Édouard 2027),2026,https://www.edouardphilippe.fr/programme/famille,Q7,HOR
 P206,programme,Famille et société (page exacte à préciser),Les Républicains,2026,https://republicains.fr,Q7,LR
 P207,programme,Famille et bioéthique (page exacte à préciser),Nouvelle Énergie,2026,https://www.unenouvelleenergie.fr,Q7,NE
 P208,programme,Famille et natalité (page exacte à préciser),Debout la France,2026,https://debout-la-france.fr,Q7,DLF
@@ -576,3 +576,4 @@ P551,comparateur,"Renaissance : 10 propositions culturelles (après-midis cultur
 P552,programme,"Priorité 2 « Une France puissante » : la culture parmi les piliers de la souveraineté, avec la sécurité, l'énergie et l'alimentation",Gabriel Attal 2027 (site de campagne),2026-12-18,https://attalpresident.fr/programme/france-puissante,Q6,REN
 P553,presse,"Gabriel Attal et le Canon français : une position controversée (site peu sourcé, fiabilité faible ; BFMTV, P554, rapporte seulement le refus d'interdire les banquets par son porte-parole)",ÉlyséeScope 2027,2026-12-05,https://www.elyseescope.com/le-radar/gabriel-attal-banquet-canon-francais,Q6,REN ; RN ; LFI
 P554,presse,"Canon français : « Est-ce qu'on doit interdire ce type de banquet ? Bien évidemment que non », déclare Jean-Charles Orsucci, porte-parole de Gabriel Attal (banquet de Vannes, après les violences de Biarritz)",BFMTV,2026-12-05,https://www.bfmtv.com/politique/video-canon-francais-est-ce-qu-on-doit-interdire-ce-type-de-banquet-bien-evidemment-que-non-declare-jean-charles-orsucci-porte-parole-de-gabriel-attal_VN-202612050463.html,Q6,REN
+P555,programme,"Programme d'Édouard Philippe, sommaire du volume 1 (18 thèmes ; aucune page culture, patrimoine ou création ; volume 2 consacré notamment à la culture annoncé pour janvier 2027)",Horizons (Avec Édouard 2027),2026-12,https://www.edouardphilippe.fr/programme,Q6,HOR
