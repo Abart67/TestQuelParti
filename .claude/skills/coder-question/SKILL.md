@@ -58,6 +58,10 @@ En cas de doute, ces fichiers priment sur ce skill.
    **Ajustement d'arbitrage** : indicateur générique de chaque question, de −1 à +1, 0 par défaut,
    ajouté à Ō (hors moyennes) sur décision explicite de l'utilisateur (`aj=+0,5` dans le fichier de
    notes) ; l'inscrire dans la justification du parti avec son motif.
+   **Clause « position révolutionnaire »** : indicateur binaire R proposé pour chaque question
+   (1 pour LO si ses sources subordonnent la mesure au renversement du capitalisme, 0 sinon) ;
+   `rev` sur la ligne du parti (et `pole_gauche: D` si le pôle gauche est D) : le score est porté
+   au maximum de gauche des autres partis, sans le dépasser. Sur décision de l'utilisateur.
    **Pondération des indicateurs** : poids de chaque indicateur (1 par défaut), fixés par
    l'utilisateur question par question ; ligne `poids: 1 1 0,75` en tête du fichier de notes ;
    M̄ et Ō deviennent des moyennes pondérées. Demander les poids pour chaque nouvelle question,

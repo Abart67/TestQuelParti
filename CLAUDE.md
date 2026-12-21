@@ -45,6 +45,11 @@ consulté avant toute recherche.
 - **Pas de singleton** : aucune modalité ne garde un seul parti ; chercher le médoïde, comparer
   des algorithmes de classification et soumettre les alternatives à l'utilisateur
   (`application_test/METHODOLOGIE.md` § 1.4).
+- **Clause « position révolutionnaire »** : pour chaque question, proposer un indicateur binaire
+  R (1 pour LO quand ses sources subordonnent la mesure au renversement du capitalisme, 0 pour les
+  autres partis). Le score de LO est alors porté au maximum de gauche des autres partis, sans le
+  dépasser, et LO est classée la plus à gauche à égalité. Application sur décision de
+  l'utilisateur, question par question (`application_test/METHODOLOGIE.md` § 1.4).
 - **Classification à chaque classement** : pour chaque question, proposer en plus des seuils les
   découpages de Jenks sur S, de la classification hiérarchique et des k-médoïdes, avec un test de
   sensibilité aux poids ; l'utilisateur choisit.

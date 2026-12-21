@@ -124,6 +124,12 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
    **Ajustement d'arbitrage** (indicateur générique de chaque question, hors des moyennes) : de −1 à
    +1, **0 par défaut**, ajouté à Ō sur décision explicite de l'utilisateur ; tout ajustement non
    nul est justifié dans `positions.csv` (« Ajustement : −0,5 (motif) »).
+   **Clause « position révolutionnaire »** (indicateur binaire R, hors des moyennes) : R = 1 pour
+   un parti qui subordonne la mesure au renversement du système économique (à ce jour LO), 0 pour
+   les autres. Son score est porté au maximum des autres partis du côté du pôle gauche, **sans
+   jamais le dépasser** ; à égalité, il est classé le plus à gauche. Application question par
+   question, sur décision de l'utilisateur ; `rev` dans le fichier de notes de `calcul.py`
+   (`pole_gauche: D` si le pôle gauche est D). Voir `METHODOLOGIE.md` § 1.4.
 6. **Affectation en deux niveaux (le second s'ajoute au premier, il ne le remplace pas)** :
    - **Niveau 1, absolu : seuils fixes sur S**, identiques pour toutes les questions
      (calibrés sur Q4, décembre 2026) : A si S ≥ +4 ; B si +1,5 ≤ S < +4 ; C si −2,25 < S < +1,5 ;

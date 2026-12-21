@@ -133,6 +133,20 @@ s'applique que sur décision explicite de l'utilisateur, pour tenir compte d'un 
 indicateurs ne saisissent pas. Tout ajustement non nul est inscrit dans la justification du parti
 (« Ajustement : −0,5 (motif) ») et dans le tableau de la question ; sans mention, il vaut 0.
 
+**Clause « position révolutionnaire » (indicateur binaire R).** Chaque question comporte en outre
+un indicateur binaire R : **1** si le parti subordonne la mesure au renversement du système
+économique ou rejette le cadre réformiste lui-même (à ce jour : LO), **0** pour tous les autres
+partis. Il n'entre pas dans les moyennes. Si R = 1, le score du parti est porté au **maximum des
+scores des autres partis du côté du pôle gauche, sans jamais le dépasser** :
+S = max(S ; S max des autres partis) ; à égalité, le parti R = 1 est classé le plus à gauche. Si le
+pôle gauche de la question est D, la règle est symétrique : S = min(S ; S min des autres). La
+modalité se déduit ensuite de ce score par les deux niveaux habituels. La clause ne s'applique
+qu'aux questions où les sources du parti montrent cette position et sur décision explicite de
+l'utilisateur, question par question ; elle est inscrite dans la justification du parti
+(« Clause R : … (motif) ») et dans le tableau de la question (colonne R). Elle ne s'applique pas
+quand la position révolutionnaire ne se situe pas sur l'axe de la question (Q17 : LO refuse à la
+fois les accords de libre-échange et le protectionnisme). Décision de l'utilisateur du 21/12/2026.
+
 **Pondération des indicateurs.** Chaque indicateur d'une question porte un poids, **1 par défaut**,
 fixé par l'utilisateur pour cette question (par exemple 1 ; 1 ; 0,75 pour doctrine, force,
 surveillance). M̄ et Ō sont des moyennes pondérées : M̄ = Σ(poids × M) / Σ(poids des indicateurs
