@@ -342,19 +342,28 @@ sur les sociétés, impôts de production) ; (3) impôt sur le revenu et CSG ; (
 | LO | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
 | LFI | 3 / +3 | 3 / +3 | 3 / +3 | 2 / +3 | 2,75 | +3,00 | +5,75 | A |
 | PCF | 3 / +3 | 2 / +3 | 3 / +3 | 2 / +3 | 2,50 | +3,00 | +5,50 | A |
-| ECO | 3 / +3 | 3 / +3 | — | 2 / +2 | 2,67 | +2,67 | +5,04 | A |
+| ECO | 3 / +3 | 3 / +3 | 2 / +2 | 2 / +2 | 2,50 | +2,50 | +4,58 | A |
 | PP | 2 / +2 | 1 / +2 | 2 / +2 | 1 / +1 | 1,50 | +1,75 | +2,62 | B |
-| RN | 2 / 0 | 1 / 0 | 0 / 0 | 2 / +2 | 1,25 | +0,50 | +0,71 | C |
-| LFH | 3 / +1 | 2 / −1 | 1 / +1 | 0 / 0 | 1,50 | +0,25 | +0,38 | C |
+| LFH | 3 / +2 | 2 / 0 | 3 / +1 | 0 / 0 | 2,00 | +0,75 | +1,25 | B (niveau 2, cas limite relatif) |
 | DLF | 1 / 0 | 1 / −1 | 1 / +1 | 2 / +2 | 1,25 | +0,50 | +0,71 | C |
+| RN | 2 / 0 | 2 / −1 | 0 / 0 | 2 / +2 | 1,50 | +0,25 | +0,38 | C |
 | HOR | 1 / −1 | 2 / −2 | 1 / 0 | 0 / 0 | 1,00 | −0,75 | −1,00 | C |
-| REN | 1 / −1 | 1 / −1 | 1 / +1 | 2 / −2 | 1,25 | −0,75 | −1,06 | C |
-| REC | 2 / −3 | 2 / −2 | 3 / −1 | 0 / 0 | 1,75 | −1,50 | −2,38 | D |
+| REN | 1 / −1 | 1 / −1 | 3 / +1 | 2 / −2 | 1,75 | −0,75 | −1,19 | C |
+| REC | 3 / −3 | 3 / −2 | 3 / −1 | 1 / +1 | 2,50 | −1,25 | −2,29 | D (cas limite) |
 | LR | 1 / −2 | 2 / −2 | 1 / −1 | 2 / −2 | 1,50 | −1,75 | −2,62 | D |
-| NE | 2 / −3 | 2 / −3 | 2 / −2 | 1 / −1 | 1,75 | −2,25 | −3,56 | D |
+| NE | 2 / −3 | 2 / −3 | 2 / −2 | 2 / +1 | 2,00 | −1,75 | −2,92 | D |
 
-Seuils fixes du niveau 1 : aucune modalité vide, le niveau 2 ne joue pas. Lecture :
-- **Les Écologistes** passent en A : ISF climatique dès 2 M€, taxe Zucman et suppression de la
+Révision du 21/12/2026 (audit de Q1 : 44 sources étiquetées, lecture de la fiscalité de LFH, P1699, P1700,
+P23). Six notes changent : ECO (IR : taux de 60 % au-delà de 250 000 €), LFH (ISF rétabli au barème
+de 2016, successions à 50-60 % au-delà de 1 M€, extinction des niches, bascule de cotisations vers la
+CSG), REN (suppression de la CSG sur les salaires), REC (successions, IFI, impôts de production et
+CSG supprimés), RN (baisse de la CVAE et de la C3S), NE (accise sur l'électricité supprimée). Les
+seuils du niveau 1 laissent PP seul en B ; sur décision de l'utilisateur, LFH (S = +1,25, seuils : C)
+rejoint PP en B par le niveau 2 (Ward rapproche aussi PP et LFH ; Jenks et le lien complet y ajoutent
+DLF et le RN ; le lien moyen et les k-médoïdes y ajoutent LFH, DLF et le RN avec PP en A). Le libellé B
+devient « Taxer davantage les très hauts patrimoines et les gros héritages pour alléger les impôts du
+travail, sans hausse générale », qui convient à PP et à LFH. Lecture :
+- **Les Écologistes** (A) : ISF climatique dès 2 M€, taxe Zucman et suppression de la
   flat tax, socle fiscal commun avec LFI (décembre 2026).
 - **Les Républicains** passent en D : allègement fort des successions, baisse massive des
   impôts de production et « TVA sociale », qui fait financer la protection sociale par la
@@ -1242,6 +1251,8 @@ avec la droite libérale et conservatrice ; Cagé et Piketty (L07) rapprochent a
 Zemmour de celui de la droite LR. Ward exige des distances euclidiennes : elle est
 appliquée aux réponses pondérées (racine des poids), les trois questions non codées de LO étant
 remplacées par la médiane.
+
+**État au 21/12/2026 (après la révision de Q1) :** la classification Ward range LFH avec Place publique et les Écologistes (le rétablissement de l'ISF au barème de 2016 la rapproche de PP) ; Renaissance et Horizons forment le Centre libéral. Avant cette révision, Ward rangeait LFH au centre libéral.
 
 La France humaniste est rattachée au social-libéralisme : sur les données, LFH
 est proche de Place publique (85 % de proximité), puis de Renaissance (79 %) et des Écologistes
