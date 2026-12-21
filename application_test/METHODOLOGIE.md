@@ -770,7 +770,7 @@ ce gradient :
 
 Indicateurs et poids : parquet (1) ; juges constitutionnels et européens (1) ; statut et discipline
 des magistrats (0,75) ; pouvoirs d'exception (1). Hors champ : police et contrôle de la police (Q12),
-peines (Q11). Charge croisée : −0,5 sur l'axe international (section 2.3).
+peines (Q11). Charge croisée vers l'axe international : neutralisée (0, section 2.3).
 
 | Parti | Parquet | Juges const. et europ. | Statut | Exception | M̄ | Ō | S | Modalité |
 |---|---|---|---|---|---|---|---|---|
@@ -969,8 +969,8 @@ financier 2028-2034 (28/04/2026). Lecture :
 - Simulations sur l'axe international : sur Q15 seule, la gauche critique et la droite
   souverainiste du groupe B sont confondues (−0,33). Une charge de −0,5 de Q5 (immigration) les
   sépare (+0,25 contre −0,50), une charge de −1 pousse la gauche radicale au niveau de
-  Renaissance (+0,60). L'utilisateur retient provisoirement −0,5, à fixer à la fin du thème
-  international.
+  Renaissance (+0,60). L'utilisateur retient −0,5, fixé le 21/12/2026 à la fin du thème
+  international (section 2.3).
 
 **Exemple : Q14 Défense et alliances** (cadre au 20 décembre 2026 : France hors du commandement intégré de l'OTAN de 1966 à 2009 ; engagement des alliés à 5 % du PIB en 2035 (sommet de 2025) ; loi de programmation militaire 2024-2030 et actualisation en cours ; ReArm Europe voté au Parlement européen le 16/12/2025 ; accord de coalition LFI-Écologistes approuvé le 13/12/2026). Axe : + sortir de l'OTAN et refuser le réarmement, − rester dans l'OTAN et réarmer. Les quatre groupes ne suivent pas un gradient unique : B oppose défense nationale et C défense européenne.
 - **A** : sortir de l'OTAN, ne pas augmenter le budget militaire ;
@@ -1010,7 +1010,7 @@ Indicateurs et poids : OTAN (1) ; défense européenne (1) ; effort militaire (0
   moyenne. Le JDD (groupe Bolloré) et Civiqo n'ont pas pu être lus.
 - Une fiche externe (Gemini) prêtait au RN un vote contre ReArm Europe : le RN a voté pour le
   16/12/2025.
-- Charge croisée de Q14 vers l'axe international : à fixer à la fin du thème (avec Q5).
+- Charge croisée de Q14 : aucune (décision du 21/12/2026, section 2.3).
 
 **Exemple : Q17 Politique commerciale** (cadre au 21 décembre 2026 : politique commerciale de
 compétence exclusive de l'Union (article 207 du TFUE) ; CETA appliqué à titre provisoire depuis
@@ -1069,8 +1069,8 @@ conditions, −3 libre-échange assumé).
 - Pages non lues : Lutte ouvrière (403), La France humaniste (403), Ifri (403), Civiqo (429),
   L'Opinion, Le Monde, Le Figaro, Europe 1 et JDD (murs anti-robots). Elles sont inscrites
   « non lu » et ne fondent aucune note.
-- Charge croisée de Q17 vers d'autres axes : à fixer à la fin du thème international (avec Q5 et
-  Q14).
+- Charge croisée de Q17 : aucune ; une charge de +0,25 vers l'axe économique a été simulée et non
+  retenue (décision du 21/12/2026, section 2.3).
 
 **Exemple : Q16 Éducation** (cadre au 20 décembre 2026 : collège unique depuis la loi Haby de
 1975 ; instruction obligatoire de 3 à 16 ans et obligation de formation jusqu'à 18 ans depuis la
@@ -1179,8 +1179,8 @@ souveraineté nationale et rejet de l'intégration européenne (Hooghe et Marks 
 
 | Question | Axe touché | Charge | Effet |
 |---|---|---|---|
-| Q5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souverainisme ». |
-| Q13 Exécutif et Justice | International | −0,5 | Faire primer le droit national sur le droit européen tire vers le même pôle. |
+| Q5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souveraineté » (active depuis le 21/12/2026). |
+| Q13 Exécutif et Justice | International | 0 | Faire primer le droit national sur le droit européen tirerait vers le même pôle (neutralisée). |
 | Q10 Rôle de l'État dans la transition | Sociétal | +0,5 | Les contraintes sur les modes de vie tirent vers le pôle « progressisme », leur refus vers le pôle « conservatisme » (active). |
 | Q10 Rôle de l'État dans la transition | Économique | +0,5 | Planification et normes contre marché et innovation (active). |
 | Q16 Éducation | Sociétal | +0,5 | L'école d'autorité et de transmission nationale tire vers le pôle « conservatisme » (active). |
@@ -1188,16 +1188,21 @@ souveraineté nationale et rejet de l'intégration européenne (Hooghe et Marks 
 
 Une charge négative inverse le sens de lecture de la question sur l'axe touché.
 
-Les deux charges de Q16 (éducation), ajoutées le 20 décembre 2026, sont actives ; elles relèvent du recoupement entre école, valeurs et marché, pas du clivage transnational. **État actuel : les charges de Q5 et Q13 sont neutralisées (0)** dans `parametres.yaml`, en attendant une décision ; −0,5 est la valeur qui avait été validée. Le mécanisme a été généralisé : `charges_modalites` permet à une modalité précise d'ajouter un point de valeur fixe à la moyenne d'un axe (par exemple Q8-D vers l'axe économique, aussi à 0 pour l'instant). Avec les charges à 0, l'axe International corrèle à 0,82 avec la position sur l'UE du CHES (voir 3.2).
+Les deux charges de Q16 (éducation), ajoutées le 20 décembre 2026, sont actives ; elles relèvent du recoupement entre école, valeurs et marché, pas du clivage transnational. **État au 21 décembre 2026 (fin du thème international) : la charge de Q5 est fixée à −0,5 ; celle de Q13 reste neutralisée (0)**, car elle abaisse la corrélation avec la position sur l'UE (0,94) et rapproche la gauche radicale du centre. Q14 (défense) et Q17 (politique commerciale) n'ont pas de charge croisée ; une charge de Q17 vers l'axe économique (+0,25, libre-échange et libéralisme économique) a été simulée (corrélation économique 0,98 → 1,00) et non retenue, car elle déplacerait DLF, RN et REC vers la redistribution. Les pôles de l'axe international sont renommés « Souveraineté, non-alignement, protection » et « OTAN, intégration UE, libre-échange ». Le mécanisme a été généralisé : `charges_modalites` permet à une modalité précise d'ajouter un point de valeur fixe à la moyenne d'un axe (par exemple Q8-D vers l'axe économique, aussi à 0 pour l'instant). Avec Q17 et la charge de Q5, l'axe International corrèle à 0,98 avec la position sur l'UE du CHES (voir 3.2).
 
 Contrôle
 empirique sur les partis présents dans le CHES 2024 (corrélation de rang de l'axe International) :
 
-| Variante | avec la position sur l'UE | avec le nationalisme (inversé) |
+| Variante (simulation du 21/12/2026, Q14, Q15 et Q17 recodées) | avec la position sur l'UE | avec le nationalisme (inversé) |
 |---|---|---|
-| Sans charge croisée | 0,82 | 0,26 |
-| **Charges −0,5 (retenu)** | **0,83** | **0,74** |
-| Charges −1,0 | 0,78 | 0,86 |
+| Sans charge croisée | 0,92 | 0,21 |
+| **Q5 à −0,5 (retenu)** | **0,98** | **0,45** |
+| Q5 à −1,0 | 0,97 | 0,46 |
+| Q5 et Q13 à −0,5 | 0,94 | 0,47 |
+
+Sur l'axe, Q5 à −0,5 sépare la gauche radicale (LO, LFI, PCF : −0,60) de la droite nationale
+(DLF, RN, REC : −1,00), confondues sans charge (−1,00). Simulation précédente (avant la révision
+de Q14, Q15 et Q17) : 0,82 / 0,26 sans charge, 0,83 / 0,74 avec Q5 et Q13 à −0,5.
 
 La charge −0,5 intègre la dimension nationaliste sans dégrader la lecture « Europe ». Les charges
 croisées n'agissent que sur les axes ; la distance (proximité, familles) reste calculée question

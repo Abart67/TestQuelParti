@@ -35,8 +35,8 @@ multiplicateurs_questions: {}
 charges_croisees:
   - question: Q5      # immigration : restreindre = souveraineté nationale
     axe: int
-    charge: 0       # neutralisée (valeur précédente : -0.5)
-    justification: L'immigration est au cœur du clivage transnational souveraineté / ouverture (L05, L06).
+    charge: -0.5    # fixée le 21/12/2026 à la fin du thème international (simulation : CHES UE 0,92 -> 0,98)
+    justification: L'immigration est au cœur du clivage transnational souveraineté / ouverture (L05, L06) ; elle sépare sur l'axe international la gauche altermondialiste de la droite nationale.
   - question: Q13     # juges : primauté du droit national, sortie de la CEDH
     axe: int
     charge: 0       # neutralisée (valeur précédente : -0.5)
@@ -98,8 +98,8 @@ axes:
     tendance_bas: préventive
     tendance_haut: sécuritaire
   int:
-    gauche: Souverainisme, non-alignement
-    droite: OTAN, intégration UE
+    gauche: Souveraineté, non-alignement, protection
+    droite: OTAN, intégration UE, libre-échange
     tendance_bas: souverainiste
     tendance_haut: euro-atlantiste
 
