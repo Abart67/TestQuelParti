@@ -115,7 +115,7 @@ classification:
     - nom: Gauche de rupture
       ancre: LFI
       description: Rupture avec le capitalisme, forte redistribution, non-alignement.
-    - nom: Gauche réformiste et écologiste
+    - nom: Social-libéralisme
       ancre: ECO
       description: Redistribution ciblée, priorité écologique, Europe intégrée.
     - nom: Centre libéral

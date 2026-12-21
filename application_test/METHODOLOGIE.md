@@ -1239,7 +1239,7 @@ Zemmour de celui de la droite LR. Ward exige des distances euclidiennes : elle e
 appliquée aux réponses pondérées (racine des poids), les trois questions non codées de LO étant
 remplacées par la médiane.
 
-La France humaniste est rattachée à la gauche réformiste et écologiste : sur les données, LFH
+La France humaniste est rattachée au social-libéralisme : sur les données, LFH
 est proche de Place publique (85 % de proximité), puis de Renaissance (79 %) et des Écologistes
 (74 %). Depuis la révision de Q4 (sécurité sociale professionnelle, P60), Ward la place avec
 Place publique et les Écologistes ; les liens moyen et complet l'isolent. C'est un cas limite,
