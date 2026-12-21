@@ -244,7 +244,11 @@ cadre de référence est établi par les textes en vigueur, jamais par un parti.
 consensus les médias sanctionnés par le régulateur pour manquement au pluralisme ou dont
 l'ingérence de l'actionnaire est documentée, quelle que soit leur orientation (à ce jour, le
 groupe Bolloré : CNews, Europe 1, JDD, Paris Match, titres de Prisma Media), et les organes
-liés à un parti. Ce choix s'appuie sur des faits publics (décision du Conseil d'État de février
+liés à un parti. **Précision du 21/12/2026 :** la presse du groupe Bolloré est retenue pour les
+faits vérifiables qu'elle rapporte (citation datée entre guillemets d'un responsable,
+entretien, vote, chiffre officiel, événement établi), comme une source de niveau 2, jamais pour
+ses qualifications, analyses, éditoriaux ou titres ; une source équivalente hors du groupe reste
+préférée. Les organes de parti et les sites de candidats restent hors consensus. Ce choix s'appuie sur des faits publics (décision du Conseil d'État de février
 2024 sur le pluralisme de CNews, non-renouvellement de la fréquence de C8, grève du JDD en
 2023) ; il est appliqué selon un critère général pour rester neutre entre les camps.
 
@@ -270,7 +274,7 @@ concordent, O selon le sens du vote, 0 pour une abstention ; (N5) déduction log
 position sourcée sur un indicateur voisin ; (N6) corrélation avec les deux ou trois partis les plus
 proches sur les questions déjà codées. N4 à N6 sont des imputations, marquées « * ». Un programme
 reste valable (N1) tant qu'aucune déclaration récente ne le contredit, même s'il date d'une autre
-élection (par exemple les européennes de 2024). Une source hors consensus (groupe Bolloré, site
+élection (par exemple les européennes de 2024). Une source hors consensus (site
 militant, comparateur sans citation datée ni lien) ne fonde jamais seule une note : elle peut
 orienter une déduction (N5). Si un vote et une déclaration récente se contredisent, la déclaration
 l'emporte et l'écart est signalé.
@@ -404,7 +408,7 @@ limite (à 0,16 du seuil de D). Lecture :
 - **La modalité D** fait de la capitalisation obligatoire un pilier et relève l'âge à 63-65 ans
   ou plus. Horizons y entre par la durée la plus longue défendue (45 annuités) et un fonds
   collectif de capitalisation obligatoire.
-- **Sources** : les médias du groupe Bolloré (CNews, Europe 1, Capital) ne sont pas retenus ;
+- **Sources** : les médias du groupe Bolloré (CNews, Europe 1, Capital) n'étaient pas retenus à la date de ce codage (règle précisée le 21/12/2026 : retenus pour les seuls faits vérifiables) ;
   les positions de DLF et d'Horizons s'appuient sur Votons 2027, Civiqo, Poligraph, Public Sénat
   et LCP.
 

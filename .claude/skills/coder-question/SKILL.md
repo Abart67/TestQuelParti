@@ -16,8 +16,10 @@ En cas de doute, ces fichiers priment sur ce skill.
   explicite de l'utilisateur.** Seule exception : `sources.csv` (et les commits qui l'accompagnent),
   où toute source donnée ou trouvée est inscrite dans le même tour.
 - Une lettre par parti, pas de position intermédiaire. Faits datés et sourcés, sans qualificatif.
-- Exclus du consensus (inscrits quand même, ne fondent pas seuls une note) : groupe Bolloré
-  (CNews, Europe 1, JDD, Paris Match, Prisma), organes de parti, sites liés à un candidat
+- Groupe Bolloré (CNews, Europe 1, JDD, Paris Match, Capital, Prisma) : retenu pour les faits
+  vérifiables rapportés (déclaration datée citée, vote, chiffre officiel, événement établi),
+  niveau 2, jamais pour ses qualifications ni éditoriaux ; source équivalente hors groupe préférée.
+- Exclus du consensus (inscrits quand même, ne fondent pas seuls une note) : organes de parti, sites liés à un candidat
   (WikiGlucksmann), médias militants ou très marqués (OJIM, Boulevard Voltaire, Révolution
   permanente, Breizh-info…). Une tribune signée d'un responsable de parti vaut déclaration du
   parti, quel que soit le média.

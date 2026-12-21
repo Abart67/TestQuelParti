@@ -23,8 +23,9 @@ indicateurs avec leurs pôles A (gauche) et D (droite), et le cadre de référen
    exécutifs locaux. Lis les pages elles-mêmes quand le site le permet.
 3. Pour toute référence juridique citée sans lien, trouve le texte officiel (Légifrance de préférence).
 4. Neutralité : faits datés, sans qualificatif. Exclus du consensus (à signaler, jamais seuls) :
-   groupe Bolloré (CNews, Europe 1, JDD, Paris Match, Prisma), organes de parti pour les faits
-   sur les autres, sites liés à un candidat, médias militants ou très marqués. La description
+   organes de parti pour les faits sur les autres (le groupe Bolloré (CNews, Europe 1, JDD,
+   Paris Match, Prisma) est retenu pour les faits vérifiables seulement : déclaration datée citée,
+   vote, chiffre officiel, jamais qualifications ni éditoriaux), sites liés à un candidat, médias militants ou très marqués. La description
    d'un adversaire ne vaut pas déclaration du parti.
 
 **Ne modifie aucun fichier du dépôt.** Rends à l'appelant :

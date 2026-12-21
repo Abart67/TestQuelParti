@@ -9,8 +9,10 @@ consulté avant toute recherche.
   `sources.csv`, même si elle ne sert pas tout de suite, pour constituer une base de
   connaissance réutilisable. Si seule l'adresse du site est donnée, l'inscrire avec la mention
   « (page exacte à préciser) » dans le titre, à remplacer par le lien exact dès qu'il est connu.
-  Les sources exclues du consensus (groupe Bolloré, organes de parti, sites liés à un candidat)
-  sont aussi inscrites, mais ne fondent pas seules une note.
+  Les sources exclues du consensus (organes de parti, sites liés à un candidat) sont aussi
+  inscrites, mais ne fondent pas seules une note. La presse du groupe Bolloré est inscrite et
+  retenue pour les faits vérifiables qu'elle rapporte (déclarations datées citées, votes, chiffres
+  officiels, événements établis), jamais pour ses qualifications, analyses ou éditoriaux.
 - **Sources collées au fil de l'eau** : chaque lien donné par l'utilisateur est inscrit, même sans
   rapport avec le dernier message. Claude le lit (ou lit ce qui en est accessible) et vérifie à
   chaque fois s'il modifie une note, une modalité, un cadre de référence ou une question déjà

@@ -175,11 +175,14 @@ et M̄ de 1,25 à 2 ; C pour Ō de −1,25 à +0,5 et M̄ de 0 à 0,75 ; D pour 
   différentes (AFP, Le Monde, Le Figaro, Les Échos, Libération, La Croix, L'Opinion, franceinfo,
   Public Sénat, LCP…) ; 3 = comparateurs (faits seulement) ; 4 = partis et programmes (faits
   sur le parti lui-même).
-- **Exclus du consensus** : médias sanctionnés par le régulateur pour manquement au pluralisme
-  ou dont l'ingérence de l'actionnaire est documentée, quelle que soit leur orientation (à ce
-  jour : groupe Bolloré, dont CNews, Europe 1, JDD, Paris Match, titres de Prisma Media comme
-  Capital), et organes de presse liés à un parti. Pour les faits, leur préférer une source
-  équivalente quand elle existe.
+- **Exclus du consensus** : organes de presse liés à un parti et sites de candidats (faits sur
+  le parti lui-même seulement).
+- **Presse du groupe Bolloré** (CNews, Europe 1, JDD, Paris Match, Capital, titres de Prisma
+  Media), sanctionnée par le régulateur ou dont l'ingérence de l'actionnaire est documentée :
+  retenue pour les **faits vérifiables** qu'elle rapporte (citation datée entre guillemets d'un
+  responsable, entretien, vote, chiffre officiel, événement établi), comme une source de
+  niveau 2 ; **jamais** pour ses qualifications, analyses, éditoriaux ou titres. Pour un même
+  fait, leur préférer une source équivalente hors du groupe quand elle existe.
 
 ## Règles de neutralité
 
