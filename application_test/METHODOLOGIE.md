@@ -49,6 +49,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Fusionnée dans Q10 | Financement de la transition | Question envisagée en Q17 (qui paie, investissement public, taxes sur les usages polluants, aides aux ménages), codée puis écartée : son classement recoupait celui de Q10 (corrélation de rang 0,97, onze partis sur treize dans la même modalité ; 0,86 avec Q1). Seul l'indicateur « qui paie » est repris dans Q10 (poids 0,75) ; les libellés de Q10 sont inchangés. Avec lui, Ward, Jenks et k-médoïdes donnent le même découpage. Sources P1181-P1188. |
 | Révisée | Union européenne (Q15) | Question inchangée : « Quel avenir pour la France dans l'Union européenne ? ». Quatre indicateurs pondérés (traités et règles communes 1 ; primauté du droit 0,75, recoupe Q13 ; décisions et élargissement 1 ; budget et dette communs 1, hors défense renvoyée à Q14), notés au cadre du 20 décembre 2026. Libellés A et B réécrits : A = sortir de l'UE ou la réduire à une coopération entre nations ; B = renégocier les traités et suspendre les règles qui bloquent. Découpage de Jenks, confirmé par les k-médoïdes : DLF, RN et REC en A ; LO, LFI, PCF, LR et NE en B ; LFH et HOR en C ; ECO, PP et REN en D. LO arrimée à LFI par convention pour cette question. Positions intermédiaires supprimées. Sources ajoutées P1228-P1333. |
 | Révisée | Défense et alliances (Q14) | Question reformulée : « Quelles priorités pour la France dans les alliances militaires ? ». Quatre indicateurs pondérés (OTAN 1 ; défense européenne 1 ; effort militaire 0,75 ; Ukraine et Russie 0,75), notés au cadre du 20 décembre 2026. Libellés réécrits : A = sortir de l'OTAN sans augmenter le budget militaire ; B = quitter le commandement intégré et garder une défense nationale ; C = défense européenne commune et soutien armé à l'Ukraine ; D = rester pleinement dans l'OTAN et réarmer. K-médoïdes : LO, LFI, PCF en A ; DLF, RN, REC en B ; ECO, PP, LFH, REN en C ; HOR, LR, NE en D. Positions intermédiaires supprimées. Sources ajoutées P1334-P1389. |
+| Ajoutée | Politique commerciale (Q17) | Thème international. Question : « Quelle politique commerciale pour la France ? ». Quatre indicateurs pondérés (accords en vigueur, CETA et Mercosur, 0,75 ; nouveaux accords, Mexique et Indonésie, 1 ; barrières aux frontières 1 ; principe affiché 0,75, en trois degrés : refus a priori, accords sous conditions, libre-échange assumé), notés au cadre du 21 décembre 2026, avec les votes du Parlement européen, de l'Assemblée (CETA 2019, Mercosur 2024-2025) et du Sénat (CETA 2024). Découpage commun aux cinq algorithmes (Ward, lien moyen, lien complet, Jenks, k-médoïdes) : LO, LFI, PCF, DLF, REC, RN en A ; ECO, PP, LFH en B ; LR, NE en C ; REN, HOR en D. Première application de la clause « position révolutionnaire » (LO, sans arrimage à LFI). Sources ajoutées P1434-P1690. |
 | Révisée | Travail (Q4) | Indicateur principal : pouvoir des salariés face à celui des employeurs. Les sous-indicateurs sont regroupés en trois blocs corrélés : cotisations sociales (hausse ou baisse) et durée du travail ; règles du contrat (CDI, licenciement, place de l'accord d'entreprise face au code du travail) ; assurance chômage. Le SMIC est retiré : une hausse du SMIC se défend aussi bien par une hausse des cotisations patronales que par une baisse des prélèvements sur les salaires, et ne permet donc pas de classer. Classement en quatre groupes : rupture à gauche (LO, LFI, PCF : A), réforme progressiste (ECO, PP, LFH : B), statu quo conservateur (REN, HOR, DLF, RN : C), rupture à droite (LR, NE, REC : D). Recodage : HOR de D à C (35 heures légales, CDI et règles de licenciement maintenus, P71), DLF et RN de B à C (baisse ou exonération de cotisations, 35 heures maintenues, P78, P80) ; ECO, LFH et REC confirmés ; sources ajoutées P46-P106. Puis notation par quatre indicateurs thématiques (temps de travail ; contrats et licenciement ; hiérarchie des normes et négociation salariale ; assurance chômage), méthode de 0 à 3 et rapport de force de −3 à +3 (section 1.4) : classement inchangé. |
 | Ajoutée | Laïcité et voile (Q6) | Sépare nettement gauche, centre, droite et droite nationale (P01-P08). |
 | Ajoutée, puis fusionnée dans Q9 | Énergie | Distingue des partis proches sur d'autres sujets : PCF (pro-nucléaire) / LFI, RN / LR (éolien) (R05). Mais l'énergie était largement déterminée par la position sur la transition écologique (corrélation de rang des codages des partis : 0,96) : elle devient le détail des modalités de Q9, désormais « Transition écologique et énergie ». La nuance RN / LR (démantèlement des éoliennes ou simple arrêt des subventions) reste portée par la différence entre D et C. |
@@ -1010,6 +1011,66 @@ Indicateurs et poids : OTAN (1) ; défense européenne (1) ; effort militaire (0
 - Une fiche externe (Gemini) prêtait au RN un vote contre ReArm Europe : le RN a voté pour le
   16/12/2025.
 - Charge croisée de Q14 vers l'axe international : à fixer à la fin du thème (avec Q5).
+
+**Exemple : Q17 Politique commerciale** (cadre au 21 décembre 2026 : politique commerciale de
+compétence exclusive de l'Union (article 207 du TFUE) ; CETA appliqué à titre provisoire depuis
+2017, ratification votée par l'Assemblée le 23/07/2019 et rejetée par le Sénat le 21/03/2024 ;
+accord UE-Mercosur appliqué depuis le 01/05/2026 malgré le vote contre de la France ; accords avec
+le Mexique (08/07/2026) et l'Indonésie (16/12/2026) approuvés par le Parlement européen ; mécanisme
+d'ajustement carbone aux frontières étendu le 15/09/2026). Axe : + rupture avec les accords et
+protection aux frontières, − libre-échange assumé.
+- **A** : sortir des accords et relever les droits de douane ;
+- **B** : refuser les nouveaux accords, protéger le marché à l'échelle européenne ;
+- **C** : accepter les accords au cas par cas, sous réciprocité et sauvegardes ;
+- **D** : signer de nouveaux accords avec clauses miroirs.
+
+Indicateurs et poids : accords en vigueur (0,75) ; nouveaux accords (1) ; barrières aux frontières
+(1) ; principe affiché (0,75 ; trois degrés : +3 refus a priori ou veto, de +1 à −1 accords sous
+conditions, −3 libre-échange assumé).
+
+| Parti | En vigueur | Nouveaux | Barrières | Principe | M̄ | Ō | S | Modalité |
+|---|---|---|---|---|---|---|---|---|
+| LO | — | — | 0 / −1 | 1 / 0 | 0,43 | −0,57 | +6,00 (clause R ; −0,65 sans) | A |
+| LFI | 3 / +3 | 3 / +3 | 3 / +3 | 3 / +3 | 3,00 | +3,00 | +6,00 | A |
+| DLF | 3 / +3 | 3 / +3 | 3 / +3 | 2 / +2 | 2,79 | +2,79 | +5,37 | A |
+| REC | 3 / +2 | 3 / +3 | 3 / +3 | 2 / +2 | 2,79 | +2,57 | +4,96 | A |
+| PCF | 3 / +3 | 2 / +3 | 2 / +2 | 2 / +3 | 2,21 | +2,71 | +4,72 | A |
+| RN | 3 / +2 | 3 / +2 | 3 / +3 | 2 / +2 | 2,79 | +2,29 | +4,41 | A |
+| ECO | 2 / +1 | 3 / +2 | 3 / +2 | 2 / +2 | 2,57 | +1,79 | +3,32 | B |
+| PP | 2 / +1 | 3 / +2 | 3 / +1 | 2 / +1 | 2,57 | +1,29 | +2,39 | B |
+| LFH | 1 / +1 | 1 / +2* | 3 / +2 | 2 / 0 | 1,79 | +1,36 | +2,16 | B |
+| LR | 3 / +2 | 3 / −1 | 3 / +1 | 2 / −1 | 2,79 | +0,21 | +0,41 | C |
+| NE | 2 / +1 | 2 / −2 | 2 / +1 | 2 / −3 | 2,00 | −0,71 | −1,19 | C |
+| REN | 2 / −1 | 3 / −3 | 2 / +1 | 2 / −1 | 2,29 | −1,00 | −1,76 | D |
+| HOR | 2 / −1 | 3 / −3 | 3 / +1 | 2 / −1 | 2,57 | −1,00 | −1,86 | D |
+
+\* note imputée. Lecture :
+- Découpages comparés. Ward, lien moyen, lien complet, Jenks et k-médoïdes donnent le même
+  découpage, retenu par l'utilisateur. Les seuils laissent LR seul en C (exclu : pas de
+  singleton) et placent NE, REN et HOR en D par le niveau 2. Sensibilité aux poids (1/1/1/1,
+  0,5/1/1/0,5, 1/1/0,75/0,75) : les seuils gardent le singleton LR ; le découpage retenu est
+  stable. REN et HOR (niveau 1 : C) sont des cas limites ; confiance moyenne.
+- LO : première application de la clause « position révolutionnaire ». Ses notes (refus du
+  protectionnisme, brochure du 26/06/2026 citée par Komune, aucune position sur les accords, pas
+  d'élus) la placeraient en C ; la clause porte son score au maximum des autres partis (LFI,
+  +6,00) sans le dépasser. Elle n'est plus arrimée à LFI sur cette question.
+- LFH : pas d'élus, donc aucun vote. Notes sourcées par le programme (propositions 087, 090,
+  091), les chroniques des 25/02 et 06/03/2026 (Polradar) et deux déclarations de 2019 ; note
+  du nouvel indicateur 2 imputée par l'utilisateur à partir de la doctrine (évaluation des
+  accords à l'unanimité, « libre-échange maîtrisé »). Une fiche externe (Gemini) attribuait à
+  Villepin la proposition 241 (OMC, exception culturelle) : elle relève de Debout la France
+  (livret « Affaires étrangères », 17/04/2025). Ses affirmations sur un « traité fantôme », un
+  message sur X de juillet 2025 et une intervention sur BFMTV de mai 2025 sont restées sans lien
+  vérifiable.
+- LR : deux votes contre la ratification du CETA (Assemblée 2019, 96 contre 1 ; Sénat 2024, 96
+  contre 19) ; d'où 3 / +2 sur les accords en vigueur.
+- RN : pas de programme 2027 ; notes fondées sur les programmes de 2024, les déclarations de
+  2026 et les votes.
+- Pages non lues : Lutte ouvrière (403), La France humaniste (403), Ifri (403), Civiqo (429),
+  L'Opinion, Le Monde, Le Figaro, Europe 1 et JDD (murs anti-robots). Elles sont inscrites
+  « non lu » et ne fondent aucune note.
+- Charge croisée de Q17 vers d'autres axes : à fixer à la fin du thème international (avec Q5 et
+  Q14).
 
 **Exemple : Q16 Éducation** (cadre au 20 décembre 2026 : collège unique depuis la loi Haby de
 1975 ; instruction obligatoire de 3 à 16 ans et obligation de formation jusqu'à 18 ans depuis la

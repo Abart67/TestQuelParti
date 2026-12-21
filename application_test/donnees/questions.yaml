@@ -605,3 +605,41 @@ questions:
           histoire de France et œuvres classiques, Parcoursup remplacé par une affectation selon
           les résultats, libre choix de l'école et carte scolaire assouplie. Ces mesures ne sont
           pas toutes portées par chaque parti.
+
+  - id: Q17
+    theme: int
+    titre_court: Libre-échange
+    titre: Politique commerciale
+    question: Quelle politique commerciale pour la France ?
+    modalites:
+      A:
+        libelle: Sortir des accords de libre-échange et relever les droits de douane (dénoncer le CETA et le Mercosur, moratoire sur tout accord)
+        detail: >-
+          Dénoncer ou suspendre les accords en vigueur (CETA, Mercosur), moratoire ou veto sur tout
+          nouvel accord, droits de douane et protections relevés (« protectionnisme écologique »,
+          « juste échange »). Lutte ouvrière est placée ici par la clause « position
+          révolutionnaire » : elle refuse aussi le protectionnisme et subordonne la politique
+          commerciale au renversement du capitalisme. Ces mesures ne sont pas toutes portées par
+          chaque parti.
+      B:
+        libelle: Refuser les nouveaux accords et protéger le marché européen (taxe carbone aux frontières élargie, préférence européenne)
+        detail: >-
+          Vote contre les nouveaux accords (Mexique, Indonésie) et contre le Mercosur, sans dénoncer
+          les accords existants ; protection à l'échelle de l'Union : mécanisme d'ajustement
+          carbone aux frontières étendu, y compris aux produits agricoles, clauses miroirs,
+          préférence européenne dans les achats publics (« Buy European Act »). Ces mesures ne
+          sont pas toutes portées par chaque parti.
+      C:
+        libelle: Accepter les accords au cas par cas, sous réciprocité et sauvegardes agricoles (rejet du Mercosur, contrôles renforcés à l'import)
+        detail: >-
+          Opposition au Mercosur, accords suivants examinés un par un (abstention sur le Mexique,
+          vote pour l'Indonésie) ; clauses de réciprocité dans tous les accords, clauses de
+          sauvegarde agricoles, contrôles accrus des importations, préférence communautaire. Ces
+          mesures ne sont pas toutes portées par chaque parti.
+      D:
+        libelle: Signer de nouveaux accords avec clauses miroirs et protéger les secteurs stratégiques (accords avec le Mexique et l'Indonésie)
+        detail: >-
+          Vote des nouveaux accords (Mexique, Indonésie) et du CETA ; clauses miroirs généralisées
+          et réciprocité exigée, refus du Mercosur « en l'état », protections ciblées contre la
+          concurrence jugée déloyale (taxes sur certains produits chinois vendus à perte). Ces
+          mesures ne sont pas toutes portées par chaque parti.
