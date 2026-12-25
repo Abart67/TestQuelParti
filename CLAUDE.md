@@ -61,6 +61,11 @@ consulté avant toute recherche.
   (`application_test/METHODOLOGIE.md` § 1.4).
 - **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
   questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
+- **Choix du modèle** : avant chaque étape ou tâche, proposer le modèle et l'effort adaptés, avec
+  la commande à taper (`/model`) : Opus, effort élevé, pour la conception, le codage M/O,
+  l'arbitrage des sources et les simulations ; Sonnet, effort moyen, pour l'extraction mécanique,
+  l'inscription de sources, la mise en forme et l'écriture de fichiers selon un gabarit validé ;
+  Haiku, effort faible, pour les vérifications simples et les relectures de format.
 
 ## Méthode de recherche et de synthèse (instruction globale)
 

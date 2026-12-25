@@ -1,0 +1,23 @@
+# Q3 Intervention de l'État : notes M/O par indicateur (pas de tableau dans METHODOLOGIE.md).
+# Codage validé par l'utilisateur le 25/12/2026 : classement identique à positions.csv,
+# avec ajustement −1 pour DLF et REC (décision explicite). Format de calcul.py.
+# Indicateurs : transport | banques et épargne | entreprises publiques | gestion des services
+# Ajustement DLF −1 : le financement par la Banque de France relève de Q15, pas de Q3.
+# Ajustement REC −1 : réduction générale de l'État hors régalien (P1734 « Tout privatiser »),
+# que les quatre indicateurs ne saisissent pas ; sans lui REC serait en C (S = −1,00).
+# Sources principales : P74, P111-P117, P139, P322, P1390-P1394, P1416, P1468, P1715-P1742.
+indicateurs: Infrastructures de transport | Banques et épargne | Entreprises publiques | Gestion des services (régie ou délégation)
+poids: 1 1 1 1
+LO  3/+3 3/+3 3/+3 3/+3 rev
+LFI 3/+3 2/+3 2/+3 3/+3
+PCF 2/+3 3/+3 3/+3 2/+3
+ECO 2/+2 2/+2 2/+2 2/+2
+PP  1/+1 1/+1 0/+1 2/+2
+LFH 1/+2 2/+1 1/+1 0/0
+REN 0/0* 1/-1 2/-1 0/0*
+HOR 1/-1 2/-1 2/-1 2/-2
+LR  1/0 2/-1 2/-1 2/-1
+NE  1/-2* 0/0* 1/-2 2/-3
+DLF 3/+3 1/+1 3/+2 1/+1 aj=-1
+RN  2/+2 1/+1 1/+1 1/-1
+REC 0/0* 2/-2* 1/+1 1/-2 aj=-1

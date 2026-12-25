@@ -1,0 +1,15 @@
+# Version alternative du questionnaire : données
+
+Version qui coexiste avec la version actuelle (`donnees/`, `moteur.py`, `app.py` inchangés).
+Chaque indicateur de Q1-Q17 devient une question à 4 options ; chaque question actuelle devient
+un sous-thème ; le répondant reçoit 2 questions tirées au hasard par sous-thème.
+
+- `notes_indicateurs.csv` : notes M/O par question, indicateur et parti, avec poids, imputation
+  (`imputee` = 1), ajustement d'arbitrage, clause R (`rev`), S de la question, modalité selon les
+  seuils et modalité actuelle de `positions.csv`. Généré par `scripts_alt/extraire_notes.py`
+  (ne pas éditer à la main).
+- `notes_q3.txt` : codage de Q3, qui n'a pas de tableau dans `METHODOLOGIE.md` (validé le
+  25/12/2026, ajustement −1 pour DLF et REC).
+
+Les 22 modalités qui diffèrent des seuils viennent du niveau 2 ou d'une classification ; elles
+restent celles de `positions.csv`.
