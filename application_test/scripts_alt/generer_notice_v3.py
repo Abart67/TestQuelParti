@@ -96,7 +96,7 @@ def signe(n):
 
 def controler(D, S):
     for q, d in D.items():
-        for m in d["mesures"] if q.startswith("Q") else []:
+        for m in d["mesures"] + d.get("reserve", []) if q.startswith("Q") else []:
             p = m["partis"]
             assert list(p) == SIGLES and len(m["court"]) == 2, m["titre"]
             assert all(v[0] in (-2, -1, 1, 2) for v in p.values()), m["titre"]
@@ -153,6 +153,9 @@ def markdown():
                     L.append(f"*{D[q['id']]['note']}*\n")
                 for n, m in enumerate(ms, 1):
                     L += mesure(f"{q['id']}.{n}", m, S)
+                if D[q["id"]].get("reserve"):
+                    titres = ", ".join(m["titre"] for m in D[q["id"]]["reserve"])
+                    L.append(f"\n*En réserve, codées mais non affichées : {titres}.*\n")
             else:
                 L.append(f"*À rédiger.* Sujets de départ, repris de l'ancienne version : {D['a_rediger'][q['id']]}.\n")
                 L += ["**Remarques**\n", remarques(D.get("remarques_a_rediger", {}).get(q["id"]), S)]
