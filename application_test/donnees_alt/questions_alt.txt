@@ -1,0 +1,343 @@
+# Propositions de questions (une par indicateur), à valider. Format : titre de l'indicateur, question,
+# puis 4 options de A (−2) à D (+2) et les partis placés sur chacune.
+# Après un parti : R = clause « position révolutionnaire » (LO hors cadre) ; ? = placement à vérifier.
+[Q1.1] Comment imposer les grandes fortunes et les gros héritages ?
+A Rétablir un impôt sur la fortune élargi, taxer les milliardaires et taxer fortement ou plafonner les gros héritages | LO LFI PCF ECO
+B Taxer davantage les très grandes fortunes et les gros héritages, en épargnant les biens professionnels | PP LFH
+C Garder un impôt limité à une partie du patrimoine (immobilier ou placements financiers), sans rétablir l'ISF | REN HOR RN DLF?
+D Alléger fortement les droits de succession, voire supprimer tout impôt sur la fortune | LR NE REC
+[Q1.2] Comment imposer les revenus du capital et les entreprises ?
+A Supprimer la « flat tax », taxer davantage le capital et arrêter les exonérations accordées sans contrepartie | LO LFI PCF ECO
+B Taxer les superprofits ou refondre l'impôt sur les sociétés, sans baisse générale pour les entreprises | PP LFH?
+C Garder la « flat tax » à 30 % et poursuivre une baisse limitée des impôts de production | REN RN DLF
+D Baisser massivement les impôts de production (30 milliards d'euros ou plus, ou les diviser par deux) | HOR LR NE REC
+[Q1.3] Comment faire évoluer l'impôt sur le revenu et la CSG ?
+A Créer plus de tranches et relever nettement l'impôt des plus hauts revenus | LO LFI PCF ECO
+B Baisser la CSG sur les bas et moyens salaires, ou supprimer des niches fiscales, sans relever le barème | PP LFH REN
+C Garder le barème actuel de l'impôt sur le revenu, sans réforme d'ensemble | HOR RN DLF LR?
+D Baisser la CSG sur tous les salaires en réduisant les dépenses publiques | NE REC
+[Q1.4] Comment faire évoluer la TVA et les taxes sur la consommation ?
+A Supprimer ou réduire fortement la TVA sur les produits de première nécessité | LO LFI PCF DLF
+B Baisser seulement certaines taxes : énergie, carburants ou produits écologiques | ECO PP? RN NE REC
+C Garder les taux actuels | LFH HOR
+D Relever la TVA pour financer la protection sociale et baisser les cotisations sur le travail | REN LR
+[Q2.1] À quel âge et après combien d'années de cotisation partir à la retraite ?
+A À 60 ans à taux plein, avec 40 années de cotisation au plus | LO LFI PCF
+B Vers 62 ans, plus tôt pour les métiers pénibles ou les carrières longues | ECO PP? DLF RN
+C À l'âge choisi par chacun, avec une pension plus ou moins élevée selon la carrière | REN LFH
+D À 65 ans pour une pension complète, avec une durée de cotisation allongée | HOR LR NE REC
+[Q2.2] Comment financer les retraites ?
+A Par la seule répartition, avec de nouvelles cotisations et la taxation des revenus du capital | LO? LFI PCF
+B Par la seule répartition, avec plus de cotisants et un meilleur partage entre travail, capital et héritage | ECO? PP
+C Par la répartition, complétée par un fonds de capitalisation surtout public | DLF LFH REN?
+D Par la répartition et une part obligatoire de capitalisation, qui peut devenir le système principal | HOR LR NE RN REC
+[Q2.3] Comment calculer les pensions ?
+A Supprimer la décote et relever fortement la pension minimum | LO LFI PCF
+B Garder le calcul actuel en tenant mieux compte de la pénibilité, des carrières longues ou de la réversion | ECO PP DLF
+C Garder le calcul actuel, avec une décote pour ceux qui partent avant l'âge du taux plein | HOR LR? REC?
+D Calculer la pension par points ou sur un compte individuel, selon ce que chacun a cotisé | REN? LFH NE RN
+[Q3.1] Qui doit gérer les autoroutes, le rail et les grandes infrastructures de transport ?
+A L'État : renationaliser les autoroutes et rétablir le monopole public du rail | LO LFI PCF
+B L'État pour les autoroutes, tout de suite ou à la fin des concessions, avec plus d'investissement dans le rail | ECO PP? LFH RN DLF
+C Le système actuel : des concessions privées, remises en concurrence à leur échéance | REN? LR REC?
+D Davantage le privé : concurrence et partenariats public-privé dès que c'est possible | HOR NE?
+[Q3.2] Quel rôle l'État doit-il jouer dans les banques et l'épargne ?
+A Nationaliser de grandes banques pour créer un pôle financier public | LO LFI PCF
+B Garder les banques privées, mais renforcer les banques publiques pour financer l'investissement | ECO PP LFH
+C Garder les banques privées et créer au plus un fonds public d'investissement | DLF RN NE?
+D Laisser faire les banques et orienter l'épargne des Français vers les entreprises et les marchés | REN HOR LR REC?
+[Q3.3] Que faire des parts de l'État dans les entreprises ?
+A Nationaliser de grands groupes privés, par exemple dans l'acier, l'énergie ou la banque | LO LFI PCF ECO?
+B Garder publiques les entreprises stratégiques (énergie, barrages) et entrer au capital de quelques autres | PP? LFH DLF RN REC
+C Garder les participations actuelles, sans nationaliser d'entreprise | REN LR HOR
+D Vendre les parts de l'État dans les entreprises soumises à la concurrence | NE
+[Q3.4] Qui doit gérer les services publics comme l'eau, les transports, les crèches ou les Ehpad ?
+A Le public seul : retour en régie et interdiction de faire des profits dans ces services | LO LFI PCF
+B Le public en priorité : développer les régies locales et limiter la gestion à but lucratif | ECO PP DLF?
+C Les élus locaux au cas par cas : garder le choix entre gestion publique et délégation au privé | LFH REN? RN?
+D Le privé plus souvent, dès qu'il y a concurrence, avec moins d'agences publiques | HOR LR NE REC
+[Q4.1] Quelle durée du travail ?
+A Aller vers les 32 heures par la loi, sans perte de salaire | LO LFI PCF
+B Garder les 35 heures et encourager une réduction ou un aménagement négocié avec les salariés | ECO LFH PP
+C Garder les 35 heures, mais faciliter les heures supplémentaires ou les exonérer d'impôt | REN RN DLF
+D Laisser l'entreprise ou le contrat de travail fixer la durée au-delà de 35 heures | HOR LR NE REC?
+[Q4.2] Quelles règles pour les contrats de travail et les licenciements ?
+A Interdire les licenciements économiques ou donner aux salariés un droit de veto | LO LFI PCF
+B Pénaliser l'abus de contrats courts et donner plus de poids aux salariés dans l'entreprise | ECO LFH PP
+C Garder le CDI et les règles actuelles de licenciement, dont le barème des indemnités | REN HOR RN DLF
+D Assouplir les contrats et les ruptures : contrat unique, code du travail allégé | LR NE REC
+[Q4.3] Qui doit fixer les règles du travail et les salaires : la loi, la branche ou l'entreprise ?
+A La loi d'abord : abroger la loi El Khomri et les ordonnances de 2017 | LO LFI PCF ECO
+B La branche d'abord : donner la priorité à la négociation entre syndicats et employeurs du secteur | PP LFH
+C L'équilibre actuel entre loi, branche et entreprise, avec des ajustements | RN DLF REN HOR
+D L'entreprise d'abord : réduire la loi à quelques principes et renvoyer le reste aux accords | LR NE REC
+[Q4.4] Quelle assurance chômage ?
+A Abroger les réformes récentes et garantir à chacun un emploi ou un revenu | LO LFI PCF
+B Annuler certaines réformes récentes ou garantir un revenu pendant une reconversion | ECO LFH PP RN
+C Garder les règles actuelles, ou limiter la durée d'indemnisation à 15 mois | REN DLF
+D Limiter l'indemnisation à un an environ et durcir les conditions pour y avoir droit | HOR LR? NE? REC
+[Q5.1] Quelles règles pour l'entrée et le séjour des étrangers ?
+A Régulariser largement les sans-papiers et ouvrir de nouvelles voies légales d'arrivée | LO LFI PCF
+B Régulariser ceux qui travaillent et abroger les restrictions de la loi de 2024 | ECO PP
+C Fixer chaque année des quotas ou des plafonds, votés par le Parlement | LFH REN HOR
+D Réduire fortement l'immigration légale et expulser systématiquement les étrangers en situation irrégulière | LR DLF NE RN REC
+[Q5.2] Comment les enfants nés en France de parents étrangers doivent-ils devenir français ?
+A Automatiquement, dès la naissance | LO LFI PCF
+B Selon les règles actuelles, avec un accès à la nationalité facilité | ECO PP
+C Selon les règles actuelles, ou sur demande à 18 ans | LFH REN HOR
+D Plus par la naissance en France : supprimer le droit du sol | LR DLF NE RN REC
+[Q5.3] Quels droits sociaux et civiques pour les étrangers ?
+A Les mêmes que les Français, avec le droit de vote aux élections locales | LO LFI PCF
+B L'aide médicale et les aides sociales garanties, sans délai d'attente supplémentaire | ECO PP LFH?
+C Les droits actuels, avec l'aide médicale et les délais existants | REN HOR
+D Des droits réduits : aides réservées aux Français ou retardées, aide médicale limitée aux urgences | LR DLF NE RN REC
+[Q5.4] Quelle place pour la diversité et les signes religieux ?
+A Refuser toute nouvelle interdiction de signes religieux et valoriser une société multiculturelle | LFI ECO
+B Garder la loi de 1905 et miser sur l'apprentissage du français et la lutte contre les discriminations | PCF PP LFH LO?
+C Garder les interdictions actuelles, à l'école et pour les agents publics, sans en ajouter | REN HOR
+D Étendre l'interdiction des signes religieux et demander aux immigrés de s'assimiler | LR DLF NE RN REC
+[Q6.1] Quelle histoire de France transmettre ?
+A Une histoire multiculturelle, avec une reconnaissance officielle des crimes coloniaux | LFI PCF ECO LOR?
+B L'histoire républicaine, en y ajoutant les mémoires de la colonisation et des figures oubliées | PP LFH
+C L'histoire commune telle qu'elle est enseignée, sans repentance, en expliquant les pages sombres | REN HOR
+D Une histoire qui valorise l'héritage chrétien et la fierté nationale, sans aucune repentance | LR NE DLF RN REC
+[Q6.2] À quoi consacrer en priorité l'argent public de la culture ?
+A À la création : budget nettement augmenté, statut des intermittents renforcé ou étendu | LFI ECO
+B Aux artistes : budget et statut des intermittents garantis, revenus mieux protégés | PCF PP LFH LO?
+C Aux missions actuelles, à budget stable, avec plus de mécénat pour le patrimoine | REN HOR
+D Au patrimoine : monuments et traditions d'abord, moins d'aides à la création | LR NE DLF RN REC
+[Q6.3] Faut-il financer des œuvres sur le genre, le racisme ou la colonisation ?
+A Oui, en garantissant la diversité des récits et des artistes aidés | LFI ECO
+B Oui, en protégeant par principe la liberté de programmation contre les pressions politiques | PCF PP LFH LO?
+C Aux institutions culturelles d'en décider, sans consigne de l'État | REN HOR LR?
+D Non, il faut retirer ou conditionner les aides aux œuvres jugées militantes | NE DLF? RN REC
+[Q6.4] Quelle place pour l'écriture inclusive ?
+A L'accepter partout, y compris dans les textes publics | ECO LFI LO?
+B Féminiser les titres et laisser chacun libre de l'utiliser | PCF PP?
+C Garder la règle actuelle : pas dans les textes officiels, mais pas d'interdiction par la loi | REN HOR LFH?
+D L'interdire par la loi dans les documents publics | LR NE? DLF RN REC
+[Q7.1] Quelles règles pour la PMA et la GPA ?
+A Élargir la PMA, y compris aux personnes trans, sans autoriser la GPA | LO? LFI PCF ECO
+B Garder la PMA actuelle et discuter d'une GPA encadrée, sans rémunération | PP REN
+C Garder la PMA actuelle et refuser toute GPA | LFH HOR NE LR RN
+D Réserver la PMA aux couples homme-femme infertiles et refuser toute GPA | DLF? REC
+[Q7.2] Quelles règles pour changer de sexe à l'état civil et pour les transitions médicales ?
+A Un changement d'état civil libre et gratuit en mairie | LO? LFI PCF ECO
+B Une démarche simplifiée et une meilleure protection contre les discriminations | PP LFH?
+C La procédure actuelle devant le tribunal, avec un encadrement médical strict pour les mineurs | REN HOR?
+D L'interdiction des transitions pour les mineurs, voire pour tous | LR RN NE? DLF? REC
+[Q7.3] Quelle priorité pour les droits des femmes ?
+A Faciliter encore l'accès à l'IVG et créer un congé menstruel | LO? LFI ECO
+B Voter une grande loi contre les violences sexistes et donner plus de moyens à la justice | PCF PP LFH?
+C Garder le cadre actuel, avec l'IVG inscrite dans la Constitution | REN HOR LR NE RN
+D Ne plus étendre l'IVG, voire revenir sur son inscription dans la Constitution | DLF? REC
+[Q7.4] Quelle priorité pour l'égalité entre femmes et hommes et pour les familles ?
+A Imposer l'égalité salariale, avec des sanctions financières et pénales | LO LFI
+B Mieux contrôler l'égalité salariale et mieux payer un congé parental partagé | PCF ECO PP
+C Garder les règles d'égalité et aider surtout les familles monoparentales et la garde d'enfants | LFH REN
+D Encourager la natalité, avec des allocations pour toutes les familles et sans nouvelles obligations d'égalité | HOR? LR RN NE? DLF? REC
+[Q8.1] Que faire de l'audiovisuel public ?
+A L'étendre et garantir son financement et son indépendance par la loi | LO? LFI PCF
+B Garder son périmètre et lui affecter une ressource stable | ECO PP LFH
+C Le regrouper et réduire ses dépenses, sans le privatiser | REN HOR LR DLF?
+D Le privatiser en partie ou en totalité | NE RN REC
+[Q8.2] Quelles règles pour la propriété des médias privés ?
+A Interdire aux grands groupes industriels et financiers de posséder des médias | LO? LFI PCF
+B Limiter davantage le nombre de médias qu'un même groupe peut détenir | ECO PP LFH
+C Garder les limites actuelles | REN HOR LR DLF? RN
+D Assouplir les limites pour laisser les groupes grandir | NE REC?
+[Q8.3] Que faire des aides publiques à la presse ?
+A Les réserver aux journaux indépendants des grands groupes | LO? LFI PCF
+B Les réformer et les financer en partie par une taxe sur les grandes plateformes numériques | ECO PP LFH
+C Les garder, quitte à les réduire un peu | REN HOR LR DLF?
+D Les supprimer ou les réduire fortement | NE RN REC
+[Q8.4] Qui doit veiller à l'indépendance et au pluralisme de l'information ?
+A Les journalistes : leur donner un droit de veto sur leur direction | LO? LFI PCF
+B Un régulateur et des rédactions plus forts, avec des garanties d'indépendance renforcées | ECO PP LFH
+C Le régulateur actuel (Arcom), avec ses pouvoirs actuels | REN HOR
+D Surtout les médias eux-mêmes : réduire les pouvoirs de sanction du régulateur | LR NE DLF? RN REC
+[Q9.1] Quelle place pour le nucléaire ?
+A En sortir progressivement, sans construire de nouveaux réacteurs | LFI ECO
+B Prolonger les réacteurs existants et évaluer les coûts avant d'en lancer beaucoup d'autres | PP LFH LO?
+C Prolonger les réacteurs et construire les nouveaux EPR prévus | PCF REN LR NE
+D En faire la source presque unique, avec une dizaine de réacteurs ou plus au-delà des projets actuels | HOR? DLF RN REC
+[Q9.2] Quelle place pour l'éolien et le solaire ?
+A Viser 100 % d'énergies renouvelables | LFI ECO
+B Les développer fortement, en complément du nucléaire | PP LFH PCF REN LO?
+C Les développer seulement là où ils sont rentables, sans subvention | HOR LR NE
+D Arrêter les nouveaux projets ou toutes les aides | DLF RN REC
+[Q9.3] Faut-il réduire notre consommation d'énergie ?
+A Oui, par une politique de sobriété planifiée et un grand plan de rénovation des logements | LFI ECO
+B Oui, en aidant les ménages à rénover et à s'équiper, sans les contraindre | PP LFH REN DLF LO?
+C Pas en priorité : mieux vaut produire plus d'électricité et compter sur l'innovation | PCF HOR LR NE
+D Non : supprimer les obligations ou les aides actuelles à la rénovation énergétique | RN REC
+[Q9.4] À quel rythme sortir du pétrole et du gaz ?
+A Selon un calendrier obligatoire, avec la fermeture planifiée des installations | LFI ECO
+B Rapidement, grâce à des investissements massifs et à l'électrification | PP LFH PCF REN HOR LO?
+C Au rythme du marché et des technologies, sans nouvelle mesure | LR? NE
+D Sans date imposée : garder les voitures thermiques après 2035 et supprimer les zones à faibles émissions | DLF RN REC
+[Q10.1] Comment l'État doit-il conduire la transition écologique ?
+A Planifier par la loi et inscrire une règle écologique dans la Constitution | LFI ECO LOR
+B Fixer des objectifs chiffrés et investir de l'argent public pour les atteindre | PP LFH PCF? REN
+C Fixer des objectifs et laisser chacun choisir les moyens | HOR DLF NE
+D Abandonner les objectifs contraignants, notamment ceux du Pacte vert européen | LR? RN REC
+[Q10.2] Quelles normes pour les pesticides, l'agriculture et les entreprises ?
+A Interdire rapidement les pesticides dangereux et durcir les obligations des entreprises | LFI ECO
+B Réduire les pesticides selon un calendrier, en aidant les agriculteurs et les entreprises | PP LFH PCF LO?
+C Ne pas dépasser les règles européennes et n'interdire qu'en cas de solution de remplacement | REN HOR DLF
+D Supprimer des normes et réautoriser certains pesticides interdits | LR NE RN REC
+[Q10.3] Faut-il changer les modes de vie, comme la voiture, l'avion ou la publicité ?
+A Oui, en interdisant certaines pratiques : vols courts, publicité pour les produits les plus polluants | LFI ECO
+B Oui, par des aides et des incitations, sans nouvelle interdiction pour les ménages | PP LFH? LO?
+C Non, compter plutôt sur l'innovation et le libre choix | PCF? REN HOR NE
+D Non, et supprimer des restrictions existantes comme les zones à faibles émissions | LR DLF RN REC
+[Q10.4] Que privilégier quand le climat et le pouvoir d'achat s'opposent ?
+A Le climat, même si cela oblige à revoir nos modes de production | LFI ECO
+B Le climat, en compensant le coût pour les ménages modestes | PP LFH LO?
+C Un équilibre : garder les objectifs sans alourdir les dépenses des ménages | PCF REN HOR
+D Le pouvoir d'achat et la production : baisser les taxes et les normes écologiques | LR DLF NE RN REC
+[Q10.5] Qui doit payer la transition écologique ?
+A Les grandes fortunes et les profits exceptionnels, par de nouvelles taxes | LO LFI ECO PP
+B Les grandes entreprises et les pollueurs, par un prix du carbone ou des aides sous conditions | LFH PCF?
+C Le budget actuel, en déplaçant des crédits, sans impôt nouveau | REN HOR DLF
+D Personne de plus : réduire les dépenses et les taxes écologiques | LR NE RN REC
+[Q11.1] Quelle réponse donner à la délinquance ?
+A Faire de la prison une exception et privilégier la prévention et les peines alternatives | LOR LFI ECO
+B Développer les travaux d'intérêt général et la justice restaurative, à côté de la prison | PCF PP
+C Sanctionner vite chaque délit, avec des peines courtes, un bracelet ou des travaux d'intérêt général | LFH REN
+D Prononcer de la prison, même courte, dès la première infraction | HOR LR NE DLF RN REC?
+[Q11.2] Faut-il durcir les peines ?
+A Non, il faut les alléger : interdire les très courtes peines de prison | LOR LFI
+B Non, garder les peines actuelles et refuser les peines automatiques | ECO? PCF PP? LFH?
+C Oui, mais seulement pour les faits les plus graves | REN HOR
+D Oui, avec des peines minimales obligatoires pour les récidivistes et la perpétuité réelle | LR NE DLF RN REC
+[Q11.3] Comment les peines de prison doivent-elles être exécutées ?
+A Étendre les aménagements et les libérations anticipées quand les prisons sont pleines | LOR LFI ECO
+B Garder les aménagements actuels pour les courtes peines | PCF PP?
+C Limiter les aménagements et les réductions automatiques, et exécuter toutes les peines | LFH NE DLF
+D Supprimer le juge de l'application des peines ou tous les aménagements | REN HOR LR RN REC
+[Q11.4] Que faire face à la surpopulation des prisons ?
+A Interdire de dépasser le nombre de places et ne plus construire de prisons | LOR LFI ECO
+B Rénover les prisons et réduire le nombre de détenus par d'autres peines | PCF PP LFH?
+C Construire jusqu'à 30 000 places supplémentaires | REN? HOR NE RN
+D Construire 40 000 places ou plus | LR DLF REC
+[Q11.5] Comment juger les mineurs délinquants ?
+A Donner la priorité à l'éducation et fermer ou suspendre des centres éducatifs fermés | LOR LFI PCF? ECO
+B Garder des peines réduites pour les mineurs et renforcer l'accompagnement | PP? LFH?
+C Ne plus réduire automatiquement la peine, surtout pour les faits graves | REN HOR
+D Juger comme des adultes les jeunes dès 15 ou 16 ans | LR NE DLF RN REC
+[Q12.1] Quelle priorité pour l'organisation de la police ?
+A Dissoudre certaines unités, comme la BRAV-M, et refonder la police | LOR LFI ECO
+B Rétablir une police de proximité fondée sur la prévention et la désescalade | PCF PP LFH
+C Renforcer les effectifs, la réserve et les polices municipales | REN HOR
+D Renforcer les unités d'intervention et généraliser l'armement ou les pouvoirs des polices municipales | LR NE DLF RN REC
+[Q12.2] Quelles règles pour l'usage des armes par la police ?
+A Abroger la loi de 2017 sur les tirs des policiers et interdire les LBD et les grenades | LOR? LFI ECO
+B Annuler la présomption de 2026 et interdire les LBD dans les manifestations | PCF PP LFH?
+C Garder la présomption d'usage légitime de l'arme votée en 2026 | REN HOR NE
+D Aller plus loin : présumer la légitime défense des policiers dans le code pénal | LR DLF RN REC
+[Q12.3] Quelle surveillance de l'espace public ?
+A Interdire la vidéosurveillance par intelligence artificielle et la reconnaissance faciale | LOR LFI ECO
+B Encadrer strictement les caméras et limiter la surveillance de masse | PCF PP LFH DLF
+C Garder les caméras avec intelligence artificielle, sans reconnaissance faciale | REN LR REC?
+D Généraliser l'analyse par intelligence artificielle, les drones ou la reconnaissance faciale ciblée | HOR NE RN
+[Q13.1] Quel lien entre les procureurs et le gouvernement ?
+A Aucun : des procureurs totalement indépendants du ministre de la Justice | LOR LFI ECO LFH
+B Limité : le ministre fixe les priorités générales, mais ne choisit plus seul les procureurs | PCF PP?
+C Le lien actuel : le ministre les nomme, sans leur donner d'ordre dans une affaire précise | REN? NE? DLF? RN?
+D Plus fort : le ministre peut leur donner des instructions dans une affaire précise | HOR LR? REC?
+[Q13.2] Qui doit avoir le dernier mot sur la loi ?
+A Les juges constitutionnels et européens, dont le contrôle doit être protégé, voire étendu | LOR? ECO LFH
+B Les juges, mais avec un Conseil constitutionnel réformé | LFI? PCF PP
+C Les juges, avec un référendum possible quand une réforme est bloquée | REN HOR?
+D Le peuple ou le Parlement, même contre le Conseil constitutionnel ou la Cour européenne | LR NE DLF RN REC
+[Q13.3] Quelle évolution pour le statut des magistrats ?
+A Un même statut indépendant pour les juges et les procureurs | LOR LFI ECO
+B Un nouveau conseil indépendant ou des nominations plus transparentes, sans changer leurs libertés | PCF LFH PP?
+C Leur demander davantage de comptes : délais, écoute des victimes, contrôle du Parlement | REN NE
+D Interdire leurs syndicats ou confier leur discipline à une instance extérieure | HOR LR DLF RN REC
+[Q13.4] Quels pouvoirs exceptionnels pour l'État en cas de crise ou de menace ?
+A Supprimer l'état d'urgence permanent et les procédures d'exception | LOR LFI ECO
+B Limiter les pleins pouvoirs du président et renforcer le contrôle du Parlement | PP PCF? LFH
+C Garder les pouvoirs d'exception actuels | REN NE? DLF? RN?
+D Les étendre, par exemple avec un état d'urgence contre le narcotrafic | HOR LR REC?
+[Q14.1] Quelle place pour la France dans l'OTAN ?
+A En sortir, tout de suite ou par étapes | LOR LFI PCF
+B Quitter seulement son commandement militaire intégré | DLF RN REC ECO?
+C Y rester en donnant plus de poids aux Européens | PP LFH LR
+D Y participer pleinement, avec l'ensemble des alliés | REN HOR NE
+[Q14.2] Faut-il construire une défense européenne ?
+A Non, la défense doit rester nationale ou hors de tout cadre européen | LOR PCF DLF RN REC
+B Seulement par des coopérations choisies entre États, sans armée ni commandement communs | LFI? NE LR
+C Oui, par des achats, une industrie et un pilotage communs, avec des armées nationales | HOR LFH
+D Oui, par une défense commune financée par un budget ou des emprunts européens | ECO PP REN
+[Q14.3] Quel budget pour les armées ?
+A Le réduire ou refuser toute hausse | LOR PCF
+B Le garder proche du niveau actuel | LFI? ECO?
+C L'augmenter progressivement, selon les besoins | PP LFH DLF RN
+D Le porter vite à 3 % de la richesse nationale ou plus | REN HOR LR NE REC
+[Q14.4] Quelle aide à l'Ukraine ?
+A Arrêter l'aide militaire et pousser à une paix négociée | LOR PCF DLF
+B Limiter l'aide et donner la priorité à la diplomatie | LFI RN REC
+C Poursuivre l'aide militaire, sans envoyer de soldats | LFH LR NE
+D Augmenter l'aide et intégrer l'Ukraine à l'Union européenne ou à l'OTAN | ECO PP REN HOR
+[Q15.1] Que faire des traités européens ?
+A Sortir de l'Union européenne ou la remplacer par une simple coopération entre États | DLF REC RN?
+B Les renégocier et refuser d'appliquer les règles contraires aux choix nationaux | LOR? LFI PCF LR NE
+C Les garder et avancer sur des projets concrets | LFH HOR
+D Adopter un nouveau traité vers une Europe fédérale | ECO PP REN
+[Q15.2] Que faire quand une règle européenne contredit une loi française ?
+A Appliquer la loi française : inscrire sa supériorité dans la Constitution | LR DLF RN REC
+B Pouvoir écarter la règle européenne, par un droit d'objection ou un référendum | LFI PCF? NE LOR?
+C Garder le système actuel, où les juges cherchent à concilier les deux | LFH ECO HOR?
+D Appliquer la règle européenne : renforcer sa priorité dans toute l'Union | PP? REN?
+[Q15.3] Comment l'Union européenne doit-elle décider et s'agrandir ?
+A Rendre le pouvoir aux États et refuser tout nouveau pays membre | LR DLF RN REC
+B Renforcer le poids des États et freiner les nouvelles adhésions | LFI PCF NE LOR?
+C Garder les règles de vote actuelles et accueillir l'Ukraine par étapes | LFH HOR
+D Voter à la majorité plutôt qu'à l'unanimité et accueillir de nouveaux pays | ECO PP REN
+[Q15.4] Quel budget pour l'Union européenne ?
+A Réduire fortement ou supprimer la contribution nette de la France | DLF RN
+B Négocier une contribution plus basse ou soumise à des conditions | LFI PCF? LR REC LOR?
+C Garder un budget proche de l'actuel, ciblé sur quelques projets communs | LFH HOR NE
+D L'augmenter, avec des impôts européens et des emprunts communs | ECO PP REN
+[Q16.1] Comment faire respecter les règles à l'école ?
+A Refuser l'uniforme et donner plus de droits aux élèves | LO LFI
+B Mettre plus d'adultes dans les établissements, plutôt que plus de sanctions | ECO PP PCF? LFH
+C Fixer un barème de sanctions et responsabiliser les parents | REN HOR NE?
+D Imposer l'uniforme, des règles strictes et des établissements pour élèves perturbateurs | LR DLF RN REC
+[Q16.2] Comment orienter et sélectionner les élèves ?
+A Même parcours pour tous et accès à l'université sans sélection (fin de Parcoursup) | LOR LFI PCF ECO
+B Garder le collège unique, avec plus de moyens là où les élèves ont plus de difficultés | PP LFH
+C Garder le collège unique, avec des groupes de niveau et un brevet plus exigeant | REN HOR
+D Mettre fin au collège unique et sélectionner selon les résultats | LR NE DLF RN REC
+[Q16.3] Quelles règles pour l'école privée et la carte scolaire ?
+A Intégrer le privé au public, ou réduire ses financements s'il n'accueille pas tous les milieux | LOR LFI ECO
+B Imposer la mixité sociale au privé sous contrat, sans remettre en cause son existence | PP LFH PCF?
+C Garder les règles et les financements actuels | REN? HOR? RN?
+D Donner aux familles le libre choix de l'école et assouplir la carte scolaire | LR NE DLF REC?
+[Q16.4] Que faut-il enseigner en priorité ?
+A L'esprit critique, l'égalité et la coopération, avec une grande liberté pédagogique | LOR LFI ECO
+B Une culture large pour tous : arts, sciences et humanités | PCF PP? LFH
+C Les savoirs de base : lire, écrire, compter | REN HOR
+D Les savoirs de base, l'histoire de France et les œuvres classiques | LR NE DLF RN REC
+[Q17.1] Que faire des accords de libre-échange déjà appliqués, comme ceux avec le Canada et le Mercosur ?
+A En sortir | LOR LFI PCF DLF REC
+B Suspendre leur application et les renégocier | ECO RN
+C Refuser leur version actuelle tant que les mêmes normes ne s'appliquent pas à tous | PP LFH LR
+D Garder l'accord avec le Canada et ajouter des garanties à celui avec le Mercosur | REN HOR NE?
+[Q17.2] Faut-il signer de nouveaux accords commerciaux ?
+A Non, aucun : moratoire ou veto | LOR LFI PCF DLF RN REC
+B Non, sauf si les partenaires respectent réellement les mêmes normes que nous | ECO PP LFH
+C Au cas par cas, avec des garanties pour l'agriculture | LR NE
+D Oui, avec des clauses imposant des normes équivalentes | REN HOR
+[Q17.3] Quelles protections contre les importations ?
+A Relever largement les droits de douane | LFI DLF RN REC LOR?
+B Étendre la taxe carbone aux frontières et favoriser les produits européens | ECO PP LFH PCF?
+C Renforcer les contrôles et bloquer certains produits, surtout agricoles | LR NE
+D Se limiter à des taxes ciblées contre la concurrence déloyale | REN HOR
+[Q17.4] Quel principe pour le commerce international ?
+A Produire et consommer d'abord chez nous : refuser le libre-échange | LFI PCF DLF RN REC LOR?
+B Remplacer le libre-échange par des échanges soumis à des normes sociales et écologiques | ECO PP LFH
+C Accepter le libre-échange si chacun respecte les mêmes règles | LR REN HOR
+D Défendre le libre-échange comme une source de prospérité | NE

@@ -19,3 +19,7 @@ restent celles de `positions.csv`.
 - `notice_contenu.yaml` : textes des axes et indicateurs de la notice
   `../notice/notice_qualitative.odt` (générée par `scripts_alt/generer_notice_qualitative.py`,
   qui refuse d’écraser le .odt sans `--force`).
+
+- `questions_alt.txt` : propositions des 68 questions à 4 options, avec les partis placés sur chaque
+  option (à valider). `scripts_alt/controler_questions.py` en contrôle la forme et écrit
+  `positions_alt.csv` (codes −2, −1, +1, +2) et `../notice/propositions_questions.odt`.
