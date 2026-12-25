@@ -70,6 +70,20 @@ consulté avant toute recherche.
   l'arbitrage des sources et les simulations ; Sonnet, effort moyen, pour l'extraction mécanique,
   l'inscription de sources, la mise en forme et l'écriture de fichiers selon un gabarit validé ;
   Haiku, effort faible, pour les vérifications simples et les relectures de format.
+- **Choix de l'outil** : avant de lancer une tâche, et en même temps que le choix du modèle,
+  évaluer si l'autre outil serait nettement plus efficace, et le signaler avant de commencer.
+  - *Claude Code* (accès au dépôt) : lire ou modifier les fichiers, chercher dans `sources.csv`,
+    coder les 13 partis, lancer scripts et simulations, générer l'odt, tester l'application,
+    commiter et pousser.
+  - *Claude en conversation* (claude.ai, sans accès au dépôt) : discuter la méthode ou une idée,
+    reformuler des questions et des libellés, relire un texte ou un document joint, comparer des
+    options avant toute écriture.
+  - Ne proposer un changement que si le gain est réel (qualité, temps ou coût), en comptant le
+    contexte à retransmettre ; sinon continuer sans le mentionner.
+  - Si le changement vaut la peine : dire pourquoi en une phrase, puis fournir un prompt prêt à
+    coller, qui se suffit à lui-même (contexte et décisions déjà prises, objectif, fichiers ou
+    extraits utiles, règles à respecter, ce qu'il ne faut pas modifier, résultat attendu, modèle et
+    effort conseillés). Attendre ensuite la décision de l'utilisateur.
 
 ## Méthode de recherche et de synthèse (instruction globale)
 
