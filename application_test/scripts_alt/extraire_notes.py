@@ -100,7 +100,7 @@ def lire_q3():
 
 def main():
     pos = {(r["question"], r["parti"]): r["modalite"]
-           for r in csv.DictReader(open(POS, encoding="latin-1"))}
+           for r in csv.DictReader(open(POS, encoding="utf-8-sig"))}
     data = {**lire_tableaux(), **lire_q3()}
     lignes, alertes = [], []
     for q in sorted(data, key=lambda x: int(x[1:])):

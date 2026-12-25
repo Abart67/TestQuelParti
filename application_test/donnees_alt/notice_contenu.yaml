@@ -1,0 +1,127 @@
+# Texte explicatif de la notice (axe et indicateurs). Les libellés des modalités viennent de
+# donnees/questions.yaml, le cadre de référence de METHODOLOGIE.md (sauf Q3, rédigé ici).
+# Indicateur : [nom, ce qu'il mesure, pôle + (vers A), pôle − (vers D)].
+Q1:
+  axe: "+ transfert de la charge fiscale vers le capital et les hauts revenus, pour soutenir la consommation ; − baisse des impôts sur le capital et la production, quitte à taxer la consommation, pour encourager l'investissement privé."
+  indicateurs:
+    - [Patrimoine, "Imposition du patrimoine et des héritages. Un impôt ciblé qui épargne l'investissement dans les entreprises (IFI actuel, impôt sur la fortune financière, impôt unique exonérant les biens professionnels) vaut 0.", "Rétablir ou alourdir l'impôt sur la fortune et les droits de succession.", "Alléger ou supprimer l'IFI et les droits de succession."]
+    - [Capital et production, "Flat tax, dividendes, impôt sur les sociétés, impôts de production.", "Taxer davantage les revenus du capital et les profits.", "Baisser les impôts sur le capital et la production."]
+    - [IR et CSG, "Impôt sur le revenu et contribution sociale généralisée : progressivité et niveau.", "Impôt plus progressif, plus de tranches, moins de CSG sur les bas revenus.", "Baisse de l'impôt sur les hauts revenus ou réduction de la progressivité."]
+    - [TVA, "Impôt sur la consommation.", "Baisser ou supprimer la TVA sur les produits de première nécessité ou l'énergie.", "Relever la TVA, notamment « TVA sociale » pour financer la protection sociale."]
+Q2:
+  axe: "+ répartition renforcée et départ plus tôt ; − départ plus tard et part croissante de capitalisation."
+  indicateurs:
+    - [Âge et durée, "Âge légal et durée de cotisation.", "+3 : 60 ans ; +2 : 62 ans à 62 ans 9 mois ; +1 : 63 ans à 63 ans et demi.", "−1 à −2 : 65 ans ; −3 : âge indexé sur l'espérance de vie ou durée la plus longue défendue."]
+    - [Financement, "Répartition ou capitalisation. Un fonds public qui ne touche pas à la répartition vaut 0.", "Nouvelles ressources pour la répartition seule (cotisations, rééquilibrage fiscal).", "−1 : capitalisation publique en complément ; −2 : capitalisation collective obligatoire ; −3 : capitalisation individuelle ou intégrale."]
+    - [Calcul et ajustements, "Décote, pénibilité, réversion, points, pension minimum.", "Pas de décote, pénibilité reconnue, pensions minimales relevées.", "Calcul individualisé, points, décote ou surcote."]
+Q3:
+  cadre: "Droit en vigueur fin 2026 : concessions autoroutières arrivant à échéance à partir de 2031 et remises en concurrence ; SNCF en sociétés à capitaux publics avec ouverture à la concurrence (loi de 2018) ; participations de l'État gérées par l'APE, loi PACTE de 2019 ; délégation de service public prévue à l'article L1411-1 du CGCT."
+  axe: "+ propriété et gestion publiques ; − cession au privé et ouverture à la concurrence."
+  indicateurs:
+    - [Infrastructures de transport, "Autoroutes, rail, aéroports, barrages.", "Renationaliser, monopole public du rail.", "Privatiser, ouvrir à la concurrence."]
+    - [Banques et épargne, "Propriété des banques, banque publique, destination de l'épargne.", "Nationaliser ou créer un pôle financier public.", "Épargne et fonds orientés vers les marchés privés."]
+    - [Entreprises publiques, "Participations de l'État dans les entreprises.", "Nationaliser ou monter au capital de grandes entreprises.", "Céder des participations publiques."]
+    - [Gestion des services (régie ou délégation), "Qui exploite l'eau, les transports, le médico-social, les services de l'État.", "Retour en régie publique, gestion lucrative interdite.", "Délégation au privé, suppression ou externalisation d'organismes publics."]
+Q4:
+  axe: "+ rapport de force favorable aux salariés ; − favorable aux employeurs. O mesure le pouvoir réel de négociation d'un salarié face à son employeur."
+  indicateurs:
+    - [Temps de travail, "Durée légale (32 heures), dépassement par accord, heures supplémentaires.", "Réduire la durée par la loi.", "Fixer la durée dans l'entreprise ou le contrat, supprimer les plafonds."]
+    - [Contrats et licenciement, "CDI, contrats courts, licenciement économique, recours prud'homal, gouvernance (CHSCT, administrateurs salariés).", "Encadrer ou interdire les licenciements, renforcer les droits des salariés.", "Contrat unique, ruptures facilitées, indemnités réduites."]
+    - [Hiérarchie et négociation salariale, "Loi, branche, entreprise ; SMIC, indexation, minima de branche.", "Primauté de la loi et de la branche (principe de faveur).", "Primauté de l'accord d'entreprise ou du contrat individuel."]
+    - [Assurance chômage, "Durée, conditions, obligation d'activité, garantie d'emploi.", "Indemnisation renforcée, sécurité sociale professionnelle.", "Indemnisation réduite, conditions durcies."]
+Q5:
+  axe: "+ accueil ouvert et égalité des droits ; − fermeture, préférence nationale et assimilation."
+  indicateurs:
+    - [Entrée et séjour, "Entrée, séjour et éloignement.", "Régularisation, fin des centres de rétention.", "Quotas, restrictions, expulsions systématiques."]
+    - [Nationalité, "Droit du sol et naturalisation.", "Droit du sol automatique dès la naissance.", "Fin du droit du sol, naturalisation restreinte."]
+    - [Égalité des droits, "Droits sociaux, civiques et professionnels des étrangers.", "Droit de vote local, aides sans délai de carence.", "Priorité nationale, AME supprimée."]
+    - [Intégration et laïcité, "Modèle d'intégration, laïcité, identité nationale (porte aussi le voile et les signes religieux).", "Laïcité souple, diversité reconnue.", "Assimilation, laïcité élargie."]
+Q6:
+  axe: "+ récit national pluriel, priorité à la création et à l'intermittence, soutien aux œuvres à thèmes critiques, langue féminisée ; − héritage chrétien et roman national, priorité au patrimoine, aides retirées aux œuvres jugées idéologiques, écriture inclusive interdite. Étalonnage propre à cette question : sur chaque indicateur, la proposition la plus avancée de chaque camp vaut ±3."
+  indicateurs:
+    - [Héritage et identité, "Récit national, mémoire coloniale, patrimoine religieux, crèches.", "Récit pluriel, reconnaissance des crimes coloniaux.", "Roman national, racines chrétiennes, refus de la repentance."]
+    - [Arbitrage budgétaire, "Priorité entre création, intermittence et patrimoine.", "Budget accru, intermittence garantie ou étendue.", "Priorité au patrimoine, crédits de la création réduits."]
+    - [Œuvres à thèmes critiques, "Soutien public aux œuvres sur le genre, le racisme, la colonisation.", "Soutien et liberté de programmation garantis.", "Aides retirées ou conditionnées."]
+    - [Langue, "Écriture inclusive, langues régionales, loi Toubon.", "Féminisation et écriture inclusive admises.", "Écriture inclusive interdite par la loi."]
+Q7:
+  axe: "+ extension des droits reproductifs, familiaux et de genre ; − restriction de la PMA, du changement d'état civil et retour à la famille traditionnelle."
+  indicateurs:
+    - [Bioéthique, "PMA et GPA.", "Élargir la PMA (ROPA, post mortem, personnes trans).", "Restreindre la PMA aux couples infertiles."]
+    - [LGBTQI+ et état civil, "Changement de sexe à l'état civil, transitions des mineurs.", "Changement libre en mairie.", "Interdire les transitions aux mineurs, voire à tous."]
+    - ["Femmes, IVG et violences", "IVG, contraception, violences sexistes.", "Droit à l'IVG renforcé, loi-cadre contre les violences.", "IVG limitée ou remise en cause."]
+    - [Égalité et famille, "Égalité salariale, congé parental, politique familiale.", "Égalité salariale imposée, congé parental égal.", "Retour à la famille traditionnelle, natalité."]
+Q8:
+  axe: "+ maîtrise publique de l'audiovisuel et régulation anti-concentration ; − privatisation de l'audiovisuel public et liberté capitalistique des médias."
+  indicateurs:
+    - [Audiovisuel public, "Statut et périmètre de France Télévisions et Radio France.", "Budget garanti ou sanctuarisé.", "Holding unique, cession d'une chaîne, privatisation intégrale (−3)."]
+    - [Concentration, "Propriété des médias privés.", "Abaisser les seuils, interdire la propriété par des groupes industriels et financiers.", "Lever les plafonds."]
+    - [Aides à la presse, "Aides publiques et financement de la presse.", "Aides conditionnées à l'indépendance, taxe sur les plateformes.", "Suppression des aides."]
+    - [Gouvernance et régulation, "Indépendance des rédactions et pouvoirs de l'Arcom.", "Droit de veto des rédactions, régulateur refondu.", "Moins de pouvoirs de sanction pour l'Arcom."]
+Q9:
+  axe: "+ sortie du nucléaire et renouvelables ; − tout nucléaire et arrêt des renouvelables."
+  hors_champ: "Nationalisation d'EDF, TotalEnergies et Engie, marché européen de l'électricité (Q3, Q17, axe économique)."
+  indicateurs:
+    - [Nucléaire, "Parc et nouveaux réacteurs.", "Sortie progressive, pas de nouveaux réacteurs.", "Relance massive, parc prolongé, nouveaux EPR."]
+    - [Renouvelables, "Éolien, solaire et leurs aides.", "Développement massif, 100 % renouvelables.", "Fin des aides, moratoire."]
+    - [Sobriété, "Sobriété et consommation (poids 0,75, recoupe Q10).", "Sobriété et efficacité planifiées.", "Refus des contraintes de consommation."]
+    - [Fossiles, "Électrification, voiture thermique, zones à faibles émissions (poids 0,75).", "Sortie planifiée du pétrole et du gaz.", "Maintien des thermiques, suppression des ZFE."]
+Q10:
+  axe: "+ l'État planifie et contraint ; − le marché et l'innovation fixent le rythme."
+  indicateurs:
+    - [Planif., "Planification et objectifs.", "Planification par la loi, règle verte.", "Pas de planification, objectifs abandonnés."]
+    - [Normes, "Normes sur les entreprises et l'agriculture, pesticides compris.", "Interdictions, devoir de vigilance.", "Dérégulation, pesticides rouverts, Pacte vert abrogé."]
+    - [Modes de vie, "Consommation et modes de vie, hors ZFE et thermiques comptés en Q9.", "Publicité encadrée, vols courts interdits.", "Refus de toute contrainte sur les ménages."]
+    - [Climat / pouv. d'achat, "Priorité entre climat, pouvoir d'achat et croissance (poids 0,75).", "Climat prioritaire.", "Pouvoir d'achat et croissance prioritaires."]
+    - [Qui paie, "Financement : taxation des superprofits et grandes fortunes, ou refus de tout impôt nouveau (poids 0,75).", "Taxer les profits et le patrimoine pour financer.", "Aucun impôt nouveau."]
+Q11:
+  axe: "+ prévention et peines alternatives ; − exécution, prison et peines planchers. Étalonnage par pôle : sur chaque indicateur, la proposition la plus avancée de chaque camp vaut 3 pour M et ±3 pour O."
+  hors_champ: "Indépendance des juges et régimes d'exception (Q13), police (Q12), expulsion des détenus étrangers (Q5)."
+  indicateurs:
+    - [Réponse pénale, "Prison ou alternatives.", "TIG, probation, justice restaurative.", "Prison dès le premier délit."]
+    - [Sévérité, "Barème des peines.", "Pas de durcissement, courtes peines interdites.", "Peines planchers, perpétuité réelle."]
+    - [Exécution, "Aménagements et exécution des peines prononcées (poids 0,5).", "Aménagements maintenus ou étendus.", "Exécution de toutes les peines, juge de l'application des peines supprimé."]
+    - [Prison, "Places et conditions de détention (poids 0,75).", "Plafonner les détenus, fermer des prisons.", "Construire des dizaines de milliers de places."]
+    - [Mineurs, "Justice des mineurs.", "Excuse de minorité maintenue, éducation en milieu ouvert.", "Majorité pénale abaissée, fin de l'excuse de minorité."]
+Q12:
+  axe: "Rapport gradué entre la remise en cause de l'institution policière telle qu'elle existe (+) et son soutien ou renforcement (−)."
+  hors_champ: "Peines (Q11), pouvoirs de police étendus et régimes d'exception (Q13), drogues. Le contrôle de la police (IGPN) sert d'ajustement."
+  indicateurs:
+    - [Doctrine et moyens, "Doctrine d'intervention et maintien de l'ordre.", "Police de proximité, désescalade, dissolution d'unités.", "Unités et moyens renforcés."]
+    - [Force et armement, "Présomption d'usage de l'arme, LBD, grenades (marqueur central).", "Abroger la présomption, interdire LBD et grenades.", "Légitime défense présumée au code pénal."]
+    - [Surveillance, "Vidéosurveillance algorithmique, reconnaissance faciale, drones (poids 0,75).", "Interdire ces outils ou les encadrer fortement.", "Les généraliser."]
+Q13:
+  axe: "+ indépendance de la justice face au pouvoir politique ; − autorité de l'exécutif et du peuple sur les juges."
+  hors_champ: "Police et son contrôle (Q12), peines (Q11). Charge croisée vers l'international neutralisée."
+  indicateurs:
+    - [Parquet, "Nomination et instructions des procureurs.", "Parquet détaché du ministre.", "Instructions individuelles rétablies."]
+    - [Juges const. et europ., "Conseil constitutionnel, CEDH, traités.", "Contrôle des juges renforcé.", "Primat du droit national, référendum contre une censure."]
+    - [Statut, "Statut, discipline et syndicats des magistrats (poids 0,75).", "Statut unique et indépendance accrue.", "Syndicats interdits, discipline ouverte aux citoyens."]
+    - [Exception, "Pouvoirs d'exception (article 16, état d'urgence).", "Les supprimer ou les encadrer.", "Les maintenir ou les élargir."]
+Q14:
+  axe: "+ sortir de l'OTAN et refuser le réarmement ; − rester dans l'OTAN et réarmer. Les quatre groupes ne suivent pas un gradient unique : B oppose défense nationale et C défense européenne."
+  indicateurs:
+    - [OTAN, "Appartenance à l'Alliance et au commandement intégré.", "Sortir de l'OTAN.", "Participation pleine."]
+    - [Déf. eur., "Défense européenne commune : achats, emprunts, industrie.", "Refus d'une défense intégrée.", "Construire un pilier européen."]
+    - [Effort, "Budget militaire (poids 0,75).", "Pas d'augmentation.", "Effort fortement accru."]
+    - [Ukraine, "Position sur l'Ukraine et la Russie (poids 0,75).", "Paix négociée, non-alignement.", "Soutien armé à l'Ukraine."]
+Q15:
+  axe: "+ rompre avec l'UE ou la réduire ; − aller vers une Europe fédérale."
+  indicateurs:
+    - [Traités, "Traités et règles communes, dont budgétaires.", "Sortie ou renégociation.", "Nouveau traité, intégration accrue."]
+    - [Primauté, "Primauté du droit (poids 0,75, recoupe Q13).", "Droit national au-dessus du droit européen.", "Primauté européenne maintenue."]
+    - [Décisions, "Modes de décision et élargissement.", "Retour aux États, refus d'élargir.", "Majorité qualifiée, fédéralisation, élargissement."]
+    - [Budget, "Budget et dette communs, sur le principe budgétaire (emprunts de défense en Q14).", "Baisser la contribution française.", "Budget accru, ressources propres, emprunts communs."]
+Q16:
+  axe: "+ école commune, égalitaire et ouverte ; − école d'autorité, de sélection au mérite et de libre choix."
+  indicateurs:
+    - [Autorité, "Discipline à l'école (indicateur le plus clivant).", "Pas d'uniforme ni de sanctions renforcées.", "Barème de sanctions, uniforme, internats pour élèves perturbateurs."]
+    - [Sélection, "Collège unique, Parcoursup, groupes de niveau, examens d'entrée.", "Même parcours, accès de droit à l'université.", "Sélection au mérite, fin du collège unique."]
+    - [Mixité et privé, "Privé sous contrat, mixité, carte scolaire.", "Intégrer le privé au public ou conditionner son financement.", "Libre choix de l'école, carte scolaire assouplie."]
+    - [Contenus, "Contenus enseignés (poids 0,75, recoupe Q6 et Q7).", "Ouverture, éducation à la sexualité.", "Histoire de France, savoirs fondamentaux, restrictions."]
+Q17:
+  axe: "+ rupture avec les accords et protection aux frontières ; − libre-échange assumé."
+  indicateurs:
+    - [En vigueur, "Accords déjà appliqués (CETA, Mercosur) (poids 0,75).", "Les dénoncer ou suspendre.", "Les maintenir et les ratifier."]
+    - [Nouveaux, "Nouveaux accords.", "Veto ou moratoire.", "En signer avec clauses miroirs."]
+    - [Barrières, "Droits de douane et protections aux frontières.", "Relever les droits, protectionnisme.", "Pas de nouvelles barrières."]
+    - [Principe, "Position de principe (poids 0,75) : +3 refus a priori ou veto, +1 à −1 accords sous conditions, −3 libre-échange assumé.", "Refus a priori.", "Libre-échange assumé."]

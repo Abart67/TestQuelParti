@@ -13,3 +13,9 @@ un sous-thème ; le répondant reçoit 2 questions tirées au hasard par sous-th
 
 Les 22 modalités qui diffèrent des seuils viennent du niveau 2 ou d'une classification ; elles
 restent celles de `positions.csv`.
+
+- `positions_indicateurs.ods` : notes de chaque parti sur chaque indicateur, par question, avec
+  la justification et les références (généré par `scripts_alt/generer_positions.py`).
+- `notice_contenu.yaml` : textes des axes et indicateurs de la notice
+  `../notice/notice_qualitative.odt` (générée par `scripts_alt/generer_notice_qualitative.py`,
+  qui refuse d’écraser le .odt sans `--force`).
