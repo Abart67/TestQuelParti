@@ -65,6 +65,8 @@ ambiguë ou indirecte. Les numéros P renvoient à `donnees/sources.csv`.
 7. Au moins deux partis défendent chaque position.
 8. Au-delà de {seuil} positions imputées sur 13, la mesure passe dans « Mesures à documenter ».
    *(Seuil proposé, à valider.)*
+9. Le code repose sur le sujet exact de la mesure. Par exemple, condamner l'esclavage ne dit rien de la
+   position d'un parti sur la colonisation.
 """
 
 

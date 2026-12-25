@@ -20,7 +20,7 @@ Q6:
         PP: [-2, "", "1 % du budget de l'État, d'après Culture 2027", "P1847"]
         LFH: [-1, "", "Budget garanti, qui suit les prix", "P550"]
         REN: [1, "", "Crédits annulés en 2024 ; avis défavorable à 100 millions d'euros de plus pour le spectacle vivant", "P512;P509"]
-        HOR: [1, "à vérifier", "Culture absente du programme. É. Philippe dit vouloir étendre au pays « seulement le financement de la culture » : sens à confirmer", "P1818;P273"]
+        HOR: [-1, "", "É. Philippe veut commencer les économies par les dépenses sociales, garder le régime des intermittents et ne fermer ni musée ni opérateur de création (2026). Budget en hausse d'environ 1,5 % en 2018, quand il était Premier ministre", "P273;P1848"]
         LR: [2, "", "« Gros efforts » demandés à la culture", "P294;P1816"]
         NE: [-1, "", "Économies à faire ailleurs que dans la culture", "P415;P417"]
         DLF: [-1, "", "Crédits du patrimoine doublés, spectacle vivant soutenu", "P327;P328"]
@@ -42,34 +42,34 @@ Q6:
         PP: [-1, "", "Loi sur le statut des artistes-auteurs", "P535"]
         LFH: [-2, "", "Revenu garanti de 1 000 euros par mois pour les artistes", "P449"]
         REN: [1, "", "Seule mesure culture du programme : un fonds pour le patrimoine", "P503"]
-        HOR: [1, "", "Patrimoine « grande cause nationale », droit d'entrée à Notre-Dame", "P500;P501"]
+        HOR: [1, "", "Veut de nouveaux financements pour le patrimoine, dont un droit d'entrée à Notre-Dame. Sa première priorité est toutefois la lecture", "P273;P500"]
         LR: [1, "", "Priorité au patrimoine et au récit national", "P444"]
         NE: [1, "", "Restauration des églises de Cannes, appel aux dons pour le patrimoine", "P1823;P1824"]
         DLF: [2, "", "Crédits du patrimoine doublés, à 1 milliard d'euros par an", "P327"]
         RN: [2, "", "1 milliard d'euros pour les monuments, service national du patrimoine (2022)", "P524;P444"]
         REC: [2, "", "2 milliards d'euros sur cinq ans pour le patrimoine", "P260;P261"]
-    - titre: Entreprises qui donnent à la culture
-      A: Réduire leur baisse d'impôt
-      B: Garder ou augmenter leur baisse d'impôt
-      court: [Réduire leur baisse d'impôt, La garder ou l'augmenter]
-      sens: Une entreprise qui donne à un musée ou à un festival paie moins d'impôt.
-      aujourdhui: L'impôt baisse de 60 % du don, puis de 40 % au-delà de 2 millions d'euros.
-      pourA: C'est surtout l'État qui paie, sans choisir les projets.
-      pourB: Ces dons font vivre des lieux que l'État n'aide pas assez.
+    - titre: "Argent de la culture : public ou privé"
+      A: Compter surtout sur l'argent public
+      B: Faire plus de place aux dons et à l'argent privé
+      court: [Surtout l'argent public, Plus d'argent privé]
+      sens: Qui doit faire vivre la culture ? L'argent public vient de l'État et des communes. L'argent privé vient des entreprises, des fondations et des particuliers.
+      aujourdhui: Les deux existent. Un don à la culture fait baisser l'impôt, de 60 % du don pour une entreprise et de 66 % pour un particulier, dans certaines limites.
+      pourA: La culture ne doit pas dépendre des choix des plus riches.
+      pourB: L'argent privé fait vivre des lieux que l'État n'aide pas assez.
       partis:
-        LO: [-1, "", "Critique la baisse d'impôt sur les dons des plus riches pour Notre-Dame", "P1822"]
-        LFI: [-2, "", "Supprimer les avantages fiscaux des dons", "P1815"]
-        PCF: [-1, "", "Amendement au Sénat : de 60 % à 50 %", "P1821"]
-        ECO: [-1, "imputée", "Déduit de ses positions sur l'impôt des grandes entreprises", "P302"]
-        PP: [-1, "imputée", "Déduit de son pacte culturel, qui redistribue les moyens entre territoires", "P1815"]
-        LFH: [1, "à vérifier", "Garde l'avantage, mais le réserve aux dons hors des métropoles et à la création", "P550;P1815"]
-        REN: [1, "", "Fondations et dons pour financer le patrimoine", "P503"]
-        HOR: [1, "", "Dons cités parmi les financements du patrimoine", "P500"]
-        LR: [2, "", "Contre la baisse de l'avantage, au Sénat", "P1821"]
-        NE: [2, "", "D. Lisnard : ce sont des industriels qui « font vivre le monde culturel »", "P609;P1824"]
-        DLF: [2, "à vérifier", "Nouvelle baisse d'impôt pour les dons au patrimoine rural ; la source ne parle pas des entreprises", "P327"]
-        RN: [-1, "", "Supprimer l'avantage pour les entreprises de plus d'un milliard d'euros de chiffre d'affaires", "P1820"]
-        REC: [1, "", "Les dons doivent « faire rayonner notre héritage » (2022)", "P1659"]
+        LO: [-2, "", "« Pas un euro ne doit aller aux capitalistes » de la culture (2022) ; critique les dons des plus riches pour Notre-Dame", "P299;P1822"]
+        LFI: [-2, "", "Mettre fin à « la mainmise des grandes fortunes et entreprises sur les arts et la culture », supprimer les avantages fiscaux des dons", "P538"]
+        PCF: [-1, "", "Financements publics pérennes ; avantage fiscal des entreprises à réduire de 60 % à 50 %", "P532;P1821"]
+        ECO: [-2, "", "Un « service public de la culture », qui ne soit pas réduit « à ce que le marché juge suffisamment rentable »", "P302"]
+        PP: [-1, "", "Redistribuer davantage les profits du secteur privé de la culture", "P1815;P535"]
+        LFH: [1, "", "Dons régionaux et dons populaires encouragés, en plus d'un budget public garanti", "P550;P1815"]
+        REN: [1, "", "Un fonds pour le patrimoine, appuyé sur des fondations et des dons", "P503"]
+        HOR: [-1, "", "Les dons complètent l'argent public : « je ne souhaite pas que l'un remplace l'autre ». Avantage fiscal des plus gros dons réduit par son gouvernement (2019)", "P273;P1849"]
+        LR: [1, "", "Défend l'avantage fiscal des dons au Sénat ; un sénateur propose de l'élargir", "P1821"]
+        NE: [2, "", "D. Lisnard : des industriels et des milliardaires « font vivre le monde culturel ». Fondation de la ville de Cannes", "P609;P1824"]
+        DLF: [1, "", "Dons des particuliers encouragés pour le patrimoine rural, mais crédits publics doublés", "P327"]
+        RN: [1, "", "Accélérer le recours aux « financements privés » pour le patrimoine : dons, fonds, financement participatif (2022). A aussi voulu supprimer l'avantage des très grandes entreprises (2026)", "P1419;P1820"]
+        REC: [1, "", "Les dons doivent aussi « faire rayonner notre héritage » (2022)", "P1659"]
     - titre: Écriture inclusive dans les textes officiels
       A: L'autoriser dans les textes officiels
       B: L'interdire dans les textes officiels
@@ -97,7 +97,7 @@ Q6:
       B: Refuser de la qualifier de crime
       court: [Le reconnaître comme un crime, Refuser ce mot]
       sens: Que doit dire l'État français sur la colonisation ?
-      aujourdhui: Une loi de 2001 reconnaît la traite et l'esclavage comme crimes contre l'humanité. Elle ne porte pas sur toute la colonisation.
+      aujourdhui: Une loi de 2001 reconnaît la traite et l'esclavage comme crimes contre l'humanité. Elle ne porte pas sur la colonisation elle-même.
       pourA: Reconnaître les faits est une question de justice et de vérité.
       pourB: Ce mot ne résume pas toute cette histoire.
       partis:
@@ -107,11 +107,11 @@ Q6:
         ECO: [-2, "", "« Reconnaissance officielle des crimes et des complicités »", "P457"]
         PP: [-1, "", "Politique de mémoire commune, sans le mot « crime » dans les textes lus", "P535"]
         LFH: [-1, "", "« Le temps de la reconnaissance du passé colonial est venu »", "P451;P413"]
-        REN: [1, "", "Refuse la « rente mémorielle », mais 11 députés ont voté la loi sur les réparations de l'esclavage", "P507;P1838"]
+        REN: [1, "", "G. Attal refuse la « rente mémorielle » (2025), alors qu'E. Macron parlait de « crime contre l'humanité » en 2017", "P507;P1845"]
         HOR: [1, "", "La colonisation « comporte des crimes », mais « n'est pas un crime » (2025, 2026)", "P492;P494"]
         LR: [2, "", "Contre la « repentance perpétuelle »", "P1843"]
         NE: [2, "", "« Je m'en fous », interrogé sur le 17 octobre 1961", "P438"]
-        DLF: [2, "à vérifier", "« Je ne suis pas responsable des esclavagistes » ; la source porte sur l'esclavage", "P1844"]
+        DLF: [2, "à vérifier", "Sur l'Algérie : « La France n'a pas à s'excuser » (2022). Il ne se prononce pas sur le mot « crime »", "P1850"]
         RN: [2, "", "M. Le Pen a condamné l'emploi du mot « crime » (2017)", "P1845"]
         REC: [2, "", "« La colonisation a été une bénédiction » (2022)", "P1846"]
 documenter:
