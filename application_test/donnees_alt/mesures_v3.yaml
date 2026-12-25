@@ -1,6 +1,7 @@
 # Vivier de mesures de la version alternative (version 3). La notice notice/notice_v3.odt en est générée
 # par scripts_alt/generer_notice_v3.py. Partis : [code, statut, motif, sources].
 # Code : -2 tout à fait A, -1 plutôt A, 1 plutôt B, 2 tout à fait B.
+# remarques : échanges de la notice, dans l'ordre, [auteur, date, texte] ; auteur « Vous » (l'utilisateur) ou « Claude ».
 # Statut : "" position sourcée ; "imputée" ; "à vérifier" (source ambiguë ou indirecte).
 Q6:
   mesures:
@@ -70,13 +71,15 @@ Q6:
         DLF: [1, "", "Dons des particuliers encouragés pour le patrimoine rural, mais crédits publics doublés", "P327"]
         RN: [1, "", "Accélérer le recours aux « financements privés » pour le patrimoine : dons, fonds, financement participatif (2022). A aussi voulu supprimer l'avantage des très grandes entreprises (2026)", "P1419;P1820"]
         REC: [1, "", "Les dons doivent aussi « faire rayonner notre héritage » (2022)", "P1659"]
+      remarques:
+        - ["Claude", "25/12/2026", "Le RN est difficile à classer : son livret de 2022 veut plus de financements privés, mais il a voulu en 2026 supprimer l'avantage fiscal des très grandes entreprises. Je propose 1. Êtes-vous d'accord ?"]
     - titre: Écriture inclusive dans les textes officiels
       A: L'autoriser dans les textes officiels
       B: L'interdire dans les textes officiels
       court: [L'autoriser, L'interdire]
-      sens: Une façon d'écrire qui montre les deux genres, par exemple « les étudiant·es ».
+      sens: "Une façon d'écrire qui mentionne les femmes et les hommes, et parfois les personnes non binaires (qui ne se disent pas seulement homme ou femme). Exemples : « les étudiant·es », « iel »."
       aujourdhui: Une circulaire de 2017 demande de ne pas l'utiliser au Journal officiel. Aucune loi ne l'interdit.
-      pourA: Elle rend les femmes plus visibles.
+      pourA: Elle rend plus visibles les femmes et les personnes non binaires.
       pourB: Elle rend les textes plus difficiles à lire.
       partis:
         LO: [-1, "", "Critique son interdiction", "P422"]
@@ -92,6 +95,9 @@ Q6:
         DLF: [2, "", "L'interdire", "P327"]
         RN: [2, "", "Proposition de loi pour l'interdire (2023)", "P337"]
         REC: [2, "", "Interdiction à faire respecter jusque dans l'enseignement supérieur (2022)", "P260;P1659"]
+      remarques:
+        - ["Vous", "25/12/2026", "L'écriture inclusive concerne aussi les personnes non binaires."]
+        - ["Claude", "25/12/2026", "Corrigé dans l'explication et dans l'argument de A. Une source le confirme (P460), et plusieurs partisans de l'interdiction visent aussi « iel » (P337, P470). Les codes ne changent pas."]
     - titre: Passé colonial de la France
       A: Qualifier officiellement la colonisation de crime
       B: Ne pas la qualifier de crime
@@ -114,6 +120,8 @@ Q6:
         DLF: [2, "à vérifier", "Sur l'Algérie : « La France n'a pas à s'excuser » (2022). Il ne se prononce pas sur le mot « crime »", "P1850"]
         RN: [2, "", "M. Le Pen a condamné l'emploi du mot « crime » (2017)", "P1845"]
         REC: [2, "", "« La colonisation a été une bénédiction » (2022)", "P1846"]
+      remarques:
+        - ["Claude", "25/12/2026", "DLF : je n'ai trouvé qu'une déclaration sur les excuses à l'Algérie, pas sur le mot « crime ». Je laisse 2, « à vérifier ». Avez-vous une source plus directe ?"]
 documenter:
   - sous_theme: Q6
     titre: Aides à la culture et parité
@@ -150,3 +158,6 @@ a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
   Q15: pouvoirs de l'Union, loi française ou règle européenne, votes entre pays, contribution française
   Q16: uniforme et discipline, groupes de niveau, écoles privées, contenu des cours
   Q17: accords signés, nouveaux accords, taxes sur les importations, commerce mondial
+# Remarques générales de la notice (même format que les remarques d'une mesure).
+remarques_generales:
+  - ["Claude", "25/12/2026", "Règle 8 : je propose de mettre une mesure de côté à partir de 5 positions imputées sur 13. Ce seuil vous convient-il ?"]

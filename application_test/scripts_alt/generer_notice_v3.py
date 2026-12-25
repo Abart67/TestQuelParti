@@ -31,6 +31,15 @@ seront reportés dans les fichiers du projet, avec la liste de ce qui a été re
 Vous pouvez tout modifier : le titre d'une mesure, ses deux positions, l'explication, le code d'un
 parti ou son motif. Pour ajouter une mesure, écrivez son titre et ses deux positions.
 
+**Pour discuter :** chaque mesure se termine par une partie « Remarques », sous forme de conversation.
+Écrivez à la suite de **Vous :**. Je réponds en dessous dans la version suivante, et l'échange est
+conservé. Les remarques sur un sous-thème pas encore rédigé vont aussi à leur place, et celles qui
+concernent tout le questionnaire vont dans « Remarques générales », juste après.
+
+# Remarques générales
+
+{generales}
+
 # Le modèle en bref
 
 |  | Nombre |
@@ -100,6 +109,11 @@ def liens(t, S):
     return re.sub(r"P\d{3,}", lambda m: f"[{m[0]}]({S[m[0]]})" if S.get(m[0]) else m[0], t)
 
 
+def remarques(liste, S):
+    """Conversation d'une mesure, terminée par une réplique vide à remplir par l'utilisateur."""
+    return "\n".join([f"**{a} ({d}) :** {liens(t, S)}\n" for a, d, t in liste or []] + ["**Vous :** …\n"])
+
+
 def mesure(n, m, S):
     L = [f"\n### {n}. {m['titre']}\n", f"**Position A :** {m['A']}\n", f"**Position B :** {m['B']}\n",
          f"*Version courte pour le téléphone :* {m['court'][0]} / {m['court'][1]}\n",
@@ -110,7 +124,7 @@ def mesure(n, m, S):
     for p, (c, statut, motif, src) in m["partis"].items():
         s = f"*({statut})* " if statut else ""
         L.append(f"| {p} | {signe(c)} | {s}{motif} | {liens(src.replace(';', ', '), S)} |")
-    return L + [""]
+    return L + ["\n**Remarques**\n", remarques(m.get("remarques"), S)]
 
 
 def markdown():
@@ -124,7 +138,8 @@ def markdown():
     L = ["---", 'title: "Cartographie politique : notice du nouveau questionnaire (version 3)"', "lang: fr-FR",
          "toc-title: Table des matières", "---",
          INTRO.format(st=st, aff=AFFICHEES, rep=st * AFFICHEES, pos=2 * st * AFFICHEES, viv=st * VIVIER,
-                      pret=pret, doc=len(D["documenter"]), seuil=SEUIL)]
+                      pret=pret, doc=len(D["documenter"]), seuil=SEUIL,
+                      generales=remarques(D.get("remarques_generales"), S))]
     for t in qy["themes"]:
         L.append(f"\n# {t['nom']}\n")
         for q in [q for q in qy["questions"] if q["theme"] == t["id"]]:
@@ -139,6 +154,7 @@ def markdown():
                     L += mesure(f"{q['id']}.{n}", m, S)
             else:
                 L.append(f"*À rédiger.* Sujets de départ, repris de l'ancienne version : {D['a_rediger'][q['id']]}.\n")
+                L += ["**Remarques**\n", remarques(D.get("remarques_a_rediger", {}).get(q["id"]), S)]
     L.append("\n# Mesures à documenter\n")
     L.append("Ces mesures ne sont pas posées au répondant. Elles reviendront dans le questionnaire quand "
              "assez de partis auront une position connue.\n")
@@ -146,7 +162,8 @@ def markdown():
         L += [f"\n## {m['titre']} ({nom[m['sous_theme']]})\n", f"**Position A :** {m['A']}\n",
               f"**Position B :** {m['B']}\n", f"**Pourquoi elle attend :** {m['raison']}\n",
               f"**Contexte :** {liens(m['contexte'], S)}\n", f"**Déjà connu :** {liens(m['connus'], S)}\n",
-              f"**Positions à trouver :** {m['manquants']}\n", f"**Où chercher :** {m['chercher']}\n"]
+              f"**Positions à trouver :** {m['manquants']}\n", f"**Où chercher :** {m['chercher']}\n",
+              "**Remarques**\n", remarques(m.get("remarques"), S)]
     return "\n".join(L)
 
 

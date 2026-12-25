@@ -28,3 +28,5 @@ restent celles de `positions.csv`.
   texte du bouton (?), codes des partis avec motif et sources, et mesures à documenter.
   `scripts_alt/generer_notice_v3.py` le contrôle et écrit `../notice/notice_v3.odt`, document dans
   lequel l'utilisateur propose ses corrections (refus de l'écraser sans `--force`).
+  Chaque mesure y porte une conversation « Remarques » (clés `remarques`, `remarques_generales`,
+  `remarques_a_rediger`). `scripts_alt/relire_notice_v3.py fichier.odt` liste ce que l'utilisateur a changé.
