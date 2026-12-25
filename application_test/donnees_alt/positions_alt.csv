@@ -3,7 +3,7 @@ Q1.1,Patrimoine,LO,A,-2,0,0,0
 Q1.1,Patrimoine,LFI,A,-2,0,0,0
 Q1.1,Patrimoine,PCF,A,-2,0,0,0
 Q1.1,Patrimoine,ECO,A,-2,0,0,0
-Q1.1,Patrimoine,PP,B,-1,0,0,0
+Q1.1,Patrimoine,PP,B,-1,0,0,1
 Q1.1,Patrimoine,LFH,B,-1,0,0,0
 Q1.1,Patrimoine,REN,C,1,0,0,0
 Q1.1,Patrimoine,HOR,C,1,0,0,0
@@ -23,7 +23,7 @@ Q1.2,Capital et production,HOR,D,2,0,0,0
 Q1.2,Capital et production,LR,D,2,0,0,0
 Q1.2,Capital et production,NE,D,2,0,0,0
 Q1.2,Capital et production,DLF,C,1,0,0,0
-Q1.2,Capital et production,RN,C,1,0,0,0
+Q1.2,Capital et production,RN,D,2,0,0,1
 Q1.2,Capital et production,REC,D,2,0,0,0
 Q1.3,IR et CSG,LO,A,-2,0,0,0
 Q1.3,IR et CSG,LFI,A,-2,0,0,0
@@ -42,20 +42,20 @@ Q1.4,TVA,LO,A,-2,0,0,0
 Q1.4,TVA,LFI,A,-2,0,0,0
 Q1.4,TVA,PCF,A,-2,0,0,0
 Q1.4,TVA,ECO,B,-1,0,0,0
-Q1.4,TVA,PP,B,-1,0,0,1
+Q1.4,TVA,PP,A,-2,0,0,0
 Q1.4,TVA,LFH,C,1,0,0,0
 Q1.4,TVA,REN,D,2,0,0,0
 Q1.4,TVA,HOR,C,1,0,0,0
 Q1.4,TVA,LR,D,2,0,0,0
-Q1.4,TVA,NE,B,-1,0,0,0
+Q1.4,TVA,NE,D,2,0,0,1
 Q1.4,TVA,DLF,A,-2,0,0,0
-Q1.4,TVA,RN,B,-1,0,0,0
+Q1.4,TVA,RN,A,-2,0,0,0
 Q1.4,TVA,REC,B,-1,0,0,0
 Q2.1,Âge et durée,LO,A,-2,0,0,0
 Q2.1,Âge et durée,LFI,A,-2,0,0,0
 Q2.1,Âge et durée,PCF,A,-2,0,0,0
 Q2.1,Âge et durée,ECO,B,-1,0,0,0
-Q2.1,Âge et durée,PP,B,-1,0,0,1
+Q2.1,Âge et durée,PP,B,-1,0,0,0
 Q2.1,Âge et durée,LFH,C,1,0,0,0
 Q2.1,Âge et durée,REN,C,1,0,0,0
 Q2.1,Âge et durée,HOR,D,2,0,0,0
@@ -64,13 +64,13 @@ Q2.1,Âge et durée,NE,D,2,0,0,0
 Q2.1,Âge et durée,DLF,B,-1,0,0,0
 Q2.1,Âge et durée,RN,B,-1,0,0,0
 Q2.1,Âge et durée,REC,D,2,0,0,0
-Q2.2,Financement,LO,A,-2,0,1,1
+Q2.2,Financement,LO,A,-2,0,1,0
 Q2.2,Financement,LFI,A,-2,0,0,0
 Q2.2,Financement,PCF,A,-2,0,0,0
-Q2.2,Financement,ECO,B,-1,0,0,1
+Q2.2,Financement,ECO,B,-1,0,0,0
 Q2.2,Financement,PP,B,-1,0,0,0
 Q2.2,Financement,LFH,C,1,0,0,0
-Q2.2,Financement,REN,C,1,0,0,1
+Q2.2,Financement,REN,C,1,0,0,0
 Q2.2,Financement,HOR,D,2,0,0,0
 Q2.2,Financement,LR,D,2,0,0,0
 Q2.2,Financement,NE,D,2,0,0,0
@@ -83,7 +83,7 @@ Q2.3,Calcul et ajustements,PCF,A,-2,0,0,0
 Q2.3,Calcul et ajustements,ECO,B,-1,0,0,0
 Q2.3,Calcul et ajustements,PP,B,-1,0,0,0
 Q2.3,Calcul et ajustements,LFH,D,2,0,0,0
-Q2.3,Calcul et ajustements,REN,D,2,0,0,1
+Q2.3,Calcul et ajustements,REN,D,2,0,0,0
 Q2.3,Calcul et ajustements,HOR,C,1,0,0,0
 Q2.3,Calcul et ajustements,LR,C,1,0,0,1
 Q2.3,Calcul et ajustements,NE,D,2,0,0,0
@@ -102,7 +102,7 @@ Q3.1,Infrastructures de transport,LR,C,1,0,0,0
 Q3.1,Infrastructures de transport,NE,D,2,0,1,1
 Q3.1,Infrastructures de transport,DLF,B,-1,0,0,0
 Q3.1,Infrastructures de transport,RN,B,-1,0,0,0
-Q3.1,Infrastructures de transport,REC,C,1,0,1,1
+Q3.1,Infrastructures de transport,REC,C,1,0,1,0
 Q3.2,Banques et épargne,LO,A,-2,0,0,0
 Q3.2,Banques et épargne,LFI,A,-2,0,0,0
 Q3.2,Banques et épargne,PCF,A,-2,0,0,0
@@ -115,16 +115,16 @@ Q3.2,Banques et épargne,LR,D,2,0,0,0
 Q3.2,Banques et épargne,NE,C,1,0,1,1
 Q3.2,Banques et épargne,DLF,C,1,0,0,0
 Q3.2,Banques et épargne,RN,C,1,0,0,0
-Q3.2,Banques et épargne,REC,D,2,0,1,1
+Q3.2,Banques et épargne,REC,C,1,0,1,0
 Q3.3,Entreprises publiques,LO,A,-2,0,0,0
 Q3.3,Entreprises publiques,LFI,A,-2,0,0,0
 Q3.3,Entreprises publiques,PCF,A,-2,0,0,0
-Q3.3,Entreprises publiques,ECO,A,-2,0,0,1
-Q3.3,Entreprises publiques,PP,B,-1,0,0,1
+Q3.3,Entreprises publiques,ECO,B,-1,0,0,0
+Q3.3,Entreprises publiques,PP,C,1,0,0,1
 Q3.3,Entreprises publiques,LFH,B,-1,0,0,0
 Q3.3,Entreprises publiques,REN,C,1,0,0,0
 Q3.3,Entreprises publiques,HOR,C,1,0,0,0
-Q3.3,Entreprises publiques,LR,C,1,0,0,0
+Q3.3,Entreprises publiques,LR,D,2,0,0,1
 Q3.3,Entreprises publiques,NE,D,2,0,0,0
 Q3.3,Entreprises publiques,DLF,B,-1,0,0,0
 Q3.3,Entreprises publiques,RN,B,-1,0,0,0
@@ -139,7 +139,7 @@ Q3.4,Gestion des services (régie ou délégation),REN,C,1,0,1,1
 Q3.4,Gestion des services (régie ou délégation),HOR,D,2,0,0,0
 Q3.4,Gestion des services (régie ou délégation),LR,D,2,0,0,0
 Q3.4,Gestion des services (régie ou délégation),NE,D,2,0,0,0
-Q3.4,Gestion des services (régie ou délégation),DLF,B,-1,0,0,1
+Q3.4,Gestion des services (régie ou délégation),DLF,B,-1,0,0,0
 Q3.4,Gestion des services (régie ou délégation),RN,C,1,0,0,1
 Q3.4,Gestion des services (régie ou délégation),REC,D,2,0,0,0
 Q4.1,Temps de travail,LO,A,-2,0,0,0
@@ -154,27 +154,27 @@ Q4.1,Temps de travail,LR,D,2,0,0,0
 Q4.1,Temps de travail,NE,D,2,0,0,0
 Q4.1,Temps de travail,DLF,C,1,0,0,0
 Q4.1,Temps de travail,RN,C,1,0,0,0
-Q4.1,Temps de travail,REC,D,2,0,0,1
+Q4.1,Temps de travail,REC,C,1,0,0,0
 Q4.2,Contrats et licenciement,LO,A,-2,0,0,0
 Q4.2,Contrats et licenciement,LFI,A,-2,0,0,0
 Q4.2,Contrats et licenciement,PCF,A,-2,0,0,0
 Q4.2,Contrats et licenciement,ECO,B,-1,0,0,0
 Q4.2,Contrats et licenciement,PP,B,-1,0,0,0
 Q4.2,Contrats et licenciement,LFH,B,-1,0,0,0
-Q4.2,Contrats et licenciement,REN,C,1,0,0,0
+Q4.2,Contrats et licenciement,REN,C,1,0,0,1
 Q4.2,Contrats et licenciement,HOR,C,1,0,0,0
 Q4.2,Contrats et licenciement,LR,D,2,0,0,0
 Q4.2,Contrats et licenciement,NE,D,2,0,0,0
 Q4.2,Contrats et licenciement,DLF,C,1,0,0,0
 Q4.2,Contrats et licenciement,RN,C,1,0,0,0
-Q4.2,Contrats et licenciement,REC,D,2,0,0,0
+Q4.2,Contrats et licenciement,REC,C,1,0,0,1
 Q4.3,Hiérarchie et négociation salariale,LO,A,-2,0,0,0
 Q4.3,Hiérarchie et négociation salariale,LFI,A,-2,0,0,0
 Q4.3,Hiérarchie et négociation salariale,PCF,A,-2,0,0,0
 Q4.3,Hiérarchie et négociation salariale,ECO,A,-2,0,0,0
 Q4.3,Hiérarchie et négociation salariale,PP,B,-1,0,0,0
 Q4.3,Hiérarchie et négociation salariale,LFH,B,-1,0,0,0
-Q4.3,Hiérarchie et négociation salariale,REN,C,1,0,0,0
+Q4.3,Hiérarchie et négociation salariale,REN,D,2,0,0,0
 Q4.3,Hiérarchie et négociation salariale,HOR,C,1,0,0,0
 Q4.3,Hiérarchie et négociation salariale,LR,D,2,0,0,0
 Q4.3,Hiérarchie et négociation salariale,NE,D,2,0,0,0
@@ -189,9 +189,9 @@ Q4.4,Assurance chômage,PP,B,-1,0,0,0
 Q4.4,Assurance chômage,LFH,B,-1,0,0,0
 Q4.4,Assurance chômage,REN,C,1,0,0,0
 Q4.4,Assurance chômage,HOR,D,2,0,0,0
-Q4.4,Assurance chômage,LR,D,2,0,0,1
+Q4.4,Assurance chômage,LR,D,2,0,0,0
 Q4.4,Assurance chômage,NE,D,2,0,0,1
-Q4.4,Assurance chômage,DLF,C,1,0,0,0
+Q4.4,Assurance chômage,DLF,C,1,0,0,1
 Q4.4,Assurance chômage,RN,B,-1,0,0,0
 Q4.4,Assurance chômage,REC,D,2,0,0,0
 Q5.1,Entrée et séjour,LO,A,-2,0,0,0
@@ -223,13 +223,13 @@ Q5.2,Nationalité,REC,D,2,0,0,0
 Q5.3,Égalité des droits,LO,A,-2,0,0,0
 Q5.3,Égalité des droits,LFI,A,-2,0,0,0
 Q5.3,Égalité des droits,PCF,A,-2,0,0,0
-Q5.3,Égalité des droits,ECO,B,-1,0,0,0
-Q5.3,Égalité des droits,PP,B,-1,0,0,0
-Q5.3,Égalité des droits,LFH,B,-1,0,0,1
-Q5.3,Égalité des droits,REN,C,1,0,0,0
+Q5.3,Égalité des droits,ECO,A,-2,0,0,0
+Q5.3,Égalité des droits,PP,A,-2,0,0,0
+Q5.3,Égalité des droits,LFH,B,-1,0,0,0
+Q5.3,Égalité des droits,REN,B,-1,0,0,1
 Q5.3,Égalité des droits,HOR,C,1,0,0,0
 Q5.3,Égalité des droits,LR,D,2,0,0,0
-Q5.3,Égalité des droits,NE,D,2,0,0,0
+Q5.3,Égalité des droits,NE,C,1,0,0,0
 Q5.3,Égalité des droits,DLF,D,2,0,0,0
 Q5.3,Égalité des droits,RN,D,2,0,0,0
 Q5.3,Égalité des droits,REC,D,2,0,0,0
@@ -240,13 +240,13 @@ Q5.4,Intégration et laïcité,ECO,A,-2,0,0,0
 Q5.4,Intégration et laïcité,PP,B,-1,0,0,0
 Q5.4,Intégration et laïcité,LFH,B,-1,0,0,0
 Q5.4,Intégration et laïcité,REN,C,1,0,0,0
-Q5.4,Intégration et laïcité,HOR,C,1,0,0,0
+Q5.4,Intégration et laïcité,HOR,C,1,0,0,1
 Q5.4,Intégration et laïcité,LR,D,2,0,0,0
 Q5.4,Intégration et laïcité,NE,D,2,0,0,0
 Q5.4,Intégration et laïcité,DLF,D,2,0,0,0
 Q5.4,Intégration et laïcité,RN,D,2,0,0,0
 Q5.4,Intégration et laïcité,REC,D,2,0,0,0
-Q6.1,Héritage et identité,LO,A,-2,1,0,1
+Q6.1,Héritage et identité,LO,A,-2,0,0,0
 Q6.1,Héritage et identité,LFI,A,-2,0,0,0
 Q6.1,Héritage et identité,PCF,A,-2,0,0,0
 Q6.1,Héritage et identité,ECO,A,-2,0,0,0
@@ -290,7 +290,7 @@ Q6.4,Langue,LFI,A,-2,0,0,0
 Q6.4,Langue,PCF,B,-1,0,0,0
 Q6.4,Langue,ECO,A,-2,0,0,0
 Q6.4,Langue,PP,B,-1,0,1,1
-Q6.4,Langue,LFH,C,1,0,1,1
+Q6.4,Langue,LFH,B,-1,0,1,1
 Q6.4,Langue,REN,C,1,0,0,0
 Q6.4,Langue,HOR,C,1,0,0,0
 Q6.4,Langue,LR,D,2,0,0,0
@@ -308,7 +308,7 @@ Q7.1,Bioéthique,REN,B,-1,0,0,0
 Q7.1,Bioéthique,HOR,C,1,0,0,0
 Q7.1,Bioéthique,LR,C,1,0,0,0
 Q7.1,Bioéthique,NE,C,1,0,0,0
-Q7.1,Bioéthique,DLF,D,2,0,0,1
+Q7.1,Bioéthique,DLF,D,2,0,0,0
 Q7.1,Bioéthique,RN,C,1,0,0,0
 Q7.1,Bioéthique,REC,D,2,0,0,0
 Q7.2,LGBTQI+ et état civil,LO,A,-2,0,0,1
@@ -318,39 +318,39 @@ Q7.2,LGBTQI+ et état civil,ECO,A,-2,0,0,0
 Q7.2,LGBTQI+ et état civil,PP,B,-1,0,0,0
 Q7.2,LGBTQI+ et état civil,LFH,B,-1,0,0,1
 Q7.2,LGBTQI+ et état civil,REN,C,1,0,0,0
-Q7.2,LGBTQI+ et état civil,HOR,C,1,0,0,1
+Q7.2,LGBTQI+ et état civil,HOR,C,1,0,0,0
 Q7.2,LGBTQI+ et état civil,LR,D,2,0,0,0
 Q7.2,LGBTQI+ et état civil,NE,D,2,0,0,1
-Q7.2,LGBTQI+ et état civil,DLF,D,2,0,0,1
+Q7.2,LGBTQI+ et état civil,DLF,D,2,0,0,0
 Q7.2,LGBTQI+ et état civil,RN,D,2,0,0,0
 Q7.2,LGBTQI+ et état civil,REC,D,2,0,0,0
-Q7.3,"Femmes, IVG et violences",LO,A,-2,0,0,1
+Q7.3,"Femmes, IVG et violences",LO,A,-2,0,0,0
 Q7.3,"Femmes, IVG et violences",LFI,A,-2,0,0,0
-Q7.3,"Femmes, IVG et violences",PCF,B,-1,0,0,0
+Q7.3,"Femmes, IVG et violences",PCF,A,-2,0,0,0
 Q7.3,"Femmes, IVG et violences",ECO,A,-2,0,0,0
-Q7.3,"Femmes, IVG et violences",PP,B,-1,0,0,0
-Q7.3,"Femmes, IVG et violences",LFH,B,-1,0,0,1
-Q7.3,"Femmes, IVG et violences",REN,C,1,0,0,0
-Q7.3,"Femmes, IVG et violences",HOR,C,1,0,0,0
-Q7.3,"Femmes, IVG et violences",LR,C,1,0,0,0
-Q7.3,"Femmes, IVG et violences",NE,C,1,0,0,0
-Q7.3,"Femmes, IVG et violences",DLF,D,2,0,0,1
+Q7.3,"Femmes, IVG et violences",PP,A,-2,0,0,0
+Q7.3,"Femmes, IVG et violences",LFH,B,-1,0,0,0
+Q7.3,"Femmes, IVG et violences",REN,B,-1,0,0,0
+Q7.3,"Femmes, IVG et violences",HOR,B,-1,0,0,0
+Q7.3,"Femmes, IVG et violences",LR,D,2,0,0,0
+Q7.3,"Femmes, IVG et violences",NE,C,1,0,0,1
+Q7.3,"Femmes, IVG et violences",DLF,D,2,0,0,0
 Q7.3,"Femmes, IVG et violences",RN,C,1,0,0,0
 Q7.3,"Femmes, IVG et violences",REC,D,2,0,0,0
 Q7.4,Égalité et famille,LO,A,-2,0,0,0
 Q7.4,Égalité et famille,LFI,A,-2,0,0,0
-Q7.4,Égalité et famille,PCF,B,-1,0,0,0
+Q7.4,Égalité et famille,PCF,A,-2,0,0,0
 Q7.4,Égalité et famille,ECO,B,-1,0,0,0
 Q7.4,Égalité et famille,PP,B,-1,0,0,0
-Q7.4,Égalité et famille,LFH,C,1,0,0,0
+Q7.4,Égalité et famille,LFH,B,-1,0,0,0
 Q7.4,Égalité et famille,REN,C,1,0,0,0
-Q7.4,Égalité et famille,HOR,D,2,0,0,1
+Q7.4,Égalité et famille,HOR,C,1,0,0,0
 Q7.4,Égalité et famille,LR,D,2,0,0,0
 Q7.4,Égalité et famille,NE,D,2,0,0,1
-Q7.4,Égalité et famille,DLF,D,2,0,0,1
+Q7.4,Égalité et famille,DLF,C,1,0,0,0
 Q7.4,Égalité et famille,RN,D,2,0,0,0
 Q7.4,Égalité et famille,REC,D,2,0,0,0
-Q8.1,Audiovisuel public,LO,A,-2,0,0,1
+Q8.1,Audiovisuel public,LO,A,-2,1,0,1
 Q8.1,Audiovisuel public,LFI,A,-2,0,0,0
 Q8.1,Audiovisuel public,PCF,A,-2,0,0,0
 Q8.1,Audiovisuel public,ECO,B,-1,0,0,0
@@ -363,7 +363,7 @@ Q8.1,Audiovisuel public,NE,D,2,0,0,0
 Q8.1,Audiovisuel public,DLF,C,1,0,0,1
 Q8.1,Audiovisuel public,RN,D,2,0,0,0
 Q8.1,Audiovisuel public,REC,D,2,0,0,0
-Q8.2,Concentration,LO,A,-2,0,0,1
+Q8.2,Concentration,LO,A,-2,0,0,0
 Q8.2,Concentration,LFI,A,-2,0,0,0
 Q8.2,Concentration,PCF,A,-2,0,0,0
 Q8.2,Concentration,ECO,B,-1,0,0,0
@@ -373,10 +373,10 @@ Q8.2,Concentration,REN,C,1,0,0,0
 Q8.2,Concentration,HOR,C,1,0,0,0
 Q8.2,Concentration,LR,C,1,0,0,0
 Q8.2,Concentration,NE,D,2,0,0,0
-Q8.2,Concentration,DLF,C,1,0,0,1
+Q8.2,Concentration,DLF,B,-1,0,0,0
 Q8.2,Concentration,RN,C,1,0,0,0
 Q8.2,Concentration,REC,D,2,0,0,1
-Q8.3,Aides à la presse,LO,A,-2,0,0,1
+Q8.3,Aides à la presse,LO,A,-2,1,0,1
 Q8.3,Aides à la presse,LFI,A,-2,0,0,0
 Q8.3,Aides à la presse,PCF,A,-2,0,0,0
 Q8.3,Aides à la presse,ECO,B,-1,0,0,0
@@ -389,7 +389,7 @@ Q8.3,Aides à la presse,NE,D,2,0,0,0
 Q8.3,Aides à la presse,DLF,C,1,0,0,1
 Q8.3,Aides à la presse,RN,D,2,0,0,0
 Q8.3,Aides à la presse,REC,D,2,0,0,0
-Q8.4,Gouvernance et régulation,LO,A,-2,0,0,1
+Q8.4,Gouvernance et régulation,LO,A,-2,1,0,1
 Q8.4,Gouvernance et régulation,LFI,A,-2,0,0,0
 Q8.4,Gouvernance et régulation,PCF,A,-2,0,0,0
 Q8.4,Gouvernance et régulation,ECO,B,-1,0,0,0
@@ -402,20 +402,20 @@ Q8.4,Gouvernance et régulation,NE,D,2,0,0,0
 Q8.4,Gouvernance et régulation,DLF,D,2,0,0,1
 Q8.4,Gouvernance et régulation,RN,D,2,0,0,0
 Q8.4,Gouvernance et régulation,REC,D,2,0,0,0
-Q9.1,Nucléaire,LO,B,-1,0,1,1
+Q9.1,Nucléaire,LO,A,-2,1,1,0
 Q9.1,Nucléaire,LFI,A,-2,0,0,0
-Q9.1,Nucléaire,PCF,C,1,0,0,0
+Q9.1,Nucléaire,PCF,D,2,0,0,0
 Q9.1,Nucléaire,ECO,A,-2,0,0,0
 Q9.1,Nucléaire,PP,B,-1,0,0,0
 Q9.1,Nucléaire,LFH,B,-1,0,0,0
 Q9.1,Nucléaire,REN,C,1,0,0,0
-Q9.1,Nucléaire,HOR,D,2,0,0,1
+Q9.1,Nucléaire,HOR,C,1,0,0,0
 Q9.1,Nucléaire,LR,C,1,0,0,0
 Q9.1,Nucléaire,NE,C,1,0,0,0
 Q9.1,Nucléaire,DLF,D,2,0,0,0
 Q9.1,Nucléaire,RN,D,2,0,0,0
-Q9.1,Nucléaire,REC,D,2,0,0,0
-Q9.2,Renouvelables,LO,B,-1,0,1,1
+Q9.1,Nucléaire,REC,C,1,0,0,0
+Q9.2,Renouvelables,LO,A,-2,1,1,0
 Q9.2,Renouvelables,LFI,A,-2,0,0,0
 Q9.2,Renouvelables,PCF,B,-1,0,0,0
 Q9.2,Renouvelables,ECO,A,-2,0,0,0
@@ -428,7 +428,7 @@ Q9.2,Renouvelables,NE,C,1,0,0,0
 Q9.2,Renouvelables,DLF,D,2,0,0,0
 Q9.2,Renouvelables,RN,D,2,0,0,0
 Q9.2,Renouvelables,REC,D,2,0,0,0
-Q9.3,Sobriété,LO,B,-1,0,1,1
+Q9.3,Sobriété,LO,A,-2,1,1,0
 Q9.3,Sobriété,LFI,A,-2,0,0,0
 Q9.3,Sobriété,PCF,C,1,0,0,0
 Q9.3,Sobriété,ECO,A,-2,0,0,0
@@ -437,26 +437,26 @@ Q9.3,Sobriété,LFH,B,-1,0,0,0
 Q9.3,Sobriété,REN,B,-1,0,0,0
 Q9.3,Sobriété,HOR,C,1,0,0,0
 Q9.3,Sobriété,LR,C,1,0,0,0
-Q9.3,Sobriété,NE,C,1,0,0,0
-Q9.3,Sobriété,DLF,B,-1,0,0,0
-Q9.3,Sobriété,RN,D,2,0,0,0
+Q9.3,Sobriété,NE,D,2,0,0,0
+Q9.3,Sobriété,DLF,D,2,0,0,1
+Q9.3,Sobriété,RN,C,1,0,0,1
 Q9.3,Sobriété,REC,D,2,0,0,0
-Q9.4,Fossiles,LO,B,-1,0,1,1
+Q9.4,Fossiles,LO,A,-2,1,1,0
 Q9.4,Fossiles,LFI,A,-2,0,0,0
 Q9.4,Fossiles,PCF,B,-1,0,0,0
 Q9.4,Fossiles,ECO,A,-2,0,0,0
 Q9.4,Fossiles,PP,B,-1,0,0,0
-Q9.4,Fossiles,LFH,B,-1,0,0,0
+Q9.4,Fossiles,LFH,B,-1,0,0,1
 Q9.4,Fossiles,REN,B,-1,0,0,0
-Q9.4,Fossiles,HOR,B,-1,0,0,0
-Q9.4,Fossiles,LR,C,1,0,1,1
+Q9.4,Fossiles,HOR,C,1,0,0,0
+Q9.4,Fossiles,LR,C,1,0,1,0
 Q9.4,Fossiles,NE,C,1,0,0,0
 Q9.4,Fossiles,DLF,D,2,0,0,0
 Q9.4,Fossiles,RN,D,2,0,1,0
 Q9.4,Fossiles,REC,D,2,0,0,0
 Q10.1,Planif.,LO,A,-2,1,0,0
 Q10.1,Planif.,LFI,A,-2,0,0,0
-Q10.1,Planif.,PCF,B,-1,0,1,1
+Q10.1,Planif.,PCF,B,-1,0,1,0
 Q10.1,Planif.,ECO,A,-2,0,0,0
 Q10.1,Planif.,PP,B,-1,0,0,0
 Q10.1,Planif.,LFH,B,-1,0,0,0
@@ -467,7 +467,7 @@ Q10.1,Planif.,NE,C,1,0,0,0
 Q10.1,Planif.,DLF,C,1,0,0,0
 Q10.1,Planif.,RN,D,2,0,0,0
 Q10.1,Planif.,REC,D,2,0,0,0
-Q10.2,Normes,LO,B,-1,0,1,1
+Q10.2,Normes,LO,A,-2,1,1,0
 Q10.2,Normes,LFI,A,-2,0,0,0
 Q10.2,Normes,PCF,B,-1,0,0,0
 Q10.2,Normes,ECO,A,-2,0,0,0
@@ -480,20 +480,20 @@ Q10.2,Normes,NE,D,2,0,0,0
 Q10.2,Normes,DLF,C,1,0,0,0
 Q10.2,Normes,RN,D,2,0,0,0
 Q10.2,Normes,REC,D,2,0,0,0
-Q10.3,Modes de vie,LO,B,-1,0,1,1
+Q10.3,Modes de vie,LO,A,-2,1,1,0
 Q10.3,Modes de vie,LFI,A,-2,0,0,0
-Q10.3,Modes de vie,PCF,C,1,0,1,1
+Q10.3,Modes de vie,PCF,C,1,0,1,0
 Q10.3,Modes de vie,ECO,A,-2,0,0,0
-Q10.3,Modes de vie,PP,B,-1,0,0,0
-Q10.3,Modes de vie,LFH,B,-1,0,1,1
-Q10.3,Modes de vie,REN,C,1,0,1,0
+Q10.3,Modes de vie,PP,A,-2,0,0,0
+Q10.3,Modes de vie,LFH,B,-1,0,1,0
+Q10.3,Modes de vie,REN,B,-1,0,1,1
 Q10.3,Modes de vie,HOR,C,1,0,0,0
 Q10.3,Modes de vie,LR,D,2,0,0,0
 Q10.3,Modes de vie,NE,C,1,0,0,0
 Q10.3,Modes de vie,DLF,D,2,0,0,0
 Q10.3,Modes de vie,RN,D,2,0,0,0
 Q10.3,Modes de vie,REC,D,2,0,0,0
-Q10.4,Climat / pouv. d'achat,LO,B,-1,0,1,1
+Q10.4,Climat / pouv. d'achat,LO,A,-2,1,1,0
 Q10.4,Climat / pouv. d'achat,LFI,A,-2,0,0,0
 Q10.4,Climat / pouv. d'achat,PCF,C,1,0,0,0
 Q10.4,Climat / pouv. d'achat,ECO,A,-2,0,0,0
@@ -508,9 +508,9 @@ Q10.4,Climat / pouv. d'achat,RN,D,2,0,0,0
 Q10.4,Climat / pouv. d'achat,REC,D,2,0,0,0
 Q10.5,Qui paie,LO,A,-2,0,0,0
 Q10.5,Qui paie,LFI,A,-2,0,0,0
-Q10.5,Qui paie,PCF,B,-1,0,0,1
+Q10.5,Qui paie,PCF,A,-2,0,0,0
 Q10.5,Qui paie,ECO,A,-2,0,0,0
-Q10.5,Qui paie,PP,A,-2,0,0,0
+Q10.5,Qui paie,PP,B,-1,0,0,0
 Q10.5,Qui paie,LFH,B,-1,0,0,0
 Q10.5,Qui paie,REN,C,1,0,0,0
 Q10.5,Qui paie,HOR,C,1,0,0,0
@@ -519,7 +519,7 @@ Q10.5,Qui paie,NE,D,2,0,0,0
 Q10.5,Qui paie,DLF,C,1,0,0,0
 Q10.5,Qui paie,RN,D,2,0,0,0
 Q10.5,Qui paie,REC,D,2,0,0,0
-Q11.1,Réponse pénale,LO,A,-2,1,0,0
+Q11.1,Réponse pénale,LO,A,-2,0,0,0
 Q11.1,Réponse pénale,LFI,A,-2,0,0,0
 Q11.1,Réponse pénale,PCF,B,-1,0,0,0
 Q11.1,Réponse pénale,ECO,A,-2,0,0,0
@@ -531,13 +531,13 @@ Q11.1,Réponse pénale,LR,D,2,0,0,0
 Q11.1,Réponse pénale,NE,D,2,0,0,0
 Q11.1,Réponse pénale,DLF,D,2,0,0,0
 Q11.1,Réponse pénale,RN,D,2,0,0,0
-Q11.1,Réponse pénale,REC,D,2,0,1,1
-Q11.2,Sévérité,LO,A,-2,1,0,0
+Q11.1,Réponse pénale,REC,D,2,0,1,0
+Q11.2,Sévérité,LO,A,-2,0,0,0
 Q11.2,Sévérité,LFI,A,-2,0,0,0
 Q11.2,Sévérité,PCF,B,-1,0,0,0
-Q11.2,Sévérité,ECO,B,-1,0,1,1
+Q11.2,Sévérité,ECO,B,-1,0,1,0
 Q11.2,Sévérité,PP,B,-1,0,1,1
-Q11.2,Sévérité,LFH,B,-1,0,1,1
+Q11.2,Sévérité,LFH,B,-1,0,1,0
 Q11.2,Sévérité,REN,C,1,0,0,0
 Q11.2,Sévérité,HOR,C,1,0,0,0
 Q11.2,Sévérité,LR,D,2,0,0,0
@@ -545,7 +545,7 @@ Q11.2,Sévérité,NE,D,2,0,0,0
 Q11.2,Sévérité,DLF,D,2,0,0,0
 Q11.2,Sévérité,RN,D,2,0,0,0
 Q11.2,Sévérité,REC,D,2,0,0,0
-Q11.3,Exécution,LO,A,-2,1,1,0
+Q11.3,Exécution,LO,A,-2,0,1,0
 Q11.3,Exécution,LFI,A,-2,0,0,0
 Q11.3,Exécution,PCF,B,-1,0,0,0
 Q11.3,Exécution,ECO,A,-2,0,0,0
@@ -558,12 +558,12 @@ Q11.3,Exécution,NE,C,1,0,0,0
 Q11.3,Exécution,DLF,C,1,0,0,0
 Q11.3,Exécution,RN,D,2,0,0,0
 Q11.3,Exécution,REC,D,2,0,0,0
-Q11.4,Prison,LO,A,-2,1,0,0
+Q11.4,Prison,LO,A,-2,0,0,0
 Q11.4,Prison,LFI,A,-2,0,0,0
 Q11.4,Prison,PCF,B,-1,0,0,0
 Q11.4,Prison,ECO,A,-2,0,0,0
 Q11.4,Prison,PP,B,-1,0,0,0
-Q11.4,Prison,LFH,B,-1,0,1,1
+Q11.4,Prison,LFH,B,-1,0,1,0
 Q11.4,Prison,REN,C,1,0,1,1
 Q11.4,Prison,HOR,C,1,0,0,0
 Q11.4,Prison,LR,D,2,0,0,0
@@ -571,9 +571,9 @@ Q11.4,Prison,NE,C,1,0,0,0
 Q11.4,Prison,DLF,D,2,0,0,0
 Q11.4,Prison,RN,C,1,0,0,0
 Q11.4,Prison,REC,D,2,0,0,0
-Q11.5,Mineurs,LO,A,-2,1,0,0
+Q11.5,Mineurs,LO,A,-2,0,0,0
 Q11.5,Mineurs,LFI,A,-2,0,0,0
-Q11.5,Mineurs,PCF,A,-2,0,0,1
+Q11.5,Mineurs,PCF,A,-2,0,0,0
 Q11.5,Mineurs,ECO,A,-2,0,0,0
 Q11.5,Mineurs,PP,B,-1,0,1,1
 Q11.5,Mineurs,LFH,B,-1,0,1,1
@@ -584,7 +584,7 @@ Q11.5,Mineurs,NE,D,2,0,0,0
 Q11.5,Mineurs,DLF,D,2,0,0,0
 Q11.5,Mineurs,RN,D,2,0,0,0
 Q11.5,Mineurs,REC,D,2,0,0,0
-Q12.1,Doctrine et moyens,LO,A,-2,1,0,0
+Q12.1,Doctrine et moyens,LO,A,-2,0,0,0
 Q12.1,Doctrine et moyens,LFI,A,-2,0,0,0
 Q12.1,Doctrine et moyens,PCF,B,-1,0,0,0
 Q12.1,Doctrine et moyens,ECO,A,-2,0,0,0
@@ -597,7 +597,7 @@ Q12.1,Doctrine et moyens,NE,D,2,0,0,0
 Q12.1,Doctrine et moyens,DLF,D,2,0,0,0
 Q12.1,Doctrine et moyens,RN,D,2,0,0,0
 Q12.1,Doctrine et moyens,REC,D,2,0,0,0
-Q12.2,Force et armement,LO,A,-2,1,1,1
+Q12.2,Force et armement,LO,A,-2,0,1,0
 Q12.2,Force et armement,LFI,A,-2,0,0,0
 Q12.2,Force et armement,PCF,B,-1,0,0,0
 Q12.2,Force et armement,ECO,A,-2,0,0,0
@@ -610,20 +610,20 @@ Q12.2,Force et armement,NE,C,1,0,0,0
 Q12.2,Force et armement,DLF,D,2,0,0,0
 Q12.2,Force et armement,RN,D,2,0,0,0
 Q12.2,Force et armement,REC,D,2,0,0,0
-Q12.3,Surveillance,LO,A,-2,1,1,0
+Q12.3,Surveillance,LO,A,-2,0,1,0
 Q12.3,Surveillance,LFI,A,-2,0,0,0
-Q12.3,Surveillance,PCF,B,-1,0,0,0
+Q12.3,Surveillance,PCF,A,-2,0,0,0
 Q12.3,Surveillance,ECO,A,-2,0,0,0
-Q12.3,Surveillance,PP,B,-1,0,0,0
+Q12.3,Surveillance,PP,A,-2,0,0,0
 Q12.3,Surveillance,LFH,B,-1,0,0,0
 Q12.3,Surveillance,REN,C,1,0,0,0
 Q12.3,Surveillance,HOR,D,2,0,0,0
-Q12.3,Surveillance,LR,C,1,0,0,0
+Q12.3,Surveillance,LR,D,2,0,0,0
 Q12.3,Surveillance,NE,D,2,0,0,0
 Q12.3,Surveillance,DLF,B,-1,0,0,0
 Q12.3,Surveillance,RN,D,2,0,0,0
 Q12.3,Surveillance,REC,C,1,0,0,1
-Q13.1,Parquet,LO,A,-2,1,1,0
+Q13.1,Parquet,LO,A,-2,0,1,0
 Q13.1,Parquet,LFI,A,-2,0,0,0
 Q13.1,Parquet,PCF,B,-1,0,0,0
 Q13.1,Parquet,ECO,A,-2,0,0,0
@@ -637,19 +637,19 @@ Q13.1,Parquet,DLF,C,1,0,1,1
 Q13.1,Parquet,RN,C,1,0,1,1
 Q13.1,Parquet,REC,D,2,0,1,1
 Q13.2,Juges const. et europ.,LO,A,-2,1,1,1
-Q13.2,Juges const. et europ.,LFI,B,-1,0,1,1
+Q13.2,Juges const. et europ.,LFI,B,-1,0,1,0
 Q13.2,Juges const. et europ.,PCF,B,-1,0,0,0
 Q13.2,Juges const. et europ.,ECO,A,-2,0,0,0
 Q13.2,Juges const. et europ.,PP,B,-1,0,0,0
 Q13.2,Juges const. et europ.,LFH,A,-2,0,1,0
-Q13.2,Juges const. et europ.,REN,C,1,0,0,0
-Q13.2,Juges const. et europ.,HOR,C,1,0,1,1
+Q13.2,Juges const. et europ.,REN,C,1,0,0,1
+Q13.2,Juges const. et europ.,HOR,C,1,0,1,0
 Q13.2,Juges const. et europ.,LR,D,2,0,0,0
 Q13.2,Juges const. et europ.,NE,D,2,0,0,0
 Q13.2,Juges const. et europ.,DLF,D,2,0,0,0
 Q13.2,Juges const. et europ.,RN,D,2,0,0,0
 Q13.2,Juges const. et europ.,REC,D,2,0,0,0
-Q13.3,Statut,LO,A,-2,1,1,0
+Q13.3,Statut,LO,A,-2,0,1,0
 Q13.3,Statut,LFI,A,-2,0,0,0
 Q13.3,Statut,PCF,B,-1,0,0,0
 Q13.3,Statut,ECO,A,-2,0,1,0
@@ -662,7 +662,7 @@ Q13.3,Statut,NE,C,1,0,0,0
 Q13.3,Statut,DLF,D,2,0,0,0
 Q13.3,Statut,RN,D,2,0,0,0
 Q13.3,Statut,REC,D,2,0,0,0
-Q13.4,Exception,LO,A,-2,1,1,0
+Q13.4,Exception,LO,A,-2,0,1,0
 Q13.4,Exception,LFI,A,-2,0,0,0
 Q13.4,Exception,PCF,B,-1,0,1,1
 Q13.4,Exception,ECO,A,-2,0,0,0
@@ -675,10 +675,10 @@ Q13.4,Exception,NE,C,1,0,1,1
 Q13.4,Exception,DLF,C,1,0,1,1
 Q13.4,Exception,RN,C,1,0,1,1
 Q13.4,Exception,REC,D,2,0,1,1
-Q14.1,OTAN,LO,A,-2,1,0,0
+Q14.1,OTAN,LO,A,-2,0,0,0
 Q14.1,OTAN,LFI,A,-2,0,0,0
 Q14.1,OTAN,PCF,A,-2,0,0,0
-Q14.1,OTAN,ECO,B,-1,0,0,1
+Q14.1,OTAN,ECO,C,1,0,0,1
 Q14.1,OTAN,PP,C,1,0,0,0
 Q14.1,OTAN,LFH,C,1,0,0,0
 Q14.1,OTAN,REN,D,2,0,0,0
@@ -688,10 +688,10 @@ Q14.1,OTAN,NE,D,2,0,0,0
 Q14.1,OTAN,DLF,B,-1,0,0,0
 Q14.1,OTAN,RN,B,-1,0,0,0
 Q14.1,OTAN,REC,B,-1,0,0,0
-Q14.2,Déf. eur.,LO,A,-2,1,0,0
-Q14.2,Déf. eur.,LFI,B,-1,0,0,1
+Q14.2,Déf. eur.,LO,A,-2,0,0,0
+Q14.2,Déf. eur.,LFI,A,-2,0,0,0
 Q14.2,Déf. eur.,PCF,A,-2,0,0,0
-Q14.2,Déf. eur.,ECO,D,2,0,0,0
+Q14.2,Déf. eur.,ECO,C,1,0,0,0
 Q14.2,Déf. eur.,PP,D,2,0,0,0
 Q14.2,Déf. eur.,LFH,C,1,0,0,0
 Q14.2,Déf. eur.,REN,D,2,0,0,0
@@ -701,7 +701,7 @@ Q14.2,Déf. eur.,NE,B,-1,0,0,0
 Q14.2,Déf. eur.,DLF,A,-2,0,0,0
 Q14.2,Déf. eur.,RN,A,-2,0,0,0
 Q14.2,Déf. eur.,REC,A,-2,0,0,0
-Q14.3,Effort,LO,A,-2,1,0,0
+Q14.3,Effort,LO,A,-2,0,0,0
 Q14.3,Effort,LFI,B,-1,0,0,1
 Q14.3,Effort,PCF,A,-2,0,0,0
 Q14.3,Effort,ECO,B,-1,0,1,1
@@ -714,7 +714,7 @@ Q14.3,Effort,NE,D,2,0,0,0
 Q14.3,Effort,DLF,C,1,0,0,0
 Q14.3,Effort,RN,C,1,0,0,0
 Q14.3,Effort,REC,D,2,0,0,0
-Q14.4,Ukraine,LO,A,-2,1,0,0
+Q14.4,Ukraine,LO,A,-2,0,0,0
 Q14.4,Ukraine,LFI,B,-1,0,0,0
 Q14.4,Ukraine,PCF,A,-2,0,0,0
 Q14.4,Ukraine,ECO,D,2,0,0,0
@@ -726,8 +726,8 @@ Q14.4,Ukraine,LR,C,1,0,0,0
 Q14.4,Ukraine,NE,C,1,0,0,0
 Q14.4,Ukraine,DLF,A,-2,0,0,0
 Q14.4,Ukraine,RN,B,-1,0,0,0
-Q14.4,Ukraine,REC,B,-1,0,0,0
-Q15.1,Traités,LO,B,-1,1,1,1
+Q14.4,Ukraine,REC,B,-1,0,0,1
+Q15.1,Traités,LO,B,-1,0,1,1
 Q15.1,Traités,LFI,B,-1,0,0,0
 Q15.1,Traités,PCF,B,-1,0,0,0
 Q15.1,Traités,ECO,D,2,0,0,0
@@ -739,8 +739,8 @@ Q15.1,Traités,LR,B,-1,0,0,0
 Q15.1,Traités,NE,B,-1,0,0,0
 Q15.1,Traités,DLF,A,-2,0,0,0
 Q15.1,Traités,RN,A,-2,0,0,1
-Q15.1,Traités,REC,A,-2,0,0,0
-Q15.2,Primauté,LO,B,-1,1,1,1
+Q15.1,Traités,REC,A,-2,0,0,1
+Q15.2,Primauté,LO,B,-1,0,1,1
 Q15.2,Primauté,LFI,B,-1,0,0,0
 Q15.2,Primauté,PCF,B,-1,0,1,1
 Q15.2,Primauté,ECO,C,1,0,0,0
@@ -753,7 +753,7 @@ Q15.2,Primauté,NE,B,-1,0,0,0
 Q15.2,Primauté,DLF,A,-2,0,0,0
 Q15.2,Primauté,RN,A,-2,0,0,0
 Q15.2,Primauté,REC,A,-2,0,0,0
-Q15.3,Décisions,LO,B,-1,1,1,1
+Q15.3,Décisions,LO,B,-1,0,1,1
 Q15.3,Décisions,LFI,B,-1,0,0,0
 Q15.3,Décisions,PCF,B,-1,0,1,0
 Q15.3,Décisions,ECO,D,2,0,0,0
@@ -766,7 +766,7 @@ Q15.3,Décisions,NE,B,-1,0,0,0
 Q15.3,Décisions,DLF,A,-2,0,0,0
 Q15.3,Décisions,RN,A,-2,0,0,0
 Q15.3,Décisions,REC,A,-2,0,0,0
-Q15.4,Budget,LO,B,-1,1,1,1
+Q15.4,Budget,LO,B,-1,0,1,1
 Q15.4,Budget,LFI,B,-1,0,0,0
 Q15.4,Budget,PCF,B,-1,0,1,1
 Q15.4,Budget,ECO,D,2,0,0,0
@@ -782,8 +782,8 @@ Q15.4,Budget,REC,B,-1,0,0,0
 Q16.1,Autorité,LO,A,-2,0,0,0
 Q16.1,Autorité,LFI,A,-2,0,0,0
 Q16.1,Autorité,PCF,B,-1,0,1,1
-Q16.1,Autorité,ECO,B,-1,0,0,0
-Q16.1,Autorité,PP,B,-1,0,0,0
+Q16.1,Autorité,ECO,A,-2,0,0,0
+Q16.1,Autorité,PP,B,-1,0,0,1
 Q16.1,Autorité,LFH,B,-1,0,0,0
 Q16.1,Autorité,REN,C,1,0,0,0
 Q16.1,Autorité,HOR,C,1,0,0,0
@@ -792,7 +792,7 @@ Q16.1,Autorité,NE,C,1,0,0,1
 Q16.1,Autorité,DLF,D,2,0,0,0
 Q16.1,Autorité,RN,D,2,0,0,0
 Q16.1,Autorité,REC,D,2,0,0,0
-Q16.2,Sélection,LO,A,-2,1,1,0
+Q16.2,Sélection,LO,A,-2,0,1,0
 Q16.2,Sélection,LFI,A,-2,0,0,0
 Q16.2,Sélection,PCF,A,-2,0,0,0
 Q16.2,Sélection,ECO,A,-2,0,0,0
@@ -805,20 +805,20 @@ Q16.2,Sélection,NE,D,2,0,0,0
 Q16.2,Sélection,DLF,D,2,0,0,0
 Q16.2,Sélection,RN,D,2,0,0,0
 Q16.2,Sélection,REC,D,2,0,0,0
-Q16.3,Mixité et privé,LO,A,-2,1,1,0
+Q16.3,Mixité et privé,LO,A,-2,0,1,0
 Q16.3,Mixité et privé,LFI,A,-2,0,0,0
 Q16.3,Mixité et privé,PCF,B,-1,0,1,1
 Q16.3,Mixité et privé,ECO,A,-2,0,0,0
 Q16.3,Mixité et privé,PP,B,-1,0,0,0
 Q16.3,Mixité et privé,LFH,B,-1,0,0,0
 Q16.3,Mixité et privé,REN,C,1,0,1,1
-Q16.3,Mixité et privé,HOR,C,1,0,1,1
+Q16.3,Mixité et privé,HOR,C,1,0,1,0
 Q16.3,Mixité et privé,LR,D,2,0,0,0
 Q16.3,Mixité et privé,NE,D,2,0,0,0
-Q16.3,Mixité et privé,DLF,D,2,0,0,0
+Q16.3,Mixité et privé,DLF,C,1,0,0,0
 Q16.3,Mixité et privé,RN,C,1,0,1,1
 Q16.3,Mixité et privé,REC,D,2,0,1,1
-Q16.4,Contenus,LO,A,-2,1,1,0
+Q16.4,Contenus,LO,A,-2,0,1,0
 Q16.4,Contenus,LFI,A,-2,0,0,0
 Q16.4,Contenus,PCF,B,-1,0,0,0
 Q16.4,Contenus,ECO,A,-2,0,0,0
@@ -831,20 +831,20 @@ Q16.4,Contenus,NE,D,2,0,0,0
 Q16.4,Contenus,DLF,D,2,0,0,0
 Q16.4,Contenus,RN,D,2,0,0,0
 Q16.4,Contenus,REC,D,2,0,0,0
-Q17.1,En vigueur,LO,A,-2,1,1,0
+Q17.1,En vigueur,LO,A,-2,1,1,1
 Q17.1,En vigueur,LFI,A,-2,0,0,0
 Q17.1,En vigueur,PCF,A,-2,0,0,0
 Q17.1,En vigueur,ECO,B,-1,0,0,0
-Q17.1,En vigueur,PP,C,1,0,0,0
-Q17.1,En vigueur,LFH,C,1,0,0,0
+Q17.1,En vigueur,PP,B,-1,0,0,0
+Q17.1,En vigueur,LFH,B,-1,0,0,0
 Q17.1,En vigueur,REN,D,2,0,0,0
 Q17.1,En vigueur,HOR,D,2,0,0,0
 Q17.1,En vigueur,LR,C,1,0,0,0
-Q17.1,En vigueur,NE,D,2,0,0,1
+Q17.1,En vigueur,NE,C,1,0,0,0
 Q17.1,En vigueur,DLF,A,-2,0,0,0
 Q17.1,En vigueur,RN,B,-1,0,0,0
 Q17.1,En vigueur,REC,A,-2,0,0,0
-Q17.2,Nouveaux,LO,A,-2,1,1,0
+Q17.2,Nouveaux,LO,A,-2,1,1,1
 Q17.2,Nouveaux,LFI,A,-2,0,0,0
 Q17.2,Nouveaux,PCF,A,-2,0,0,0
 Q17.2,Nouveaux,ECO,B,-1,0,0,0
@@ -875,9 +875,9 @@ Q17.4,Principe,LFI,A,-2,0,0,0
 Q17.4,Principe,PCF,A,-2,0,0,0
 Q17.4,Principe,ECO,B,-1,0,0,0
 Q17.4,Principe,PP,B,-1,0,0,0
-Q17.4,Principe,LFH,B,-1,0,0,0
-Q17.4,Principe,REN,C,1,0,0,0
-Q17.4,Principe,HOR,C,1,0,0,0
+Q17.4,Principe,LFH,C,1,0,0,0
+Q17.4,Principe,REN,D,2,0,0,0
+Q17.4,Principe,HOR,D,2,0,0,0
 Q17.4,Principe,LR,C,1,0,0,0
 Q17.4,Principe,NE,D,2,0,0,0
 Q17.4,Principe,DLF,A,-2,0,0,0
