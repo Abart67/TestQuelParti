@@ -44,6 +44,10 @@ consulté avant toute recherche.
   sourcé, puis prises de position publiques, sinon imputation argumentée (vote du groupe
   parlementaire, déduction, corrélation), avec un niveau de confiance. Les scrutins publics
   (open data de l'Assemblée et du Sénat, CLAIR.vote) servent à imputer quand les sources manquent.
+- **Aucun trou** : une case vide n'est jamais laissée ni rapportée comme « sans position ». Dans
+  l'ordre : relancer une recherche dans toute la base (`sources.csv`, tous thèmes, et relire les
+  pages inscrites), puis chercher sur le web (programmes, déclarations, votes), enfin, en dernier
+  recours, imputer une position probable, argumentée et marquée « imputée ».
 - **Pas de singleton** : aucune modalité ne garde un seul parti ; chercher le médoïde, comparer
   des algorithmes de classification et soumettre les alternatives à l'utilisateur
   (`application_test/METHODOLOGIE.md` § 1.4).
