@@ -186,6 +186,11 @@ et M̄ de 1,25 à 2 ; C pour Ō de −1,25 à +0,5 et M̄ de 0 à 0,75 ; D pour 
 
 ## Règles de neutralité
 
+- **Neutralité axiologique** : aucun jugement de valeur dans les questions, les positions et les
+  explications. Un terme connoté (positif ou négatif) n'est pas exclu dans l'absolu, mais il ne
+  doit pas créer de déséquilibre : une position ne paraît jamais plus avantageuse que l'autre.
+  Contrôler que les verbes sont du même type, qu'une raison est donnée des deux côtés ou d'aucun,
+  et que les arguments se répondent et sont attribués à leurs partisans.
 - Décrire les positions par des faits datés et sourcés, sans qualificatif évaluatif.
 - Ne pas modifier une position sans source ; si l'utilisateur en donne une, l'ajouter à
   `sources.csv`.

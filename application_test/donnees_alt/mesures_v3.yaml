@@ -5,13 +5,13 @@
 Q6:
   mesures:
     - titre: Budget de la culture
-      A: Protéger ou augmenter le budget de la culture
-      B: Le réduire pour faire des économies
-      court: [Le protéger ou l'augmenter, Le réduire]
+      A: Maintenir ou augmenter le budget de la culture
+      B: Réduire le budget de la culture
+      court: [Le maintenir ou l'augmenter, Le réduire]
       sens: L'argent de l'État pour les spectacles, les musées, les monuments et les artistes.
       aujourdhui: Le projet de budget 2027 prévoit environ 3,6 milliards d'euros.
-      pourA: La culture doit être accessible partout et ne vit pas sans aide publique.
-      pourB: L'État doit faire des économies, y compris dans la culture.
+      pourA: Cet argent permet de proposer des spectacles et des musées partout.
+      pourB: Cette économie aide à réduire la dette de l'État.
       partis:
         LO: [-1, "", "Critique les coupes dans les budgets culturels locaux", "P428;P432"]
         LFI: [-2, "", "Culture à 1 % du PIB", "P538"]
@@ -27,13 +27,13 @@ Q6:
         RN: [2, "", "Suppression du Centre national du cinéma, pass Culture réduit", "P1829;P524"]
         REC: [2, "", "Baisse des dépenses d'intervention de la Culture", "P260"]
     - titre: "Argent public : la priorité"
-      A: Aider d'abord les artistes d'aujourd'hui
-      B: Restaurer d'abord les monuments
+      A: Financer d'abord les artistes d'aujourd'hui
+      B: Financer d'abord les monuments
       court: [Les artistes d'aujourd'hui, Les monuments]
-      sens: Quand l'argent manque, qui aider en premier ?
+      sens: Quand l'argent est limité, que financer en premier ?
       aujourdhui: L'État finance les deux.
-      pourA: Sans soutien, des artistes et de petites salles disparaissent.
-      pourB: Un monument perdu ne se remplace pas.
+      pourA: Sans cet argent, des œuvres et des spectacles ne verraient pas le jour.
+      pourB: Sans cet argent, des monuments seraient perdus.
       partis:
         LO: [-1, "imputée", "Soutient les intermittents, critique les subventions au patrimoine religieux", "P1819;P435"]
         LFI: [-2, "", "Régime des intermittents amélioré et étendu", "P538"]
@@ -49,13 +49,13 @@ Q6:
         RN: [2, "", "1 milliard d'euros pour les monuments, service national du patrimoine (2022)", "P524;P444"]
         REC: [2, "", "2 milliards d'euros sur cinq ans pour le patrimoine", "P260;P261"]
     - titre: "Argent de la culture : public ou privé"
-      A: Compter surtout sur l'argent public
-      B: Faire plus de place aux dons et à l'argent privé
+      A: S'appuyer surtout sur l'argent public
+      B: S'appuyer davantage sur l'argent privé
       court: [Surtout l'argent public, Plus d'argent privé]
-      sens: Qui doit faire vivre la culture ? L'argent public vient de l'État et des communes. L'argent privé vient des entreprises, des fondations et des particuliers.
+      sens: D'où doit venir l'argent de la culture ? L'argent public vient de l'État et des communes. L'argent privé vient des dons des entreprises, des fondations et des particuliers.
       aujourdhui: Les deux existent. Un don à la culture fait baisser l'impôt, de 60 % du don pour une entreprise et de 66 % pour un particulier, dans certaines limites.
-      pourA: La culture ne doit pas dépendre des choix des plus riches.
-      pourB: L'argent privé fait vivre des lieux que l'État n'aide pas assez.
+      pourA: Les projets ne dépendent pas des choix des donateurs.
+      pourB: Les projets ne dépendent pas des seuls choix de l'État.
       partis:
         LO: [-2, "", "« Pas un euro ne doit aller aux capitalistes » de la culture (2022) ; critique les dons des plus riches pour Notre-Dame", "P299;P1822"]
         LFI: [-2, "", "Mettre fin à « la mainmise des grandes fortunes et entreprises sur les arts et la culture », supprimer les avantages fiscaux des dons", "P538"]
@@ -93,12 +93,12 @@ Q6:
         RN: [2, "", "Proposition de loi pour l'interdire (2023)", "P337"]
         REC: [2, "", "Interdiction à faire respecter jusque dans l'enseignement supérieur (2022)", "P260;P1659"]
     - titre: Passé colonial de la France
-      A: Reconnaître officiellement la colonisation comme un crime
-      B: Refuser de la qualifier de crime
-      court: [Le reconnaître comme un crime, Refuser ce mot]
-      sens: Que doit dire l'État français sur la colonisation ?
+      A: Qualifier officiellement la colonisation de crime
+      B: Ne pas la qualifier de crime
+      court: [La qualifier de crime, Ne pas employer ce mot]
+      sens: Quel mot l'État doit-il employer pour parler de la colonisation ?
       aujourdhui: Une loi de 2001 reconnaît la traite et l'esclavage comme crimes contre l'humanité. Elle ne porte pas sur la colonisation elle-même.
-      pourA: Reconnaître les faits est une question de justice et de vérité.
+      pourA: Ce mot dit la gravité des violences commises.
       pourB: Ce mot ne résume pas toute cette histoire.
       partis:
         LO: [-2, "", "Range les conquêtes coloniales parmi « les plus horribles massacres »", "P1836;P1837"]
@@ -117,8 +117,8 @@ Q6:
 documenter:
   - sous_theme: Q6
     titre: Aides à la culture et parité
-    A: Donner moins d'aides aux projets sans parité
-    B: Ne pas tenir compte de la parité
+    A: Attribuer les aides en tenant compte de la parité
+    B: Attribuer les aides sans tenir compte de la parité
     raison: 8 positions sur 13 sont imputées.
     contexte: "À partir du 1er janvier 2027, un film avec trop peu de femmes aux postes clés recevra 10 % d'aide automatique en moins (P1833)."
     connus: "ECO : aides liées à la parité (P302). LFI : parité obligatoire dans les institutions et les associations (P1841). HOR : une députée favorable à réserver aux femmes artistes une partie du budget existant (P1840). NE : suppression des quotas (P290). RN : contre la « discrimination positive » dans les établissements culturels, sans parler précisément de la parité (P1828)."
@@ -126,8 +126,8 @@ documenter:
     chercher: "Déclarations sur la baisse d'aide décidée en 2026 ; votes sur l'égalité entre femmes et hommes dans la culture ; programmes culture attendus en 2027."
   - sous_theme: Q6
     titre: Entrée des musées
-    A: La rendre gratuite pour tous
-    B: Garder des entrées payantes
+    A: Rendre l'entrée gratuite
+    B: Garder l'entrée payante
     raison: Seuls deux partis ont une position documentée.
     contexte: "Mesure écartée du premier vivier ; libellés à relire."
     connus: "LFI : gratuité de tous les musées. DLF : gratuité le dimanche (P1831)."

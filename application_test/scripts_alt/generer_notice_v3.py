@@ -67,6 +67,11 @@ ambiguë ou indirecte. Les numéros P renvoient à `donnees/sources.csv`.
    *(Seuil proposé, à valider.)*
 9. Le code repose sur le sujet exact de la mesure. Par exemple, condamner l'esclavage ne dit rien de la
    position d'un parti sur la colonisation.
+10. **Neutralité axiologique.** Le questionnaire ne porte aucun jugement de valeur, et les deux
+    positions ont la même tonalité : l'une ne paraît pas plus avantageuse que l'autre. Un mot
+    connoté reste possible si l'autre position a un mot de même poids. Trois contrôles : les verbes sont
+    du même type ; une raison est donnée des deux côtés ou d'aucun ; les arguments du (?) se répondent et
+    sont attribués aux partisans de chaque position.
 """
 
 
@@ -99,7 +104,7 @@ def mesure(n, m, S):
     L = [f"\n### {n}. {m['titre']}\n", f"**Position A :** {m['A']}\n", f"**Position B :** {m['B']}\n",
          f"*Version courte pour le téléphone :* {m['court'][0]} / {m['court'][1]}\n",
          "**Texte du bouton (?)**\n", f"- Ce que cela veut dire : {m['sens']}",
-         f"- Aujourd'hui : {m['aujourdhui']}", f"- Pour A : {m['pourA']}", f"- Pour B : {m['pourB']}\n",
+         f"- Aujourd'hui : {m['aujourdhui']}", f"- Les partisans de A disent : {m['pourA']}", f"- Les partisans de B disent : {m['pourB']}\n",
          "**Position des partis**\n", "| Parti | Code | Motif | Sources |",
          "|:------|:----:|:--------------------------------------------------|:------------|"]
     for p, (c, statut, motif, src) in m["partis"].items():
