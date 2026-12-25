@@ -191,6 +191,7 @@ et M̄ de 1,25 à 2 ; C pour Ō de −1,25 à +0,5 et M̄ de 0 à 0,75 ; D pour 
   doit pas créer de déséquilibre : une position ne paraît jamais plus avantageuse que l'autre.
   Contrôler que les verbes sont du même type, qu'une raison est donnée des deux côtés ou d'aucun,
   et que les arguments se répondent et sont attribués à leurs partisans.
+  Écrire « minorités de genre » plutôt que « personnes non binaires ».
 - Décrire les positions par des faits datés et sourcés, sans qualificatif évaluatif.
 - Ne pas modifier une position sans source ; si l'utilisateur en donne une, l'ajouter à
   `sources.csv`.

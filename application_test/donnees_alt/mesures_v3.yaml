@@ -3,7 +3,200 @@
 # Code : -2 tout à fait A, -1 plutôt A, 1 plutôt B, 2 tout à fait B.
 # remarques : échanges de la notice, dans l'ordre, [auteur, date, texte] ; auteur « Vous » (l'utilisateur) ou « Claude ».
 # Statut : "" position sourcée ; "imputée" ; "à vérifier" (source ambiguë ou indirecte).
+Q5:
+  note: "Aides sociales et regroupement familial classent les partis exactement de la même façon : ne pas les afficher ensemble."
+  mesures:
+    - titre: Nombre de titres de séjour
+      A: Garder ou augmenter le nombre de titres de séjour accordés chaque année
+      B: Réduire le nombre de titres de séjour accordés chaque année
+      court: [Le garder ou l'augmenter, Le réduire]
+      sens: Le titre de séjour permet à un étranger de vivre légalement en France, pour travailler, étudier, rejoindre sa famille ou être protégé.
+      aujourdhui: Environ 380 000 premiers titres ont été accordés en 2025.
+      pourA: Ces arrivées répondent à des besoins de travail et à des liens familiaux.
+      pourB: Des arrivées moins nombreuses rendent l'intégration plus facile.
+      partis:
+        LO: [-2, "", "« Liberté de circulation et d'installation pour chaque être humain »", "P1745"]
+        LFI: [-2, "", "Visas facilités, voies légales nouvelles", "P1750;P1855"]
+        PCF: [-2, "", "Droit de circuler « pour tous les êtres humains », voies légales", "P532;P1754"]
+        ECO: [-2, "", "Travail, famille, études : accueil à améliorer partout", "P1857"]
+        PP: [-1, "", "Nouvelles voies légales de travail, avec un « contrôle » des arrivées", "P1856;P1762"]
+        LFH: [-1, "", "Travail et études à améliorer ; solde migratoire « positif et maîtrisé », objectifs annuels", "P1851;P1765"]
+        REN: [1, "", "« Accueillir moins pour accueillir mieux » : quotas et système à points, priorité au travail", "P1771;P1852"]
+        HOR: [2, "", "« Diviser l'immigration légale par deux »", "P1875;P1778"]
+        LR: [2, "", "Quotas fixés par la loi ; travail, famille et études à réduire", "P1854;P1785"]
+        NE: [2, "", "Titres de séjour divisés par huit", "P1791;P1663"]
+        DLF: [2, "", "Regroupement familial strictement limité, immigration de travail liée au chômage", "P1797"]
+        RN: [2, "", "« Mettre fin à l'immigration de peuplement »", "P1804"]
+        REC: [2, "", "Immigration ramenée à zéro", "P1808;P1659"]
+    - titre: Nationalité des enfants nés en France
+      A: Garder la nationalité automatique, à 18 ans ou plus tôt
+      B: Mettre fin à la nationalité automatique
+      court: [La garder automatique, Mettre fin à l'automatisme]
+      sens: Un enfant naît en France de parents étrangers. Devient-il français sans avoir à le demander ?
+      aujourdhui: Oui, à 18 ans, s'il vit en France et y a vécu au moins cinq ans depuis ses 11 ans. Les règles sont plus strictes à Mayotte.
+      pourA: Un enfant né et élevé en France fait déjà partie du pays.
+      pourB: Devenir français doit être un choix exprimé.
+      partis:
+        LO: [-2, "", "Critique la fin de l'acquisition automatique, votée en 2023", "P1862;P1743"]
+        LFI: [-2, "", "Droit du sol intégral", "P1750"]
+        PCF: [-2, "", "Refuse « la remise en cause du droit du sol »", "P532"]
+        ECO: [-2, "", "Droit du sol intégral, inscrit dans la Constitution", "P1857"]
+        PP: [-2, "", "Défendre le droit du sol « contre toutes les attaques »", "P1856"]
+        LFH: [-2, "", "« Nous nous opposons à toute remise en cause » du droit du sol", "P1851"]
+        REN: [-1, "", "« Nous ne changerons pas les conditions d'accès à la nationalité. » A voté des règles plus strictes à Mayotte (2025)", "P1852;P518"]
+        HOR: [1, "", "Dit garder le droit du sol, mais la nationalité ne serait « jamais automatique »", "P1853;P1778"]
+        LR: [2, "", "Plus d'acquisition automatique par la naissance", "P1854;P1644"]
+        NE: [2, "", "« Mettre fin à l'automaticité du droit du sol »", "P1791"]
+        DLF: [2, "", "Supprimer le droit du sol par référendum", "P1797"]
+        RN: [2, "", "Supprimer le droit du sol", "P1804"]
+        REC: [2, "", "Supprimer le droit du sol", "P1659"]
+      remarques:
+        - ["Claude", "25/12/2026", "HOR : É. Philippe dit garder le droit du sol, mais veut que la nationalité ne soit plus jamais automatique (P1853). La mesure porte sur l'automatisme, donc je propose 1. Êtes-vous d'accord ?"]
+    - titre: Travailleurs sans titre de séjour
+      A: Leur donner un titre de séjour selon des critères fixés à l'avance
+      B: Ne leur en donner un que par exception, ou jamais
+      court: ["Oui, selon des critères", Par exception ou jamais]
+      sens: Des étrangers travaillent en France sans avoir le droit d'y séjourner. Peuvent-ils obtenir ce droit grâce à leur travail ?
+      aujourdhui: Le préfet décide au cas par cas. Une règle de 2024 pour les métiers qui manquent de bras est prévue jusqu'au 31 décembre 2026.
+      pourA: Ils travaillent déjà ici et participent à l'économie.
+      pourB: Ces titres encouragent d'autres arrivées sans autorisation.
+      partis:
+        LO: [-2, "", "Régulariser tous les sans-papiers", "P1745"]
+        LFI: [-2, "", "Régulariser tous les travailleurs sans papiers", "P1855"]
+        PCF: [-2, "", "Régularisation des travailleurs sans papiers ; vote pour un titre de droit au Sénat (2026)", "P532;P1858"]
+        ECO: [-2, "", "Régularisation large, puis critères inscrits dans la loi", "P1857;P1858"]
+        PP: [-2, "", "Régularisation prévue par la loi pour ceux qui travaillent depuis un an", "P1856;P149"]
+        LFH: [-1, "", "Au cas par cas, avec des critères « plus lisibles » : présence, travail, cotisations", "P1851"]
+        REN: [1, "", "Au cas par cas pendant trois ans, sous conditions strictes, puis système à points", "P1852;P1858"]
+        HOR: [1, "", "Au cas par cas, pour les métiers en tension ; « opposé à toute régularisation massive »", "P1853"]
+        LR: [2, "", "« Je mettrai fin aux régularisations par le travail »", "P1854;P1571"]
+        NE: [2, "", "Aucune régularisation après une entrée clandestine", "P1791"]
+        DLF: [2, "", "« Supprimer la régularisation pour les étrangers en situation irrégulière »", "P1797"]
+        RN: [2, "", "Expulsion systématique ; vote contre un titre de droit au Sénat (2026)", "P1804;P1858"]
+        REC: [2, "", "Expulsion, régularisation interdite", "P1808;P1659"]
+    - titre: Soins des étrangers sans titre de séjour
+      A: Prendre en charge les soins courants et les soins urgents
+      B: Prendre en charge seulement les soins urgents
+      court: [Soins courants et urgents, Soins urgents seulement]
+      sens: L'aide médicale de l'État (AME) paie les soins des étrangers sans titre de séjour qui ont de faibles revenus.
+      aujourdhui: L'AME couvre les soins courants et urgents, après trois mois de présence en France.
+      pourA: Soigner tôt évite des maladies plus graves et plus coûteuses.
+      pourB: Cette dépense doit se limiter à ce qui ne peut pas attendre.
+      partis:
+        LO: [-2, "", "Contre les restrictions de l'AME", "P1743;P1862"]
+        LFI: [-2, "", "Mêmes soins couverts que par la Sécurité sociale", "P1855;P1750"]
+        PCF: [-1, "imputée", "Rien trouvé de direct ; déduit de sa défense d'un accueil digne", "P532"]
+        ECO: [-2, "", "AME à maintenir et à simplifier, sans les trois mois d'attente", "P1857"]
+        PP: [-2, "", "« Je défendrai l'AME »", "P1856"]
+        LFH: [-1, "", "Maintien, avec d'« éventuels aménagements ponctuels » des soins couverts", "P1851"]
+        REN: [-1, "", "Maintenue, mais réformée d'après un rapport de 2023", "P1852"]
+        HOR: [-1, "", "Contre sa suppression, mais veut réduire la liste des soins couverts", "P1853"]
+        LR: [2, "", "La supprimer, sauf soins urgents et vitaux", "P1854"]
+        NE: [2, "", "La remplacer par une aide d'urgence", "P1791"]
+        DLF: [2, "", "La supprimer, avec des dispensaires d'urgence", "P1797"]
+        RN: [2, "", "La remplacer par une « aide d'urgence vitale »", "P1800"]
+        REC: [2, "", "La supprimer, sauf urgence vitale", "P262;P1659"]
+      remarques:
+        - ["Claude", "25/12/2026", "HOR : É. Philippe proposait en 2025 une aide limitée à l'urgence, puis s'est dit opposé à la suppression en 2026 (P1853). Je retiens la position la plus récente, donc −1."]
+    - titre: Aides sociales des étrangers en situation régulière
+      A: Garder ou assouplir les conditions actuelles
+      B: Durcir les conditions actuelles
+      court: [Garder ou assouplir, Durcir]
+      sens: Il s'agit des aides versées sans avoir cotisé, comme le RSA, les allocations familiales ou l'aide au logement. Le débat porte surtout sur le nombre d'années à passer en France avant de les recevoir.
+      aujourdhui: Pour le RSA, un étranger non européen doit en général avoir depuis cinq ans un titre qui permet de travailler. Ces cinq ans ne sont pas demandés pour les allocations familiales ni pour l'aide au logement.
+      pourA: Ceux qui vivent ici légalement doivent avoir les mêmes droits.
+      pourB: Ceux qui arrivent doivent d'abord contribuer.
+      partis:
+        LO: [-2, "", "Contre la baisse des droits aux allocations et à l'aide au logement (2023)", "P1862"]
+        LFI: [-2, "", "Abroger les dernières lois sur l'immigration ; mêmes aides au logement pour les étudiants étrangers", "P1750;P323"]
+        PCF: [-1, "", "Vote contre la loi de 2023, qui demandait cinq ans de séjour pour certaines aides", "P1881;P166"]
+        ECO: [-2, "", "Abroger la loi de 2024 ; contre la « préférence nationale » et les limites d'accès aux aides", "P1857"]
+        PP: [-1, "imputée", "Rien trouvé de direct ; déduit de son souhait d'abroger la loi de 2024", "P535;P1762"]
+        LFH: [-1, "imputée", "Rien trouvé de direct ; déduit de son refus de nouvelles restrictions", "P1851;P278"]
+        REN: [1, "à vérifier", "La majorité de ses députés a voté la loi de 2023, qui demandait cinq ans de séjour ; rien trouvé depuis", "P1881;P518"]
+        HOR: [2, "", "Durée de séjour allongée, aides ramenées à la moyenne européenne", "P1778;P1775"]
+        LR: [2, "", "Cinq ans de séjour et de travail", "P1785;P1524"]
+        NE: [2, "", "Cinq ans de séjour", "P1791"]
+        DLF: [2, "", "Supprimer ces aides pour les étrangers", "P1797"]
+        RN: [2, "", "Aides réservées aux Français ou soumises à cinq ans de travail", "P1804"]
+        REC: [2, "", "Supprimer ces aides pour les étrangers non européens", "P1659;P262"]
+      remarques:
+        - ["Claude", "25/12/2026", "REN : la seule position directe est le vote de 2023 (131 pour, 20 contre, 17 abstentions, P1881). Le décret de 2024 signé par G. Attal vise tous les résidents, pas les seuls étrangers. Avez-vous une source plus récente ?"]
+    - titre: Regroupement familial
+      A: Garder ou assouplir les conditions actuelles
+      B: Durcir les conditions, ou l'arrêter
+      court: [Garder ou assouplir, Durcir ou arrêter]
+      sens: Un étranger qui vit légalement en France peut faire venir son conjoint et ses enfants mineurs.
+      aujourdhui: Il faut 18 mois de séjour légal, des revenus stables et un logement adapté.
+      pourA: Vivre en famille aide à s'intégrer.
+      pourB: Des conditions plus strictes aident à s'intégrer.
+      partis:
+        LO: [-2, "", "« Liberté de circulation et d'installation pour chaque être humain »", "P1745"]
+        LFI: [-2, "", "À améliorer", "P1855"]
+        PCF: [-1, "imputée", "Rien trouvé de direct ; déduit de son soutien aux droits des familles de travailleurs étrangers (2022)", "P166;P532"]
+        ECO: [-2, "", "À améliorer ; « plein respect du regroupement familial »", "P1857"]
+        PP: [-1, "", "À stabiliser", "P1856"]
+        LFH: [-1, "", "À stabiliser", "P1851"]
+        REN: [1, "", "Programme : 24 mois de séjour au lieu de 18, français exigé, revenus et logement plus stricts", "P1771;P160"]
+        HOR: [2, "", "L'arrêter pendant cinq ans", "P1853;P1778"]
+        LR: [2, "", "Le rendre exceptionnel", "P1854;P1628"]
+        NE: [2, "", "Conditions de revenus et test d'assimilation", "P1791"]
+        DLF: [2, "", "Le limiter strictement", "P1797"]
+        RN: [2, "", "Y mettre fin", "P1804"]
+        REC: [2, "", "Y mettre fin", "P1659;P1808"]
+      remarques:
+        - ["Claude", "25/12/2026", "REN : le programme durcit les conditions (P1771), mais G. Attal a coché « améliorer » dans le questionnaire SINGA (P1852). Le programme prime, donc je propose 1 au lieu de 2."]
+    - titre: Vote des étrangers aux municipales
+      A: Ouvrir ce vote aux étrangers non européens
+      B: Ne pas ouvrir ce vote aux étrangers non européens
+      court: [L'ouvrir, Ne pas l'ouvrir]
+      sens: Il s'agit des étrangers qui vivent légalement en France, mais viennent d'un pays hors de l'Union européenne.
+      aujourdhui: Les Français et les citoyens de l'Union européenne peuvent voter aux municipales. Les autres étrangers ne le peuvent pas.
+      pourA: Le vote local doit dépendre du lieu où l'on vit.
+      pourB: Le vote doit dépendre de la nationalité.
+      partis:
+        LO: [-2, "", "« Ils doivent avoir le droit de vote »", "P1745"]
+        LFI: [-2, "", "Droit de vote aux élections locales", "P1855;P1859"]
+        PCF: [-2, "", "Droit de voter et d'être élu aux élections locales", "P532"]
+        ECO: [-2, "", "Après cinq ans de résidence ; proposition de loi en 2026", "P1857;P1859"]
+        PP: [-2, "", "Ouvrir ce vote aux élections locales", "P535"]
+        LFH: [1, "à vérifier", "D. de Villepin y était opposé en 2005, quand il était Premier ministre ; rien trouvé depuis", "P1861"]
+        REN: [2, "", "Le groupe annonce un vote contre (2026)", "P1859;P1860"]
+        HOR: [2, "", "« Nous voterons contre le texte » (2026)", "P1859;P1860"]
+        LR: [2, "", "Le groupe s'y oppose (2026)", "P1859"]
+        NE: [1, "imputée", "Rien trouvé de direct ; déduit de son programme sur l'immigration", "P1663"]
+        DLF: [2, "", "Vote réservé aux Français", "P1797"]
+        RN: [2, "", "Pétition contre ce vote (2026)", "P1874"]
+        REC: [2, "", "« Non au droit de vote des étrangers » (2022)", "P1873"]
+      remarques:
+        - ["Claude", "25/12/2026", "LFH : la seule déclaration trouvée date de 2005, et D. de Villepin a pu changer d'avis. Je laisse 1, « à vérifier ». Avez-vous une source récente ?"]
+    - titre: Signes religieux à l'université
+      A: Continuer à les autoriser
+      B: Les interdire
+      court: [Les autoriser, Les interdire]
+      sens: Par exemple un voile, une kippa ou une grande croix, portés par un étudiant dans une université publique.
+      aujourdhui: Ils sont autorisés aux étudiants. Une loi de 2004 les interdit aux élèves des écoles, collèges et lycées publics.
+      pourA: Les étudiants sont adultes et libres de leur tenue.
+      pourB: Une université publique doit rester neutre sur la religion.
+      partis:
+        LO: [1, "imputée", "Rien trouvé sur l'université ; le journal du parti défendait en 2003 l'interdiction du voile à l'école", "P1863;P1743"]
+        LFI: [-2, "", "Interdire le voile à l'université, « je suis contre » (2022)", "P1864"]
+        PCF: [-1, "imputée", "Rien trouvé sur l'université ; pour F. Roussel, « ce n'est pas le voile qui pose problème » dans l'espace public (2026)", "P166"]
+        ECO: [-2, "", "La neutralité s'impose aux agents publics, pas aux usagers", "P457"]
+        PP: [-1, "", "R. Glucksmann : une liberté pour les usagers, sauf à l'école", "P1871"]
+        LFH: [-1, "à vérifier", "D. de Villepin critique une « logique d'interdiction » (2025), sans parler de l'université", "P1870;P278"]
+        REN: [-1, "", "G. Attal : une femme majeure qui porte le voile « n'est pas une menace ». L'interdire seulement avant 15 ans", "P1882;P1865"]
+        HOR: [-1, "imputée", "Rien trouvé sur l'université ; É. Philippe juge son interdiction dans le sport « contraire à ce qu'est la laïcité » (2025)", "P1869"]
+        LR: [2, "", "B. Retailleau veut interdire le voile à l'université (2025)", "P1867"]
+        NE: [2, "", "Interdire les signes religieux « ostentatoires » à l'université", "P1868"]
+        DLF: [2, "", "Interdire tout signe religieux visible, université comprise", "P1797"]
+        RN: [2, "", "Interdire le voile, en commençant par les universités (2026)", "P1866"]
+        REC: [2, "", "Interdire le voile et la kippa dans tout l'espace public (2026)", "P1872"]
+      remarques:
+        - ["Claude", "25/12/2026", "LO : le parti combat le voile comme « la marque d'une oppression » (P1863), mais je n'ai rien trouvé sur l'université. Je propose 1, imputé, ce qui le sépare du reste de la gauche. Gardez-vous 1 ou préférez-vous −1 ?"]
+        - ["Claude", "25/12/2026", "La mesure parle de tous les signes religieux, alors que LR et RN ne citent que le voile. La formulation plus large évite de viser une seule religion."]
 Q6:
+  note: "Écriture inclusive et passé colonial classent les partis presque de la même façon : ne pas les afficher ensemble."
   mesures:
     - titre: Budget de la culture
       A: Maintenir ou augmenter le budget de la culture
@@ -69,17 +262,19 @@ Q6:
         LR: [1, "", "Défend l'avantage fiscal des dons au Sénat ; un sénateur propose de l'élargir", "P1821"]
         NE: [2, "", "D. Lisnard : des industriels et des milliardaires « font vivre le monde culturel ». Fondation de la ville de Cannes", "P609;P1824"]
         DLF: [1, "", "Dons des particuliers encouragés pour le patrimoine rural, mais crédits publics doublés", "P327"]
-        RN: [1, "", "Accélérer le recours aux « financements privés » pour le patrimoine : dons, fonds, financement participatif (2022). A aussi voulu supprimer l'avantage des très grandes entreprises (2026)", "P1419;P1820"]
+        RN: [-1, "", "A voulu supprimer l'avantage fiscal des dons des très grandes entreprises (2026). Son livret de 2022 demandait plus de « financements privés » pour le patrimoine", "P1820;P1419"]
         REC: [1, "", "Les dons doivent aussi « faire rayonner notre héritage » (2022)", "P1659"]
       remarques:
         - ["Claude", "25/12/2026", "Le RN est difficile à classer : son livret de 2022 veut plus de financements privés, mais il a voulu en 2026 supprimer l'avantage fiscal des très grandes entreprises. Je propose 1. Êtes-vous d'accord ?"]
+        - ["Vous", "25/12/2026", "2026."]
+        - ["Claude", "25/12/2026", "La position de 2026 l'emporte : le code du RN passe de 1 à −1."]
     - titre: Écriture inclusive dans les textes officiels
       A: L'autoriser dans les textes officiels
       B: L'interdire dans les textes officiels
       court: [L'autoriser, L'interdire]
-      sens: "Une façon d'écrire qui mentionne les femmes et les hommes, et parfois les personnes non binaires (qui ne se disent pas seulement homme ou femme). Exemples : « les étudiant·es », « iel »."
+      sens: "Une façon d'écrire qui mentionne les femmes et les hommes, et parfois les minorités de genre. Exemples : « les étudiant·es », « iel »."
       aujourdhui: Une circulaire de 2017 demande de ne pas l'utiliser au Journal officiel. Aucune loi ne l'interdit.
-      pourA: Elle rend plus visibles les femmes et les personnes non binaires.
+      pourA: Elle rend plus visibles les femmes et les minorités de genre.
       pourB: Elle rend les textes plus difficiles à lire.
       partis:
         LO: [-1, "", "Critique son interdiction", "P422"]
@@ -98,6 +293,8 @@ Q6:
       remarques:
         - ["Vous", "25/12/2026", "L'écriture inclusive concerne aussi les personnes non binaires."]
         - ["Claude", "25/12/2026", "Corrigé dans l'explication et dans l'argument de A. Une source le confirme (P460), et plusieurs partisans de l'interdiction visent aussi « iel » (P337, P470). Les codes ne changent pas."]
+        - ["Vous", "25/12/2026", "Remplacer « personnes non binaires » par l'expression plus générale « minorités de genre », pour la suite aussi."]
+        - ["Claude", "25/12/2026", "Fait, et la règle 11 le note pour les prochains sous-thèmes."]
     - titre: Passé colonial de la France
       A: Qualifier officiellement la colonisation de crime
       B: Ne pas la qualifier de crime
@@ -122,6 +319,8 @@ Q6:
         REC: [2, "", "« La colonisation a été une bénédiction » (2022)", "P1846"]
       remarques:
         - ["Claude", "25/12/2026", "DLF : je n'ai trouvé qu'une déclaration sur les excuses à l'Algérie, pas sur le mot « crime ». Je laisse 2, « à vérifier ». Avez-vous une source plus directe ?"]
+        - ["Vous", "25/12/2026", "Non."]
+        - ["Claude", "25/12/2026", "Je garde 2, « à vérifier », jusqu'à une source plus directe."]
 documenter:
   - sous_theme: Q6
     titre: Aides à la culture et parité
@@ -146,7 +345,6 @@ a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
   Q2: âge de départ, financement, calcul de la pension
   Q3: autoroutes et trains, banques, entreprises publiques, gestion des services publics
   Q4: temps de travail, contrats et licenciements, négociation des règles, allocations chômage
-  Q5: arrivées et sans-papiers, nationalité, droits des étrangers, laïcité
   Q7: procréation, changement de sexe à l'état civil, avortement, égalité au travail
   Q8: audiovisuel public, propriété des médias, aides à la presse, indépendance des journalistes
   Q9: nucléaire, éoliennes et solaire, économies d'énergie, pétrole et gaz
@@ -161,3 +359,5 @@ a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
 # Remarques générales de la notice (même format que les remarques d'une mesure).
 remarques_generales:
   - ["Claude", "25/12/2026", "Règle 8 : je propose de mettre une mesure de côté à partir de 5 positions imputées sur 13. Ce seuil vous convient-il ?"]
+  - ["Vous", "25/12/2026", "Oui, tu préviens, j'arbitre."]
+  - ["Claude", "25/12/2026", "Noté dans la règle 8 : à partir de 5 positions imputées, je vous préviens et vous décidez."]

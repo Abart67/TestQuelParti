@@ -16,7 +16,7 @@ RACINE = Path(__file__).resolve().parent.parent
 ALT = RACINE / "donnees_alt"
 SORTIE = RACINE / "notice" / "notice_v3.odt"
 SIGLES = "LO LFI PCF ECO PP LFH REN HOR LR NE DLF RN REC".split()
-AFFICHEES, VIVIER, SEUIL = 4, 6, 4  # mesures par sous-thème, taille visée, imputations admises
+AFFICHEES, VIVIER, SEUIL = 4, 6, 5  # mesures par sous-thème, taille visée, imputations qui déclenchent l'alerte
 
 INTRO = """
 # Mode d'emploi
@@ -72,8 +72,8 @@ ambiguë ou indirecte. Les numéros P renvoient à `donnees/sources.csv`.
 5. Celui qui veut garder la situation actuelle sait où répondre.
 6. Aucun parti ne tombe du mauvais côté pour une question de vocabulaire.
 7. Au moins deux partis défendent chaque position.
-8. Au-delà de {seuil} positions imputées sur 13, la mesure passe dans « Mesures à documenter ».
-   *(Seuil proposé, à valider.)*
+8. À partir de {seuil} positions imputées sur 13, Claude prévient et vous décidez : garder la mesure ou
+   la placer dans « Mesures à documenter ».
 9. Le code repose sur le sujet exact de la mesure. Par exemple, condamner l'esclavage ne dit rien de la
    position d'un parti sur la colonisation.
 10. **Neutralité axiologique.** Le questionnaire ne porte aucun jugement de valeur, et les deux
@@ -81,6 +81,7 @@ ambiguë ou indirecte. Les numéros P renvoient à `donnees/sources.csv`.
     connoté reste possible si l'autre position a un mot de même poids. Trois contrôles : les verbes sont
     du même type ; une raison est donnée des deux côtés ou d'aucun ; les arguments du (?) se répondent et
     sont attribués aux partisans de chaque position.
+11. **Vocabulaire.** Écrire « minorités de genre » plutôt que « personnes non binaires ».
 """
 
 
@@ -97,10 +98,11 @@ def controler(D, S):
     for q, d in D.items():
         for m in d["mesures"] if q.startswith("Q") else []:
             p = m["partis"]
-            assert list(p) == SIGLES, m["titre"]
+            assert list(p) == SIGLES and len(m["court"]) == 2, m["titre"]
             assert all(v[0] in (-2, -1, 1, 2) for v in p.values()), m["titre"]
             assert all(abs(v[0]) == 1 for v in p.values() if v[1] == "imputée"), m["titre"]
-            assert sum(v[1] == "imputée" for v in p.values()) <= SEUIL, m["titre"]
+            if (n := sum(v[1] == "imputée" for v in p.values())) >= SEUIL:
+                print(f"À ARBITRER : {q}, « {m['titre']} », {n} positions imputées sur {len(p)}")
             assert min(sum(v[0] < 0 for v in p.values()), sum(v[0] > 0 for v in p.values())) >= 2, m["titre"]
             assert all(i in S for v in p.values() for i in v[3].split(";")), m["titre"]
 
@@ -147,9 +149,8 @@ def markdown():
             if q["id"] in D:
                 ms = D[q["id"]]["mesures"]
                 L.append(f"*{len(ms)} mesures prêtes. Le répondant en voit {AFFICHEES}.*\n")
-                if q["id"] == "Q6":
-                    L.append("*Écriture inclusive et passé colonial classent les partis presque de la même "
-                             "façon : ne pas les afficher ensemble.*\n")
+                if D[q["id"]].get("note"):
+                    L.append(f"*{D[q['id']]['note']}*\n")
                 for n, m in enumerate(ms, 1):
                     L += mesure(f"{q['id']}.{n}", m, S)
             else:
