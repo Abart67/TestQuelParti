@@ -1,0 +1,152 @@
+# Vivier de mesures de la version alternative (version 3). La notice notice/notice_v3.odt en est générée
+# par scripts_alt/generer_notice_v3.py. Partis : [code, statut, motif, sources].
+# Code : -2 tout à fait A, -1 plutôt A, 1 plutôt B, 2 tout à fait B.
+# Statut : "" position sourcée ; "imputée" ; "à vérifier" (source ambiguë ou indirecte).
+Q6:
+  mesures:
+    - titre: Budget de la culture
+      A: Protéger ou augmenter le budget de la culture
+      B: Le réduire pour faire des économies
+      court: [Le protéger ou l'augmenter, Le réduire]
+      sens: L'argent de l'État pour les spectacles, les musées, les monuments et les artistes.
+      aujourdhui: Le projet de budget 2027 prévoit environ 3,6 milliards d'euros.
+      pourA: La culture doit être accessible partout et ne vit pas sans aide publique.
+      pourB: L'État doit faire des économies, y compris dans la culture.
+      partis:
+        LO: [-1, "", "Critique les coupes dans les budgets culturels locaux", "P428;P432"]
+        LFI: [-2, "", "Culture à 1 % du PIB", "P538"]
+        PCF: [-2, "", "Financements publics pérennes (2026) ; ministère à 1 % du PIB (2022)", "P532;P299"]
+        ECO: [-2, "", "1 % du budget de l'État, soit 1 milliard d'euros de plus", "P302"]
+        PP: [-2, "", "1 % du budget de l'État, d'après Culture 2027", "P1847"]
+        LFH: [-1, "", "Budget garanti, qui suit les prix", "P550"]
+        REN: [1, "", "Crédits annulés en 2024 ; avis défavorable à 100 millions d'euros de plus pour le spectacle vivant", "P512;P509"]
+        HOR: [1, "à vérifier", "Culture absente du programme. É. Philippe dit vouloir étendre au pays « seulement le financement de la culture » : sens à confirmer", "P1818;P273"]
+        LR: [2, "", "« Gros efforts » demandés à la culture", "P294;P1816"]
+        NE: [-1, "", "Économies à faire ailleurs que dans la culture", "P415;P417"]
+        DLF: [-1, "", "Crédits du patrimoine doublés, spectacle vivant soutenu", "P327;P328"]
+        RN: [2, "", "Suppression du Centre national du cinéma, pass Culture réduit", "P1829;P524"]
+        REC: [2, "", "Baisse des dépenses d'intervention de la Culture", "P260"]
+    - titre: "Argent public : la priorité"
+      A: Aider d'abord les artistes d'aujourd'hui
+      B: Restaurer d'abord les monuments
+      court: [Les artistes d'aujourd'hui, Les monuments]
+      sens: Quand l'argent manque, qui aider en premier ?
+      aujourdhui: L'État finance les deux.
+      pourA: Sans soutien, des artistes et de petites salles disparaissent.
+      pourB: Un monument perdu ne se remplace pas.
+      partis:
+        LO: [-1, "imputée", "Soutient les intermittents, critique les subventions au patrimoine religieux", "P1819;P435"]
+        LFI: [-2, "", "Régime des intermittents amélioré et étendu", "P538"]
+        PCF: [-1, "", "Liberté de création, revenus continus pour les artistes", "P532"]
+        ECO: [-2, "", "Régime des intermittents garanti, soutien à la création", "P302"]
+        PP: [-1, "", "Loi sur le statut des artistes-auteurs", "P535"]
+        LFH: [-2, "", "Revenu garanti de 1 000 euros par mois pour les artistes", "P449"]
+        REN: [1, "", "Seule mesure culture du programme : un fonds pour le patrimoine", "P503"]
+        HOR: [1, "", "Patrimoine « grande cause nationale », droit d'entrée à Notre-Dame", "P500;P501"]
+        LR: [1, "", "Priorité au patrimoine et au récit national", "P444"]
+        NE: [1, "", "Restauration des églises de Cannes, appel aux dons pour le patrimoine", "P1823;P1824"]
+        DLF: [2, "", "Crédits du patrimoine doublés, à 1 milliard d'euros par an", "P327"]
+        RN: [2, "", "1 milliard d'euros pour les monuments, service national du patrimoine (2022)", "P524;P444"]
+        REC: [2, "", "2 milliards d'euros sur cinq ans pour le patrimoine", "P260;P261"]
+    - titre: Entreprises qui donnent à la culture
+      A: Réduire leur baisse d'impôt
+      B: Garder ou augmenter leur baisse d'impôt
+      court: [Réduire leur baisse d'impôt, La garder ou l'augmenter]
+      sens: Une entreprise qui donne à un musée ou à un festival paie moins d'impôt.
+      aujourdhui: L'impôt baisse de 60 % du don, puis de 40 % au-delà de 2 millions d'euros.
+      pourA: C'est surtout l'État qui paie, sans choisir les projets.
+      pourB: Ces dons font vivre des lieux que l'État n'aide pas assez.
+      partis:
+        LO: [-1, "", "Critique la baisse d'impôt sur les dons des plus riches pour Notre-Dame", "P1822"]
+        LFI: [-2, "", "Supprimer les avantages fiscaux des dons", "P1815"]
+        PCF: [-1, "", "Amendement au Sénat : de 60 % à 50 %", "P1821"]
+        ECO: [-1, "imputée", "Déduit de ses positions sur l'impôt des grandes entreprises", "P302"]
+        PP: [-1, "imputée", "Déduit de son pacte culturel, qui redistribue les moyens entre territoires", "P1815"]
+        LFH: [1, "à vérifier", "Garde l'avantage, mais le réserve aux dons hors des métropoles et à la création", "P550;P1815"]
+        REN: [1, "", "Fondations et dons pour financer le patrimoine", "P503"]
+        HOR: [1, "", "Dons cités parmi les financements du patrimoine", "P500"]
+        LR: [2, "", "Contre la baisse de l'avantage, au Sénat", "P1821"]
+        NE: [2, "", "D. Lisnard : ce sont des industriels qui « font vivre le monde culturel »", "P609;P1824"]
+        DLF: [2, "à vérifier", "Nouvelle baisse d'impôt pour les dons au patrimoine rural ; la source ne parle pas des entreprises", "P327"]
+        RN: [-1, "", "Supprimer l'avantage pour les entreprises de plus d'un milliard d'euros de chiffre d'affaires", "P1820"]
+        REC: [1, "", "Les dons doivent « faire rayonner notre héritage » (2022)", "P1659"]
+    - titre: Écriture inclusive dans les textes officiels
+      A: L'autoriser dans les textes officiels
+      B: L'interdire dans les textes officiels
+      court: [L'autoriser, L'interdire]
+      sens: Une façon d'écrire qui montre les deux genres, par exemple « les étudiant·es ».
+      aujourdhui: Une circulaire de 2017 demande de ne pas l'utiliser au Journal officiel. Aucune loi ne l'interdit.
+      pourA: Elle rend les femmes plus visibles.
+      pourB: Elle rend les textes plus difficiles à lire.
+      partis:
+        LO: [-1, "", "Critique son interdiction", "P422"]
+        LFI: [-2, "", "Amendement contre son interdiction", "P338"]
+        PCF: [-1, "", "F. Roussel la défendait en 2022", "P398"]
+        ECO: [-2, "", "« Favorables à l'usage de l'écriture inclusive »", "P460;P461"]
+        PP: [-1, "imputée", "Rien trouvé ; déduit de ses positions de société", "P535"]
+        LFH: [-1, "imputée", "Rien trouvé ; déduit de ses positions de société", "P550"]
+        REN: [1, "", "Écartée des documents officiels, mais sans loi", "P513;P515;P340"]
+        HOR: [1, "", "Circulaire de 2017 signée par É. Philippe, alors Premier ministre", "P349;P502"]
+        LR: [2, "", "Proposition de loi pour l'interdire (2026)", "P345;P470"]
+        NE: [2, "", "D. Lisnard : elle « exclut de la langue française »", "P1827"]
+        DLF: [2, "", "L'interdire", "P327"]
+        RN: [2, "", "Proposition de loi pour l'interdire (2023)", "P337"]
+        REC: [2, "", "Interdiction à faire respecter jusque dans l'enseignement supérieur (2022)", "P260;P1659"]
+    - titre: Passé colonial de la France
+      A: Reconnaître officiellement la colonisation comme un crime
+      B: Refuser de la qualifier de crime
+      court: [Le reconnaître comme un crime, Refuser ce mot]
+      sens: Que doit dire l'État français sur la colonisation ?
+      aujourdhui: Une loi de 2001 reconnaît la traite et l'esclavage comme crimes contre l'humanité. Elle ne porte pas sur toute la colonisation.
+      pourA: Reconnaître les faits est une question de justice et de vérité.
+      pourB: Ce mot ne résume pas toute cette histoire.
+      partis:
+        LO: [-2, "", "Range les conquêtes coloniales parmi « les plus horribles massacres »", "P1836;P1837"]
+        LFI: [-2, "", "« La colonisation est un crime »", "P1835"]
+        PCF: [-2, "", "« Réparer les crimes du colonialisme »", "P532"]
+        ECO: [-2, "", "« Reconnaissance officielle des crimes et des complicités »", "P457"]
+        PP: [-1, "", "Politique de mémoire commune, sans le mot « crime » dans les textes lus", "P535"]
+        LFH: [-1, "", "« Le temps de la reconnaissance du passé colonial est venu »", "P451;P413"]
+        REN: [1, "", "Refuse la « rente mémorielle », mais 11 députés ont voté la loi sur les réparations de l'esclavage", "P507;P1838"]
+        HOR: [1, "", "La colonisation « comporte des crimes », mais « n'est pas un crime » (2025, 2026)", "P492;P494"]
+        LR: [2, "", "Contre la « repentance perpétuelle »", "P1843"]
+        NE: [2, "", "« Je m'en fous », interrogé sur le 17 octobre 1961", "P438"]
+        DLF: [2, "à vérifier", "« Je ne suis pas responsable des esclavagistes » ; la source porte sur l'esclavage", "P1844"]
+        RN: [2, "", "M. Le Pen a condamné l'emploi du mot « crime » (2017)", "P1845"]
+        REC: [2, "", "« La colonisation a été une bénédiction » (2022)", "P1846"]
+documenter:
+  - sous_theme: Q6
+    titre: Aides à la culture et parité
+    A: Donner moins d'aides aux projets sans parité
+    B: Ne pas tenir compte de la parité
+    raison: 8 positions sur 13 sont imputées.
+    contexte: "À partir du 1er janvier 2027, un film avec trop peu de femmes aux postes clés recevra 10 % d'aide automatique en moins (P1833)."
+    connus: "ECO : aides liées à la parité (P302). LFI : parité obligatoire dans les institutions et les associations (P1841). HOR : une députée favorable à réserver aux femmes artistes une partie du budget existant (P1840). NE : suppression des quotas (P290). RN : contre la « discrimination positive » dans les établissements culturels, sans parler précisément de la parité (P1828)."
+    manquants: "LO, PCF, PP, LFH, REN, LR, DLF, REC"
+    chercher: "Déclarations sur la baisse d'aide décidée en 2026 ; votes sur l'égalité entre femmes et hommes dans la culture ; programmes culture attendus en 2027."
+  - sous_theme: Q6
+    titre: Entrée des musées
+    A: La rendre gratuite pour tous
+    B: Garder des entrées payantes
+    raison: Seuls deux partis ont une position documentée.
+    contexte: "Mesure écartée du premier vivier ; libellés à relire."
+    connus: "LFI : gratuité de tous les musées. DLF : gratuité le dimanche (P1831)."
+    manquants: "LO, PCF, ECO, PP, LFH, REN, HOR, LR, NE, RN, REC"
+    chercher: "Programmes culture et déclarations sur le prix d'entrée des musées nationaux."
+a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
+  Q1: grandes fortunes et héritages, impôts des entreprises, impôt sur le revenu, TVA
+  Q2: âge de départ, financement, calcul de la pension
+  Q3: autoroutes et trains, banques, entreprises publiques, gestion des services publics
+  Q4: temps de travail, contrats et licenciements, négociation des règles, allocations chômage
+  Q5: arrivées et sans-papiers, nationalité, droits des étrangers, laïcité
+  Q7: procréation, changement de sexe à l'état civil, avortement, égalité au travail
+  Q8: audiovisuel public, propriété des médias, aides à la presse, indépendance des journalistes
+  Q9: nucléaire, éoliennes et solaire, économies d'énergie, pétrole et gaz
+  Q10: objectifs climatiques, pesticides, avion et voiture, coût pour les ménages, qui paie
+  Q11: petits délits, sévérité des peines, sortie de prison, places de prison, mineurs
+  Q12: organisation de la police, usage des armes, surveillance
+  Q13: procureurs, Conseil constitutionnel et Cour européenne, statut des juges, lois d'exception
+  Q14: OTAN, défense européenne, budget de l'armée, Ukraine
+  Q15: pouvoirs de l'Union, loi française ou règle européenne, votes entre pays, contribution française
+  Q16: uniforme et discipline, groupes de niveau, écoles privées, contenu des cours
+  Q17: accords signés, nouveaux accords, taxes sur les importations, commerce mondial

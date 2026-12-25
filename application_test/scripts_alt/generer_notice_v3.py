@@ -1,0 +1,160 @@
+"""Génère notice/notice_v3.odt (modèle « une mesure, deux positions ») depuis donnees_alt/mesures_v3.yaml.
+
+Le .odt est ensuite le document de correction de l'utilisateur : refus de l'écraser sans --force.
+Usage, depuis application_test/ : python3 scripts_alt/generer_notice_v3.py [--force]
+"""
+import csv
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import yaml
+
+RACINE = Path(__file__).resolve().parent.parent
+ALT = RACINE / "donnees_alt"
+SORTIE = RACINE / "notice" / "notice_v3.odt"
+SIGLES = "LO LFI PCF ECO PP LFH REN HOR LR NE DLF RN REC".split()
+AFFICHEES, VIVIER, SEUIL = 4, 6, 4  # mesures par sous-thème, taille visée, imputations admises
+
+INTRO = """
+# Mode d'emploi
+
+Cette notice décrit le nouveau questionnaire : une mesure, deux positions opposées, quatre réponses
+possibles. Elle s'ajoute aux deux notices précédentes, qui ne changent pas.
+
+**Pour proposer une modification :** corrigez directement ce document, de préférence avec le suivi des
+modifications (menu Édition, Suivi des modifications, Enregistrer), puis renvoyez-le. Vos changements
+seront reportés dans les fichiers du projet, avec la liste de ce qui a été repris.
+
+Vous pouvez tout modifier : le titre d'une mesure, ses deux positions, l'explication, le code d'un
+parti ou son motif. Pour ajouter une mesure, écrivez son titre et ses deux positions.
+
+# Le modèle en bref
+
+|  | Nombre |
+|:-----------------------------------------------|-------:|
+| Sous-thèmes | {st} |
+| Mesures affichées par sous-thème | {aff} |
+| **Réponses demandées au répondant** | **{rep}** |
+| Positions à lire (deux par mesure) | {pos} |
+| Mesures visées dans la réserve (six par sous-thème) | {viv} |
+| Mesures prêtes à ce jour | {pret} |
+| Mesures à documenter | {doc} |
+
+**Réponses et codes.** Le répondant choisit : tout à fait A (−2), plutôt A (−1), plutôt B (1),
+tout à fait B (2). Les partis reçoivent les mêmes codes, qu'il ne voit pas.
+
+**Calcul.** Le score d'un axe est la moyenne de toutes ses questions, ramenée entre −1 et 1 d'après les
+partis les plus extrêmes. Le classement par sous-thème sert seulement à décrire. La clause
+« position révolutionnaire » peut s'appliquer à LO, question par question ; elle ne l'est pas ici.
+
+**Lecture des codes.** ±2 : mesure forte ou rejet net. ±1 : position nuancée, partielle ou imputée.
+*Imputée* : aucune source directe, position déduite. *À vérifier* : une source existe, mais elle est
+ambiguë ou indirecte. Les numéros P renvoient à `donnees/sources.csv`.
+
+# Règles de rédaction d'une mesure
+
+1. Choisir A oblige à refuser B.
+2. Une mesure ne contient qu'une seule idée.
+3. A et B sont deux actions concrètes, pas un but face à un moyen.
+4. Chaque camp accepterait la phrase qui décrit sa position.
+5. Celui qui veut garder la situation actuelle sait où répondre.
+6. Aucun parti ne tombe du mauvais côté pour une question de vocabulaire.
+7. Au moins deux partis défendent chaque position.
+8. Au-delà de {seuil} positions imputées sur 13, la mesure passe dans « Mesures à documenter ».
+   *(Seuil proposé, à valider.)*
+"""
+
+
+def sources():
+    with open(RACINE / "donnees" / "sources.csv", encoding="utf-8-sig") as f:
+        return {r["id"]: r["url"] for r in csv.DictReader(f)}
+
+
+def signe(n):
+    return str(n).replace("-", "−")
+
+
+def controler(D, S):
+    for q, d in D.items():
+        for m in d["mesures"] if q.startswith("Q") else []:
+            p = m["partis"]
+            assert list(p) == SIGLES, m["titre"]
+            assert all(v[0] in (-2, -1, 1, 2) for v in p.values()), m["titre"]
+            assert all(abs(v[0]) == 1 for v in p.values() if v[1] == "imputée"), m["titre"]
+            assert sum(v[1] == "imputée" for v in p.values()) <= SEUIL, m["titre"]
+            assert min(sum(v[0] < 0 for v in p.values()), sum(v[0] > 0 for v in p.values())) >= 2, m["titre"]
+            assert all(i in S for v in p.values() for i in v[3].split(";")), m["titre"]
+
+
+def liens(t, S):
+    return re.sub(r"P\d{3,}", lambda m: f"[{m[0]}]({S[m[0]]})" if S.get(m[0]) else m[0], t)
+
+
+def mesure(n, m, S):
+    L = [f"\n### {n}. {m['titre']}\n", f"**Position A :** {m['A']}\n", f"**Position B :** {m['B']}\n",
+         f"*Version courte pour le téléphone :* {m['court'][0]} / {m['court'][1]}\n",
+         "**Texte du bouton (?)**\n", f"- Ce que cela veut dire : {m['sens']}",
+         f"- Aujourd'hui : {m['aujourdhui']}", f"- Pour A : {m['pourA']}", f"- Pour B : {m['pourB']}\n",
+         "**Position des partis**\n", "| Parti | Code | Motif | Sources |",
+         "|:------|:----:|:--------------------------------------------------|:------------|"]
+    for p, (c, statut, motif, src) in m["partis"].items():
+        s = f"*({statut})* " if statut else ""
+        L.append(f"| {p} | {signe(c)} | {s}{motif} | {liens(src.replace(';', ', '), S)} |")
+    return L + [""]
+
+
+def markdown():
+    S = sources()
+    D = yaml.safe_load((ALT / "mesures_v3.yaml").read_text(encoding="utf-8"))
+    controler(D, S)
+    qy = yaml.safe_load((RACINE / "donnees" / "questions.yaml").read_text(encoding="utf-8"))
+    nom = {q["id"]: q["titre"] for q in qy["questions"]}
+    pret = sum(len(d["mesures"]) for q, d in D.items() if q.startswith("Q"))
+    st = len(nom)
+    L = ["---", 'title: "Cartographie politique : notice du nouveau questionnaire (version 3)"', "lang: fr-FR",
+         "toc-title: Table des matières", "---",
+         INTRO.format(st=st, aff=AFFICHEES, rep=st * AFFICHEES, pos=2 * st * AFFICHEES, viv=st * VIVIER,
+                      pret=pret, doc=len(D["documenter"]), seuil=SEUIL)]
+    for t in qy["themes"]:
+        L.append(f"\n# {t['nom']}\n")
+        for q in [q for q in qy["questions"] if q["theme"] == t["id"]]:
+            L.append(f"\n## {q['id']}. {q['titre']}\n")
+            if q["id"] in D:
+                ms = D[q["id"]]["mesures"]
+                L.append(f"*{len(ms)} mesures prêtes. Le répondant en voit {AFFICHEES}.*\n")
+                if q["id"] == "Q6":
+                    L.append("*Écriture inclusive et passé colonial classent les partis presque de la même "
+                             "façon : ne pas les afficher ensemble.*\n")
+                for n, m in enumerate(ms, 1):
+                    L += mesure(f"{q['id']}.{n}", m, S)
+            else:
+                L.append(f"*À rédiger.* Sujets de départ, repris de l'ancienne version : {D['a_rediger'][q['id']]}.\n")
+    L.append("\n# Mesures à documenter\n")
+    L.append("Ces mesures ne sont pas posées au répondant. Elles reviendront dans le questionnaire quand "
+             "assez de partis auront une position connue.\n")
+    for m in D["documenter"]:
+        L += [f"\n## {m['titre']} ({nom[m['sous_theme']]})\n", f"**Position A :** {m['A']}\n",
+              f"**Position B :** {m['B']}\n", f"**Pourquoi elle attend :** {m['raison']}\n",
+              f"**Contexte :** {liens(m['contexte'], S)}\n", f"**Déjà connu :** {liens(m['connus'], S)}\n",
+              f"**Positions à trouver :** {m['manquants']}\n", f"**Où chercher :** {m['chercher']}\n"]
+    return "\n".join(L)
+
+
+def main():
+    if SORTIE.exists() and "--force" not in sys.argv:
+        print(f"{SORTIE} existe déjà (il contient peut-être vos corrections) : --force pour l'écraser.")
+        return 1
+    with tempfile.TemporaryDirectory() as tmp:
+        md = Path(tmp) / "n.md"
+        md.write_text(markdown(), encoding="utf-8")
+        subprocess.run(["pandoc", str(md), "--toc", "--toc-depth=2", "-s", "-o", str(SORTIE)], check=True)
+    subprocess.run([sys.executable, str(Path(__file__).with_name("remplir_table.py")), str(SORTIE)], check=True)
+    print(SORTIE)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -23,3 +23,8 @@ restent celles de `positions.csv`.
 - `questions_alt.txt` : propositions des 68 questions à 4 options, avec les partis placés sur chaque
   option (à valider). `scripts_alt/controler_questions.py` en contrôle la forme et écrit
   `positions_alt.csv` (codes −2, −1, +1, +2) et `../notice/propositions_questions.odt`.
+
+- `mesures_v3.yaml` : version 3, une mesure et deux positions opposées (codes −2, −1, 1, 2) : libellés,
+  texte du bouton (?), codes des partis avec motif et sources, et mesures à documenter.
+  `scripts_alt/generer_notice_v3.py` le contrôle et écrit `../notice/notice_v3.odt`, document dans
+  lequel l'utilisateur propose ses corrections (refus de l'écraser sans `--force`).
