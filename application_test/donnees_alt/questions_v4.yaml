@@ -334,7 +334,7 @@ Q4:
       ECO: [B, '', "Annuler les mesures des lois travail de 2016 et 2017 jugées régressives", P457;P984]
       PP: [B, '', "« Former plutôt que licencier » ; rembourser les aides en cas de délocalisation", P400;P226;P88]
       LFH: [C, à vérifier, "Veut « compléter » le droit du travail existant ; un juge professionnel aux prud'hommes ; rien sur le licenciement lui-même", P60;P1453]
-      REN: [D, à vérifier, "Nouveau Code du travail en « un petit nombre de grands principes » (2026) ; a voté les ordonnances de 2017 ; rien de précis sur le licenciement", P518;P1769;P2066]
+      REN: [C, '', "A voté les règles de 2017, au moins maintenues (arbitrage du 26 décembre 2026) ; son nouveau Code du travail ne dit rien du licenciement", P2066;P518;P1769]
       HOR: [C, '', "Un droit « léger » et « simple », mais garder « des garanties » (16 décembre 2026) ; auteur des règles de 2017, aucune mesure nouvelle sur le licenciement", P2074;P1775]
       LR: [D, '', "Code du travail réduit à 50 principes ; rôle du juge limité", P1625;P1505;P296]
       NE: [D, '', "Contrat unique à la place du CDI et du CDD, indemnités progressives ; un motif de licenciement reste exigé", P1789;P2077;P55]
@@ -363,13 +363,12 @@ Q4:
       HOR: [C, '', "Auteur des règles actuelles (2017) et veut garder « des garanties » (16 décembre 2026) ; n'élargit l'accord d'entreprise que pour la durée du travail", P2074;P71;P1777]
       LR: [D, '', "50 principes ; « l'accord d'entreprise fait le reste »", P1625]
       NE: [D, '', "Confier l'essentiel des règles aux branches et surtout aux entreprises", P1725;P1789]
-      DLF: [C, imputée, "Rien trouvé dans la base ; déduit de ses positions sur les 35 heures et le licenciement", P573;P272]
-      RN: [C, imputée, "« Le Code du travail n'est pas la priorité » (2017) ; assouplissements par la branche (J. Bardella, 2024)", P1800]
+      DLF: [C, imputée, "Contre les ordonnances en 2017, mais son projet de 2026 ne propose pas de revenir dessus", P2078;P2066;P78]
+      RN: [C, imputée, "Contre la loi Travail en 2017, mais ne propose plus de revenir dessus (2022, 2024, 2026) ; assouplissements par la branche (J. Bardella)", P102;P80;P1802;P1800]
       REC: [C, imputée, "Contre la réforme de 2017 ; ne change que le seuil de consultation des salariés (2022)", P262;P260]
     remarques:
     - "REN passe en D : la réécriture du Code du travail annoncée le 30 avril 2026 est postérieure au classement d'origine (C)."
-    - "À arbitrer : RN passerait en B (« la loi et l'accord de branche doivent prévaloir », 2017 ; assouplir les 35 heures par la branche, 2024 ; respect des accords entre syndicats et patronat, 2026). Sources : P102, P91, P1800, P2071."
-    - "À arbitrer : DLF passerait en B, à vérifier (contre la priorité des accords d'entreprise « sur les accords de branche et sur la loi », 2017). Sources : P2078, P2066."
+    - "Arbitrage du 26 décembre 2026 : RN et DLF restent en C. Le repère est la loi actuelle, que ni l'un ni l'autre ne propose de défaire."
   - id: Q4.4
     indicateur: Assurance chômage
     question: "Comment indemniser les personnes au chômage ?"
