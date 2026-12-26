@@ -59,7 +59,7 @@ tout à fait B (2). Les partis reçoivent les mêmes codes, qu'il ne voit pas.
 partis les plus extrêmes. Le classement par sous-thème sert seulement à décrire. La clause
 « position révolutionnaire » peut s'appliquer à LO, question par question ; elle l'est ici
 pour l'immigration (elle change une seule réponse, les signes religieux à l'université), pour les écarts de
-salaire entre femmes et hommes et pour les six mesures sur les médias : code −2, comme les partis les plus à gauche.
+salaire entre femmes et hommes et pour les cinq mesures sur les médias : code −2, comme les partis les plus à gauche.
 
 **Lecture des codes.** ±2 : mesure forte ou rejet net. ±1 : position nuancée, partielle ou imputée.
 *Imputée* : aucune source directe, position déduite. *À vérifier* : une source existe, mais elle est

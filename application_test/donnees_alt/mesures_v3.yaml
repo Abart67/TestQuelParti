@@ -502,7 +502,7 @@ Q7:
         - ["Claude", "26/12/2026", "« Surtransposer », c'est ajouter des règles à celles que demande l'Union européenne. Le seuil de 50 salariés en est l'exemple cité par Marine Le Pen au débat du Medef du 27 août 2026."]
 
 Q8:
-  note: "Budget, choix du directeur et pouvoirs de l'Arcom classent les partis presque de la même façon : ne pas afficher les trois ensemble. LFI et ECO ont les mêmes réponses aux six mesures. Le choix du directeur de la rédaction compte quatre positions imputées, plus LO, codée par la clause : à vous d'arbitrer."
+  note: "LO, LFI et ECO ont les mêmes réponses aux cinq mesures. Le choix du directeur de la rédaction est passé dans « Mesures à documenter »."
   mesures:
     - titre: Statut de France Télévisions et de Radio France
       A: Garder France Télévisions et Radio France entièrement publiques
@@ -523,14 +523,15 @@ Q8:
         HOR: [-2, "", "É. Philippe opposé à la privatisation ; position répétée par son porte-parole en novembre 2026", "P128;P1977"]
         LR: [-1, "", "« S'y est toujours refusé » ; un seul pôle public et une chaîne de moins", "P15;P1978"]
         NE: [1, "", "Vendre France 2, mais garder deux grandes chaînes publiques", "P139;P1980;P415"]
-        DLF: [-1, "à vérifier", "« Sauver l'audiovisuel public », réduit à deux chaînes de télévision et deux radios ; sort des autres chaînes non précisé", "P327"]
+        DLF: [-1, "à vérifier", "« Sauver l'audiovisuel public », réduit à deux chaînes de télévision et deux radios ; sort des autres chaînes non précisé", "P327;P1981"]
         RN: [2, "", "Vendre l'essentiel, en gardant Arte, franceinfo et l'audiovisuel extérieur", "P1817;P1983;P1984"]
         REC: [2, "", "Privatiser le service public", "P128;P14;P1979"]
       remarques:
         - ["Vous", "26/12/2026", "LO, clause révolutionnaire."]
-        - ["Claude", "26/12/2026", "Appliqué aux six mesures de ce sous-thème : LO a −2 partout. Pour LO, sous le capitalisme, la liberté de la presse est « la liberté des capitalistes de posséder la presse » (P1743). Les codes restent à vérifier quand aucune source ne porte sur la mesure exacte."]
+        - ["Claude", "26/12/2026", "Appliqué à toutes les mesures de ce sous-thème : LO a −2 partout. Pour LO, sous le capitalisme, la liberté de la presse est « la liberté des capitalistes de posséder la presse » (P1743). Les codes restent à vérifier quand aucune source ne porte sur la mesure exacte."]
         - ["Claude", "26/12/2026", "NE a 1 et non 2 : le parti veut vendre France 2, mais écrit que « notre pays doit absolument conserver un audiovisuel public » (P415)."]
         - ["Claude", "26/12/2026", "DLF réduit fortement le nombre de chaînes, sans dire si les autres seraient fermées ou vendues. Si elles sont vendues, le code passe à 1."]
+        - ["Claude", "26/12/2026", "REN garde −2 d'après le programme de G. Attal. Des députés du groupe, avec G. Kasbarian, ont pourtant proposé en octobre 2026 d'ouvrir au privé tout ce qui n'est pas l'information (P1981)."]
     - titre: Budget de l'audiovisuel public
       A: Maintenir ou augmenter le budget public de France Télévisions et de Radio France
       B: Baisser le budget public de France Télévisions et de Radio France
@@ -546,15 +547,16 @@ Q8:
         ECO: [-2, "", "Contribution dédiée proposée au Sénat en novembre 2026", "P457;P1975"]
         PP: [-1, "", "Budget fixé sur cinq ans, sans montant ; le PS demande 230 millions d'euros de plus par an", "P88;P1977"]
         LFH: [-2, "", "Lui réserver chaque année 4 % de l'impôt sur le revenu", "P1766"]
-        REN: [1, "", "Baisse d'environ 80 millions d'euros préparée en 2024 par le gouvernement Attal", "P518"]
+        REN: [1, "à vérifier", "Baisse d'environ 80 millions d'euros préparée en 2024 par le gouvernement Attal ; en octobre 2026, un député REN propose une forte baisse, un autre une hausse", "P518;P1981;P1998"]
         HOR: [1, "", "Contre un financement « sans limites » (novembre 2026) ; 190 millions d'euros d'économies demandés en 2018 par É. Philippe", "P1977;P1995"]
         LR: [2, "", "« Gros efforts » demandés ; baisse de 47 millions d'euros pour France Télévisions votée au Sénat", "P296;P1816;P1970"]
         NE: [2, "", "Moins de chaînes et des missions recentrées", "P139;P291"]
-        DLF: [2, "", "Diviser le budget par deux, de 4 à 2 milliards d'euros", "P327"]
+        DLF: [2, "", "Diviser le budget par deux, de 4 à 2 milliards d'euros ; en 2025, proposait un « chèque média » à la place du financement direct", "P327;P1981;P1997"]
         RN: [2, "", "Baisse de plus de 90 % après la privatisation", "P1817"]
         REC: [2, "", "Privatiser le service public", "P128;P14"]
       remarques:
         - ["Claude", "26/12/2026", "REN et HOR ont 1 : ils défendent un audiovisuel public fort, mais ont baissé son budget au gouvernement. É. Philippe doit encore présenter son programme sur les médias."]
+        - ["Claude", "26/12/2026", "REN est à vérifier : en octobre 2026, G. Kasbarian propose de retirer 2,2 milliards d'euros à France Télévisions, et D. Masséglia fait adopter en commission une hausse de 47 millions (P1981, P1998). Le programme de G. Attal ne dit rien du financement."]
     - titre: Propriété des médias
       A: Limiter davantage le nombre de médias qu'un même groupe peut posséder
       B: Ne pas ajouter de limites au nombre de médias qu'un même groupe peut posséder
@@ -598,35 +600,11 @@ Q8:
         HOR: [-1, "", "É. Philippe veut « trouver des financements »", "P1976"]
         LR: [-1, "", "Ne propose pas de baisse devant les éditeurs de presse en octobre 2026", "P1976"]
         NE: [1, "imputée", "Veut supprimer les aides publiques aux entreprises", "P1994"]
-        DLF: [1, "imputée", "Rien trouvé ; déduit de la forte baisse demandée à l'audiovisuel public", "P327"]
+        DLF: [1, "imputée", "Rien trouvé sur ces aides ; déduit de la forte baisse demandée à l'audiovisuel public", "P327"]
         RN: [2, "", "60 millions d'euros de moins en 2028, 180 millions en 2031", "P1817;P1971"]
         REC: [2, "", "Supprimer les subventions à la presse", "P117;P295"]
       remarques:
         - ["Claude", "26/12/2026", "REN et LR : selon l'AFP, le RN a été « le seul à suggérer une baisse de ces aides » (P1976). Je leur donne donc −1, sans citation directe de leur candidat."]
-    - titre: Choix du directeur de la rédaction
-      A: Permettre aux journalistes de refuser, par un vote, le directeur choisi par le propriétaire
-      B: Laisser le propriétaire du média choisir seul le directeur
-      court: ["Vote des journalistes", "Choix du propriétaire"]
-      sens: "Le directeur de la rédaction décide des sujets traités et dirige les journalistes."
-      aujourdhui: "Le propriétaire choisit. Certains journaux prévoient un vote dans leurs propres règles. En octobre 2024, le Sénat a refusé d'inscrire ce vote dans la loi."
-      pourA: "Une rédaction doit être protégée des pressions de son propriétaire."
-      pourB: "Celui qui finance un média et en répond doit pouvoir choisir qui le dirige."
-      partis:
-        LO: [-2, "à vérifier", "Clause révolutionnaire (−1 imputé sans elle) : dénonce le contrôle des rédactions par leurs propriétaires, sans mesure précise", "P1991;P1743"]
-        LFI: [-2, "", "Vote pour en commission en mars 2024 ; droit de veto défendu en octobre 2026", "P1966;P1976"]
-        PCF: [-2, "", "Droit de veto des rédactions", "P166;P767;P1967"]
-        ECO: [-2, "", "Droit d'agrément des journalistes", "P457;P1967"]
-        PP: [-2, "", "Vote des socialistes et apparentés pour, en mars et octobre 2024", "P1966;P1967"]
-        LFH: [-1, "imputée", "Veut limiter la concentration des médias ; rien sur ce vote", "P1766"]
-        REN: [1, "", "« Pas opposés par principe », mais votes contre en 2024", "P1966;P1967"]
-        HOR: [1, "", "« Majoritairement défavorables » en 2024", "P1966;P1967"]
-        LR: [2, "", "« Droits légitimes des propriétaires » ; votes contre en 2024", "P1966;P1967"]
-        NE: [1, "imputée", "Programme favorable à la liberté des entreprises ; rien sur ce vote", "P291"]
-        DLF: [1, "imputée", "Rien trouvé ; ses positions sur les médias se partagent entre les deux côtés", "P573;P327"]
-        RN: [2, "", "« Recul du droit à la propriété privée »", "P1966"]
-        REC: [1, "imputée", "Veut moins de contrôle public sur les médias ; rien sur ce vote", "P1982;P295"]
-      remarques:
-        - ["Claude", "26/12/2026", "Quatre positions sont imputées (LFH, NE, DLF et REC) et celle de LO vient de la clause révolutionnaire. Je propose de garder la mesure, car les huit autres partis ont voté ou écrit sur ce sujet précis. À vous d'arbitrer."]
     - titre: Pouvoirs de l'Arcom sur les chaînes
       A: Donner à l'Arcom plus de pouvoirs pour sanctionner les chaînes
       B: Ne pas donner à l'Arcom plus de pouvoirs pour sanctionner les chaînes
@@ -646,11 +624,12 @@ Q8:
         HOR: [1, "", "Vote contre en octobre 2024 ; É. Philippe opposé à l'interdiction de CNews", "P1967;P128"]
         LR: [2, "", "Vote contre en octobre 2024 ; refuse de retirer des fréquences aux chaînes privées", "P1967;P1979"]
         NE: [2, "", "« On préfère en France museler des chaînes privées »", "P1987;P1986"]
-        DLF: [2, "à vérifier", "« Il faut supprimer l'Arcom » (titre d'article, page non lue, sans date)", "P1985"]
+        DLF: [2, "", "« Supprimons l'Arcom » (février 2025), remplacée par une fondation dirigée par des téléspectateurs tirés au sort", "P1997;P1985"]
         RN: [2, "", "Limiter l'Arcom au contrôle des chaînes publiques", "P537;P1987"]
         REC: [2, "", "Supprimer l'Arcom", "P1982;P716;P295"]
       remarques:
-        - ["Claude", "26/12/2026", "Vouloir supprimer l'Arcom (DLF, REC) se range côté B, car la mesure porte sur des pouvoirs en plus. La citation de N. Dupont-Aignan vient d'un titre d'Europe 1 : je n'ai pas pu ouvrir la page ni trouver sa date."]
+        - ["Claude", "26/12/2026", "Vouloir supprimer l'Arcom (DLF, REC) se range côté B, car la mesure porte sur des pouvoirs en plus."]
+        - ["Claude", "26/12/2026", "DLF : le communiqué du 20 février 2025 que vous avez trouvé (P1997) confirme le code, qui n'est plus à vérifier. DLF reproche aussi à l'Arcom de ne pas savoir faire respecter les temps de parole, mais demande sa suppression, pas plus de pouvoirs."]
         - ["Claude", "26/12/2026", "Au Sénat, les votes HOR sont ceux du groupe Les Indépendants, qui réunit aussi d'autres partis."]
 documenter:
   - sous_theme: Q6
@@ -700,6 +679,17 @@ documenter:
     connus: "PP : congé parental plus égal (P1299). DLF : trois mois chacun et six à se répartir (P78). LR : congé ouvert « à l'un ou l'autre parent, selon leur choix » (P1605). REC : « laisser les deux parents se répartir librement le temps » (P1733)."
     manquants: "LO, PCF, ECO, LFH, REN, HOR, NE, RN ; LFI à relire"
     chercher: "Programmes famille ; débats sur le budget de la Sécurité sociale de 2026."
+  - sous_theme: Q8
+    titre: Choix du directeur de la rédaction
+    A: Permettre aux journalistes de refuser, par un vote, le directeur choisi par le propriétaire
+    B: Laisser le propriétaire du média choisir seul le directeur
+    raison: "Mesure retirée à votre demande : quatre positions imputées, et LO codée seulement par la clause."
+    contexte: "Le propriétaire choisit. Certains journaux prévoient un vote dans leurs propres règles. En octobre 2024, le Sénat a refusé d'inscrire ce vote dans la loi (P1967)."
+    connus: "LFI, PCF, ECO et PP : pour (−2 ; P1966, P1976, P166, P767, P457, P1967). REN : « pas opposés par principe », mais votes contre (1 ; P1966, P1967). HOR : « majoritairement défavorables » (1 ; P1966). LR : « droits légitimes des propriétaires » (2 ; P1966, P1967). RN : « recul du droit à la propriété privée » (2 ; P1966)."
+    manquants: "LO, LFH, NE, DLF, REC"
+    chercher: "Déclarations sur le vote des journalistes ou le « droit d'agrément » ; programmes sur les médias attendus en 2027."
+    remarques:
+      - ["Vous", "26/12/2026", "Enlever le choix du rédacteur."]
 a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
   Q1: grandes fortunes et héritages, impôts des entreprises, impôt sur le revenu, TVA
   Q2: âge de départ, financement, calcul de la pension
