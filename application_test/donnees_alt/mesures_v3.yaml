@@ -25,12 +25,12 @@ Q1:
         HOR: [2, "", "« Tout à fait contre » la taxe Zucman ; aucun nouvel impôt", "P1775;P1777;P1999"]
         LR: [2, "", "Juge la taxe Zucman « confiscatoire » ; vote contre", "P1405;P297;P1999"]
         NE: [2, "", "Supprimer l'impôt sur la fortune immobilière ; taxe Zucman, « illusion dangereuse »", "P617;P2013"]
-        DLF: [-1, "", "Rétablir un impôt sur les très grandes fortunes, déductible si l'argent est investi en France", "P2026;P78;R02"]
+        DLF: [-1, "à vérifier", "Impôt sur les très grandes fortunes, au programme le 10 octobre 2026 ; absent du livret et de la page du 15 décembre", "P2026;P1390;P78;P567"]
         RN: [1, "", "Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière ; vote contre la taxe Zucman", "P1800;P1405;P1999"]
         REC: [2, "", "Supprimer l'impôt sur la fortune immobilière ; contre la taxe Zucman", "R02;P1405"]
       remarques:
         - ["Claude", "26/12/2026", "PP a −1 : R. Glucksmann faisait de la taxe Zucman une condition en 2025 (P1405), puis propose en novembre 2026 une contribution d'une seule année (P1396)."]
-        - ["Claude", "26/12/2026", "DLF a −1, comme le centre gauche : son programme d'octobre 2026 rétablit un impôt sur les très grandes fortunes. Un comparateur lui attribue pourtant l'avis que l'impôt actuel est « un bon compromis » (P271) ; le programme prime."]
+        - ["Claude", "26/12/2026", "DLF est à vérifier. L'impôt sur les très grandes fortunes figurait dans son programme le 10 octobre 2026 (P2026). Il n'est plus dans le livret ni sur la page du 15 décembre (P1390, P78). Seule une page de 2024 en parle encore (P567). Je garde −1, car aucun abandon n'a été annoncé. S'il est abandonné, le code passe à 1. À vous de trancher."]
         - ["Claude", "26/12/2026", "RN a 1 et non 2 : il refuse la taxe Zucman, mais garde un impôt sur la fortune en changeant ce qu'il touche."]
     - titre: Héritages
       A: Augmenter l'impôt sur les plus gros héritages
@@ -51,7 +51,7 @@ Q1:
         HOR: [1, "", "Contre une hausse ; plafonds de dons doublés pendant trois ans", "P1396;P1405;P1775"]
         LR: [2, "", "« Je ne serai pas le président qui augmentera les droits de succession mais celui qui les baissera »", "P1405;P1783;P1580"]
         NE: [2, "", "Supprimer cet impôt entre parents et enfants, sans plafond", "P1405;P2013;R02"]
-        DLF: [2, "", "Aucun impôt sur la résidence principale, jusqu'à un million d'euros", "P1396;P1390;P1405"]
+        DLF: [2, "", "Aucun impôt sur la résidence principale ni sur les 100 premiers hectares agricoles ; impôt presque supprimé sur les entreprises transmises", "P1390;P12;P1396"]
         RN: [2, "", "Exclure la résidence principale jusqu'à 850 000 euros ; vote contre toutes les hausses", "R02;P1802;P2000"]
         REC: [2, "", "Supprimer cet impôt entre parents et enfants", "R02;P261"]
       remarques:
@@ -76,12 +76,12 @@ Q1:
         HOR: [2, "", "Aucun nouvel impôt ; flat tax étendue aux loyers ; votes contre les hausses", "P1777;P1396;P2008;P2009"]
         LR: [2, "", "Aucun impôt nouveau ; votes contre les hausses de 2025", "R02;P1783;P2008;P2009"]
         NE: [2, "", "Flat tax baissée à 25 % et étendue aux loyers", "P2013;P2014"]
-        DLF: [1, "à vérifier", "Juge correct l'impôt payé par les plus aisés ; baisse l'impôt sur les plus-values immobilières ; rien de récent sur les dividendes", "P271;P1396;P78"]
+        DLF: [1, "à vérifier", "Baisse l'impôt sur les plus-values immobilières et celui des investisseurs dans les jeunes entreprises ; rien sur les dividendes eux-mêmes", "P78;P567;P1390;P271"]
         RN: [1, "", "Ramener la flat tax à 30 % ; mais taxe sur les plus gros dividendes", "P1800;P1802;P2009"]
         REC: [1, "imputée", "Baisser fortement les impôts des plus aisés et ne pas taxer davantage les gros profits ; rien sur les dividendes eux-mêmes", "P265;P2032;P1405"]
       remarques:
         - ["Claude", "26/12/2026", "RN a 1 : il baisse la flat tax et a voté contre la hausse de 2025, mais propose aussi de taxer les « superdividendes » et les rachats d'actions."]
-        - ["Claude", "26/12/2026", "DLF passe de −1 à 1. Taxer le capital comme le travail était une demande ancienne, absente du programme de 2026. À vérifier : aucune source récente ne parle des dividendes."]
+        - ["Claude", "26/12/2026", "DLF passe de −1 à 1. Taxer le capital comme le travail était une demande ancienne, absente du programme de 2026. À vérifier : le livret du 15 décembre 2026 (P1390) ne parle pas des dividendes."]
     - titre: Impôt sur les hauts revenus
       A: Augmenter l'impôt sur le revenu des plus aisés
       B: Ne pas augmenter l'impôt sur le revenu des plus aisés
@@ -101,7 +101,7 @@ Q1:
         HOR: [2, "", "Aucun nouvel impôt pendant cinq ans ; votes contre", "R02;P2010;P2001"]
         LR: [2, "", "« Il n'y aura pas d'impôt nouveau » ; votes contre", "R02;P2010;P2001"]
         NE: [2, "", "Contre une hausse sur les hauts revenus ; baisse de tous les prélèvements, sans barème publié", "P1825;P234;P2013"]
-        DLF: [1, "", "« Le niveau actuel est correct » pour les plus aisés ; la tranche à 50 % proposée en 2012 n'est plus dans son programme", "P271;P78;P329"]
+        DLF: [1, "", "« Le niveau actuel est correct » pour les plus aisés ; la tranche à 50 % proposée en 2012 n'est plus dans son programme", "P271;P1390;P329"]
         RN: [2, "", "Exclut toute hausse d'impôt pour les ménages ; votes contre en 2025 et 2026", "R02;P2010;P2001"]
         REC: [2, "", "Baisser fortement les impôts des plus aisés ; « baisser massivement les impôts »", "P265;P2032;P1405"]
       remarques:
@@ -125,7 +125,7 @@ Q1:
         HOR: [2, "", "50 milliards d'euros d'impôts en moins, contre 50 milliards d'aides en moins", "P1777;R02"]
         LR: [2, "", "Supprimer la CVAE et la C3S, un impôt sur les ventes", "P1783;R02"]
         NE: [2, "", "40 milliards d'euros de baisse ; supprimer la CVAE et la C3S", "R02;P1407;P1789"]
-        DLF: [1, "", "Baisser ces impôts de 5 milliards d'euros par an", "P78;P1390"]
+        DLF: [1, "", "Baisser ces impôts de 5 milliards d'euros par an", "P78;P1390;P2033"]
         RN: [2, "", "Supprimer la CVAE, la C3S et la CFE", "P2021;P1802;P2003"]
         REC: [2, "", "Supprimer ces impôts, soit 16 milliards d'euros", "R02;P261;P2029"]
       remarques:
@@ -150,7 +150,7 @@ Q1:
         HOR: [2, "", "Refuse de baisser les taxes sur les carburants ; votes contre", "P1405;P2007;P2002"]
         LR: [2, "", "« Il n'y a plus de sous dans les caisses » ; votes contre", "P2020;P2007;P2002"]
         NE: [2, "", "Contre les taux réduits ; étudie un taux unique d'environ 25 %", "P1811;P617;P2023"]
-        DLF: [-2, "", "0 % sur 50 produits de première nécessité", "P78;P1390"]
+        DLF: [-2, "", "0 % sur 50 produits de première nécessité ; plus de TVA sur la taxe des carburants", "P1390;P78"]
         RN: [-2, "", "5,5 % sur l'énergie et 0 % sur 100 produits", "P1800;P1802;P2002"]
         REC: [-1, "", "Baisser d'un tiers les taxes sur les carburants et baisser celles sur l'électricité et le gaz", "R02;P265;P2024"]
       remarques:
@@ -179,7 +179,7 @@ Q5:
         HOR: [2, "", "« Diviser l'immigration légale par deux »", "P1875;P1778"]
         LR: [2, "", "Quotas fixés par la loi ; travail, famille et études à réduire", "P1854;P1785"]
         NE: [2, "", "Titres de séjour divisés par huit", "P1791;P1663"]
-        DLF: [2, "", "Regroupement familial strictement limité, immigration de travail liée au chômage", "P1797"]
+        DLF: [2, "", "Regroupement familial strictement limité, immigration de travail liée au chômage", "P161;P1797"]
         RN: [2, "", "« Mettre fin à l'immigration de peuplement »", "P1804"]
         REC: [2, "", "Immigration ramenée à zéro", "P1808;P1659"]
     - titre: Nationalité des enfants nés en France
@@ -201,7 +201,7 @@ Q5:
         HOR: [1, "", "Dit garder le droit du sol, mais la nationalité ne serait « jamais automatique »", "P1853;P1778"]
         LR: [2, "", "Plus d'acquisition automatique par la naissance", "P1854;P1644"]
         NE: [2, "", "« Mettre fin à l'automaticité du droit du sol »", "P1791"]
-        DLF: [2, "", "Supprimer le droit du sol par référendum", "P1797"]
+        DLF: [2, "", "Supprimer le droit du sol par référendum", "P161;P1797"]
         RN: [2, "", "Supprimer le droit du sol", "P1804"]
         REC: [2, "", "Supprimer le droit du sol", "P1659"]
       remarques:
@@ -225,7 +225,7 @@ Q5:
         HOR: [1, "", "Au cas par cas, pour les métiers en tension ; « opposé à toute régularisation massive »", "P1853"]
         LR: [2, "", "« Je mettrai fin aux régularisations par le travail »", "P1854;P1571"]
         NE: [2, "", "Aucune régularisation après une entrée clandestine", "P1791"]
-        DLF: [2, "", "« Supprimer la régularisation pour les étrangers en situation irrégulière »", "P1797"]
+        DLF: [2, "", "« Supprimer la régularisation pour les étrangers en situation irrégulière »", "P161;P1797"]
         RN: [2, "", "Expulsion systématique ; vote contre un titre de droit au Sénat (2026)", "P1804;P1858"]
         REC: [2, "", "Expulsion, régularisation interdite", "P1808;P1659"]
     - titre: Soins des étrangers sans titre de séjour
@@ -247,7 +247,7 @@ Q5:
         HOR: [-1, "", "Contre sa suppression, mais veut réduire la liste des soins couverts", "P1853"]
         LR: [2, "", "La supprimer, sauf soins urgents et vitaux", "P1854"]
         NE: [2, "", "La remplacer par une aide d'urgence", "P1791"]
-        DLF: [2, "", "La supprimer, avec des dispensaires d'urgence", "P1797"]
+        DLF: [2, "", "La supprimer, avec des dispensaires d'urgence", "P161;P1797"]
         RN: [2, "", "La remplacer par une « aide d'urgence vitale »", "P1800"]
         REC: [2, "", "La supprimer, sauf urgence vitale", "P262;P1659"]
       remarques:
@@ -271,7 +271,7 @@ Q5:
         HOR: [2, "", "Durée de séjour allongée, aides ramenées à la moyenne européenne", "P1778;P1775"]
         LR: [2, "", "Cinq ans de séjour et de travail", "P1785;P1524"]
         NE: [2, "", "Cinq ans de séjour", "P1791"]
-        DLF: [2, "", "Supprimer ces aides pour les étrangers", "P1797"]
+        DLF: [2, "", "Supprimer ces aides (RSA, allocations familiales, logement) pour les étrangers ; un autre livret demande cinq ans de résidence", "P161;P1390;P1797"]
         RN: [2, "", "Aides réservées aux Français ou soumises à cinq ans de travail", "P1804"]
         REC: [2, "", "Supprimer ces aides pour les étrangers non européens", "P1659;P262"]
       remarques:
@@ -295,7 +295,7 @@ Q5:
         HOR: [-2, "", "Contre l'interdiction, « même pour les jeunes filles mineures » (2025)", "P1887"]
         LR: [-1, "", "B. Retailleau juge la mesure « inapplicable » (2026), mais veut des interdictions ciblées", "P1888;P1889"]
         NE: [-1, "à vérifier", "« Soyons réalistes » : D. Lisnard classé « plutôt contre » par un comparateur (2026)", "P1890"]
-        DLF: [-1, "à vérifier", "« Dans l'espace public, chacun peut se vêtir comme il veut » ; déclaration de 2016", "P1891"]
+        DLF: [-1, "à vérifier", "« Dans l'espace public, chacun peut se vêtir comme il veut » (2016) ; en 2026, interdiction demandée à l'université, à l'hôpital et en entreprise, pas dans la rue", "P1891;P2035;P161"]
         RN: [2, "", "L'interdire, en commençant par les universités (2026)", "P1866;P1893"]
         REC: [2, "", "L'interdire, ainsi que la kippa (2026)", "P1872"]
       remarques:
@@ -321,7 +321,7 @@ Q5:
         HOR: [2, "", "« Nous voterons contre le texte » (2026)", "P1859;P1860"]
         LR: [2, "", "Le groupe s'y oppose (2026)", "P1859"]
         NE: [1, "imputée", "Rien trouvé de direct ; déduit de son programme sur l'immigration", "P1663"]
-        DLF: [2, "", "Vote réservé aux Français", "P1797"]
+        DLF: [2, "", "Vote réservé aux Français", "P161;P1797"]
         RN: [2, "", "Pétition contre ce vote (2026)", "P1874"]
         REC: [2, "", "« Non au droit de vote des étrangers » (2022)", "P1873"]
       remarques:
@@ -347,7 +347,7 @@ Q5:
         HOR: [-1, "imputée", "Rien trouvé sur l'université ; É. Philippe juge son interdiction dans le sport « contraire à ce qu'est la laïcité » (2025)", "P1869"]
         LR: [2, "", "B. Retailleau veut interdire le voile à l'université (2025)", "P1867"]
         NE: [2, "", "Interdire les signes religieux « ostentatoires » à l'université", "P1868"]
-        DLF: [2, "", "Interdire tout signe religieux visible, université comprise", "P1797"]
+        DLF: [2, "", "Interdire tout signe religieux visible, université comprise", "P161;P2035;P2038;P1797"]
         RN: [2, "", "Interdire le voile, en commençant par les universités (2026)", "P1866"]
         REC: [2, "", "Interdire le voile et la kippa dans tout l'espace public (2026)", "P1872"]
       remarques:
@@ -377,7 +377,7 @@ Q5:
         HOR: [2, "", "L'arrêter pendant cinq ans", "P1853;P1778"]
         LR: [2, "", "Le rendre exceptionnel", "P1854;P1628"]
         NE: [2, "", "Conditions de revenus et test d'assimilation", "P1791"]
-        DLF: [2, "", "Le limiter strictement", "P1797"]
+        DLF: [2, "", "Le limiter strictement", "P161;P1797"]
         RN: [2, "", "Y mettre fin", "P1804"]
         REC: [2, "", "Y mettre fin", "P1659;P1808"]
       remarques:
@@ -474,7 +474,7 @@ Q6:
         HOR: [1, "", "Circulaire de 2017 signée par É. Philippe, alors Premier ministre", "P349;P502"]
         LR: [2, "", "Proposition de loi pour l'interdire (2026)", "P345;P470"]
         NE: [2, "", "D. Lisnard : elle « exclut de la langue française »", "P1827"]
-        DLF: [2, "", "L'interdire", "P327"]
+        DLF: [2, "", "L'interdire", "P327;P2037;P2038"]
         RN: [2, "", "Proposition de loi pour l'interdire (2023)", "P337"]
         REC: [2, "", "Interdiction à faire respecter jusque dans l'enseignement supérieur (2022)", "P260;P1659"]
       remarques:
@@ -535,7 +535,7 @@ Q7:
         REC: [2, "", "« Revenir sur la PMA sans père »", "P1733;P175"]
       remarques:
         - ["Claude", "26/12/2026", "LR, DLF et RN ont voté contre la loi de 2021, mais je n'ai trouvé aucune promesse de revenir dessus. Je leur donne donc 1 et non 2. Seul REC le propose."]
-        - ["Claude", "26/12/2026", "Relecture selon l'état actuel du débat : B. Retailleau promet en mars 2026 de ne pas revenir sur la PMA pour toutes. LR passe donc de 1 à −1, comme NE. LO, HOR et DLF n'ont rien dit de récent : leurs codes sont à vérifier."]
+        - ["Claude", "26/12/2026", "Relecture selon l'état actuel du débat : B. Retailleau promet en mars 2026 de ne pas revenir sur la PMA pour toutes. LR passe donc de 1 à −1, comme NE. LO, HOR et DLF n'ont rien dit de récent : leurs codes sont à vérifier. Le livret Famille de DLF (P12) ne parle pas de la PMA."]
     - titre: Aide à mourir
       A: Garder la loi de 2026 sur l'aide à mourir
       B: Revenir sur la loi de 2026 sur l'aide à mourir
@@ -555,7 +555,7 @@ Q7:
         HOR: [-1, "", "Favorable à titre personnel, hésitant sur la loi", "P1907;P1908"]
         LR: [2, "", "« C'est plutôt une loi d'abandon » ; référendum envisagé", "P1909;P1910"]
         NE: [1, "", "Loi « mauvaise », mais retour en arrière « très compliqué »", "P189"]
-        DLF: [2, "", "Loi « abolie soit par le Parlement, soit par les Français »", "P1912;P1911"]
+        DLF: [2, "", "Loi « abolie soit par le Parlement, soit par les Français »", "P1912;P1911;P12"]
         RN: [1, "", "M. Le Pen a voté contre, sans promettre de l'abroger", "P1900;P1910"]
         REC: [2, "", "« Une espèce de rétablissement de la peine de mort »", "P1913"]
     - titre: Transition médicale des mineurs
@@ -601,7 +601,7 @@ Q7:
         HOR: [1, "à vérifier", "A. Firmin Le Bodo défavorable au texte de 2020, à titre personnel", "P1933"]
         LR: [2, "", "Amendements pour maintenir la clause en 2020 ; B. Retailleau voulait l'ajouter à la Constitution en 2024", "P1933;P296"]
         NE: [1, "imputée", "Se dit « fervent défenseur » de l'IVG ; aucun changement de la clause demandé", "P1959"]
-        DLF: [2, "à vérifier", "La supprimer revient à « nier la gravité de cet acte » (2020) ; rien trouvé depuis", "P1933"]
+        DLF: [2, "à vérifier", "La supprimer revient à « nier la gravité de cet acte » (2020) ; en 2026, garantir l'accès à l'avortement, mais aussi « protection de la vie, de la conception à la mort naturelle »", "P1933;P2035;P12"]
         RN: [2, "à vérifier", "« S'opposera […] à la volonté de supprimer la clause de conscience » (2020) ; en 2024, trois sénateurs RN votent contre son inscription dans la Constitution", "P1934;P1957"]
         REC: [2, "", "Son sénateur a voté pour inscrire la clause de conscience des soignants dans la Constitution (2024)", "P1957"]
       remarques:
@@ -625,7 +625,7 @@ Q7:
         HOR: [1, "", "« Inquiétude » sur le coût et l'embauche des femmes", "P1927"]
         LR: [2, "", "131 sénateurs sur 132 contre", "P1926;P296"]
         NE: [1, "imputée", "Rien sur le sujet ; veut contrôler davantage les arrêts de travail", "P1793"]
-        DLF: [1, "imputée", "Aucune déclaration trouvée", "P573"]
+        DLF: [1, "imputée", "Absent des 15 mesures du livret consacré aux femmes (décembre 2026)", "P2035"]
         RN: [-1, "à vérifier", "Favorable au paiement dès le premier jour, réservé sur un arrêt de 13 jours", "P1927"]
         REC: [1, "imputée", "Rien sur le sujet ; voulait en 2022 trois jours non payés pour les agents publics aussi", "P1733"]
       remarques:
@@ -649,7 +649,7 @@ Q7:
         HOR: [1, "à vérifier", "« Zéro surtransposition » ; mais transparence des entreprises voulue en 2018", "P555;P1940"]
         LR: [1, "", "« Pas de surtransposition européenne », sans citer cette règle", "P1939"]
         NE: [1, "", "Veut « interdire la surtransposition des directives européennes », sans citer cette règle", "P1792"]
-        DLF: [-1, "à vérifier", "Index remplacé par un « score d'égalité salariale à poste égal » ; seuil non précisé", "P1723;P1943"]
+        DLF: [-1, "à vérifier", "Index remplacé par un « score d'égalité salariale à poste égal » ; seuil non précisé", "P2035;P1943"]
         RN: [2, "", "M. Le Pen veut la « norme minimale » européenne et cite ce seuil", "P1939;P1938"]
         REC: [2, "", "Élus contre la directive ; fin de la « surtransposition »", "P1937;P1733"]
       remarques:
@@ -831,8 +831,8 @@ documenter:
     B: Garder l'interdiction
     raison: "Les réponses ne suivent pas l'axe gauche-droite : des partis des deux bords sont contre."
     contexte: "La GPA est interdite en France."
-    connus: "Contre : PCF (P163), HOR (P1914), LR (P1916), NE (P186), RN (P1917). PP : pour, si elle n'est pas commerciale (P177). REN : Gabriel Attal favorable à un débat, sans conviction arrêtée (P1915). LFH : position avec conditions, à relire (P1919)."
-    manquants: "LO ; LFI, ECO, DLF et REC à relire"
+    connus: "Contre : PCF (P163), HOR (P1914), LR (P1916), NE (P186), RN (P1917), DLF (P12). PP : pour, si elle n'est pas commerciale (P177). REN : Gabriel Attal favorable à un débat, sans conviction arrêtée (P1915). LFH : position avec conditions, à relire (P1919)."
+    manquants: "LO ; LFI, ECO et REC à relire"
     chercher: "Débat sur la GPA ouvert à la fin de 2026."
   - sous_theme: Q7
     titre: Congé après une naissance
@@ -840,7 +840,7 @@ documenter:
     B: Laisser les parents se répartir la durée
     raison: Moins de la moitié des partis ont une position documentée.
     contexte: "Depuis juillet 2026, chaque parent a droit à un ou deux mois supplémentaires."
-    connus: "PP : congé parental plus égal (P1299). DLF : trois mois chacun et six à se répartir (P78). LR : congé ouvert « à l'un ou l'autre parent, selon leur choix » (P1605). REC : « laisser les deux parents se répartir librement le temps » (P1733)."
+    connus: "PP : congé parental plus égal (P1299). DLF : trois ans à se répartir, dont neuf mois au moins pour chaque parent (P2035). LR : congé ouvert « à l'un ou l'autre parent, selon leur choix » (P1605). REC : « laisser les deux parents se répartir librement le temps » (P1733)."
     manquants: "LO, PCF, ECO, LFH, REN, HOR, NE, RN ; LFI à relire"
     chercher: "Programmes famille ; débats sur le budget de la Sécurité sociale de 2026."
   - sous_theme: Q8
