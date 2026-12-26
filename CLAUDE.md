@@ -68,14 +68,21 @@ consulté avant toute recherche.
   13 partis à côté de l'actuel (`positions.csv`), en signalant les partis qui changent de classe et
   les cas fragiles. Version 3 : `application_test/scripts_alt/classer_sous_themes.py`. Ce
   classement est descriptif : il ne modifie pas `positions.csv` sans accord.
+- **Échelle de notation −2, −1, 1, 2 (version alternative)** : c'est celle des quatre réponses montrées
+  au répondant (A = −2, B = −1, C = 1, D = 2). −2 : rupture à gauche avec le cadre actuel, ou position
+  la plus à gauche ; −1 : statu quo progressiste, ou changement modéré s'il existe une position plus à
+  gauche ; 1 : statu quo conservateur, ou changement modéré s'il existe une position plus à droite ;
+  2 : rupture à droite, ou position la plus à droite. Pas de 0. Les **moyens** (l'outil proposé) sont
+  notés sur la même échelle, sans changer la réponse attribuée. L'ancienne notation M (0 à 3) / O (−3 à
+  +3) ne sert plus qu'à l'application actuelle (`application_test/METHODOLOGIE.md` § 1.4).
 - **Coder le maintien d'une règle (version 3)** : une mesure n'est ni progressiste ni conservatrice en
   soi ; le signe dépend de ce à quoi le parti s'oppose. Le texte de la mesure prime (maintien écrit en A
   ou en B). Sinon, et pour choisir ce côté à la rédaction, s'arrêter à la première question qui
   tranche : (1) qui veut changer la règle aujourd'hui : seulement le camp B, maintien côté A (−) ;
   seulement le camp A, maintien côté B (+) ; (2) les deux : côté vers lequel le parti l'ajusterait, ou
   opposé du changement qu'il refuse le plus ; (3) son vote sur la règle (« imputée » s'il est
-  indirect) ; (4) sinon, réécrire la mesure. ±2 pour un refus net de tout changement, ±1 pour un
-  maintien nuancé. **Toujours prendre l'état actuel du débat** : s'il s'est déplacé, relire les
+  indirect) ; (4) sinon, réécrire la mesure. Un maintien vaut ±1, ou ±2 si aucun
+  parti ne va plus loin de ce côté. **Toujours prendre l'état actuel du débat** : s'il s'est déplacé, relire les
   déclarations anciennes dans ce cadre ; seules, elles donnent un code « à vérifier ». Ne jamais
   déduire le signe du profil général du parti. Écrire « côté A » ou « côté B », pas « progressiste »
   ou « conservateur ».

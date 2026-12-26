@@ -32,7 +32,8 @@ indicateurs avec leurs pôles A (gauche) et D (droite), et le cadre de référen
 - `sources` : une liste JSON au format de `.claude/skills/coder-question/scripts/ajouter_sources.py`
   (type, titre, auteur_ou_media, date, url, questions, partis), une entrée par source pertinente
   trouvée, y compris celles qui ne changent rien ;
-- `codage` : pour chaque indicateur, la note M/O proposée (M 0-3, O −3 à +3), la citation ou le
+- `codage` : pour chaque indicateur, la position et les moyens proposés, chacun sur l'échelle −2, −1, 1, 2
+  (définitions : `application_test/METHODOLOGIE.md` § 1.4 ; la position est la réponse A, B, C ou D), la citation ou le
   fait daté qui la fonde avec son URL, et « imputée » avec la déduction si aucune source directe
   n'existe, ou « — » si rien n'est vraisemblable ;
 - `alertes` : contradictions entre sources, changements de position, appartenances douteuses,

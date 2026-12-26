@@ -4,7 +4,12 @@ Version qui coexiste avec la version actuelle (`donnees/`, `moteur.py`, `app.py`
 Chaque indicateur de Q1-Q17 devient une question à 4 options ; chaque question actuelle devient
 un sous-thème ; le répondant reçoit 2 questions tirées au hasard par sous-thème.
 
-- `notes_indicateurs.csv` : notes M/O par question, indicateur et parti, avec poids, imputation
+- `notes_echelle.csv` : **notes de référence de la version alternative**, sur l'échelle −2, −1, 1, 2 des réponses
+  montrées au répondant (A = −2, B = −1, C = 1, D = 2) : position, moyens, score (moyenne des deux), statut et
+  alerte. Généré par `scripts_alt/coder_echelle.py` à partir de `questions_v4.yaml` (Q1 à Q4) et de `questions_alt.txt`
+  (Q5 à Q17) ; `--odt` écrit `../notice/classification_echelle.odt`. Les moyens sont convertis de l'ancienne note M,
+  à relire. Ne pas éditer à la main.
+- `notes_indicateurs.csv` : anciennes notes M/O par question, indicateur et parti, avec poids, imputation
   (`imputee` = 1), ajustement d'arbitrage, clause R (`rev`), S de la question, modalité selon les
   seuils et modalité actuelle de `positions.csv`. Généré par `scripts_alt/extraire_notes.py`
   (ne pas éditer à la main).
@@ -40,7 +45,7 @@ restent celles de `positions.csv`.
   Les lettres de `positions.csv` restent la référence. `scripts_alt/generer_notice_v4.py` contrôle le fichier,
   compare avec ces lettres sans reclasser, et écrit `../notice/notice_v4.odt` (`--odt`, `--force` pour écraser).
   `scripts_alt/classer_acp.py` : ACP (2 axes) puis CAH et k-médoïdes en 4 et 5 classes, sans parti seul, pour les
-  17 sous-thèmes (version 4 pour l'économie, notes d'origine ailleurs) ; descriptif, n'écrit rien.
+  17 sous-thèmes (version 4 pour l'économie, `notes_echelle.csv` ailleurs) ; descriptif, n'écrit rien.
   À faire plus tard : l'international (Q14 défense et alliances, Q15 Union européenne, Q17 commerce) selon la même
   logique, et voir s'il manque un sous-thème de politique étrangère.
 
@@ -55,8 +60,8 @@ restent celles de `positions.csv`.
 ## Contre-expertise par un autre modèle
 
 - `prompt_contre_expertise.md` : consigne à donner à ChatGPT ou Gemini, à l'aveugle (nos notes ne sont pas montrées).
-- `../scripts_alt/exporter_contre_expertise.py DOSSIER` : écrit hors du dépôt un dossier par question (cadre, indicateurs,
-  modalités, extraits par parti) et un classeur (extraits, sources, grille vide). Mots cherchés : `mots_indicateurs.yaml`.
+- `../scripts_alt/exporter_contre_expertise.py DOSSIER` : écrit hors du dépôt un dossier par question (cadre, indicateurs
+  et leurs quatre réponses, extraits par parti) et un classeur (extraits, sources, grille vide). Mots cherchés : `mots_indicateurs.yaml`.
   Ne pas publier ces fichiers : ils reprennent des extraits de presse.
 - `../scripts_alt/comparer_contre_expertise.py REPONSE.txt` : compare la réponse à nos notes et vérifie ses citations.
   Ne modifie aucune note.

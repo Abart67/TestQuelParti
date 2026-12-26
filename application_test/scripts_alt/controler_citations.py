@@ -4,7 +4,7 @@
 2. Exactitude : la citation figure mot pour mot dans le texte de la source (téléchargé, gardé hors du dépôt).
 3. Cohérence, par indicateur d'origine : deux partis de mêmes positions sur toutes ses mesures mais de notes
    différentes ; ou un parti au moins aussi à droite (ou à gauche) partout, mais noté moins fermement.
-   Note comparée : O x (1 + M / 3), de notes_indicateurs.csv. C'est un signal à examiner, pas une correction.
+   Note comparée : position de notes_echelle.csv (−2 à 2). C'est un signal à examiner, pas une correction.
 N'écrit rien. Usage, depuis application_test/ : python3 scripts_alt/controler_citations.py [Q5] [--hors-ligne]
 """
 import csv
@@ -85,7 +85,7 @@ def coherence(q, ech, pos, notes):
             if len({n[p][0] for p in g}) > 1:
                 print("  MÊMES POSITIONS, NOTES DIFFÉRENTES : " + ", ".join(f"{p} {n[p][1]}" for p in g))
         for a, b in it.permutations(partis, 2):
-            if v[a] != v[b] and all(x >= y for x, y in zip(v[a], v[b])) and n[a][0] > n[b][0] + 1e-9:
+            if v[a] != v[b] and all(x >= y for x, y in zip(v[a], v[b])) and n[a][0] < n[b][0]:
                 print(f"  ORDRE INVERSÉ : {a} {n[a][1]} noté plus à gauche que {b} {n[b][1]}, "
                       f"mais jamais plus à gauche dans ses positions {v[a]} / {v[b]}")
 
@@ -95,10 +95,8 @@ def main():
     E = yaml.safe_load(open(RACINE / "donnees_alt/citations_echelles.yaml", encoding="utf-8"))
     sources = {r["id"]: r for r in lire(RACINE / "donnees/sources.csv")}
     notes = {}
-    for r in lire(RACINE / "donnees_alt/notes_indicateurs.csv"):
-        if r["O"]:
-            o, m = int(r["O"]), int(r["M"])
-            notes[r["question"], r["indicateur"], r["parti"]] = (o * (1 + m / 3), f"{m}/{o:+d}")
+    for r in lire(RACINE / "donnees_alt/notes_echelle.csv"):
+        notes[r["question"], r["indicateur"], r["parti"]] = int(r["position"]), f"{r['reponse']} ({r['position']})"
     tout, erreurs = lire(RACINE / "donnees_alt/citations.csv"), 0
     for q in choix or E:
         L = [l for l in tout if l["question"] == q]

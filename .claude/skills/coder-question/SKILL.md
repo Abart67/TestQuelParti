@@ -50,7 +50,13 @@ En cas de doute, ces fichiers priment sur ce skill.
    aussitôt chaque source pertinente :
    `python3 .claude/skills/coder-question/scripts/ajouter_sources.py nouvelles.json`
    puis commit et push sur la branche de travail.
-4. **Codage** : pour chaque parti et indicateur, M (0 aucun changement juridique, 1 ciblé,
+4. **Codage, version alternative (par défaut)** : pour chaque indicateur, une question à quatre réponses
+   A, B, C, D = −2, −1, 1, 2. Noter la **position** du parti (la réponse qui lui correspond) et ses
+   **moyens** sur la même échelle : ±2 rupture avec le cadre actuel ou position extrême parmi les 13 ;
+   ±1 statu quo, ou changement modéré s'il existe plus extrême. Pas de 0. Définitions : METHODOLOGIE
+   § 1.4. Réponses dans `donnees_alt/questions_v4.yaml` (Q1 à Q4) et `questions_alt.txt` (Q5 à Q17), puis
+   `python3 scripts_alt/coder_echelle.py --odt` depuis `application_test/`.
+   **Codage, application actuelle seulement** : pour chaque parti et indicateur, M (0 aucun changement juridique, 1 ciblé,
    2 refonte large, 3 rupture constitutionnelle / abrogation / interdiction) et O (−3 à +3 ;
    ±1 paramétrique, ±2 structurel, ±3 paradigme, relatif aux propositions les plus radicales
    effectivement défendues). « — » si les sources ne disent rien et qu'aucune imputation n'est

@@ -1,54 +1,51 @@
-Tu réalises une contre-expertise indépendante : situer 13 partis français sur une question de politique publique, à partir de sources. Un premier codage existe, je ne te le montre pas pour ne pas t'influencer. N'en cherche pas les résultats et n'utilise aucun classement déjà fait de ces partis, sauf comme piste vers une source d'origine. Nous sommes fin décembre 2026.
+Tu réalises une contre-expertise indépendante : situer 13 partis français sur un thème de politique publique, à partir de sources. Un premier codage existe, je ne te le montre pas pour ne pas t'influencer. N'en cherche pas les résultats et n'utilise aucun classement déjà fait de ces partis, sauf comme piste vers une source d'origine. Nous sommes fin décembre 2026.
 
-Le fichier joint contient une seule question : le droit en vigueur (niveau 0), l'axe, les indicateurs, les modalités A à D et des extraits de sources par parti. Les extraits ont été choisis automatiquement : certains sont hors sujet, d'autres rapportent les propos d'un adversaire ou ceux d'un autre parti. Vérifie toujours qui parle.
+Le fichier joint contient un seul thème : le droit en vigueur, l'axe, les indicateurs et des extraits de sources par parti. Chaque indicateur est une question à quatre réponses, celles que le public verra. Les extraits ont été choisis automatiquement : certains sont hors sujet, d'autres rapportent les propos d'un adversaire ou ceux d'un autre parti. Vérifie toujours qui parle.
 
 ## Ce que tu notes
 
-Pour chaque indicateur et chaque parti, deux notes séparées.
+Pour chaque indicateur et chaque parti, deux notes sur la même échelle : -2, -1, 1 ou 2. Il n'y a pas de 0.
 
-**M, ampleur du changement de droit demandé, de 0 à 3**
-- 0 : aucun changement du droit, ou simple déclaration
-- 1 : changement ciblé
-- 2 : refonte large par la loi
-- 3 : rupture (révision de la Constitution, abrogation totale, interdiction directe)
+**Position : ce que le parti veut.** C'est la réponse du fichier la plus proche de sa position (A = -2, B = -1, C = 1, D = 2).
+- -2 : rupture à gauche avec le cadre actuel, ou position la plus à gauche
+- -1 : statu quo progressiste, ou changement modéré s'il existe une position plus à gauche
+- 1 : statu quo conservateur, ou changement modéré s'il existe une position plus à droite
+- 2 : rupture à droite avec le cadre actuel, ou position la plus à droite
 
-**O, orientation, de -3 à +3.** Positif vers le côté +, négatif vers le côté −, tels que le fichier les définit pour chaque indicateur.
-- 0 : maintien du droit en vigueur, sans préférence exprimée
-- 1 : un réglage bouge, l'architecture reste (ou déclaration d'orientation sans mesure)
-- 2 : les règles changent nettement, sans supprimer le principe opposé
-- 3 : un mécanisme central est supprimé ou remplacé
+**Moyens : l'outil proposé pour y arriver** (Constitution, loi, budget, interdiction, incitation).
+- -2 : moyens en rupture à gauche avec le cadre actuel, ou moyens les plus à gauche
+- -1 : moyens actuels gardés dans un sens progressiste, ou changement modéré s'il existe des moyens plus à gauche
+- 1 : moyens actuels gardés dans un sens conservateur, ou changement modéré s'il existe des moyens plus à droite
+- 2 : moyens en rupture à droite avec le cadre actuel, ou moyens les plus à droite
 
-±3 correspond aux propositions les plus avancées réellement défendues par l'un des 13 partis. Si l'axe du fichier donne un autre étalonnage, applique celui du fichier.
+« Le plus à gauche » et « le plus à droite » se jugent en comparant les 13 partis sur l'indicateur. Sur la défense, l'Europe et le commerce, lis « vers la réponse A » et « vers la réponse D » : ces axes ne vont pas de la gauche à la droite.
 
 ## Règles
 
 1. Travaille indicateur par indicateur : lis les 13 partis, puis note-les ensemble, pour garder la même échelle.
 2. Compare chaque mesure au droit en vigueur du fichier, pas à l'image du parti. Ne déduis jamais une note de sa place supposée sur l'axe gauche-droite.
-3. Si un parti défend le maintien d'une règle, regarde qui veut la changer aujourd'hui. Si seul le camp du côté − veut la changer, ce maintien se note du côté +, et inversement. ±1 pour un maintien nuancé, ±2 pour un refus net de tout changement.
-4. Ordre des preuves : programme publié pour 2027, déclaration datée du candidat, déclaration d'un responsable du parti, vote de ses élus, puis déduction. Une source récente prime sur une ancienne. Un organe de parti adverse ou un média militant ne suffit jamais seul.
-5. Lis d'abord les extraits. S'ils ne suffisent pas, cherche sur le web et donne l'adresse exacte de la page. Si tu n'as pas accès au web, dis-le et continue.
-6. Remplis toutes les cases. Sans source, donne la note la plus probable, avec la nature « déduite », la confiance « faible » et ton raisonnement en motif.
-7. Une citation est copiée mot pour mot, 30 mots au plus. N'invente ni citation, ni source, ni adresse. Sans citation, laisse la case vide.
-8. Reste neutre : décris les mesures, ne les juge pas.
+3. Si un parti défend le maintien d'une règle, regarde qui veut la changer aujourd'hui. Si seul le camp de droite veut la changer, ce maintien est du côté gauche, et inversement.
+4. Note les moyens à part : un parti peut vouloir une rupture avec des moyens modérés. Sans mesure précise, note -1 ou 1 selon le sens de la position.
+5. Si aucune des quatre réponses ne convient, choisis la plus proche et écris « réponse manquante » au début du motif.
+6. Ordre des preuves : programme publié pour 2027, déclaration datée du candidat, déclaration d'un responsable du parti, vote de ses élus, puis déduction. Une source récente prime sur une ancienne. Un organe de parti adverse ou un média militant ne suffit jamais seul.
+7. Lis d'abord les extraits. S'ils ne suffisent pas, cherche sur le web et donne l'adresse exacte de la page. Si tu n'as pas accès au web, dis-le et continue.
+8. Remplis toutes les cases. Sans source, donne la note la plus probable, avec la nature « déduite », la confiance « faible » et ton raisonnement en motif.
+9. Une citation est copiée mot pour mot, 30 mots au plus. N'invente ni citation, ni source, ni adresse. Sans citation, laisse la case vide.
+10. Reste neutre : décris les mesures, ne les juge pas.
 
 ## Ce que tu réponds
 
 **Bloc 1, grille.** Un bloc de code CSV, séparateur point-virgule, textes entre guillemets doubles, sans guillemets doubles à l'intérieur, une ligne par indicateur et par parti, dans l'ordre des indicateurs puis LO, LFI, PCF, ECO, PP, LFH, REN, HOR, LR, NE, DLF, RN, REC :
 
-question;indicateur;parti;M;O;nature;source;citation;confiance;motif
+question;indicateur;parti;position;moyens;nature;source;citation;confiance;motif
 
-- indicateur : 1, 2, 3…
+- question : le code du thème (par exemple Q5) ; indicateur : 1, 2, 3…
+- position et moyens : -2, -1, 1 ou 2
 - nature : programme, déclaration, vote ou déduite
 - source : identifiant du fichier (P123, R05) ou adresse web complète
 - confiance : haute, moyenne ou faible
 - motif : 20 mots au plus
 
-**Bloc 2, lettres.** Un second bloc de code CSV. Choisis pour chaque parti la modalité A, B, C ou D dont le texte est le plus proche de sa position d'ensemble, sans faire de calcul à partir de tes notes :
+**Bloc 2, remarques.** Dix lignes au plus : cases les plus fragiles, partis difficiles à situer, défauts des questions et des réponses (formulation orientée, position d'un parti absente des quatre réponses, réponses qui se recoupent ou ne forment pas une progression de A à D).
 
-question;parti;lettre;seconde_lettre;motif
-
-- seconde_lettre : l'autre modalité possible si tu hésites, sinon vide
-
-**Bloc 3, remarques.** Dix lignes au plus : cases les plus fragiles, partis difficiles à situer, défauts de la question, des indicateurs ou des modalités (formulation orientée, position d'un parti absente des quatre réponses, indicateurs qui se recoupent).
-
-Avant de répondre, vérifie que la grille compte bien (nombre d'indicateurs × 13) lignes et que le signe de O correspond au sens des côtés + et −. Si la réponse est trop longue, arrête-toi à la fin d'un indicateur et attends que j'écrive « continue ».
+Avant de répondre, vérifie que la grille compte bien (nombre d'indicateurs × 13) lignes et que chaque note de position correspond à la réponse choisie. Si la réponse est trop longue, arrête-toi à la fin d'un indicateur et attends que j'écrive « continue ».

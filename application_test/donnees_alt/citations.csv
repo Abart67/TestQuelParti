@@ -6,12 +6,12 @@ Q5,titres,ECO,-2,rapportée,des voies légales d’immigration et d’asile,2026
 Q5,titres,PP,-1,propos,"Organiser l’immigration professionnelle légale, anticiper les besoins",2026-12,P1856
 Q5,titres,LFH,-1,propos,un solde migratoire positif et maîtrisé,2026-12,P1851
 Q5,titres,REN,1,propos,"des quotas limitatifs par secteur et par origine, votés au Parlement et révisés tous les deux ans",2026-12,P1852
-Q5,titres,HOR,2,propos,Je me fixe comme objectif de diviser par deux l’immigration légale sur la durée du quinquennat.,2026-12,P1853
-Q5,titres,LR,2,propos,Réduire fortement l’immigration durable et en rendre la décision aux Français,2026-12,P1854
-Q5,titres,NE,3,programme,Diviser par huit la délivrance de titres de séjour,2026-12,P1791
-Q5,titres,DLF,2,programme,Limiter strictement le regroupement familial,2026-12,P1797
-Q5,titres,RN,3,programme,Mettre fin à l'immigration de peuplement et au regroupement familial.,2026-12,P1804
-Q5,titres,REC,3,propos,"Il ne suffit pas de prôner l'immigration zéro, mais d'enclencher l'immigration négative",2026-09,R03
+Q5,titres,HOR,1,propos,Je me fixe comme objectif de diviser par deux l’immigration légale sur la durée du quinquennat.,2026-12,P1853
+Q5,titres,LR,1,propos,Réduire fortement l’immigration durable et en rendre la décision aux Français,2026-12,P1854
+Q5,titres,NE,2,programme,Diviser par huit la délivrance de titres de séjour,2026-12,P1791
+Q5,titres,DLF,1,programme,Limiter strictement le regroupement familial,2026-12,P1797
+Q5,titres,RN,2,programme,Mettre fin à l'immigration de peuplement et au regroupement familial.,2026-12,P1804
+Q5,titres,REC,2,propos,"Il ne suffit pas de prôner l'immigration zéro, mais d'enclencher l'immigration négative",2026-09,R03
 Q5,regularisation,LO,-2,programme,Régularisation de tous les sans-papiers,2026-12,P1745
 Q5,regularisation,LFI,-2,propos,nous les régulariserons tous afin de les protéger de la précarité,2026-12,P1855
 Q5,regularisation,PCF,-2,programme,la régularisation des travailleuses et travailleurs sans papiers comme des familles dont les enfants sont scolarisés sur le sol français,2026-07-22,P532
@@ -58,46 +58,46 @@ Q5,aides,ECO,-2,propos,La loi du 26 janvier 2024 doit être abrogée.,2026-12,P1
 Q5,aides,PP,-2,programme,Abroger la loi immigration de 2024.,2026-12,P1762
 Q5,aides,LFH,-1,propos,je maintiens les allocations dont bénéficient les étrangers comme ils le font aujourd’hui,2011,P1898
 Q5,aides,REN,1,rapportée,portant de 6 à 9 mois la durée de résidence stable requise pour bénéficier des allocations familiales et du minimum vieillesse,2024-04,P518
-Q5,aides,HOR,2,rapportée,aligner les aides sociales versées aux étrangers sur la moyenne européenne,2026-12,P1778
-Q5,aides,LR,2,programme,Conditionner les prestations sociales à cinq ans de séjour et de travail,2026-12,P1524
-Q5,aides,NE,2,programme,Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans,2026-12,P1791
-Q5,aides,DLF,3,programme,La fin des aides sociales non contributives pour les étrangers,2026-12-10,P161
-Q5,aides,RN,3,programme,"Réserver les aides sociales aux Français, et conditionner à 5 années de travail en France l'accès aux prestations de solidarité.",2026-12,P1804
-Q5,aides,REC,3,rapportée,Retirer les aides sociales non contributives aux étrangers extra-européens,2022,P262
-Q5,vote,LO,-1,propos,Ils doivent avoir le droit de vote.,2026-12,P1745
-Q5,vote,LFI,-1,propos,Nous octroierons ainsi aux personnes étrangères le droit de vote aux élections locales.,2026-12,P1855
-Q5,vote,PCF,-1,programme,l’exigence du droit de vote et d’éligibilité des étrangères et étrangers extracommunautaires aux élections locales,2026-07-22,P532
-Q5,vote,ECO,-1,propos,l’ouverture du droit de vote des étrangers extracommunautaires résidents depuis plus de cinq ans aux élections locales,2026-12,P1857
-Q5,vote,PP,-1,programme,Ouvrir le droit de vote à 16 ans et pour les étrangers extra-communautaires aux élections locales,2026-10-15,P535
-Q5,vote,LFH,1,propos,c'est la nationalité qui donne le droit de s'exprimer sur les grandes orientations politiques locales ou nationales,2005,P1899
-Q5,vote,REN,1,vote,Le groupe Ensemble pour la République votera contre la proposition de loi constitutionnelle.,2026-02,P1859
-Q5,vote,HOR,1,vote,"Pour toutes ces raisons, nous voterons contre le texte.",2026-02,P1859
-Q5,vote,LR,1,vote,le groupe Droite républicaine s’opposera à cette proposition de loi constitutionnelle,2026-02,P1859
-Q5,vote,NE,1,déduite,,2026,P1663
-Q5,vote,DLF,1,programme,Limiter le droit de vote aux seules personnes ayant la nationalité française,2026-12,P1797
-Q5,vote,RN,1,propos,Je signe NON au droit de vote des étrangers aux élections municipales !,2026-02,P1874
-Q5,vote,REC,1,propos,Non au droit de vote des étrangers,2022-08-10,P1873
-Q5,voile,LO,-1,propos,ils se sont tous engagés dans une surenchère contre le voile,2025,P1883
-Q5,voile,LFI,-1,rapportée,"ressentir de ""la honte"" vis-à-vis de la proposition du Rassemblement national de pénaliser son port dans l'espace public",2026-09,P1884
-Q5,voile,PCF,-1,propos,C'est ça qu'il faut interdire partout et pas le voile.,2026,P1885
-Q5,voile,ECO,-1,propos,les Français ont le droit de porter dans l’espace public des signes religieux visibles,2025,P1886
-Q5,voile,PP,-1,rapportée,"Aux yeux de Raphaël Glucksmann, la mesure serait ""liberticide"".",2025-11,P480
-Q5,voile,LFH,-1,propos,c'est à la fois inconstitutionnel et totalement illégal,2026-09,P1894
+Q5,aides,HOR,1,rapportée,aligner les aides sociales versées aux étrangers sur la moyenne européenne,2026-12,P1778
+Q5,aides,LR,1,programme,Conditionner les prestations sociales à cinq ans de séjour et de travail,2026-12,P1524
+Q5,aides,NE,1,programme,Conditionner les prestations sociales non contributives aux étrangers résidant régulièrement sur le territoire national depuis au moins cinq ans,2026-12,P1791
+Q5,aides,DLF,2,programme,La fin des aides sociales non contributives pour les étrangers,2026-12-10,P161
+Q5,aides,RN,2,programme,"Réserver les aides sociales aux Français, et conditionner à 5 années de travail en France l'accès aux prestations de solidarité.",2026-12,P1804
+Q5,aides,REC,2,rapportée,Retirer les aides sociales non contributives aux étrangers extra-européens,2022,P262
+Q5,vote,LO,-2,propos,Ils doivent avoir le droit de vote.,2026-12,P1745
+Q5,vote,LFI,-2,propos,Nous octroierons ainsi aux personnes étrangères le droit de vote aux élections locales.,2026-12,P1855
+Q5,vote,PCF,-2,programme,l’exigence du droit de vote et d’éligibilité des étrangères et étrangers extracommunautaires aux élections locales,2026-07-22,P532
+Q5,vote,ECO,-2,propos,l’ouverture du droit de vote des étrangers extracommunautaires résidents depuis plus de cinq ans aux élections locales,2026-12,P1857
+Q5,vote,PP,-2,programme,Ouvrir le droit de vote à 16 ans et pour les étrangers extra-communautaires aux élections locales,2026-10-15,P535
+Q5,vote,LFH,2,propos,c'est la nationalité qui donne le droit de s'exprimer sur les grandes orientations politiques locales ou nationales,2005,P1899
+Q5,vote,REN,2,vote,Le groupe Ensemble pour la République votera contre la proposition de loi constitutionnelle.,2026-02,P1859
+Q5,vote,HOR,2,vote,"Pour toutes ces raisons, nous voterons contre le texte.",2026-02,P1859
+Q5,vote,LR,2,vote,le groupe Droite républicaine s’opposera à cette proposition de loi constitutionnelle,2026-02,P1859
+Q5,vote,NE,2,déduite,,2026,P1663
+Q5,vote,DLF,2,programme,Limiter le droit de vote aux seules personnes ayant la nationalité française,2026-12,P1797
+Q5,vote,RN,2,propos,Je signe NON au droit de vote des étrangers aux élections municipales !,2026-02,P1874
+Q5,vote,REC,2,propos,Non au droit de vote des étrangers,2022-08-10,P1873
+Q5,voile,LO,-2,propos,ils se sont tous engagés dans une surenchère contre le voile,2025,P1883
+Q5,voile,LFI,-2,rapportée,"ressentir de ""la honte"" vis-à-vis de la proposition du Rassemblement national de pénaliser son port dans l'espace public",2026-09,P1884
+Q5,voile,PCF,-2,propos,C'est ça qu'il faut interdire partout et pas le voile.,2026,P1885
+Q5,voile,ECO,-2,propos,les Français ont le droit de porter dans l’espace public des signes religieux visibles,2025,P1886
+Q5,voile,PP,-2,rapportée,"Aux yeux de Raphaël Glucksmann, la mesure serait ""liberticide"".",2025-11,P480
+Q5,voile,LFH,-2,propos,c'est à la fois inconstitutionnel et totalement illégal,2026-09,P1894
 Q5,voile,REN,1,rapportée,interdire le port du voile islamique aux mineures de moins de 15 ans dans les espaces publics,2025-09,P518
-Q5,voile,HOR,-1,propos,ne me conduit pas à vouloir interdire le port du voile dans l’espace public. Même pour les jeunes filles mineures,2025-12,P1887
-Q5,voile,LR,-1,propos,Le RN sait parfaitement que cette mesure est inapplicable,2026-09,P1888
-Q5,voile,NE,-1,propos,"Déjà, on n'arrive pas à arrêter les dealers. Donc, soyons réalistes",2026-09,P1890
-Q5,voile,DLF,-1,propos,"Dans l’espace public, chacun peut se vêtir comme il veut",2016-04,P1891
+Q5,voile,HOR,-2,propos,ne me conduit pas à vouloir interdire le port du voile dans l’espace public. Même pour les jeunes filles mineures,2025-12,P1887
+Q5,voile,LR,-2,propos,Le RN sait parfaitement que cette mesure est inapplicable,2026-09,P1888
+Q5,voile,NE,-2,propos,"Déjà, on n'arrive pas à arrêter les dealers. Donc, soyons réalistes",2026-09,P1890
+Q5,voile,DLF,-2,propos,"Dans l’espace public, chacun peut se vêtir comme il veut",2016-04,P1891
 Q5,voile,RN,2,propos,L'objectif sera d'interdire le voile et nous le ferons si les Français nous en donnent mandat,2026-09,P1866
 Q5,voile,REC,2,rapportée,Éric Zemmour propose d'interdire la kippa et le voile islamique dans l'espace public,2026-09,P1872
-Q5,universite,LO,-1,déduite,,2025-06-02,P1883
-Q5,universite,LFI,-1,propos,Interdire le voile à l'université serait faire la police du vêtement. Je suis contre.,2022,P1864
-Q5,universite,PCF,-1,déduite,,2026-09-15,P1885
-Q5,universite,ECO,-1,déduite,,2025-12-02,P1886
-Q5,universite,PP,-1,rapportée,"le principe de neutralité du service public, non pour les usagers mais pour l'Etat",2024,P1871
-Q5,universite,LFH,-1,rapportée,une initiative que Dominique de Villepin qualifie de stigmatisante,2025-05,P1896
-Q5,universite,REN,-1,propos,"Une femme, majeure, qui décide de porter le voile, n'est pas une menace pour la République.",2026-09-01,P1882
-Q5,universite,HOR,-1,déduite,,2025,P1869
+Q5,universite,LO,-2,déduite,,2025-06-02,P1883
+Q5,universite,LFI,-2,propos,Interdire le voile à l'université serait faire la police du vêtement. Je suis contre.,2022,P1864
+Q5,universite,PCF,-2,déduite,,2026-09-15,P1885
+Q5,universite,ECO,-2,déduite,,2025-12-02,P1886
+Q5,universite,PP,-2,rapportée,"le principe de neutralité du service public, non pour les usagers mais pour l'Etat",2024,P1871
+Q5,universite,LFH,-2,rapportée,une initiative que Dominique de Villepin qualifie de stigmatisante,2025-05,P1896
+Q5,universite,REN,-2,propos,"Une femme, majeure, qui décide de porter le voile, n'est pas une menace pour la République.",2026-09-01,P1882
+Q5,universite,HOR,-2,déduite,,2025,P1869
 Q5,universite,LR,2,propos,"oui, moi je le souhaite",2025-05,P1867
 Q5,universite,NE,2,rapportée,veut interdire les signes politico-religieux ostentatoires à l’université et sur les plages,2026-10,P1868
 Q5,universite,DLF,2,programme,"Interdire tous les signes religieux visibles dans le service public, notamment dans les universités et les hôpitaux",2026-12,P1797

@@ -88,6 +88,13 @@ du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'
 | C | Statu quo conservateur | Conservation du cadre actuel, avec des inflexions limitées dans un sens ou dans l'autre |
 | D | Rupture à droite | Changement structurel du cadre vers le pôle D |
 
+### Échelle de la version alternative
+
+Tout nouveau codage utilise l'échelle **−2, −1, 1, 2**, identique aux quatre réponses montrées au
+répondant (A = −2, B = −1, C = 1, D = 2), pour la position et pour les moyens : définitions dans
+`METHODOLOGIE.md` § 1.4, notes dans `donnees_alt/notes_echelle.csv` (`scripts_alt/coder_echelle.py`).
+Le mécanisme ci-dessous (M, O, S, seuils) ne vaut que pour l'application actuelle.
+
 ### Mécanisme (une question à la fois)
 
 1. **Indicateurs thématiques** : 3 à 5 domaines de la question, présentés à l'utilisateur et

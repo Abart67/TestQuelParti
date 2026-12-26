@@ -1,6 +1,6 @@
 """Prépare une contre-expertise à l'aveugle par un autre modèle (ChatGPT, Gemini…). N'écrit rien dans le dépôt.
 
-Produit dans DOSSIER : un dossier texte par question (cadre, indicateurs, modalités, extraits de sources par parti),
+Produit dans DOSSIER : un dossier texte par question (cadre, indicateurs et leurs quatre réponses, extraits par parti),
 un classeur (extraits, sources, grille) et une grille vide. Nos notes, lettres et justifications n'y figurent jamais.
 Les extraits reprennent des textes de presse : les garder pour un usage privé, ne pas les publier.
 Usage, depuis application_test/ : python3 scripts_alt/exporter_contre_expertise.py DOSSIER
@@ -20,6 +20,7 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE.parent / ".claude/skills/coder-question/scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from chercher_base import NOMS, texte  # noqa: E402
+from coder_echelle import questions  # noqa: E402
 from controler_citations import lire_source  # noqa: E402
 from generer_notice_qualitative import cadres  # noqa: E402
 
@@ -106,16 +107,18 @@ def extraits(sources, rx, parti, comparateur_long=300):
 
 def dossier(q):
     i, c, bilan = q["id"], CONTENU[q["id"]], []
-    L = [f"QUESTION {i} : {q['question']}", "", "CADRE DE RÉFÉRENCE (niveau 0, droit en vigueur) : " + (c.get("cadre") or CADRE[i]),
-         "", "AXE : " + c["axe"]]
+    axe = re.sub(r"(É|Les quatre groupes)[^.]*\.?$" if "talonnage" in c["axe"] or "groupes" in c["axe"] else r"$^", "", c["axe"]).strip()
+    axe = axe.replace("(+)", "(vers A)").replace("(−)", "(vers D)")
+    axe = re.sub(r"^\+ ", "vers A : ", re.sub(r"; − ", "; vers D : ", axe))
+    L = [f"THÈME {i} : {q['question']}", "", "CADRE DE RÉFÉRENCE (niveau 0, droit en vigueur) : " + (c.get("cadre") or CADRE[i]),
+         "", "AXE : " + axe]
     if c.get("hors_champ"):
         L.append("HORS CHAMP : " + c["hors_champ"])
-    L += ["", "INDICATEURS (côté + : vers A ; côté − : vers D)"]
-    for k, (d, w) in enumerate(zip(c["indicateurs"], POIDS[i]), 1):
-        L.append(f"{i}.{k} {d[0]} (poids {w}) : {d[1]} | côté + : {d[2]} | côté − : {d[3]}")
-    L += ["", "MODALITÉS (texte vu par le public)"]
-    for m, v in q["modalites"].items():
-        L.append(f"{m}. {v['libelle']}. {' '.join(v['detail'].split())}")
+    L += ["", "INDICATEURS : une question et quatre réponses, celles que le public verra"]
+    for k, d in enumerate(c["indicateurs"], 1):
+        x = REPONSES[i, k]
+        L.append(f"\n{i}.{k} {d[0]} : {x['question']}")
+        L += [f"  {n} = {a}. {x[a]}" for a, n in (("A", "-2"), ("B", "-1"), ("C", " 1"), ("D", " 2"))]
     L += ["", "EXTRAITS DE SOURCES, PAR PARTI ET PAR INDICATEUR", "Format : [identifiant, type, date] extrait."]
     ordre = lambda r: (RANG.get(r["type"], 4), len(liste(r["partis"])) != 1, "".join(chr(255 - ord(x)) for x in r["date"]))
     for p, nom in PARTIS.items():
@@ -138,7 +141,7 @@ def dossier(q):
 
 
 def main():
-    global TEXTE, SOURCES, CONTENU, MOTS, CADRE, POIDS
+    global TEXTE, SOURCES, CONTENU, MOTS, CADRE, REPONSES
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     sortie = Path(sys.argv[1])
@@ -146,12 +149,9 @@ def main():
     SOURCES = lire("donnees/sources.csv")
     CONTENU = yaml.safe_load(open(RACINE / "donnees_alt/notice_contenu.yaml", encoding="utf-8"))
     MOTS = yaml.safe_load(open(RACINE / "donnees_alt/mots_indicateurs.yaml", encoding="utf-8"))
-    CADRE, POIDS = cadres(), {}
-    for r in lire("donnees_alt/notes_indicateurs.csv"):
-        if r["parti"] == "LO":
-            POIDS.setdefault(r["question"], []).append(r["poids"])
+    CADRE, REPONSES = cadres(), questions()
     for q in CONTENU:
-        assert len(MOTS[q]) == len(CONTENU[q]["indicateurs"]) == len(POIDS[q]), q
+        assert len(MOTS[q]) == len(CONTENU[q]["indicateurs"]) == sum(k[0] == q for k in REPONSES), q
     TEXTE = textes(SOURCES)
     Q = yaml.safe_load(open(RACINE / "donnees/questions.yaml", encoding="utf-8"))["questions"]
     with ProcessPoolExecutor() as ex:
@@ -166,7 +166,7 @@ def main():
         print(i, len(t), "caractères ;", sum(len(b[4]) for b in bilan), "extraits")
     print("cases sans extrait :", len(vides), "/", sum(len(b) for _, _, b in res), vides)
     grille = [[q["id"], k, p] + [""] * 7 for q in Q for k in range(1, len(MOTS[q["id"]]) + 1) for p in PARTIS]
-    colonnes = "question indicateur parti M O nature source citation confiance motif".split()
+    colonnes = "question indicateur parti position moyens nature source citation confiance motif".split()
     with open(sortie / "grille_vide.csv", "w", encoding="utf-8-sig", newline="") as f:
         csv.writer(f, delimiter=";").writerows([colonnes] + grille)
     wb = Workbook()

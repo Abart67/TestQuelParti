@@ -1,13 +1,13 @@
 """ACP puis CAH à médoïdes, par sous-thème, en k classes (4 et 5), comparées aux lettres d'origine.
 
-Données : codes de questions_v4.yaml (-2 à 2) pour les sous-thèmes qui y figurent ; sinon notes d'origine
-de notes_indicateurs.csv, par indicateur : O x (1 + M / 3), de -6 à 6. ACP non normée (même échelle partout),
+Données : codes de questions_v4.yaml (-2 à 2) pour les sous-thèmes qui y figurent ; sinon score de
+notes_echelle.csv (moyenne de la position et des moyens, de -2 à 2). Avec --origine : O x (1 + M / 3), de -6 à 6. ACP non normée (même échelle partout),
 colonnes multipliées par la racine de leur poids, 2 premières composantes. CAH : fusion qui augmente le moins
 la somme des distances au médoïde. Partition finale : k-médoïdes exact sur les mêmes axes, avec au moins deux
 partis par classe et les partis de mêmes codes dans la même classe. Case vide : moyenne du parti.
 Descriptif : n'écrit rien et ne change aucune lettre.
 Usage, depuis application_test/ : python3 scripts_alt/classer_acp.py [Q1 Q2 ...] [--origine] [Q2.1:DLF=C ...]
---origine : notes d'origine aussi pour l'économie. Q2.1:DLF=C : essai d'une autre réponse.
+--origine : anciennes notes M/O partout. Q2.1:DLF=C : essai d'une autre réponse.
 """
 import csv
 import itertools as it
@@ -30,8 +30,9 @@ def lire(essais=(), origine=False):
                for r in csv.DictReader(open(RACINE / "donnees/positions.csv", encoding="utf-8-sig"))}
     X, noms = {}, {}
     notes = defaultdict(dict)
-    for r in csv.DictReader(open(RACINE / "donnees_alt/notes_indicateurs.csv", encoding="utf-8")):
-        s = float(r["O"]) * (1 + float(r["M"]) / 3) if r["O"] and r["M"] else np.nan
+    nom = "notes_indicateurs.csv" if origine else "notes_echelle.csv"
+    for r in csv.DictReader(open(RACINE / "donnees_alt" / nom, encoding="utf-8-sig")):
+        s = float(r["score"]) if not origine else float(r["O"]) * (1 + float(r["M"]) / 3) if r["O"] and r["M"] else np.nan
         notes[r["question"]][int(r["n_indicateur"]), r["indicateur"], float(r["poids"]), r["parti"]] = s
     for q, d in notes.items():
         ind = list(dict.fromkeys(k[:3] for k in d))
