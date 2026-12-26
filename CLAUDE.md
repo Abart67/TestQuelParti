@@ -66,6 +66,17 @@ consulté avant toute recherche.
   13 partis à côté de l'actuel (`positions.csv`), en signalant les partis qui changent de classe et
   les cas fragiles. Version 3 : `application_test/scripts_alt/classer_sous_themes.py`. Ce
   classement est descriptif : il ne modifie pas `positions.csv` sans accord.
+- **Coder le maintien d'une règle (version 3)** : une mesure n'est ni progressiste ni conservatrice en
+  soi ; le signe dépend de ce à quoi le parti s'oppose. Le texte de la mesure prime (maintien écrit en A
+  ou en B). Sinon, et pour choisir ce côté à la rédaction, s'arrêter à la première question qui
+  tranche : (1) qui veut changer la règle aujourd'hui : seulement le camp B, maintien côté A (−) ;
+  seulement le camp A, maintien côté B (+) ; (2) les deux : côté vers lequel le parti l'ajusterait, ou
+  opposé du changement qu'il refuse le plus ; (3) son vote sur la règle (« imputée » s'il est
+  indirect) ; (4) sinon, réécrire la mesure. ±2 pour un refus net de tout changement, ±1 pour un
+  maintien nuancé. **Toujours prendre l'état actuel du débat** : s'il s'est déplacé, relire les
+  déclarations anciennes dans ce cadre ; seules, elles donnent un code « à vérifier ». Ne jamais
+  déduire le signe du profil général du parti. Écrire « côté A » ou « côté B », pas « progressiste »
+  ou « conservateur ».
 - **Ordre des preuves pour imputer** : programme publié, déclaration datée du candidat, déclaration
   d'un responsable, votes des élus (Assemblée, Sénat, Parlement européen via HowTheyVote.eu),
   déduction, corrélation ; une source hors consensus ne fonde jamais seule une note

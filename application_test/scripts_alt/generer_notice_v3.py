@@ -65,6 +65,26 @@ salaire entre femmes et hommes : code −2, comme les partis les plus à gauche.
 *Imputée* : aucune source directe, position déduite. *À vérifier* : une source existe, mais elle est
 ambiguë ou indirecte. Les numéros P renvoient à `donnees/sources.csv`.
 
+# Coder le maintien d'une règle
+
+Garder une règle n'est ni progressiste ni conservateur en soi : tout dépend de ce à quoi le parti
+s'oppose. Le texte de la mesure passe d'abord : si garder la règle y figure en A ou en B, le code suit.
+Sinon, et pour choisir ce côté quand on rédige, on s'arrête à la première question qui tranche.
+
+1. **Qui veut changer la règle aujourd'hui ?** Seulement des partis qui défendent B : la garder est du
+   côté A (code négatif). Seulement des partis qui défendent A : la garder est du côté B (code positif).
+2. **Si les deux camps veulent la changer, que ferait le parti à la marge ?** Le code suit le côté vers
+   lequel il l'ajusterait, ou l'opposé du changement qu'il refuse le plus.
+3. **S'il ne le dit pas, comment a-t-il voté sur cette règle ?** Le vote donne le côté ; un vote indirect
+   est marqué « imputée ».
+4. **Si rien ne tranche, la mesure est mal découpée** : on la réécrit.
+
+**Force du code.** ±2 : refus net de tout changement. ±1 : maintien nuancé, avec des ajustements.
+
+**État actuel du débat.** Si le débat s'est déplacé, le côté se décide d'après le débat d'aujourd'hui, pas
+d'après celui de l'époque où la règle a été créée. Une déclaration ancienne est relue dans ce cadre et,
+si elle est la seule source, marquée « à vérifier ».
+
 # Règles de rédaction d'une mesure
 
 1. Choisir A oblige à refuser B.
