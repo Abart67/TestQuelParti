@@ -3,6 +3,160 @@
 # Code : -2 tout à fait A, -1 plutôt A, 1 plutôt B, 2 tout à fait B.
 # remarques : échanges de la notice, dans l'ordre, [auteur, date, texte] ; auteur « Vous » (l'utilisateur) ou « Claude ».
 # Statut : "" position sourcée ; "imputée" ; "à vérifier" (source ambiguë ou indirecte).
+Q1:
+  note: "« Baisse de la TVA » est à afficher à chaque fois : c'est la seule mesure où le RN et REC répondent comme la gauche. LFI et PCF ont les mêmes réponses aux six mesures. Les mesures sur les grandes fortunes, les dividendes et les hauts revenus reçoivent presque les mêmes réponses : n'en afficher qu'une à la fois."
+  mesures:
+    - titre: Impôt sur les grandes fortunes
+      A: Taxer davantage les grandes fortunes
+      B: Ne pas taxer davantage les grandes fortunes
+      court: ["Taxer davantage", "Pas de taxe en plus"]
+      sens: "Il s'agit d'un impôt sur ce que l'on possède, et non sur ce que l'on gagne. Deux idées sont débattues : rétablir l'impôt sur la fortune, ou faire payer au moins 2 % par an au-delà de 100 millions d'euros (« taxe Zucman »)."
+      aujourdhui: "Depuis 2018, seul le patrimoine immobilier de plus de 1,3 million d'euros est taxé. Les députés ont rejeté la taxe Zucman le 16 octobre 2026."
+      pourA: "Ceux qui possèdent le plus doivent contribuer davantage."
+      pourB: "Un impôt plus lourd ferait partir des fortunes et des investissements."
+      partis:
+        LO: [-2, "", "Juge les projets de taxe insuffisants (« une grosse blague ») et demande l'expropriation des plus riches", "P1743;P2015"]
+        LFI: [-2, "", "Impôt sur la fortune renforcé et taxe Zucman", "P1185;P1184;P1999"]
+        PCF: [-2, "", "Impôt sur la fortune rétabli et triplé ; vote pour la taxe Zucman", "P767;P1395;P1999"]
+        ECO: [-2, "", "Impôt sur la fortune climatique et taxe Zucman", "P457;P984;P1999"]
+        PP: [-1, "", "Contribution exceptionnelle sur les plus hauts patrimoines, une seule année ; pas de retour à l'ancien impôt sur la fortune", "P1396;P1400;P1761"]
+        LFH: [-1, "", "Rétablir l'impôt sur la fortune, sans les biens professionnels ; contre la taxe Zucman", "P1699;P1700;P1405"]
+        REN: [2, "", "Contre le retour de l'impôt sur la fortune ; vote contre la taxe Zucman", "P1769;P518;P1999"]
+        HOR: [2, "", "« Tout à fait contre » la taxe Zucman ; aucun nouvel impôt", "P1775;P1777;P1999"]
+        LR: [2, "", "Juge la taxe Zucman « confiscatoire » ; vote contre", "P1405;P297;P1999"]
+        NE: [2, "", "Supprimer l'impôt sur la fortune immobilière ; taxe Zucman, « illusion dangereuse »", "P617;P2013"]
+        DLF: [-1, "", "Rétablir un impôt sur les très grandes fortunes, déductible si l'argent est investi en France", "R02;P573;P2025"]
+        RN: [1, "", "Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière ; vote contre la taxe Zucman", "P1800;P1405;P1999"]
+        REC: [2, "", "Supprimer l'impôt sur la fortune immobilière ; contre la taxe Zucman", "R02;P1405"]
+      remarques:
+        - ["Claude", "26/12/2026", "PP a −1 : R. Glucksmann faisait de la taxe Zucman une condition en 2025 (P1405), puis propose en novembre 2026 une contribution d'une seule année (P1396)."]
+        - ["Claude", "26/12/2026", "DLF a −1, comme le centre gauche : son programme d'octobre 2026 rétablit un impôt sur les très grandes fortunes. Un comparateur lui attribue pourtant l'avis que l'impôt actuel est « un bon compromis » (P271) ; le programme prime."]
+        - ["Claude", "26/12/2026", "RN a 1 et non 2 : il refuse la taxe Zucman, mais garde un impôt sur la fortune en changeant ce qu'il touche."]
+    - titre: Héritages
+      A: Augmenter l'impôt sur les plus gros héritages
+      B: Garder ou baisser l'impôt sur les héritages, même les plus gros
+      court: ["Plus sur les gros héritages", "Garder ou baisser"]
+      sens: "Cet impôt s'appelle « droits de succession ». Il est payé par la personne qui hérite."
+      aujourdhui: "Chaque enfant reçoit 100 000 euros de chaque parent sans impôt. Au-delà, le taux va de 5 à 45 %. Les députés ont rejeté 19 projets de hausse le 16 octobre 2026."
+      pourA: "Les chances dans la vie ne doivent pas dépendre de la richesse des parents."
+      pourB: "Chacun doit pouvoir transmettre à ses proches ce qu'il a gagné et déjà déclaré."
+      partis:
+        LO: [-1, "imputée", "Favorable à toute taxe sur les plus riches ; rien sur les héritages en particulier", "P1743;P1408"]
+        LFI: [-2, "", "Pas d'héritage au-delà de 12 millions d'euros ; plus aucun impôt en dessous de 150 000 euros", "R02;P1396;P1185"]
+        PCF: [-2, "", "Taxer les plus gros héritages ; aucun impôt en dessous de 200 000 euros", "P1885;P767;P2000"]
+        ECO: [-2, "", "Deux tranches de plus, à partir de 4 millions d'euros", "P984;P1399;P2000"]
+        PP: [-2, "", "Hausse au-delà de 2 millions d'euros, pour financer les salaires", "P1761;P1402;P1405"]
+        LFH: [-1, "", "50 à 60 % sur les plus gros héritages, mais aucun impôt en dessous d'un million d'euros", "P1699;P1396;P1405"]
+        REN: [1, "", "Aucune hausse ; dons aux petits-enfants facilités", "P1769;P1396;P2000"]
+        HOR: [1, "", "Contre une hausse ; plafonds de dons doublés pendant trois ans", "P1396;P1405;P1775"]
+        LR: [2, "", "« Je ne serai pas le président qui augmentera les droits de succession mais celui qui les baissera »", "P1405;P1783;P1580"]
+        NE: [2, "", "Supprimer cet impôt entre parents et enfants, sans plafond", "P1405;P2013;R02"]
+        DLF: [2, "", "Aucun impôt sur la résidence principale, jusqu'à un million d'euros", "P1396;P1390;P1405"]
+        RN: [2, "", "Exclure la résidence principale jusqu'à 850 000 euros ; vote contre toutes les hausses", "R02;P1802;P2000"]
+        REC: [2, "", "Supprimer cet impôt entre parents et enfants", "R02;P261"]
+      remarques:
+        - ["Claude", "26/12/2026", "LFH a −1 : la proposition allège l'impôt de la plupart des familles et l'alourdit nettement pour les plus riches."]
+        - ["Claude", "26/12/2026", "RN : le plafond annoncé change selon les articles (300 000 ou 850 000 euros). Le code ne change pas."]
+    - titre: Dividendes et plus-values
+      A: Augmenter l'impôt sur les dividendes et les plus-values
+      B: Garder ou baisser l'impôt sur les dividendes et les plus-values
+      court: ["Augmenter", "Garder ou baisser"]
+      sens: "Les dividendes sont la part des bénéfices versée aux actionnaires. Une plus-value est le gain obtenu en revendant des actions."
+      aujourdhui: "Ces revenus sont taxés à un taux unique, la « flat tax » : 30 % depuis 2018, 31,4 % depuis janvier 2026."
+      pourA: "L'argent gagné par le capital ne doit pas être moins taxé que l'argent gagné par le travail."
+      pourB: "Un taux modéré et stable encourage à investir dans les entreprises."
+      partis:
+        LO: [-2, "", "Impôt « fortement progressif sur le capital » (2017) ; en 2025, dénonce la flat tax", "P2015;P1408"]
+        LFI: [-2, "", "Supprimer la flat tax", "P1185;P1396"]
+        PCF: [-2, "", "Supprimer la flat tax", "P1395;P767"]
+        ECO: [-2, "", "Supprimer la flat tax, d'après l'accord avec LFI de novembre 2026 ; leur programme prévoyait trois points de plus", "P1396;P457"]
+        PP: [-1, "", "Porter la flat tax de 30 à 34 %, sans la supprimer", "P477;P2008"]
+        LFH: [-1, "", "Faire contribuer davantage les « revenus du capital » à la protection sociale, par la CSG", "P1404;P1466"]
+        REN: [1, "", "Défend la flat tax ; une partie de ses députés a voté la hausse de 2025", "P1769;P2019;P2009"]
+        HOR: [2, "", "Aucun nouvel impôt ; flat tax étendue aux loyers ; votes contre les hausses", "P1777;P1396;P2008;P2009"]
+        LR: [2, "", "Aucun impôt nouveau ; votes contre les hausses de 2025", "R02;P1783;P2008;P2009"]
+        NE: [2, "", "Flat tax baissée à 25 % et étendue aux loyers", "P2013;P2014"]
+        DLF: [-1, "à vérifier", "Taxer le capital comme le travail : demande ancienne, absente du programme de 2026", "P329;P78"]
+        RN: [1, "", "Ramener la flat tax à 30 % ; mais taxe sur les plus gros dividendes", "P1800;P1802;P2009"]
+        REC: [1, "imputée", "« Baisser massivement les impôts » ; rien sur les dividendes", "P1405;R02"]
+      remarques:
+        - ["Claude", "26/12/2026", "RN a 1 : il baisse la flat tax et a voté contre la hausse de 2025, mais propose aussi de taxer les « superdividendes » et les rachats d'actions."]
+        - ["Claude", "26/12/2026", "DLF est à vérifier : la seule source est Wikipédia, à partir de textes anciens. Sans elle, le code serait plutôt 1."]
+    - titre: Impôt sur les hauts revenus
+      A: Augmenter l'impôt sur le revenu des plus aisés
+      B: Ne pas augmenter l'impôt sur le revenu des plus aisés
+      court: ["Augmenter", "Ne pas augmenter"]
+      sens: "L'impôt sur le revenu est calculé par tranches : plus le revenu est élevé, plus le taux de la dernière tranche monte."
+      aujourdhui: "Le taux le plus haut est de 45 %, au-delà d'environ 186 000 euros par an pour une personne seule. Les revenus de plus de 250 000 euros paient aussi une contribution de 3 ou 4 %."
+      pourA: "Un effort plus grand des plus aisés est plus juste."
+      pourB: "Les plus aisés paient déjà une grande partie de cet impôt."
+      partis:
+        LO: [-2, "à vérifier", "Impôt « fortement progressif » sur « les très gros revenus » (2017)", "P2015"]
+        LFI: [-2, "", "14 tranches au lieu de 5", "P1185;R02;P2011"]
+        PCF: [-2, "", "15 tranches, avec des taux plus élevés en haut", "P767;P1395;R02"]
+        ECO: [-2, "", "Nouvelle tranche de 60 % au-delà de 250 000 euros par an", "P457"]
+        PP: [-1, "", "Contribution des plus hauts revenus ; vote des députés socialistes pour une hausse", "P477;P2010;P2001"]
+        LFH: [-1, "imputée", "Favorable à une « contribution des plus riches » et à la fin des niches fiscales ; rien sur les taux", "P1405;P1700;P1404"]
+        REN: [2, "", "Aucune hausse d'impôt ; votes contre", "P1769;P518;P2010;P2001"]
+        HOR: [2, "", "Aucun nouvel impôt pendant cinq ans ; votes contre", "R02;P2010;P2001"]
+        LR: [2, "", "« Il n'y aura pas d'impôt nouveau » ; votes contre", "R02;P2010;P2001"]
+        NE: [1, "imputée", "Veut baisser l'ensemble des prélèvements ; aucun barème publié", "P2013;P1407"]
+        DLF: [-1, "à vérifier", "Nouvelle tranche à 50 % : demande ancienne, absente du programme de 2026", "P329;P271"]
+        RN: [2, "", "Exclut toute hausse d'impôt pour les ménages ; votes contre en 2025 et 2026", "R02;P2010;P2001"]
+        REC: [1, "imputée", "« Baisser massivement les impôts » ; rien sur les hauts revenus", "P1405;R02"]
+      remarques:
+        - ["Claude", "26/12/2026", "DLF est à vérifier : même source ancienne que pour les dividendes. Un comparateur indique au contraire que « le niveau actuel est correct » pour les plus aisés (P271)."]
+    - titre: Impôts de production
+      A: Garder les impôts de production des entreprises, ou les augmenter
+      B: Baisser ou supprimer les impôts de production des entreprises
+      court: ["Garder ou augmenter", "Baisser ou supprimer"]
+      sens: "Une entreprise paie ces impôts selon son activité, ses ventes ou ses locaux, même si elle ne fait pas de bénéfice. L'impôt sur les bénéfices n'est pas concerné."
+      aujourdhui: "Le principal débat porte sur la CVAE, calculée sur la richesse produite. Son taux a beaucoup baissé depuis 2021 et elle doit disparaître en 2030."
+      pourA: "Les entreprises profitent des routes, des écoles et des services publics ; elles doivent y contribuer."
+      pourB: "Ces impôts sont plus élevés que chez nos voisins et freinent les usines françaises."
+      partis:
+        LO: [-1, "imputée", "Contre les baisses d'impôts des entreprises : « prendre sur les profits »", "P1743;P1405"]
+        LFI: [-2, "", "Rétablir la CVAE pour les plus grandes entreprises", "P1185"]
+        PCF: [-2, "", "Rétablir la CVAE ; nouvel impôt local sur le capital des entreprises", "P2003;P2022;P767"]
+        ECO: [-2, "", "Rétablir la CVAE au niveau d'avant 2021 : amendement au Sénat, novembre 2026", "P2003"]
+        PP: [-1, "à vérifier", "Plutôt contre de nouvelles baisses d'après un comparateur ; les sénateurs socialistes veulent rétablir la CVAE", "P477;P2003"]
+        LFH: [1, "", "Supprimer ces impôts, en les intégrant à l'impôt sur les sociétés", "P1453;P1700"]
+        REN: [1, "", "Finir de supprimer la CVAE, par étapes", "P1769;P2019;P2003"]
+        HOR: [2, "", "50 milliards d'euros d'impôts en moins, contre 50 milliards d'aides en moins", "P1777;R02"]
+        LR: [2, "", "Supprimer la CVAE et la C3S, un impôt sur les ventes", "P1783;R02"]
+        NE: [2, "", "40 milliards d'euros de baisse ; supprimer la CVAE et la C3S", "R02;P1407;P1789"]
+        DLF: [1, "", "Baisser ces impôts de 5 milliards d'euros par an", "P78;P1390"]
+        RN: [2, "", "Supprimer la CVAE, la C3S et la CFE", "P2021;P1802;P2003"]
+        REC: [2, "", "Supprimer ces impôts, soit 16 milliards d'euros", "R02;P261"]
+      remarques:
+        - ["Claude", "26/12/2026", "LFH a 1 et non 2 : ces impôts disparaissent, mais l'impôt sur les bénéfices les « absorbe ». Le total payé par les entreprises n'est pas précisé."]
+        - ["Claude", "26/12/2026", "PP est à vérifier : je n'ai trouvé aucune déclaration directe de R. Glucksmann."]
+    - titre: Baisse de la TVA
+      A: Baisser la TVA sur l'énergie ou les produits essentiels
+      B: Garder la TVA actuelle sur l'énergie et les produits essentiels
+      court: ["Baisser la TVA", "Garder la TVA actuelle"]
+      sens: "La TVA est un impôt compris dans le prix de ce que l'on achète. Tout le monde paie le même taux, quel que soit son revenu."
+      aujourdhui: "La TVA est de 5,5 % sur la plupart des aliments et de 20 % sur les carburants, le gaz et l'électricité. Le 2 novembre 2026, les députés ont voté 0 % sur les produits de première nécessité ; ce vote a été annulé deux jours plus tard."
+      pourA: "La TVA pèse davantage sur les ménages modestes, qui dépensent presque tout leur revenu."
+      pourB: "Une baisse coûte cher à l'État et ne fait pas toujours baisser les prix."
+      partis:
+        LO: [-2, "", "Supprimer la TVA, sauf sur les produits de luxe", "P1743;P2015;P1405"]
+        LFI: [-2, "", "Vote pour 0 % sur les produits de première nécessité", "P323;P2002;P2007"]
+        PCF: [-2, "", "5,5 % sur le gaz et l'électricité ; baisse sur les produits de première nécessité", "P1003;P166"]
+        ECO: [-1, "", "Baisse sur les produits de première nécessité et écologiques, hausse sur les produits polluants ; députés partagés en 2026", "P457;P306;P2002"]
+        PP: [1, "", "Contre une baisse générale ; préfère des aides ciblées", "P1400;P477;P2002"]
+        LFH: [1, "", "Garder le taux réduit sur les produits essentiels", "P1404;P1699"]
+        REN: [2, "", "G. Attal ne croit pas à ces baisses ; votes contre", "P2019;P2007;P2002"]
+        HOR: [2, "", "Refuse de baisser les taxes sur les carburants ; votes contre", "P1405;P2007;P2002"]
+        LR: [2, "", "« Il n'y a plus de sous dans les caisses » ; votes contre", "P2020;P2007;P2002"]
+        NE: [2, "", "Contre les taux réduits ; étudie un taux unique d'environ 25 %", "P1811;P617;P2023"]
+        DLF: [-2, "", "0 % sur 50 produits de première nécessité", "P78;P1390"]
+        RN: [-2, "", "5,5 % sur l'énergie et 0 % sur 100 produits", "P1800;P1802;P2002"]
+        REC: [-1, "", "Baisser d'un tiers les taxes sur les carburants et baisser celles sur l'électricité et le gaz", "R02;P265;P2024"]
+      remarques:
+        - ["Claude", "26/12/2026", "PP a 1 : en 2025, les députés socialistes ont voté 0 % sur les produits de première nécessité (P2007) ; en 2026, les deux présents ont voté contre (P2002). La position de R. Glucksmann prime."]
+        - ["Claude", "26/12/2026", "REC a −1 : É. Zemmour passe surtout par une autre taxe sur les carburants, et n'a rien proposé de récent sur les produits essentiels."]
+        - ["Claude", "26/12/2026", "HOR : en 2019, É. Philippe jugeait une TVA à 0 % « intellectuellement possible » (P1775). Déclaration ancienne ; les votes de 2025 et 2026 l'emportent."]
 Q5:
   note: "« Voile dans l'espace public » est à afficher à chaque fois : sans elle, LR et DLF ont les mêmes réponses que le RN et REC. Ne pas l'afficher avec « Signes religieux à l'université »."
   mesures:
@@ -633,6 +787,15 @@ Q8:
         - ["Claude", "26/12/2026", "DLF : le communiqué du 20 février 2025 que vous avez trouvé (P1997) confirme le code, qui n'est plus à vérifier. DLF reproche aussi à l'Arcom de ne pas savoir faire respecter les temps de parole, mais demande sa suppression, pas plus de pouvoirs."]
         - ["Claude", "26/12/2026", "Au Sénat, les votes HOR sont ceux du groupe Les Indépendants, qui réunit aussi d'autres partis."]
 documenter:
+  - sous_theme: Q1
+    titre: TVA et salaires (« TVA sociale »)
+    A: Ne pas augmenter la TVA pour baisser les cotisations sur les salaires
+    B: Augmenter la TVA pour baisser les cotisations sur les salaires
+    raison: "Cinq positions seraient imputées, et trois candidats hésitent."
+    contexte: "Le débat a repris en septembre 2026, quand F. Hollande a soutenu l'idée. Une hausse votée en 2012 avait été annulée avant de s'appliquer (P2012)."
+    connus: "PCF : « l'impôt des lâches » (P166). PP : plutôt contre (P477). RN : contre (P2021). HOR : s'en approche, sans le dire clairement (P2012). LR : « pas opposé sur le principe », mais pas maintenant (P2020). REN : favorable en 2025, position devenue incertaine en 2026 (P2019, P1405). NE : hausse progressive « en débat » (P1811). LFI : contre toute hausse de la TVA, à relire."
+    manquants: "LO, ECO, LFH, DLF, REC"
+    chercher: "Débats de janvier 2027 ; programmes économiques de REN et de LR."
   - sous_theme: Q6
     titre: Aides à la culture et parité
     A: Attribuer les aides en tenant compte de la parité
@@ -692,7 +855,6 @@ documenter:
     remarques:
       - ["Vous", "26/12/2026", "Enlever le choix du rédacteur."]
 a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
-  Q1: grandes fortunes et héritages, impôts des entreprises, impôt sur le revenu, TVA
   Q2: âge de départ, financement, calcul de la pension
   Q3: autoroutes et trains, banques, entreprises publiques, gestion des services publics
   Q4: temps de travail, contrats et licenciements, négociation des règles, allocations chômage
