@@ -34,3 +34,8 @@ restent celles de `positions.csv`.
   affiche par parti les extraits des sources déjà rattachées à la question ; le web ne sert qu'à combler les trous.
   `scripts_alt/classer_sous_themes.py` classe les partis dans chaque sous-thème codé (4 classes au plus, jamais
   un parti seul, variance intra-classe minimale) et compare avec les modalités de `positions.csv`, sans rien écrire.
+
+- `questions_v4.yaml` : version 4 (test sur l'économie, Q1 à Q4). Un indicateur d'origine = une question à
+  4 réponses graduées de A à D sur un seul sujet, avec la réponse de chaque parti, son motif et ses sources.
+  Les lettres de `positions.csv` restent la référence. `scripts_alt/generer_notice_v4.py` contrôle le fichier,
+  compare avec ces lettres sans reclasser, et écrit `../notice/notice_v4.odt` (`--odt`, `--force` pour écraser).
