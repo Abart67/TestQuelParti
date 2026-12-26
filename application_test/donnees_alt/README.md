@@ -48,3 +48,6 @@ restent celles de `positions.csv`.
   nature (propos, programme, vote, rapportée, déduite), date, source. Échelles dans `citations_echelles.yaml`.
   `scripts_alt/controler_citations.py` vérifie que chaque citation figure mot pour mot dans sa source, puis signale
   les partis de mêmes positions mais de notes différentes. N'écrit rien ; les textes complets restent hors du dépôt.
+
+- `scripts_alt/generer_notice_mo.py` écrit `../notice/classification_mo.odt` : classification d'origine, avec pour chaque
+  question les indicateurs, puis chaque modalité, son texte, ses partis et leurs notes M/O. Ne recalcule rien.
