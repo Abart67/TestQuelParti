@@ -130,7 +130,7 @@ def controler(D, S):
 
 
 def liens(t, S):
-    return re.sub(r"P\d{3,}", lambda m: f"[{m[0]}]({S[m[0]]})" if S.get(m[0]) else m[0], t)
+    return re.sub(r"\bP\d{2,}\b", lambda m: f"[{m[0]}]({S[m[0]]})" if S.get(m[0]) else m[0], t)
 
 
 def remarques(liste, S):

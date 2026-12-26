@@ -586,7 +586,7 @@ Q8:
       pourA: "Ces aides permettent à des journaux variés d'exister partout en France."
       pourB: "Un journal doit vivre de ses lecteurs et de ses recettes, sans argent public."
       partis:
-        LO: [-1, "imputée", "Reçoit ces aides pour son journal et ne demande pas leur suppression", "P1743"]
+        LO: [-1, "imputée", "Reçoit ces aides pour son journal et ne demande pas leur suppression", "P1996"]
         LFI: [-2, "", "Aides soumises à des conditions sociales et d'indépendance", "P1976;P1483"]
         PCF: [-2, "", "Doubler l'aide aux quotidiens qui ont peu de ressources", "P767"]
         ECO: [-2, "", "Hausse de 19,5 millions d'euros proposée, avec priorité aux titres indépendants", "P1971;P457"]
