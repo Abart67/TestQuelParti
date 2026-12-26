@@ -40,6 +40,8 @@ En cas de doute, ces fichiers priment sur ce skill.
 1. **Base existante** : `python3 .claude/skills/coder-question/scripts/couverture.py Q6`
    (remplacer Q6) affiche, par parti, les sources déjà inscrites et la position actuelle.
    Lire les sources utiles avant toute recherche.
+   Puis, pour chaque trou, chercher dans toute la base du parti, tous thèmes, **avant tout web** :
+   `python3 .claude/skills/coder-question/scripts/chercher_base.py REC "dividende|flat.?tax"`
 2. **Indicateurs et cadre** : 3 à 5 indicateurs avec pôles A (gauche) et D (droite), et le cadre
    de référence (0) = droit en vigueur, chaque texte avec son lien officiel. **Demander
    confirmation à l'utilisateur.**

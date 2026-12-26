@@ -114,6 +114,9 @@ consulté avant toute recherche.
    la matrice parti × indicateur et repérer les cases vides. Ne chercher que ces trous.
    Les sources rattachées à la question sont prioritaires pour décider d'un code et suffisent
    normalement : les relire toutes, page complète, avant d'imputer ou de chercher ailleurs.
+  **Verrou avant le web** : aucune recherche web sur la position d'un parti sans avoir d'abord lancé
+  `chercher_base.py <PARTI> "<mots>"` (texte complet de toutes ses sources, tous thèmes), ouvert
+  autrement les sources illisibles utiles, et indiqué à l'utilisateur ce que la base donne.
 2. **Une recherche par parti** (programme, déclarations des responsables, réseaux sociaux) plutôt
    qu'une par indicateur ; lire les pages elles-mêmes (le réseau de l'environnement est ouvert)
    plutôt que les résumés du moteur de recherche. Textes officiels sur Légifrance, Sénat, Assemblée.
@@ -121,13 +124,18 @@ consulté avant toute recherche.
    sans lien, la signaler comme non sourcée.
 4. **Messages des réseaux sociaux** fournis par l'utilisateur (liens ou captures) : les inscrire
    avec leur date et coder dessus.
+   Accès vérifiés le 26/12/2026 : message X avec son lien (`https://publish.twitter.com/oembed?url=<lien>`,
+   texte long coupé) ; légende d'une publication Instagram avec son lien ; canaux Telegram publics, avec
+   recherche par mot (`https://t.me/s/<canal>?q=<mot>`). Les profils X et Instagram et le contenu des
+   vidéos YouTube ne se lisent pas de façon fiable : demander le lien, la capture ou la transcription.
 5. **Synthèse** : suivre le gabarit de `application_test/METHODOLOGIE.md` § 1.4 (cadre, tableau,
    écarts, points à trancher).
 6. **Sous-agents** (recherches parallèles par parti) : seulement après accord explicite de
    l'utilisateur, demandé à chaque fois. Les 13 agents `.claude/agents/sources-<sigle>.md`
    cherchent et proposent sans modifier de fichier ; Claude inscrit leurs sources et arbitre.
 
-Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec trois
-scripts : `couverture.py` (sources par parti pour une question), `calcul.py` (M̄, Ō, S,
+Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec quatre
+scripts : `couverture.py` (sources par parti pour une question), `chercher_base.py` (recherche de mots
+dans le texte complet des sources d'un parti), `calcul.py` (M̄, Ō, S,
 modalités de niveau 1 et 2, cas limites, plafond de confiance) et `ajouter_sources.py`
 (ajout sans doublon dans `sources.csv`).
