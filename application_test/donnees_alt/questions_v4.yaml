@@ -333,16 +333,16 @@ Q4:
       PCF: [A, '', "Suspendre les plans sociaux ; nouveaux droits de décision des salariés", P1718;P767;P166]
       ECO: [B, '', "Annuler les mesures des lois travail de 2016 et 2017 jugées régressives", P457;P984]
       PP: [B, '', "« Former plutôt que licencier » ; rembourser les aides en cas de délocalisation", P400;P226;P88]
-      LFH: [C, à vérifier, "Protections actuelles gardées, d'après un comparateur ; un tiers de salariés au conseil des grandes entreprises", P278;P61]
-      REN: [D, à vérifier, "Nouveau Code du travail « de zéro », en « un petit nombre de grands principes » ; rien de précis sur le licenciement", P518;P2019]
-      HOR: [C, à vérifier, "A fait les ordonnances de 2017 ; aucune nouvelle mesure trouvée", P1775]
+      LFH: [C, à vérifier, "Veut « compléter » le droit du travail existant ; un juge professionnel aux prud'hommes ; rien sur le licenciement lui-même", P60;P1453]
+      REN: [D, à vérifier, "Nouveau Code du travail en « un petit nombre de grands principes » (2026) ; a voté les ordonnances de 2017 ; rien de précis sur le licenciement", P518;P1769;P2066]
+      HOR: [C, '', "Un droit « léger » et « simple », mais garder « des garanties » (16 décembre 2026) ; auteur des règles de 2017, aucune mesure nouvelle sur le licenciement", P2074;P1775]
       LR: [D, '', "Code du travail réduit à 50 principes ; rôle du juge limité", P1625;P1505;P296]
-      NE: [D, '', "Contrat unique à la place du CDI et du CDD, indemnités progressives", P1789;P55]
-      DLF: [C, à vérifier, "« Plutôt contre » la simplification (2022) ; « neutre » d'après un autre comparateur", P573;P272]
-      RN: [C, à vérifier, "« Licencier plus facilement » ne crée pas d'emploi (Marine Le Pen, 2017)", P1800]
+      NE: [D, '', "Contrat unique à la place du CDI et du CDD, indemnités progressives ; un motif de licenciement reste exigé", P1789;P2077;P55]
+      DLF: [C, à vérifier, "Votes contre les ordonnances de 2017 ; contre « la destruction du Code du travail » (2017) ; programme de 2026 muet", P2066;P2078;P573]
+      RN: [C, '', "« Beaucoup trop de normes », mais broyer le Code du travail laisserait « les travailleurs totalement démunis » (22 novembre 2026) ; vote contre les ordonnances de 2017", P2075;P2066;P1800]
       REC: [C, à vérifier, "Contre la réforme de 2017, « soumission à l'idéologie libérale » ; rien de plus récent", P262]
     remarques:
-    - "Quatre des cinq partis en C n'ont pas de déclaration récente. C'est la question à compléter en premier."
+    - "Enquête du 26 décembre 2026 : RN et HOR confirmés par des déclarations récentes. DLF et REC reposent encore sur 2017, LFH sur un programme qui ne parle pas du licenciement."
   - id: Q4.3
     indicateur: Hiérarchie et négociation
     question: "Qui doit fixer les règles du travail dans une entreprise ?"
@@ -360,7 +360,7 @@ Q4:
       PP: [B, '', "« Redonner la priorité aux accords de branches »", P535;P1761]
       LFH: [B, '', "Domaine réservé aux partenaires sociaux dans la Constitution : durée du travail, salaires, Smic", P1721;P278]
       REN: [D, '', "Peu de principes, « laissant le reste aux accords de branche et d'entreprise » (30 avril 2026)", P518;P2063]
-      HOR: [C, à vérifier, "Auteur des règles actuelles (2017) ; n'élargit l'accord d'entreprise que pour la durée du travail", P1777;P1775]
+      HOR: [C, '', "Auteur des règles actuelles (2017) et veut garder « des garanties » (16 décembre 2026) ; n'élargit l'accord d'entreprise que pour la durée du travail", P2074;P71;P1777]
       LR: [D, '', "50 principes ; « l'accord d'entreprise fait le reste »", P1625]
       NE: [D, '', "Confier l'essentiel des règles aux branches et surtout aux entreprises", P1725;P1789]
       DLF: [C, imputée, "Rien trouvé dans la base ; déduit de ses positions sur les 35 heures et le licenciement", P573;P272]
@@ -368,6 +368,8 @@ Q4:
       REC: [C, imputée, "Contre la réforme de 2017 ; ne change que le seuil de consultation des salariés (2022)", P262;P260]
     remarques:
     - "REN passe en D : la réécriture du Code du travail annoncée le 30 avril 2026 est postérieure au classement d'origine (C)."
+    - "À arbitrer : RN passerait en B (« la loi et l'accord de branche doivent prévaloir », 2017 ; assouplir les 35 heures par la branche, 2024 ; respect des accords entre syndicats et patronat, 2026). Sources : P102, P91, P1800, P2071."
+    - "À arbitrer : DLF passerait en B, à vérifier (contre la priorité des accords d'entreprise « sur les accords de branche et sur la loi », 2017). Sources : P2078, P2066."
   - id: Q4.4
     indicateur: Assurance chômage
     question: "Comment indemniser les personnes au chômage ?"
@@ -389,6 +391,7 @@ Q4:
       LR: [D, '', "Durée réduite, allocation plafonnée et baissant plus vite", P1494;P1621]
       NE: [D, '', "Pour la « dégressivité » (février 2024)", P1825;P617;P2023]
       DLF: [C, à vérifier, "« Un équilibre correct », et contre une durée plus courte, d'après deux comparateurs", P271;P272]
-      RN: [B, '', "Annuler la réforme de juillet 2024 ; vote contre la loi de 2022", P2065;P80;P2021]
+      RN: [B, '', "Programme : annuler la réforme de juillet 2024 ; votes contre les lois de 2022 et 2023, mais pour la durée réduite après une rupture conventionnelle (2 juin 2026)", P2065;P80;P2068;P2069;P2070]
       REC: [D, '', "12 mois au plus ; plus rien après une rupture conventionnelle (26 novembre 2026)", P58;P261]
-    remarques: []
+    remarques:
+    - "RN : le vote du 2 juin 2026 va dans le sens D, mais le groupe le justifie par le respect d'un accord entre syndicats et patronat. Le programme prime."
