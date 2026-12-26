@@ -297,20 +297,21 @@ Q2:
       pourB: "Des règles identiques sont plus simples à comprendre et traitent tout le monde de la même façon."
       partis:
         LO: [-2, "", "Clause révolutionnaire (−1 imputé sans elle) : contre un régime unique par points", "P44"]
-        LFI: [-1, "à vérifier", "En 2019, contre le régime unique par points ; rien trouvé dans le programme de 2026", "P2050"]
-        PCF: [-2, "", "Contre un régime unique et la fin des régimes spéciaux", "P2048;P767"]
-        ECO: [-1, "imputée", "Contre la retraite à points ; n'unifie que les droits familiaux et la réversion", "P457"]
+        LFI: [-2, "", "Contre la fermeture des régimes spéciaux (59 voix contre, 2023) ; abroger toute la réforme de 2023", "P2059;P1478;P2050"]
+        PCF: [-2, "", "Contre un régime unique et la fin des régimes spéciaux", "P2048;P767;P2059"]
+        ECO: [-1, "", "Contre la fermeture des régimes spéciaux (2023) ; unifier les droits familiaux et la réversion", "P2059;P457"]
         PP: [1, "", "« Converger vers une simplification des régimes »", "P123"]
         LFH: [-1, "imputée", "Régime par points prévu pour les seuls salariés du privé", "P60;P43"]
         REN: [2, "", "« Les mêmes règles s'appliquent à tous »", "P1769"]
-        HOR: [-1, "imputée", "Trois régimes séparés : privé, public, indépendants", "P1327"]
-        LR: [1, "imputée", "Mêmes âges pour le public et le privé ; rien trouvé sur le calcul", "P1536;P2043"]
+        HOR: [1, "", "Vote pour fermer des régimes spéciaux (2023) ; garde trois régimes, dont un public", "P2059;P1327"]
+        LR: [1, "", "Vote pour fermer des régimes spéciaux (2023) ; rien trouvé sur le calcul de la pension", "P2059;P1536"]
         NE: [2, "", "Rapprocher les règles et supprimer les régimes spéciaux", "P357;P1825"]
         DLF: [1, "à vérifier", "Vers 2019 : unifier les régimes spéciaux avec le régime général", "P2049"]
-        RN: [-2, "", "« Les deux régimes resteront distincts » (17/11/2026)", "P2042"]
+        RN: [-2, "", "« Les deux régimes resteront distincts » (17/11/2026)", "P2042;P2059"]
         REC: [2, "", "Aligner les régimes public et privé", "R01;P1726"]
       remarques:
-        - ["Claude", "26/12/2026", "Mesure la plus fragile du sous-thème : quatre positions imputées et deux à vérifier. Le seuil d'alerte (cinq imputées) n'est pas atteint."]
+        - ["Claude", "26/12/2026", "Le vote du 10 février 2023 sur la fermeture de plusieurs régimes spéciaux (P2059) documente désormais LFI, ECO, HOR et LR. Il reste une position imputée (LFH) et une à vérifier (DLF)."]
+        - ["Claude", "26/12/2026", "PP à 1 : son texte de 2025 veut simplifier les régimes, mais les députés socialistes ont voté contre la fermeture des régimes spéciaux en 2023. Le texte de Place publique l'emporte."]
         - ["Claude", "26/12/2026", "DLF : il veut unifier les régimes spéciaux, mais défend le calcul des fonctionnaires sur six mois (P2049)."]
 Q5:
   note: "« Voile dans l'espace public » est à afficher à chaque fois : sans elle, LR et DLF ont les mêmes réponses que le RN et REC. Ne pas l'afficher avec « Signes religieux à l'université »."
