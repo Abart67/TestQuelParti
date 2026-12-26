@@ -39,3 +39,7 @@ restent celles de `positions.csv`.
   4 réponses graduées de A à D sur un seul sujet, avec la réponse de chaque parti, son motif et ses sources.
   Les lettres de `positions.csv` restent la référence. `scripts_alt/generer_notice_v4.py` contrôle le fichier,
   compare avec ces lettres sans reclasser, et écrit `../notice/notice_v4.odt` (`--odt`, `--force` pour écraser).
+  `scripts_alt/classer_acp.py` : ACP (2 axes) puis CAH et k-médoïdes en 4 et 5 classes, sans parti seul, pour les
+  17 sous-thèmes (version 4 pour l'économie, notes d'origine ailleurs) ; descriptif, n'écrit rien.
+  À faire plus tard : l'international (Q14 défense et alliances, Q15 Union européenne, Q17 commerce) selon la même
+  logique, et voir s'il manque un sous-thème de politique étrangère.
