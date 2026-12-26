@@ -40,6 +40,7 @@ position de parti est dans `NOTICE_CODAGE.md`.
 | Remplacée | Droits et mœurs → Famille et bioéthique (Q7) | Quatre indicateurs (bioéthique : PMA et GPA ; droits LGBTQI+ et état civil ; droits des femmes, IVG et violences ; égalité professionnelle et modèles familiaux), notés selon la section 1.4. Cadre corrigé : congé supplémentaire de naissance en vigueur depuis le 1er juillet 2026 (LFSS 2026). Recodage : PCF en B (cas limite, base commune du 40e Congrès : ni congé menstruel ni sanctions salariales), ECO de A à B, LFH et REN de B à C, HOR de B/C à C, DLF de C à D ; LR en C (moratoire sur les lois sociétales, sans abrogation écrite de la PMA de 2021). Sources ajoutées P163-P181. |
 | Ajoutée | Culture (Q6) | Mesure la dimension culturelle du clivage gauche-droite, à la demande de l'utilisateur. Quatre indicateurs (héritage et identité ; arbitrage budgétaire entre création et patrimoine ; œuvres à thèmes critiques ; langue), notés selon la section 1.4, avec un étalonnage par pôle (le ±3 de chaque indicateur est la proposition la plus avancée de chaque camp). Classement : LFI en A ; ECO, PCF, LO, PP et LFH en B ; REN et HOR en C ; LR, NE, RN, DLF et REC en D. Cas limites : LFH (B) et LR (D). L'école, d'abord retenue comme troisième indicateur, relèvera d'une autre question. Sources ajoutées P210-P555. Le questionnaire repasse à 15 questions. |
 | Reformulée | Immigration (Q5) | Libellé de B réécrit pour mieux le distinguer de A : « Régulariser sur critères (travail, ancienneté), autoriser les demandeurs d'asile à travailler, proposer des cours de français » (A garde la régularisation générale, le droit du sol dès la naissance et le droit de vote local). Codage inchangé. |
+| Ajoutée | Échelle de notation (toutes les questions) | 26 décembre 2026 : échelle −2, −1, 1, 2 pour les positions et pour les moyens (§ 1.4). Aucune note ni lettre modifiée : recodage à faire. |
 | Notes revues | Immigration (Q5), Prisons et sanctions (Q11) | 26 décembre 2026, RN, lettres inchangées (D). Q5 : nationalité de 2 / −2 à 3 / −3 (suppression du droit du sol, même mesure que LR) ; intégration et laïcité de 1 / −1 à 2 / −2 (interdiction progressive du voile dans l'espace public, P1866). Q11 : exécution de 2 / −2 à 3 / −3 (« supprimer toute possibilité de réduction et d'aménagements de peine », P778, comme REC). Q13 relue sans changement. |
 | Révisée | Sécurité (Q12) | Remplace « Police et surveillance ». Question : « Quelle priorité pour la sécurité ? ». Trois indicateurs pondérés (doctrine et moyens 1, usage de la force 1, surveillance 0,75) et un ajustement pour le contrôle de la police (IGPN), notés selon la section 1.4 au cadre du 20 décembre 2026 (présomption d'usage légitime de l'arme et loi Ripost en vigueur). Classement : LO, LFI et ECO en A ; PCF et PP en B ; LFH, REN et HOR en C ; NE, DLF, LR, REC et RN en D. Fin des positions intermédiaires (PCF, ECO, REN, HOR, NE). Sources ajoutées P556-P851. |
 | Révisée | Prisons et sanctions (Q11) | Question : « Comment la justice doit-elle sanctionner la délinquance ? ». Cinq indicateurs pondérés (réponse pénale et alternatives 1 ; sévérité des peines 1 ; exécution et aménagements 0,5 ; prison et détention 0,75 ; mineurs 1), notés selon la section 1.4 au cadre du 20 décembre 2026, avec un étalonnage par pôle de M et de O. Classement par type de levier : A (interdire les courtes peines, fermer des prisons) pour LO et LFI ; B (plafond de détenus, alternatives) pour ECO, PCF et PP ; C (faire exécuter les peines prononcées) pour LFH et REN ; D (durcir le barème, construire des places) pour HOR, NE, DLF, LR, RN et REC. Fin des positions intermédiaires (LFI, REN). PP reste en B par un ajustement de +0,5. Sources ajoutées P857-P1026. |
@@ -93,6 +94,27 @@ Avis de l'expert UX, appliqué et contrôlé par `scripts/valider.py` :
 | B | Réforme progressiste | Rééquilibrage institutionnel ou conventionnel vers le pôle A, dans le cadre |
 | C | Statu quo conservateur | Conservation du cadre actuel, inflexions limitées dans un sens ou dans l'autre |
 | D | Rupture à droite | Changement structurel du cadre vers le pôle D |
+
+**Échelle de notation : −2, −1, 1, 2.** Décision de l'utilisateur du 26/12/2026. Chaque mesure reçoit
+deux notes sur la même échelle : une pour la **position** (ce que le parti veut) et une pour les
+**moyens** (l'outil qu'il propose pour y arriver : loi, Constitution, budget, interdiction,
+incitation). Il n'y a pas de 0.
+
+| Note | Position | Moyens |
+|---|---|---|
+| −2 | Rupture à gauche avec le cadre actuel, ou position la plus à gauche | Moyens en rupture à gauche avec le cadre actuel, ou moyens les plus à gauche |
+| −1 | Statu quo progressiste sur une mesure, ou changement modéré s'il existe une position plus à gauche | Moyens actuels gardés dans un sens progressiste, ou changement modéré des moyens s'il existe des moyens plus à gauche |
+| 1 | Statu quo conservateur sur une mesure, ou changement modéré s'il existe une position plus à droite | Moyens actuels gardés dans un sens conservateur, ou changement modéré des moyens s'il existe des moyens plus à droite |
+| 2 | Rupture à droite avec le cadre actuel, ou position la plus à droite | Moyens en rupture à droite avec le cadre actuel, ou moyens les plus à droite |
+
+- **Cadre actuel** : le droit en vigueur, décrit pour chaque question.
+- **La plus à gauche, la plus à droite** : par comparaison entre les 13 partis, sur la mesure notée.
+- **Portée** : les tableaux d'exemples ci-dessous, les scores S et les lettres de `positions.csv`
+  restent dans l'ancienne notation (M de 0 à 3, O de −3 à +3, où + désigne le pôle A) tant que les
+  questions ne sont pas recodées. Attention au signe : dans la nouvelle échelle, la gauche est négative.
+- **Reste à fixer** : la façon de combiner les deux notes et les seuils des modalités.
+
+Les paragraphes suivants décrivent l'ancienne notation, encore utilisée par les positions actuelles.
 
 **Indicateurs thématiques.** Chaque question est découpée en 3 à 5 domaines, confirmés avant le
 codage. Pour Q4 : (1) temps de travail (durée légale, 32 heures, dépassement par accord,
