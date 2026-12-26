@@ -79,7 +79,7 @@ Q1:
         NE: [2, "", "Flat tax baissée à 25 % et étendue aux loyers", "P2013;P2014"]
         DLF: [1, "à vérifier", "Baisse l'impôt sur les plus-values immobilières et celui des investisseurs dans les jeunes entreprises ; rien sur les dividendes eux-mêmes", "P78;P567;P1390;P271"]
         RN: [1, "", "Ramener la flat tax à 30 % ; mais taxe sur les plus gros dividendes", "P1800;P1802;P2009"]
-        REC: [1, "imputée", "Baisser fortement les impôts des plus aisés et ne pas taxer davantage les gros profits ; rien sur les dividendes eux-mêmes", "P265;P2032;P1405"]
+        REC: [1, "à vérifier", "En 2022, baisser l'impôt sur certaines plus-values (immobilier, cryptomonnaies réinvesties) ; en 2026, baisser les impôts des plus aisés ; rien sur les dividendes eux-mêmes", "P2024;P260;P265;P2032"]
       remarques:
         - ["Claude", "26/12/2026", "RN a 1 : il baisse la flat tax et a voté contre la hausse de 2025, mais propose aussi de taxer les « superdividendes » et les rachats d'actions."]
         - ["Claude", "26/12/2026", "DLF passe de −1 à 1. Taxer le capital comme le travail était une demande ancienne, absente du programme de 2026. À vérifier : le livret du 15 décembre 2026 (P1390) ne parle pas des dividendes."]
