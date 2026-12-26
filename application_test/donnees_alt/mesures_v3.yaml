@@ -443,12 +443,12 @@ Q7:
         REN: [1, "", "Suppression rejetée en 2021, sous la majorité de l'époque", "P1922"]
         HOR: [1, "à vérifier", "A. Firmin Le Bodo défavorable au texte de 2020, à titre personnel", "P1933"]
         LR: [2, "", "Amendements pour maintenir la clause en 2020 ; B. Retailleau voulait l'ajouter à la Constitution en 2024", "P1933;P296"]
-        NE: [1, "imputée", "Aucune déclaration trouvée ; proche de LR sur les sujets de société", "P189"]
+        NE: [1, "imputée", "Se dit « fervent défenseur » de l'IVG ; aucun changement de la clause demandé", "P1959"]
         DLF: [2, "", "La supprimer revient à « nier la gravité de cet acte »", "P1933"]
         RN: [2, "", "« S'opposera […] à la volonté de supprimer la clause de conscience »", "P1934"]
-        REC: [1, "imputée", "Aucune déclaration trouvée ; opposé aux extensions récentes", "P175"]
+        REC: [2, "", "Son sénateur a voté pour inscrire la clause de conscience des soignants dans la Constitution (2024)", "P1957"]
       remarques:
-        - ["Claude", "26/12/2026", "La mesure ne porte pas sur le droit à l'avortement lui-même. Quatre positions sont imputées et deux sont à vérifier."]
+        - ["Claude", "26/12/2026", "La mesure ne porte pas sur le droit à l'avortement lui-même. Trois positions sont imputées (PP, LFH et NE) et deux sont à vérifier."]
     - titre: Règles douloureuses et travail
       A: Créer un arrêt de travail spécial, payé dès le premier jour
       B: Garder l'arrêt maladie ordinaire
@@ -467,10 +467,10 @@ Q7:
         REN: [1, "", "22 sénateurs sur 22 contre, gouvernement défavorable", "P1926;P1928"]
         HOR: [1, "", "« Inquiétude » sur le coût et l'embauche des femmes", "P1927"]
         LR: [2, "", "131 sénateurs sur 132 contre", "P1926;P296"]
-        NE: [1, "imputée", "Déduit de sa volonté d'alléger les charges et les règles des employeurs", "P1663"]
+        NE: [1, "imputée", "Rien sur le sujet ; veut contrôler davantage les arrêts de travail", "P1793"]
         DLF: [1, "imputée", "Aucune déclaration trouvée", "P573"]
         RN: [-1, "à vérifier", "Favorable au paiement dès le premier jour, réservé sur un arrêt de 13 jours", "P1927"]
-        REC: [1, "imputée", "Aucune déclaration trouvée", "P262"]
+        REC: [1, "imputée", "Rien sur le sujet ; voulait en 2022 trois jours non payés pour les agents publics aussi", "P1733"]
       remarques:
         - ["Claude", "26/12/2026", "RN : à vous de choisir. Son orateur se dit « favorable » au paiement dès le premier jour, mais critique l'arrêt spécial proposé. Je propose −1 ; 1 se défend aussi."]
     - titre: Écarts de salaire entre femmes et hommes
@@ -482,7 +482,7 @@ Q7:
       pourA: "Plus d'entreprises concernées, c'est plus d'écarts connus et corrigés."
       pourB: "Les petites entreprises ne doivent pas avoir plus d'obligations que leurs voisines européennes."
       partis:
-        LO: [-1, "imputée", "« À travail égal, salaire égal » ; rien sur le seuil", "P168;P650"]
+        LO: [-1, "", "Juge le projet de loi trop faible : « énième loi non contraignante pour le patronat » ; seuil non précisé", "P1955;P168"]
         LFI: [-2, "", "Veut aller plus loin : prime payée par l'employeur en cas d'écart", "P1942;P1841"]
         PCF: [-2, "", "Égalité imposée en un an ; sanctions pour les entreprises sans données", "P767;P1941"]
         ECO: [-2, "", "Vote pour la directive ; « sanctions financières dissuasives »", "P457;P1937"]
