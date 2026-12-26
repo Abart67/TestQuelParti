@@ -43,3 +43,8 @@ restent celles de `positions.csv`.
   17 sous-thèmes (version 4 pour l'économie, notes d'origine ailleurs) ; descriptif, n'écrit rien.
   À faire plus tard : l'international (Q14 défense et alliances, Q15 Union européenne, Q17 commerce) selon la même
   logique, et voir s'il manque un sous-thème de politique étrangère.
+
+- `citations.csv` (essai sur Q5) : une ligne par parti et par mesure : position sur une échelle, courte citation,
+  nature (propos, programme, vote, rapportée, déduite), date, source. Échelles dans `citations_echelles.yaml`.
+  `scripts_alt/controler_citations.py` vérifie que chaque citation figure mot pour mot dans sa source, puis signale
+  les partis de mêmes positions mais de notes différentes. N'écrit rien ; les textes complets restent hors du dépôt.

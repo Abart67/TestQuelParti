@@ -1,0 +1,35 @@
+# Échelle des positions par mesure, de gauche (négatif) à droite (positif). Sert à comparer les partis entre eux.
+# Chaque mesure est rattachée à un indicateur d'origine (notes M/O de METHODOLOGIE.md).
+Q5:
+  titres:
+    nom: Nombre de titres de séjour
+    indicateur: Entrée et séjour
+    echelle: {-2: Ouvrir de nouvelles voies ou circuler librement, -1: Organiser les arrivées sans les réduire, 1: Quotas et priorité au travail, 2: Réduire nettement, 3: Mettre fin à l'essentiel des arrivées durables}
+  regularisation:
+    nom: Travailleurs sans titre de séjour
+    indicateur: Entrée et séjour
+    echelle: {-2: Régularisation large ou de droit, -1: Au cas par cas avec des critères plus lisibles, 1: Au cas par cas sous conditions strictes, 2: Y mettre fin sauf exception}
+  droit_sol:
+    nom: Nationalité des enfants nés en France
+    indicateur: Nationalité
+    echelle: {-2: Droit du sol intégral, -1: Garder le droit du sol, 1: Mettre fin à l'automatisme, 2: Supprimer le droit du sol}
+  ame:
+    nom: Soins des étrangers sans titre de séjour
+    indicateur: Égalité des droits
+    echelle: {-2: Élargir l'AME, -1: Garder l'AME, 1: Garder l'AME en la réformant ou en réduisant les soins couverts, 2: La remplacer par des soins d'urgence}
+  aides:
+    nom: Aides sociales des étrangers en situation régulière
+    indicateur: Égalité des droits
+    echelle: {-2: Lever des conditions, -1: Garder les droits actuels, 1: Durcir un peu les conditions, 2: Plusieurs années d'attente ou alignement à la baisse, 3: Réserver ces aides aux Français ou les supprimer pour les étrangers}
+  vote:
+    nom: Vote des étrangers aux municipales
+    indicateur: Égalité des droits
+    echelle: {-1: L'ouvrir, 1: Ne pas l'ouvrir}
+  voile:
+    nom: Voile dans l'espace public
+    indicateur: Intégration et laïcité
+    echelle: {-1: L'autoriser, 1: L'interdire aux plus jeunes, 2: L'interdire}
+  universite:
+    nom: Signes religieux à l'université
+    indicateur: Intégration et laïcité
+    echelle: {-1: Les autoriser, 2: Les interdire}
