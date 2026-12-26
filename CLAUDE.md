@@ -59,6 +59,13 @@ consulté avant toute recherche.
 - **Classification à chaque classement** : pour chaque question, proposer en plus des seuils les
   découpages de Jenks sur S, de la classification hiérarchique et des k-médoïdes, avec un test de
   sensibilité aux poids ; l'utilisateur choisit.
+- **Reclasser quand une position bouge** : pour chaque sous-thème, dès que le code d'un parti change
+  (nouvelle source, imputation levée, arbitrage), refaire la classification selon les règles
+  (4 classes au plus, pas de singleton, variance intra-classe minimale, comparaison avec les
+  k-médoïdes et la classification hiérarchique, stabilité), puis afficher le classement des
+  13 partis à côté de l'actuel (`positions.csv`), en signalant les partis qui changent de classe et
+  les cas fragiles. Version 3 : `application_test/scripts_alt/classer_sous_themes.py`. Ce
+  classement est descriptif : il ne modifie pas `positions.csv` sans accord.
 - **Ordre des preuves pour imputer** : programme publié, déclaration datée du candidat, déclaration
   d'un responsable, votes des élus (Assemblée, Sénat, Parlement européen via HowTheyVote.eu),
   déduction, corrélation ; une source hors consensus ne fonde jamais seule une note
