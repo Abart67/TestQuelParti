@@ -366,21 +366,22 @@ Q7:
       pourA: "Toutes les femmes doivent avoir le même droit de fonder une famille."
       pourB: "Un enfant doit pouvoir avoir une mère et un père."
       partis:
-        LO: [-1, "", "Critique les opposants à l'ouverture de la PMA, sans détailler de mesure", "P1932"]
+        LO: [-1, "à vérifier", "Critique les opposants à l'ouverture de la PMA (2020), sans détailler de mesure ; rien trouvé depuis", "P1932"]
         LFI: [-2, "", "Ouverture votée en 2021, à étendre aux personnes trans", "P1479;P1924"]
         PCF: [-2, "", "« PMA pour toutes et tous » ; 10 députés pour, 4 abstentions en 2021", "P767;P1924"]
         ECO: [-2, "", "À rendre « réellement accessible », y compris aux personnes trans", "P457"]
         PP: [-2, "", "Lois européennes sur la PMA à rapprocher par le haut", "P1299"]
         LFH: [-1, "imputée", "Favorable au mariage pour tous en 2011 ; rien sur la PMA", "P1946"]
         REN: [-2, "", "Loi de 2021 portée par la majorité ; G. Attal a voté pour", "P1924;P518"]
-        HOR: [-1, "", "É. Philippe « plutôt favorable » en 2018 ; plusieurs futurs députés Horizons ont voté contre en 2021", "P1952;P1924"]
-        LR: [1, "", "77 députés sur 89 contre en 2021 ; B. Retailleau opposé ; pas de retour en arrière annoncé", "P1924;P170"]
+        HOR: [-1, "à vérifier", "É. Philippe « plutôt favorable » en 2018 ; plusieurs futurs députés Horizons ont voté contre en 2021 ; rien trouvé depuis", "P1952;P1924"]
+        LR: [-1, "", "B. Retailleau y était opposé, mais promet en 2026 : « on ne revient pas sur ce qui a été voté », PMA comprise", "P1960;P170;P1924"]
         NE: [-1, "", "« Je ne pense pas que l'on puisse revenir sur ce droit »", "P189"]
-        DLF: [1, "", "Vote contre en 2021 : un enfant ne peut être « privé de sa filiation paternelle ou maternelle »", "P1924;P1951"]
+        DLF: [1, "à vérifier", "Vote contre en 2021 : un enfant ne peut être « privé de sa filiation paternelle ou maternelle » ; rien trouvé depuis", "P1924;P1951"]
         RN: [1, "", "Vote contre en 2021 ; pas de retour en arrière annoncé pour 2027", "P1924;P1918"]
         REC: [2, "", "« Revenir sur la PMA sans père »", "P1733;P175"]
       remarques:
         - ["Claude", "26/12/2026", "LR, DLF et RN ont voté contre la loi de 2021, mais je n'ai trouvé aucune promesse de revenir dessus. Je leur donne donc 1 et non 2. Seul REC le propose."]
+        - ["Claude", "26/12/2026", "Relecture selon l'état actuel du débat : B. Retailleau promet en mars 2026 de ne pas revenir sur la PMA pour toutes. LR passe donc de 1 à −1, comme NE. LO, HOR et DLF n'ont rien dit de récent : leurs codes sont à vérifier."]
     - titre: Aide à mourir
       A: Garder la loi de 2026 sur l'aide à mourir
       B: Revenir sur la loi de 2026 sur l'aide à mourir
@@ -436,21 +437,21 @@ Q7:
       pourA: "Le droit général suffit ; le second traite l'avortement comme un acte à part."
       pourB: "L'avortement est un acte particulier ; la loi doit protéger clairement la liberté des soignants."
       partis:
-        LO: [-1, "", "« Cette clause restreint le droit à l'avortement »", "P1930;P1931"]
+        LO: [-1, "", "« Cette clause restreint le droit à l'avortement » (2018) ; relaie en 2026 la demande de suppression du Planning familial", "P1930;P1931"]
         LFI: [-2, "", "« Supprimer la double clause de conscience »", "P1841"]
         PCF: [-2, "", "Amendement du groupe communiste au Sénat en 2022", "P1935;P1947"]
         ECO: [-2, "à vérifier", "Suppression dans le programme commun de 2022 ; rien dans le programme de 2026", "P1947"]
         PP: [-1, "imputée", "Programme centré sur l'accès à l'IVG ; ses alliés socialistes proposent la suppression", "P1299;P1936"]
         LFH: [1, "imputée", "Aucune demande de changement trouvée", "P1923"]
-        REN: [1, "", "Suppression rejetée en 2021, sous la majorité de l'époque", "P1922"]
+        REN: [1, "", "Suppression rejetée en 2021, sous la majorité de l'époque ; en 2024, son rapporteur rappelle qu'elle est maintenue, sans demander sa suppression", "P1922;P1961"]
         HOR: [1, "à vérifier", "A. Firmin Le Bodo défavorable au texte de 2020, à titre personnel", "P1933"]
         LR: [2, "", "Amendements pour maintenir la clause en 2020 ; B. Retailleau voulait l'ajouter à la Constitution en 2024", "P1933;P296"]
         NE: [1, "imputée", "Se dit « fervent défenseur » de l'IVG ; aucun changement de la clause demandé", "P1959"]
-        DLF: [2, "", "La supprimer revient à « nier la gravité de cet acte »", "P1933"]
-        RN: [2, "", "« S'opposera […] à la volonté de supprimer la clause de conscience »", "P1934"]
+        DLF: [2, "à vérifier", "La supprimer revient à « nier la gravité de cet acte » (2020) ; rien trouvé depuis", "P1933"]
+        RN: [2, "à vérifier", "« S'opposera […] à la volonté de supprimer la clause de conscience » (2020) ; en 2024, trois sénateurs RN votent contre son inscription dans la Constitution", "P1934;P1957"]
         REC: [2, "", "Son sénateur a voté pour inscrire la clause de conscience des soignants dans la Constitution (2024)", "P1957"]
       remarques:
-        - ["Claude", "26/12/2026", "La mesure ne porte pas sur le droit à l'avortement lui-même. Trois positions sont imputées (PP, LFH et NE) et deux sont à vérifier."]
+        - ["Claude", "26/12/2026", "La mesure ne porte pas sur le droit à l'avortement lui-même. Trois positions sont imputées (PP, LFH et NE) et quatre sont à vérifier (ECO, HOR, DLF et RN)."]
     - titre: Règles douloureuses et travail
       A: Créer un arrêt de travail spécial, payé dès le premier jour
       B: Garder l'arrêt maladie ordinaire
