@@ -501,6 +501,155 @@ Q7:
       remarques:
         - ["Claude", "26/12/2026", "« Surtransposer », c'est ajouter des règles à celles que demande l'Union européenne. Le seuil de 50 salariés en est l'exemple cité par Marine Le Pen au débat du Medef du 27 août 2026."]
 
+Q8:
+  note: "Budget, choix du directeur et pouvoirs de l'Arcom classent les partis presque de la même façon : ne pas afficher les trois ensemble. LFI et ECO ont les mêmes réponses aux six mesures. Le choix du directeur de la rédaction compte cinq positions imputées : à vous d'arbitrer."
+  mesures:
+    - titre: Statut de France Télévisions et de Radio France
+      A: Garder France Télévisions et Radio France entièrement publiques
+      B: Vendre tout ou partie de France Télévisions et de Radio France
+      court: ["Garder tout public", "Vendre tout ou partie"]
+      sens: "France Télévisions regroupe France 2, France 3, France 4, France 5 et franceinfo. Radio France regroupe France Inter, France Culture et France Musique."
+      aujourdhui: "La loi réserve à l'État la totalité du capital de ces deux sociétés."
+      pourA: "Des chaînes publiques informent et cultivent sans dépendre d'un propriétaire privé."
+      pourB: "L'État n'a pas à posséder des chaînes que le privé peut faire vivre."
+      partis:
+        LO: [-1, "imputée", "Soutient la grève de 2025 contre la fusion des chaînes publiques ; ne juge pas les chaînes publiques meilleures que les privées", "P1993;P1992;P1814"]
+        LFI: [-2, "", "Garantir l'indépendance et le financement de l'audiovisuel public", "P1483;P1980"]
+        PCF: [-2, "", "Service public « garanti dans la durée »", "P166;P227"]
+        ECO: [-2, "", "Contre la privatisation", "P1980;P457"]
+        PP: [-2, "", "« Renforcer le service public de l'audiovisuel »", "P535;P1980"]
+        LFH: [-2, "", "Contre la privatisation ; financement stable", "P1980;P1766"]
+        REN: [-2, "", "« Assumer un audiovisuel public fort », en rapprochant les sociétés", "P1981;P295;P1979"]
+        HOR: [-2, "", "É. Philippe opposé à la privatisation ; position répétée par son porte-parole en novembre 2026", "P128;P1977"]
+        LR: [-1, "", "« S'y est toujours refusé » ; un seul pôle public et une chaîne de moins", "P15;P1978"]
+        NE: [1, "", "Vendre France 2, mais garder deux grandes chaînes publiques", "P139;P1980;P415"]
+        DLF: [-1, "à vérifier", "« Sauver l'audiovisuel public », réduit à deux chaînes de télévision et deux radios ; sort des autres chaînes non précisé", "P327"]
+        RN: [2, "", "Vendre l'essentiel, en gardant Arte, franceinfo et l'audiovisuel extérieur", "P1817;P1983;P1984"]
+        REC: [2, "", "Privatiser le service public", "P128;P14;P1979"]
+      remarques:
+        - ["Claude", "26/12/2026", "NE a 1 et non 2 : le parti veut vendre France 2, mais écrit que « notre pays doit absolument conserver un audiovisuel public » (P415)."]
+        - ["Claude", "26/12/2026", "DLF réduit fortement le nombre de chaînes, sans dire si les autres seraient fermées ou vendues. Si elles sont vendues, le code passe à 1."]
+    - titre: Budget de l'audiovisuel public
+      A: Maintenir ou augmenter le budget public de France Télévisions et de Radio France
+      B: Baisser le budget public de France Télévisions et de Radio France
+      court: ["Maintenir ou augmenter", "Baisser"]
+      sens: "Ce budget vient d'une part de la TVA. La redevance, payée par les foyers ayant une télévision, a été supprimée en 2022."
+      aujourdhui: "Pour 2027, le Sénat a voté en première lecture 3,81 milliards d'euros pour tout l'audiovisuel public, contre 3,86 milliards en 2026."
+      pourA: "Des moyens stables permettent d'informer et de créer sans pression du gouvernement."
+      pourB: "L'audiovisuel public doit participer aux économies, comme les autres services publics."
+      partis:
+        LO: [-1, "", "Juge fondées les craintes de licenciements liées aux économies ; ne demande pas de hausse du budget", "P1992;P1814;P1743"]
+        LFI: [-2, "", "Contribution dédiée, universelle et progressive", "P1483;P1751"]
+        PCF: [-2, "", "Financement plus élevé et garanti dans la durée", "P166;P227"]
+        ECO: [-2, "", "Contribution dédiée proposée au Sénat en novembre 2026", "P457;P1975"]
+        PP: [-1, "", "Budget fixé sur cinq ans, sans montant ; le PS demande 230 millions d'euros de plus par an", "P88;P1977"]
+        LFH: [-2, "", "Lui réserver chaque année 4 % de l'impôt sur le revenu", "P1766"]
+        REN: [1, "", "Baisse d'environ 80 millions d'euros préparée en 2024 par le gouvernement Attal", "P518"]
+        HOR: [1, "", "Contre un financement « sans limites » (novembre 2026) ; 190 millions d'euros d'économies demandés en 2018 par É. Philippe", "P1977;P1995"]
+        LR: [2, "", "« Gros efforts » demandés ; baisse de 47 millions d'euros pour France Télévisions votée au Sénat", "P296;P1816;P1970"]
+        NE: [2, "", "Moins de chaînes et des missions recentrées", "P139;P291"]
+        DLF: [2, "", "Diviser le budget par deux, de 4 à 2 milliards d'euros", "P327"]
+        RN: [2, "", "Baisse de plus de 90 % après la privatisation", "P1817"]
+        REC: [2, "", "Privatiser le service public", "P128;P14"]
+      remarques:
+        - ["Claude", "26/12/2026", "REN et HOR ont 1 : ils défendent un audiovisuel public fort, mais ont baissé son budget au gouvernement. É. Philippe doit encore présenter son programme sur les médias."]
+    - titre: Propriété des médias
+      A: Limiter davantage le nombre de médias qu'un même groupe peut posséder
+      B: Ne pas ajouter de limites au nombre de médias qu'un même groupe peut posséder
+      court: ["Limiter davantage", "Pas de nouvelles limites"]
+      sens: "Un groupe peut posséder à la fois des chaînes de télévision, des radios et des journaux."
+      aujourdhui: "La loi de 1986 fixe déjà des plafonds, par exemple 30 % des quotidiens vendus. En février 2026, les députés ont adopté le premier article d'un texte plus strict, sans terminer son examen."
+      pourA: "Des propriétaires nombreux garantissent des opinions variées."
+      pourB: "Des groupes solides peuvent résister aux géants mondiaux du numérique."
+      partis:
+        LO: [-1, "imputée", "Dénonce le contrôle des médias par quelques familles, sans proposer de loi", "P1743;P1991;P1989"]
+        LFI: [-2, "", "Loi couvrant tous les types de médias ; vote pour en février 2026", "P1483;P1964"]
+        PCF: [-2, "", "Vote pour en février 2026", "P1964;P767"]
+        ECO: [-2, "", "Auteurs du texte de février 2026", "P1964;P457"]
+        PP: [-2, "", "Réformer la loi de 1986 pour limiter la concentration", "P471;P1964"]
+        LFH: [-2, "", "Refondre les plafonds de la loi", "P1766"]
+        REN: [-1, "à vérifier", "Contre un texte LFI en 2022, abstention en février 2026 : « ne pas rester immobile »", "P1964;P518"]
+        HOR: [1, "", "Deux votes contre et une abstention en février 2026 ; soutenir les groupes français", "P1964;P1977"]
+        LR: [1, "", "Vote contre en février 2026, mais souhaite une réforme d'ensemble", "P1964"]
+        NE: [1, "imputée", "Programme favorable à la liberté des entreprises ; rien sur ce sujet précis", "P291"]
+        DLF: [-1, "imputée", "En 2022, interdire les marchés publics aux propriétaires de médias", "P573"]
+        RN: [2, "", "« La concentration n'est pas un mal » ; 44 votes contre", "P1964;P1977"]
+        REC: [1, "imputée", "Veut supprimer l'Arcom ; rien sur ce sujet précis", "P1982;P295"]
+      remarques:
+        - ["Claude", "26/12/2026", "REN a changé de position : contre en 2022, abstention en 2026. Je retiens le débat actuel, donc −1, mais le code reste à vérifier."]
+    - titre: Aides publiques à la presse
+      A: Maintenir ou augmenter les aides publiques à la presse
+      B: Réduire ou supprimer les aides publiques à la presse
+      court: ["Maintenir ou augmenter", "Réduire ou supprimer"]
+      sens: "L'État aide les journaux et magazines, surtout pour leur distribution et pour les titres qui ont peu de publicité."
+      aujourdhui: "Le budget 2027, en discussion, garde ces aides à leur niveau de 2026."
+      pourA: "Ces aides permettent à des journaux variés d'exister partout en France."
+      pourB: "Un journal doit vivre de ses lecteurs et de ses recettes, sans argent public."
+      partis:
+        LO: [-1, "imputée", "Reçoit ces aides pour son journal et ne demande pas leur suppression", "P1743"]
+        LFI: [-2, "", "Aides soumises à des conditions sociales et d'indépendance", "P1976;P1483"]
+        PCF: [-2, "", "Doubler l'aide aux quotidiens qui ont peu de ressources", "P767"]
+        ECO: [-2, "", "Hausse de 19,5 millions d'euros proposée, avec priorité aux titres indépendants", "P1971;P457"]
+        PP: [-2, "", "Financer l'information par une taxe sur les géants du numérique", "P471;P535;P1976"]
+        LFH: [-1, "", "Les réformer et les réserver aux journaux d'information", "P1766"]
+        REN: [-1, "", "Ne propose pas de baisse devant les éditeurs de presse en octobre 2026", "P1976"]
+        HOR: [-1, "", "É. Philippe veut « trouver des financements »", "P1976"]
+        LR: [-1, "", "Ne propose pas de baisse devant les éditeurs de presse en octobre 2026", "P1976"]
+        NE: [1, "imputée", "Veut supprimer les aides publiques aux entreprises", "P1994"]
+        DLF: [1, "imputée", "Rien trouvé ; déduit de la forte baisse demandée à l'audiovisuel public", "P327"]
+        RN: [2, "", "60 millions d'euros de moins en 2028, 180 millions en 2031", "P1817;P1971"]
+        REC: [2, "", "Supprimer les subventions à la presse", "P117;P295"]
+      remarques:
+        - ["Claude", "26/12/2026", "REN et LR : selon l'AFP, le RN a été « le seul à suggérer une baisse de ces aides » (P1976). Je leur donne donc −1, sans citation directe de leur candidat."]
+    - titre: Choix du directeur de la rédaction
+      A: Permettre aux journalistes de refuser, par un vote, le directeur choisi par le propriétaire
+      B: Laisser le propriétaire du média choisir seul le directeur
+      court: ["Vote des journalistes", "Choix du propriétaire"]
+      sens: "Le directeur de la rédaction décide des sujets traités et dirige les journalistes."
+      aujourdhui: "Le propriétaire choisit. Certains journaux prévoient un vote dans leurs propres règles. En octobre 2024, le Sénat a refusé d'inscrire ce vote dans la loi."
+      pourA: "Une rédaction doit être protégée des pressions de son propriétaire."
+      pourB: "Celui qui finance un média et en répond doit pouvoir choisir qui le dirige."
+      partis:
+        LO: [-1, "imputée", "Dénonce le contrôle des rédactions par leurs propriétaires, sans mesure précise", "P1991;P1743"]
+        LFI: [-2, "", "Vote pour en commission en mars 2024 ; droit de veto défendu en octobre 2026", "P1966;P1976"]
+        PCF: [-2, "", "Droit de veto des rédactions", "P166;P767;P1967"]
+        ECO: [-2, "", "Droit d'agrément des journalistes", "P457;P1967"]
+        PP: [-2, "", "Vote des socialistes et apparentés pour, en mars et octobre 2024", "P1966;P1967"]
+        LFH: [-1, "imputée", "Veut limiter la concentration des médias ; rien sur ce vote", "P1766"]
+        REN: [1, "", "« Pas opposés par principe », mais votes contre en 2024", "P1966;P1967"]
+        HOR: [1, "", "« Majoritairement défavorables » en 2024", "P1966;P1967"]
+        LR: [2, "", "« Droits légitimes des propriétaires » ; votes contre en 2024", "P1966;P1967"]
+        NE: [1, "imputée", "Programme favorable à la liberté des entreprises ; rien sur ce vote", "P291"]
+        DLF: [1, "imputée", "Rien trouvé ; ses positions sur les médias se partagent entre les deux côtés", "P573;P327"]
+        RN: [2, "", "« Recul du droit à la propriété privée »", "P1966"]
+        REC: [1, "imputée", "Veut moins de contrôle public sur les médias ; rien sur ce vote", "P1982;P295"]
+      remarques:
+        - ["Claude", "26/12/2026", "Cinq positions sont imputées : LO, LFH, NE, DLF et REC. Je propose de garder la mesure, car les huit autres partis ont voté ou écrit sur ce sujet précis. À vous d'arbitrer."]
+    - titre: Pouvoirs de l'Arcom sur les chaînes
+      A: Donner à l'Arcom plus de pouvoirs pour sanctionner les chaînes
+      B: Ne pas donner à l'Arcom plus de pouvoirs pour sanctionner les chaînes
+      court: ["Plus de pouvoirs", "Pas plus de pouvoirs"]
+      sens: "L'Arcom est l'autorité publique qui contrôle la télévision et la radio. Elle vérifie, par exemple, que les opinions sont variées à l'antenne."
+      aujourdhui: "L'Arcom peut avertir une chaîne, lui donner une amende ou suspendre un programme. En 2025, C8 a perdu sa fréquence sur la TNT, que l'Arcom n'avait pas renouvelée."
+      pourA: "Une chaîne qui utilise une fréquence publique doit respecter ses obligations."
+      pourB: "Trop de contrôle peut menacer la liberté d'expression."
+      partis:
+        LO: [-1, "imputée", "Juge que l'Arcom « n'a aucune autorité » face à CNews, sans demander plus de pouvoirs", "P1990"]
+        LFI: [-2, "", "Remplacer les rappels par des sanctions ; revoir les pouvoirs de l'Arcom", "P1988;P1483"]
+        PCF: [-1, "", "Vote pour en octobre 2024 au Sénat", "P1967"]
+        ECO: [-2, "", "Pouvoir de suspendre les contenus racistes ; vote pour en octobre 2024", "P1982;P1967"]
+        PP: [-2, "", "« Pouvoirs accrus pour lutter contre la haine dans les médias »", "P471;P535"]
+        LFH: [-1, "imputée", "Étendre ses pouvoirs aux réseaux sociaux ; rien sur les chaînes", "P1766"]
+        REN: [1, "", "Vote contre en octobre 2024 : les sanctions actuelles suffisent", "P1967"]
+        HOR: [1, "", "Vote contre en octobre 2024 ; É. Philippe opposé à l'interdiction de CNews", "P1967;P128"]
+        LR: [2, "", "Vote contre en octobre 2024 ; refuse de retirer des fréquences aux chaînes privées", "P1967;P1979"]
+        NE: [2, "", "« On préfère en France museler des chaînes privées »", "P1987;P1986"]
+        DLF: [2, "à vérifier", "« Il faut supprimer l'Arcom » (titre d'article, page non lue, sans date)", "P1985"]
+        RN: [2, "", "Limiter l'Arcom au contrôle des chaînes publiques", "P537;P1987"]
+        REC: [2, "", "Supprimer l'Arcom", "P1982;P716;P295"]
+      remarques:
+        - ["Claude", "26/12/2026", "Vouloir supprimer l'Arcom (DLF, REC) se range côté B, car la mesure porte sur des pouvoirs en plus. La citation de N. Dupont-Aignan vient d'un titre d'Europe 1 : je n'ai pas pu ouvrir la page ni trouver sa date."]
+        - ["Claude", "26/12/2026", "Au Sénat, les votes HOR sont ceux du groupe Les Indépendants, qui réunit aussi d'autres partis."]
 documenter:
   - sous_theme: Q6
     titre: Aides à la culture et parité
@@ -554,7 +703,6 @@ a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
   Q2: âge de départ, financement, calcul de la pension
   Q3: autoroutes et trains, banques, entreprises publiques, gestion des services publics
   Q4: temps de travail, contrats et licenciements, négociation des règles, allocations chômage
-  Q8: audiovisuel public, propriété des médias, aides à la presse, indépendance des journalistes
   Q9: nucléaire, éoliennes et solaire, économies d'énergie, pétrole et gaz
   Q10: objectifs climatiques, pesticides, avion et voiture, coût pour les ménages, qui paie
   Q11: petits délits, sévérité des peines, sortie de prison, places de prison, mineurs
