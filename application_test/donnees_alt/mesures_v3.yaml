@@ -502,7 +502,7 @@ Q7:
         - ["Claude", "26/12/2026", "« Surtransposer », c'est ajouter des règles à celles que demande l'Union européenne. Le seuil de 50 salariés en est l'exemple cité par Marine Le Pen au débat du Medef du 27 août 2026."]
 
 Q8:
-  note: "Budget, choix du directeur et pouvoirs de l'Arcom classent les partis presque de la même façon : ne pas afficher les trois ensemble. LFI et ECO ont les mêmes réponses aux six mesures. Le choix du directeur de la rédaction compte cinq positions imputées : à vous d'arbitrer."
+  note: "Budget, choix du directeur et pouvoirs de l'Arcom classent les partis presque de la même façon : ne pas afficher les trois ensemble. LFI et ECO ont les mêmes réponses aux six mesures. Le choix du directeur de la rédaction compte quatre positions imputées, plus LO, codée par la clause : à vous d'arbitrer."
   mesures:
     - titre: Statut de France Télévisions et de Radio France
       A: Garder France Télévisions et Radio France entièrement publiques
@@ -513,7 +513,7 @@ Q8:
       pourA: "Des chaînes publiques informent et cultivent sans dépendre d'un propriétaire privé."
       pourB: "L'État n'a pas à posséder des chaînes que le privé peut faire vivre."
       partis:
-        LO: [-1, "imputée", "Soutient la grève de 2025 contre la fusion des chaînes publiques ; ne juge pas les chaînes publiques meilleures que les privées", "P1993;P1992;P1814"]
+        LO: [-2, "à vérifier", "Clause révolutionnaire (−1 imputé sans elle) : soutient la grève de 2025 contre la fusion des chaînes publiques ; ne juge pas les chaînes publiques meilleures que les privées", "P1993;P1992;P1814"]
         LFI: [-2, "", "Garantir l'indépendance et le financement de l'audiovisuel public", "P1483;P1980"]
         PCF: [-2, "", "Service public « garanti dans la durée »", "P166;P227"]
         ECO: [-2, "", "Contre la privatisation", "P1980;P457"]
@@ -527,6 +527,8 @@ Q8:
         RN: [2, "", "Vendre l'essentiel, en gardant Arte, franceinfo et l'audiovisuel extérieur", "P1817;P1983;P1984"]
         REC: [2, "", "Privatiser le service public", "P128;P14;P1979"]
       remarques:
+        - ["Vous", "26/12/2026", "LO, clause révolutionnaire."]
+        - ["Claude", "26/12/2026", "Appliqué aux six mesures de ce sous-thème : LO a −2 partout. Pour LO, sous le capitalisme, la liberté de la presse est « la liberté des capitalistes de posséder la presse » (P1743). Les codes restent à vérifier quand aucune source ne porte sur la mesure exacte."]
         - ["Claude", "26/12/2026", "NE a 1 et non 2 : le parti veut vendre France 2, mais écrit que « notre pays doit absolument conserver un audiovisuel public » (P415)."]
         - ["Claude", "26/12/2026", "DLF réduit fortement le nombre de chaînes, sans dire si les autres seraient fermées ou vendues. Si elles sont vendues, le code passe à 1."]
     - titre: Budget de l'audiovisuel public
@@ -538,7 +540,7 @@ Q8:
       pourA: "Des moyens stables permettent d'informer et de créer sans pression du gouvernement."
       pourB: "L'audiovisuel public doit participer aux économies, comme les autres services publics."
       partis:
-        LO: [-1, "", "Juge fondées les craintes de licenciements liées aux économies ; ne demande pas de hausse du budget", "P1992;P1814;P1743"]
+        LO: [-2, "", "Clause révolutionnaire (−1 sans elle) : juge fondées les craintes de licenciements liées aux économies ; ne demande pas de hausse du budget", "P1992;P1814;P1743"]
         LFI: [-2, "", "Contribution dédiée, universelle et progressive", "P1483;P1751"]
         PCF: [-2, "", "Financement plus élevé et garanti dans la durée", "P166;P227"]
         ECO: [-2, "", "Contribution dédiée proposée au Sénat en novembre 2026", "P457;P1975"]
@@ -562,7 +564,7 @@ Q8:
       pourA: "Des propriétaires nombreux garantissent des opinions variées."
       pourB: "Des groupes solides peuvent résister aux géants mondiaux du numérique."
       partis:
-        LO: [-1, "imputée", "Dénonce le contrôle des médias par quelques familles, sans proposer de loi", "P1743;P1991;P1989"]
+        LO: [-2, "à vérifier", "Clause révolutionnaire (−1 imputé sans elle) : dénonce le contrôle des médias par quelques familles, sans proposer de loi", "P1743;P1991;P1989"]
         LFI: [-2, "", "Loi couvrant tous les types de médias ; vote pour en février 2026", "P1483;P1964"]
         PCF: [-2, "", "Vote pour en février 2026", "P1964;P767"]
         ECO: [-2, "", "Auteurs du texte de février 2026", "P1964;P457"]
@@ -586,7 +588,7 @@ Q8:
       pourA: "Ces aides permettent à des journaux variés d'exister partout en France."
       pourB: "Un journal doit vivre de ses lecteurs et de ses recettes, sans argent public."
       partis:
-        LO: [-1, "imputée", "Reçoit ces aides pour son journal et ne demande pas leur suppression", "P1996"]
+        LO: [-2, "à vérifier", "Clause révolutionnaire (−1 imputé sans elle) : reçoit ces aides pour son journal et ne demande pas leur suppression", "P1996"]
         LFI: [-2, "", "Aides soumises à des conditions sociales et d'indépendance", "P1976;P1483"]
         PCF: [-2, "", "Doubler l'aide aux quotidiens qui ont peu de ressources", "P767"]
         ECO: [-2, "", "Hausse de 19,5 millions d'euros proposée, avec priorité aux titres indépendants", "P1971;P457"]
@@ -610,7 +612,7 @@ Q8:
       pourA: "Une rédaction doit être protégée des pressions de son propriétaire."
       pourB: "Celui qui finance un média et en répond doit pouvoir choisir qui le dirige."
       partis:
-        LO: [-1, "imputée", "Dénonce le contrôle des rédactions par leurs propriétaires, sans mesure précise", "P1991;P1743"]
+        LO: [-2, "à vérifier", "Clause révolutionnaire (−1 imputé sans elle) : dénonce le contrôle des rédactions par leurs propriétaires, sans mesure précise", "P1991;P1743"]
         LFI: [-2, "", "Vote pour en commission en mars 2024 ; droit de veto défendu en octobre 2026", "P1966;P1976"]
         PCF: [-2, "", "Droit de veto des rédactions", "P166;P767;P1967"]
         ECO: [-2, "", "Droit d'agrément des journalistes", "P457;P1967"]
@@ -624,7 +626,7 @@ Q8:
         RN: [2, "", "« Recul du droit à la propriété privée »", "P1966"]
         REC: [1, "imputée", "Veut moins de contrôle public sur les médias ; rien sur ce vote", "P1982;P295"]
       remarques:
-        - ["Claude", "26/12/2026", "Cinq positions sont imputées : LO, LFH, NE, DLF et REC. Je propose de garder la mesure, car les huit autres partis ont voté ou écrit sur ce sujet précis. À vous d'arbitrer."]
+        - ["Claude", "26/12/2026", "Quatre positions sont imputées (LFH, NE, DLF et REC) et celle de LO vient de la clause révolutionnaire. Je propose de garder la mesure, car les huit autres partis ont voté ou écrit sur ce sujet précis. À vous d'arbitrer."]
     - titre: Pouvoirs de l'Arcom sur les chaînes
       A: Donner à l'Arcom plus de pouvoirs pour sanctionner les chaînes
       B: Ne pas donner à l'Arcom plus de pouvoirs pour sanctionner les chaînes
@@ -634,7 +636,7 @@ Q8:
       pourA: "Une chaîne qui utilise une fréquence publique doit respecter ses obligations."
       pourB: "Trop de contrôle peut menacer la liberté d'expression."
       partis:
-        LO: [-1, "imputée", "Juge que l'Arcom « n'a aucune autorité » face à CNews, sans demander plus de pouvoirs", "P1990"]
+        LO: [-2, "à vérifier", "Clause révolutionnaire (−1 imputé sans elle) : juge que l'Arcom « n'a aucune autorité » face à CNews, sans demander plus de pouvoirs", "P1990"]
         LFI: [-2, "", "Remplacer les rappels par des sanctions ; revoir les pouvoirs de l'Arcom", "P1988;P1483"]
         PCF: [-1, "", "Vote pour en octobre 2024 au Sénat", "P1967"]
         ECO: [-2, "", "Pouvoir de suspendre les contenus racistes ; vote pour en octobre 2024", "P1982;P1967"]
