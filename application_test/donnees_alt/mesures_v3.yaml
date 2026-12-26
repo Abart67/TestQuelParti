@@ -352,6 +352,152 @@ Q6:
         - ["Claude", "25/12/2026", "DLF : je n'ai trouvé qu'une déclaration sur les excuses à l'Algérie, pas sur le mot « crime ». Je laisse 2, « à vérifier ». Avez-vous une source plus directe ?"]
         - ["Vous", "25/12/2026", "Non."]
         - ["Claude", "25/12/2026", "Je garde 2, « à vérifier », jusqu'à une source plus directe."]
+Q7:
+  note: "PMA, aide à mourir et transition des mineurs classent les partis presque de la même façon : ne pas afficher les trois ensemble. LFI et ECO ont les mêmes réponses aux six mesures."
+  mesures:
+    - titre: Procréation médicalement assistée (PMA)
+      A: Garder la PMA ouverte à toutes les femmes
+      B: Réserver la PMA aux couples formés d'une femme et d'un homme
+      court: ["Toutes les femmes", "Couples femme-homme"]
+      sens: "La PMA regroupe les techniques médicales qui aident à avoir un enfant, comme l'insémination ou la fécondation in vitro."
+      aujourdhui: "Depuis 2021, elle est ouverte aux couples femme-homme, aux couples de femmes et aux femmes seules."
+      pourA: "Toutes les femmes doivent avoir le même droit de fonder une famille."
+      pourB: "Un enfant doit pouvoir avoir une mère et un père."
+      partis:
+        LO: [-1, "", "Critique les opposants à l'ouverture de la PMA, sans détailler de mesure", "P1932"]
+        LFI: [-2, "", "Ouverture votée en 2021, à étendre aux personnes trans", "P1479;P1924"]
+        PCF: [-2, "", "« PMA pour toutes et tous » ; 10 députés pour, 4 abstentions en 2021", "P767;P1924"]
+        ECO: [-2, "", "À rendre « réellement accessible », y compris aux personnes trans", "P457"]
+        PP: [-2, "", "Lois européennes sur la PMA à rapprocher par le haut", "P1299"]
+        LFH: [-1, "imputée", "Favorable au mariage pour tous en 2011 ; rien sur la PMA", "P1946"]
+        REN: [-2, "", "Loi de 2021 portée par la majorité ; G. Attal a voté pour", "P1924;P518"]
+        HOR: [-1, "", "É. Philippe « plutôt favorable » en 2018 ; plusieurs futurs députés Horizons ont voté contre en 2021", "P1952;P1924"]
+        LR: [1, "", "77 députés sur 89 contre en 2021 ; B. Retailleau opposé ; pas de retour en arrière annoncé", "P1924;P170"]
+        NE: [-1, "", "« Je ne pense pas que l'on puisse revenir sur ce droit »", "P189"]
+        DLF: [1, "", "Vote contre en 2021 : un enfant ne peut être « privé de sa filiation paternelle ou maternelle »", "P1924;P1951"]
+        RN: [1, "", "Vote contre en 2021 ; pas de retour en arrière annoncé pour 2027", "P1924;P1918"]
+        REC: [2, "", "« Revenir sur la PMA sans père »", "P1733;P175"]
+      remarques:
+        - ["Claude", "26/12/2026", "LR, DLF et RN ont voté contre la loi de 2021, mais je n'ai trouvé aucune promesse de revenir dessus. Je leur donne donc 1 et non 2. Seul REC le propose."]
+    - titre: Aide à mourir
+      A: Garder la loi de 2026 sur l'aide à mourir
+      B: Revenir sur la loi de 2026 sur l'aide à mourir
+      court: ["Garder la loi de 2026", "Revenir dessus"]
+      sens: "L'aide à mourir permet à une personne gravement malade, qui le demande, de recevoir un produit qui met fin à sa vie, sous conditions."
+      aujourdhui: "La loi a été votée en juillet 2026 et promulguée en août 2026."
+      pourA: "Chacun doit pouvoir choisir sa fin de vie quand la maladie est incurable."
+      pourB: "La société doit soigner et accompagner jusqu'au bout, sans donner la mort."
+      partis:
+        LO: [-1, "", "Pour l'euthanasie en phase avancée ou terminale, avec garde-fous", "P1903;P654"]
+        LFI: [-2, "", "Droit à inscrire dans la Constitution", "P1479"]
+        PCF: [-1, "", "Soutien à un droit qui « doit être une exception »", "P1905"]
+        ECO: [-2, "", "« Instaurer un droit à mourir dans la dignité » ; vote pour la loi", "P457;P1900"]
+        PP: [-2, "", "Laisser « le choix aux gens »", "P1906"]
+        LFH: [-1, "", "Favorable, avec des garde-fous", "P1919"]
+        REN: [-2, "", "« La consécration d'un droit nouveau »", "P1902"]
+        HOR: [-1, "", "Favorable à titre personnel, hésitant sur la loi", "P1907;P1908"]
+        LR: [2, "", "« C'est plutôt une loi d'abandon » ; référendum envisagé", "P1909;P1910"]
+        NE: [1, "", "Loi « mauvaise », mais retour en arrière « très compliqué »", "P189"]
+        DLF: [2, "", "Loi « abolie soit par le Parlement, soit par les Français »", "P1912;P1911"]
+        RN: [1, "", "M. Le Pen a voté contre, sans promettre de l'abroger", "P1900;P1910"]
+        REC: [2, "", "« Une espèce de rétablissement de la peine de mort »", "P1913"]
+    - titre: Transition médicale des mineurs
+      A: Garder ces traitements possibles avant 18 ans, avec l'accord des parents
+      B: Interdire ces traitements avant 18 ans
+      court: ["Possible avant 18 ans", "Interdite avant 18 ans"]
+      sens: "Il s'agit des hormones et des opérations qui modifient le corps d'un mineur qui ne se reconnaît pas dans son sexe de naissance."
+      aujourdhui: "Aucune loi ne les interdit. Le Sénat a voté une interdiction en 2024, que l'Assemblée n'a pas adoptée."
+      pourA: "La décision revient au jeune, à ses parents et aux médecins."
+      pourB: "Ces traitements ont des effets durables : il faut attendre d'être adulte pour décider."
+      partis:
+        LO: [-1, "imputée", "Pour l'égalité des droits ; rien trouvé sur les mineurs", "P1953"]
+        LFI: [-2, "", "Opposé à l'interdiction ; soins de transition remboursés à 100 %", "P1954;P1479"]
+        PCF: [-1, "", "17 sénateurs sur 18 contre l'interdiction, abstention de la présidente du groupe", "P1925"]
+        ECO: [-2, "", "Droit des mineurs à « l'accès à des traitements de transition »", "P457;P1925"]
+        PP: [-1, "", "« Encadrer les parcours de transition » et garantir l'accès aux soins ; âge non précisé", "P1299"]
+        LFH: [-1, "imputée", "Reconnaît « la diversité des identités de genre » ; rien sur les soins", "P447"]
+        REN: [-1, "", "18 sénateurs sur 22 contre l'interdiction, gouvernement défavorable", "P1925;P1920"]
+        HOR: [1, "imputée", "17 sénateurs sur 18 du groupe allié n'ont pas voté ; ancienne notice : « strictement encadrées », sans source", "P1925"]
+        LR: [2, "", "Proposition de loi LR, 131 sénateurs pour", "P1925;P1920"]
+        NE: [1, "imputée", "Aucune déclaration trouvée ; proche de LR sur les sujets de société", "P189"]
+        DLF: [2, "", "« Interdire définitivement les transitions de genre médicales »", "P12"]
+        RN: [2, "", "Proposition de loi des députés RN", "P1921"]
+        REC: [2, "", "« Interdire les transitions sexuelles pratiquées sur des mineurs »", "P1733"]
+      remarques:
+        - ["Claude", "26/12/2026", "Quatre positions sont imputées : LO, LFH, HOR et NE. Celle d'Horizons est la plus fragile, car ses alliés au Sénat n'ont pas pris part au vote."]
+    - titre: Avortement et refus du médecin
+      A: "Garder seulement le droit de refus général, valable pour tous les actes"
+      B: "Garder aussi le droit de refus propre à l'avortement"
+      court: ["Droit de refus général seul", "Garder les deux droits"]
+      sens: "Un médecin peut refuser un acte contraire à ses convictions : c'est la clause de conscience. Dans les deux cas, il garde ce droit pour l'avortement."
+      aujourdhui: "Il existe un droit de refus général et un second, écrit dans la loi sur l'avortement. Les députés ont refusé en 2021 de supprimer le second."
+      pourA: "Le droit général suffit ; le second traite l'avortement comme un acte à part."
+      pourB: "L'avortement est un acte particulier ; la loi doit protéger clairement la liberté des soignants."
+      partis:
+        LO: [-1, "", "« Cette clause restreint le droit à l'avortement »", "P1930;P1931"]
+        LFI: [-2, "", "« Supprimer la double clause de conscience »", "P1841"]
+        PCF: [-2, "", "Amendement du groupe communiste au Sénat en 2022", "P1935;P1947"]
+        ECO: [-2, "à vérifier", "Suppression dans le programme commun de 2022 ; rien dans le programme de 2026", "P1947"]
+        PP: [-1, "imputée", "Programme centré sur l'accès à l'IVG ; ses alliés socialistes proposent la suppression", "P1299;P1936"]
+        LFH: [1, "imputée", "Aucune demande de changement trouvée", "P1923"]
+        REN: [1, "", "Suppression rejetée en 2021, sous la majorité de l'époque", "P1922"]
+        HOR: [1, "à vérifier", "A. Firmin Le Bodo défavorable au texte de 2020, à titre personnel", "P1933"]
+        LR: [2, "", "Amendements pour maintenir la clause en 2020 ; B. Retailleau voulait l'ajouter à la Constitution en 2024", "P1933;P296"]
+        NE: [1, "imputée", "Aucune déclaration trouvée ; proche de LR sur les sujets de société", "P189"]
+        DLF: [2, "", "La supprimer revient à « nier la gravité de cet acte »", "P1933"]
+        RN: [2, "", "« S'opposera […] à la volonté de supprimer la clause de conscience »", "P1934"]
+        REC: [1, "imputée", "Aucune déclaration trouvée ; opposé aux extensions récentes", "P175"]
+      remarques:
+        - ["Claude", "26/12/2026", "La mesure ne porte pas sur le droit à l'avortement lui-même. Quatre positions sont imputées et deux sont à vérifier."]
+    - titre: Règles douloureuses et travail
+      A: Créer un arrêt de travail spécial, payé dès le premier jour
+      B: Garder l'arrêt maladie ordinaire
+      court: ["Créer un arrêt spécial", "Garder l'arrêt ordinaire"]
+      sens: "Certaines femmes ont des règles si douloureuses qu'elles ne peuvent pas travailler. La mesure est souvent appelée « congé menstruel »."
+      aujourdhui: "Il faut un arrêt maladie ordinaire. Les premiers jours ne sont pas payés par la Sécurité sociale. Deux propositions de loi ont été rejetées en 2024."
+      pourA: "Une douleur qui revient chaque mois ne doit pas faire perdre de salaire."
+      pourB: "Un arrêt spécial pourrait freiner l'embauche des femmes et coûterait à la Sécurité sociale."
+      partis:
+        LO: [-2, "", "Dénonce le rejet du congé menstruel par le Sénat", "P1929"]
+        LFI: [-2, "", "Amendement pour rétablir la mesure en 2024", "P1950"]
+        PCF: [-2, "", "18 sénateurs sur 18 pour", "P1926"]
+        ECO: [-2, "", "Jusqu'à 13 jours par an, remboursés", "P66;P457"]
+        PP: [-2, "", "« Instaurer un congé menstruel »", "P1299"]
+        LFH: [-1, "imputée", "Priorité à la santé des femmes ; rien sur l'arrêt de travail", "P594"]
+        REN: [1, "", "22 sénateurs sur 22 contre, gouvernement défavorable", "P1926;P1928"]
+        HOR: [1, "", "« Inquiétude » sur le coût et l'embauche des femmes", "P1927"]
+        LR: [2, "", "131 sénateurs sur 132 contre", "P1926;P296"]
+        NE: [1, "imputée", "Déduit de sa volonté d'alléger les charges et les règles des employeurs", "P1663"]
+        DLF: [1, "imputée", "Aucune déclaration trouvée", "P573"]
+        RN: [-1, "à vérifier", "Favorable au paiement dès le premier jour, réservé sur un arrêt de 13 jours", "P1927"]
+        REC: [1, "imputée", "Aucune déclaration trouvée", "P262"]
+      remarques:
+        - ["Claude", "26/12/2026", "RN : à vous de choisir. Son orateur se dit « favorable » au paiement dès le premier jour, mais critique l'arrêt spécial proposé. Je propose −1 ; 1 se défend aussi."]
+    - titre: Écarts de salaire entre femmes et hommes
+      A: Obliger les entreprises à les publier dès 50 salariés
+      B: Les y obliger à partir de 100 salariés, comme le demande l'Union européenne
+      court: ["Dès 50 salariés", "À partir de 100 salariés"]
+      sens: "Les entreprises doivent mesurer et publier les différences de salaire entre les femmes et les hommes."
+      aujourdhui: "Un index simple existe à partir de 50 salariés. Un projet de loi présenté en septembre 2026 veut le remplacer par des indicateurs plus détaillés, avec le même seuil."
+      pourA: "Plus d'entreprises concernées, c'est plus d'écarts connus et corrigés."
+      pourB: "Les petites entreprises ne doivent pas avoir plus d'obligations que leurs voisines européennes."
+      partis:
+        LO: [-1, "imputée", "« À travail égal, salaire égal » ; rien sur le seuil", "P168;P650"]
+        LFI: [-2, "", "Veut aller plus loin : prime payée par l'employeur en cas d'écart", "P1942;P1841"]
+        PCF: [-2, "", "Égalité imposée en un an ; sanctions pour les entreprises sans données", "P767;P1941"]
+        ECO: [-2, "", "Vote pour la directive ; « sanctions financières dissuasives »", "P457;P1937"]
+        PP: [-1, "", "Écarts « transparents » et sanctions renforcées ; seuil non précisé", "P1299;P1937"]
+        LFH: [-1, "à vérifier", "Veut appliquer la directive ; seuil non précisé", "P447"]
+        REN: [-1, "", "Projet de loi du gouvernement : seuil de 50 salariés", "P1948;P1937"]
+        HOR: [1, "à vérifier", "« Zéro surtransposition » ; mais transparence des entreprises voulue en 2018", "P555;P1940"]
+        LR: [1, "", "« Pas de surtransposition européenne », sans citer cette règle", "P1939"]
+        NE: [1, "", "Veut « interdire la surtransposition des directives européennes », sans citer cette règle", "P1792"]
+        DLF: [-1, "à vérifier", "Index remplacé par un « score d'égalité salariale à poste égal » ; seuil non précisé", "P1723;P1943"]
+        RN: [2, "", "M. Le Pen veut la « norme minimale » européenne et cite ce seuil", "P1939;P1938"]
+        REC: [2, "", "Élus contre la directive ; fin de la « surtransposition »", "P1937;P1733"]
+      remarques:
+        - ["Claude", "26/12/2026", "« Surtransposer », c'est ajouter des règles à celles que demande l'Union européenne. Le seuil de 50 salariés en est l'exemple cité par Marine Le Pen au débat du Medef du 27 août 2026."]
+
 documenter:
   - sous_theme: Q6
     titre: Aides à la culture et parité
@@ -371,12 +517,40 @@ documenter:
     connus: "LFI : gratuité de tous les musées. DLF : gratuité le dimanche (P1831)."
     manquants: "LO, PCF, ECO, PP, LFH, REN, HOR, LR, NE, RN, REC"
     chercher: "Programmes culture et déclarations sur le prix d'entrée des musées nationaux."
+  - sous_theme: Q7
+    titre: Changement de sexe à l'état civil
+    A: Permettre de le faire en mairie, sans juge
+    B: Garder la décision d'un juge
+    raison: 7 positions sur 13 seraient imputées.
+    contexte: "Depuis 2016, un juge décide, sans exiger de preuve médicale. Le gouvernement a annoncé en juillet 2026 vouloir retirer cette décision au juge d'ici à 2029 (P1944)."
+    connus: "LFI, PCF et ECO : démarche libre et gratuite (P1479, P767, P457). PP : droit à « l'autodétermination de genre » (P1299). REN : Aurore Bergé favorable, rien trouvé chez Gabriel Attal (P1944). REC : « ne reconnaître que la notion de sexe » (P1733)."
+    manquants: "LO, LFH, HOR, LR, NE, DLF, RN"
+    chercher: "Réactions à l'annonce de juillet 2026 ; votes sur la loi de 2016."
+    remarques:
+      - ["Claude", "26/12/2026", "Ce sujet figurait dans l'ancienne question. À vous d'arbitrer : je peux l'ajouter au questionnaire avec sept positions imputées."]
+  - sous_theme: Q7
+    titre: Gestation pour autrui (GPA)
+    A: Autoriser une GPA encadrée
+    B: Garder l'interdiction
+    raison: "Les réponses ne suivent pas l'axe gauche-droite : des partis des deux bords sont contre."
+    contexte: "La GPA est interdite en France."
+    connus: "Contre : PCF (P163), HOR (P1914), LR (P1916), NE (P186), RN (P1917). PP : pour, si elle n'est pas commerciale (P177). REN : Gabriel Attal favorable à un débat, sans conviction arrêtée (P1915). LFH : position avec conditions, à relire (P1919)."
+    manquants: "LO ; LFI, ECO, DLF et REC à relire"
+    chercher: "Débat sur la GPA ouvert à la fin de 2026."
+  - sous_theme: Q7
+    titre: Congé après une naissance
+    A: Réserver la même durée à chaque parent
+    B: Laisser les parents se répartir la durée
+    raison: Moins de la moitié des partis ont une position documentée.
+    contexte: "Depuis juillet 2026, chaque parent a droit à un ou deux mois supplémentaires."
+    connus: "PP : congé parental plus égal (P1299). DLF : trois mois chacun et six à se répartir (P78). LR : congé ouvert « à l'un ou l'autre parent, selon leur choix » (P1605). REC : « laisser les deux parents se répartir librement le temps » (P1733)."
+    manquants: "LO, PCF, ECO, LFH, REN, HOR, NE, RN ; LFI à relire"
+    chercher: "Programmes famille ; débats sur le budget de la Sécurité sociale de 2026."
 a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
   Q1: grandes fortunes et héritages, impôts des entreprises, impôt sur le revenu, TVA
   Q2: âge de départ, financement, calcul de la pension
   Q3: autoroutes et trains, banques, entreprises publiques, gestion des services publics
   Q4: temps de travail, contrats et licenciements, négociation des règles, allocations chômage
-  Q7: procréation, changement de sexe à l'état civil, avortement, égalité au travail
   Q8: audiovisuel public, propriété des médias, aides à la presse, indépendance des journalistes
   Q9: nucléaire, éoliennes et solaire, économies d'énergie, pétrole et gaz
   Q10: objectifs climatiques, pesticides, avion et voiture, coût pour les ménages, qui paie

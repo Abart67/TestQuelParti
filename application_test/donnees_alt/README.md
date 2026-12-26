@@ -30,3 +30,5 @@ restent celles de `positions.csv`.
   lequel l'utilisateur propose ses corrections (refus de l'écraser sans `--force`).
   Chaque mesure y porte une conversation « Remarques » (clés `remarques`, `remarques_generales`,
   `remarques_a_rediger`). `scripts_alt/relire_notice_v3.py fichier.odt` liste ce que l'utilisateur a changé.
+  Chaque sous-thème commence par `scripts_alt/extraits_question.py Qx DOSSIER_CACHE "mots cherchés"`, qui
+  affiche par parti les extraits des sources déjà rattachées à la question ; le web ne sert qu'à combler les trous.
