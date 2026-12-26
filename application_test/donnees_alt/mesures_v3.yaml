@@ -160,6 +160,158 @@ Q1:
         - ["Claude", "26/12/2026", "PP a 1 : en 2025, les députés socialistes ont voté 0 % sur les produits de première nécessité (P2007) ; en 2026, les deux présents ont voté contre (P2002). La position de R. Glucksmann prime."]
         - ["Claude", "26/12/2026", "REC a −1 : É. Zemmour passe surtout par une autre taxe sur les carburants, et n'a rien proposé de récent sur les produits essentiels."]
         - ["Claude", "26/12/2026", "HOR : en 2019, É. Philippe jugeait une TVA à 0 % « intellectuellement possible » (P1775). Déclaration ancienne ; les votes de 2025 et 2026 l'emportent."]
+Q2:
+  note: "« Hausse des pensions » est à afficher à chaque fois : c'est la mesure qui départage le plus autrement, car DLF, le RN et LR y répondent comme la gauche. « Âge de départ » et « Financement » reçoivent presque les mêmes réponses à droite : éviter d'afficher les deux ensemble."
+  mesures:
+    - titre: Âge de départ à la retraite
+      A: Revenir à 62 ans ou moins
+      B: Passer à 64 ans ou plus
+      court: ["62 ans ou moins", "64 ans ou plus"]
+      sens: "L'âge légal est l'âge à partir duquel on peut demander sa retraite. Partir à cet âge ne garantit pas une pension complète."
+      aujourdhui: "L'âge légal est bloqué à 62 ans et 9 mois jusqu'en janvier 2028. La réforme de 2023, suspendue, doit ensuite le faire remonter jusqu'à 64 ans."
+      pourA: "Beaucoup de salariés arrivent usés en fin de carrière, ou ne sont déjà plus en emploi."
+      pourB: "On vit plus longtemps, et il y a de moins en moins d'actifs pour chaque retraité."
+      partis:
+        LO: [-2, "", "Retour à 60 ans avec 37 annuités et demie (11/2026)", "P84;P44"]
+        LFI: [-2, "", "Abroger les 64 ans, puis revenir à 60 ans", "P1478;R01"]
+        PCF: [-2, "", "60 ans avec une pension complète", "P1003;R01"]
+        ECO: [-2, "", "62 ans tout de suite ; 60 ans pour les carrières longues ou pénibles", "P457;P306"]
+        PP: [-2, "", "Abroger la réforme de 2023, 62 ans ; refuse 60 ans pour tous", "P402;R01"]
+        LFH: [-1, "", "Abroger les 64 ans ; chacun choisit son âge, la pension en dépend", "P60;P2031"]
+        REN: [1, "", "Reprendre la réforme de 2023, puis supprimer l'âge légal", "P2056;P1769"]
+        HOR: [2, "", "65 ans en moins de dix ans", "P2040;R01"]
+        LR: [2, "", "63 ans avec une pension réduite, 65 ans pour une pension complète", "P1536;R01"]
+        NE: [2, "", "65 ans", "R01;P1825"]
+        DLF: [-1, "", "Rester à 62 ans et 9 mois ; refuse toute hausse", "P2026;P78"]
+        RN: [-2, "", "60 à 62 ans selon l'âge du premier emploi stable", "P2041;P36"]
+        REC: [2, "", "64 ans, puis 65 ans à partir de 2032", "R01;P2043"]
+      remarques:
+        - ["Claude", "26/12/2026", "LFH et REN veulent tous deux supprimer l'âge légal. Je les sépare sur leur réponse aux 64 ans : D. de Villepin veut abroger la réforme de 2023, G. Attal veut d'abord la reprendre."]
+        - ["Claude", "26/12/2026", "DLF à −1 : N. Dupont-Aignan se dit « pour un âge fixe, à 62 ans », mais garde l'âge actuel de 62 ans et 9 mois."]
+    - titre: Épargne retraite obligatoire
+      A: Ne pas rendre obligatoire l'épargne pour la retraite
+      B: Ajouter à la retraite une part d'épargne obligatoire
+      court: ["Pas d'épargne obligatoire", "Une part d'épargne"]
+      sens: "Aujourd'hui, les cotisations des actifs paient les pensions des retraités : c'est la répartition. Avec la capitalisation, une partie de l'argent est placée pour la retraite de chacun."
+      aujourdhui: "L'épargne retraite est facultative pour les salariés du privé. Les fonctionnaires ont déjà une petite part obligatoire, calculée sur leurs primes."
+      pourA: "Les placements peuvent baisser, et la répartition garantit la solidarité entre générations."
+      pourB: "Les placements peuvent rapporter plus et ajouter un revenu quand il y a moins d'actifs."
+      partis:
+        LO: [-2, "", "Clause révolutionnaire (−1 imputé sans elle) : dénonce le projet de J. Bardella de système par capitalisation", "P2058;P658"]
+        LFI: [-2, "", "Répartition seule ; supprimer les avantages fiscaux de l'épargne retraite", "P1478;P47"]
+        PCF: [-2, "", "Refuse toute obligation ; accepte un complément facultatif", "P2048;R01"]
+        ECO: [-2, "", "« Refuser toute forme » de retraite par capitalisation", "P457"]
+        PP: [-2, "", "« Il n'y aura pas de capitalisation »", "P122;P402"]
+        LFH: [1, "", "Part publique : 15 Md€ par an versés par l'État sur des comptes individuels", "P60"]
+        REN: [2, "", "« Un vrai pilier de capitalisation » pour tous", "P2019;P1769"]
+        HOR: [2, "", "Capitalisation collective pour tous les salariés", "P2040;P274"]
+        LR: [2, "", "Un capital au nom de chaque salarié, 25 à 30 % de la retraite des nouveaux entrants", "P1539;R01"]
+        NE: [2, "", "Obligatoire et collective, au-dessus d'un socle garanti", "P362;P290"]
+        DLF: [1, "", "Fonds public : 10 000 € placés par l'État à chaque naissance", "P2026;R01"]
+        RN: [2, "", "Obligatoire pour tous, sans hausse des cotisations", "P2041;P35"]
+        REC: [2, "", "Sortir de la répartition en vingt à trente ans", "R01;P39"]
+      remarques:
+        - ["Claude", "26/12/2026", "LFH et DLF à 1 : dans les deux cas, c'est l'État qui verse, pas le salarié."]
+    - titre: Financement des retraites
+      A: Augmenter les cotisations ou les impôts sur le capital
+      B: Ne pas augmenter les cotisations ni les impôts
+      court: ["Augmenter les recettes", "Pas de hausse"]
+      sens: "Les retraites sont payées surtout par des cotisations prélevées sur les salaires, à la charge de l'employeur et du salarié."
+      aujourdhui: "Dans le privé, les cotisations retraite représentent environ 28 % du salaire brut. Le système dépense plus qu'il ne reçoit."
+      pourA: "De nouvelles recettes évitent de travailler plus longtemps ou de baisser les pensions."
+      pourB: "Une hausse réduirait les salaires nets ou augmenterait le coût des embauches."
+      partis:
+        LO: [-2, "", "Retraites « financées entièrement par le patronat »", "P168"]
+        LFI: [-2, "", "Revenir sur les baisses de cotisations des entreprises", "P1478;P323"]
+        PCF: [-2, "", "Hausse des cotisations, avec une part sur les profits financiers", "P163;P2048"]
+        ECO: [-2, "", "+0,2 point par an, et +1 point sur les hauts salaires", "P306;P457"]
+        PP: [-1, "", "Faire davantage contribuer le capital, l'héritage et les retraités aisés", "P475;P123;P2043"]
+        LFH: [1, "imputée", "Déplace des cotisations vers la CSG ; pas de hausse annoncée pour les retraites", "P51;P278"]
+        REN: [2, "", "Aucune hausse d'impôts pendant le mandat", "P68;P229"]
+        HOR: [2, "", "Réforme « sans hausse des cotisations »", "P2040"]
+        LR: [2, "", "« Sans augmenter des cotisations » déjà à 28 %", "P1536"]
+        NE: [2, "", "120 Md€ de baisse de cotisations", "P290;P357"]
+        DLF: [1, "à vérifier", "Vers 2019 : lutte contre la fraude et fin du travail détaché plutôt que nouvelles recettes", "P2049"]
+        RN: [2, "", "« Sans augmenter les cotisations retraite »", "P2021;P2041"]
+        REC: [2, "", "Baisser les cotisations des actifs nés après 1980", "P2043"]
+      remarques:
+        - ["Claude", "26/12/2026", "PP à −1 : R. Glucksmann annonce un effort demandé au capital et aux retraités aisés, sans chiffre ni seuil."]
+    - titre: Hausse des pensions
+      A: Augmenter toutes les pensions au même rythme que les prix
+      B: Limiter la hausse d'une partie des pensions pour réduire le déficit
+      court: ["Toutes, comme les prix", "Limiter une partie"]
+      sens: "Chaque année, les pensions sont augmentées pour suivre la hausse des prix. Les geler, c'est ne pas les augmenter."
+      aujourdhui: "Le gouvernement voulait geler une partie des pensions en 2027. Il y a renoncé en décembre 2026 : les pensions de base doivent augmenter de 1,8 % le 1er janvier 2027."
+      pourA: "Une pension qui augmente moins que les prix permet d'acheter moins, et les retraités ont cotisé pour elle."
+      pourB: "Les pensions sont la première dépense publique, et les plus élevées peuvent participer à l'effort."
+      partis:
+        LO: [-2, "", "Augmenter les pensions et les faire suivre l'inflation", "P660;P1719"]
+        LFI: [-2, "", "Toutes les pensions suivent les prix ; votes contre le gel", "P1185;P2044"]
+        PCF: [-2, "", "« Refuse tout gel des pensions »", "P1718;P1003"]
+        ECO: [1, "", "Programme : moins augmenter « les plus hautes retraites » ; votes contre le gel de 2026", "P457;P2044;P2045"]
+        PP: [-1, "", "Augmenter les petites pensions plus que les prix ; votes socialistes contre le gel", "P2055;P2044;P2045"]
+        LFH: [-1, "", "« Une erreur » de ne plus suivre les prix (17/09/2026)", "P1894;P2053"]
+        REN: [2, "", "Gel en 2028, sauf pour les petites retraites ; votes pour le gel", "P1769;P2054;P2044"]
+        HOR: [1, "", "Votes pour le gel (24 contre 0, puis 11 contre 1)", "P2044;P2045"]
+        LR: [-1, "", "Votes contre le gel ; « une bonne nouvelle » qu'il soit abandonné", "P2044;P2046;P2047"]
+        NE: [2, "", "Geler pour un temps les pensions au-dessus de 2 200 €", "P357;P1825"]
+        DLF: [-2, "", "Toutes les pensions suivent les prix", "P78;P573"]
+        RN: [-2, "", "Toutes les pensions suivent les prix pendant cinq ans", "P2041"]
+        REC: [-1, "imputée", "En 2022, augmenter les petites pensions ; rien trouvé sur le gel de 2027", "P704;P265"]
+      remarques:
+        - ["Claude", "26/12/2026", "ECO à 1 : le programme de juillet 2026 l'emporte sur les votes. Les députés écologistes ont refusé un gel qui touchait aussi les petites pensions."]
+        - ["Claude", "26/12/2026", "HOR à 1 et non 2 : É. Philippe « exclut toute baisse des pensions » (P2040) et ne parle pas du gel ; le code repose sur les votes de ses députés."]
+        - ["Claude", "26/12/2026", "LFI : J.-L. Mélenchon accepte que les retraités à plus de 4 000 € paient davantage (P2043). Il parle d'impôt, pas de la hausse annuelle des pensions."]
+    - titre: Métiers pénibles
+      A: Permettre à plus de métiers pénibles de partir plus tôt
+      B: Ne pas élargir les départs anticipés liés au métier
+      court: ["Élargir à plus de métiers", "Ne pas élargir"]
+      sens: "Certains salariés peuvent partir avant les autres parce que leur travail use la santé."
+      aujourdhui: "Le travail de nuit, le bruit ou les fortes températures donnent des points pour partir jusqu'à deux ans plus tôt. Quatre critères, dont les charges lourdes, ont été retirés en 2017."
+      pourA: "Un ouvrier vit moins longtemps en bonne santé qu'un cadre."
+      pourB: "Chaque exception coûte cher, et il est difficile de fixer des critères justes."
+      partis:
+        LO: [-2, "", "Clause révolutionnaire (−1 imputé sans elle) : 60 ans pour tous, dénonce le sort des carrières usantes", "P44;P84"]
+        LFI: [-2, "", "Compter les contraintes physiques, le travail de nuit et les horaires alternants", "P2057;P322"]
+        PCF: [-2, "", "Départs anticipés pour les métiers pénibles et les carrières longues", "P1003;P2048"]
+        ECO: [-2, "", "Remettre les quatre critères retirés en 2017", "P457;P306"]
+        PP: [-2, "", "En faire la base de la réforme ; reprendre les critères de la CFDT", "P401;P402"]
+        LFH: [-1, "", "Points en plus selon la pénibilité et l'espérance de vie du métier", "P60;P2031"]
+        REN: [1, "imputée", "Seule compterait la durée de cotisation ; rien trouvé sur la pénibilité", "P1769;R01"]
+        HOR: [1, "", "Garde les départs pour la santé et les carrières longues ; critères à négocier", "P2040"]
+        LR: [1, "", "Négocier métier par métier, sans argent en plus ni départ avant 63 ans", "P1648"]
+        NE: [1, "imputée", "Fin des régimes spéciaux ; usure jugée sur des critères communs", "P1825;P357"]
+        DLF: [-1, "à vérifier", "Vers 2019 : compenser les métiers difficiles dans toutes les entreprises", "P2049;P271"]
+        RN: [2, "", "Supprimer les critères de pénibilité ; l'âge du premier emploi les remplace", "P36;P2041"]
+        REC: [1, "à vérifier", "En 2022 : garder les départs anticipés existants, sans les élargir", "P704;P260"]
+      remarques:
+        - ["Claude", "26/12/2026", "RN à 2 : la mesure porte sur le métier. Le RN fait partir plus tôt ceux qui ont commencé jeunes et dit que ce sont souvent les métiers les plus durs. Si vous jugez que cela compense en partie, je passe à 1."]
+        - ["Claude", "26/12/2026", "HOR à 1 : les quatre critères ont été retirés en 2017 par le gouvernement d'É. Philippe. Aujourd'hui, il renvoie leur définition aux syndicats et au patronat."]
+    - titre: Retraite des fonctionnaires
+      A: Garder des règles propres aux fonctionnaires et aux régimes spéciaux
+      B: Appliquer les mêmes règles au public et au privé
+      court: ["Garder des règles propres", "Mêmes règles pour tous"]
+      sens: "Les régimes spéciaux sont des caisses de retraite réservées à certaines professions ou entreprises."
+      aujourdhui: "La pension est calculée sur les six derniers mois dans la fonction publique, le plus souvent sans les primes, et sur les 25 meilleures années dans le privé. Plusieurs régimes spéciaux, dont ceux de la SNCF et de la RATP, n'acceptent plus de nouveaux salariés."
+      pourA: "Ces règles tiennent compte de carrières et de salaires différents."
+      pourB: "Des règles identiques sont plus simples à comprendre et traitent tout le monde de la même façon."
+      partis:
+        LO: [-2, "", "Clause révolutionnaire (−1 imputé sans elle) : contre un régime unique par points", "P44"]
+        LFI: [-1, "à vérifier", "En 2019, contre le régime unique par points ; rien trouvé dans le programme de 2026", "P2050"]
+        PCF: [-2, "", "Contre un régime unique et la fin des régimes spéciaux", "P2048;P767"]
+        ECO: [-1, "imputée", "Contre la retraite à points ; n'unifie que les droits familiaux et la réversion", "P457"]
+        PP: [1, "", "« Converger vers une simplification des régimes »", "P123"]
+        LFH: [-1, "imputée", "Régime par points prévu pour les seuls salariés du privé", "P60;P43"]
+        REN: [2, "", "« Les mêmes règles s'appliquent à tous »", "P1769"]
+        HOR: [-1, "imputée", "Trois régimes séparés : privé, public, indépendants", "P1327"]
+        LR: [1, "imputée", "Mêmes âges pour le public et le privé ; rien trouvé sur le calcul", "P1536;P2043"]
+        NE: [2, "", "Rapprocher les règles et supprimer les régimes spéciaux", "P357;P1825"]
+        DLF: [1, "à vérifier", "Vers 2019 : unifier les régimes spéciaux avec le régime général", "P2049"]
+        RN: [-2, "", "« Les deux régimes resteront distincts » (17/11/2026)", "P2042"]
+        REC: [2, "", "Aligner les régimes public et privé", "R01;P1726"]
+      remarques:
+        - ["Claude", "26/12/2026", "Mesure la plus fragile du sous-thème : quatre positions imputées et deux à vérifier. Le seuil d'alerte (cinq imputées) n'est pas atteint."]
+        - ["Claude", "26/12/2026", "DLF : il veut unifier les régimes spéciaux, mais défend le calcul des fonctionnaires sur six mois (P2049)."]
 Q5:
   note: "« Voile dans l'espace public » est à afficher à chaque fois : sans elle, LR et DLF ont les mêmes réponses que le RN et REC. Ne pas l'afficher avec « Signes religieux à l'université »."
   mesures:
@@ -799,6 +951,24 @@ documenter:
     connus: "PCF : « l'impôt des lâches » (P166). PP : plutôt contre (P477). RN : contre (P2021). HOR : s'en approche, sans le dire clairement (P2012). LR : « pas opposé sur le principe », mais pas maintenant (P2020). REN : favorable en 2025, position devenue incertaine en 2026 (P2019, P1405). NE : hausse progressive « en débat » (P1811). LFI : contre toute hausse de la TVA, à relire."
     manquants: "LO, ECO, LFH, DLF, REC"
     chercher: "Débats de janvier 2027 ; programmes économiques de REN et de LR."
+  - sous_theme: Q2
+    titre: Durée de cotisation
+    A: Demander 42 ans de cotisation ou moins
+    B: Demander 43 ans de cotisation ou plus
+    raison: "Cinq positions seraient imputées."
+    contexte: "Il faut aujourd'hui jusqu'à 43 ans de cotisation (172 trimestres) pour une pension complète, selon l'année de naissance."
+    connus: "LO : 37 ans et demi (P84). LFI : 40 ans (P1478). PCF : carrière complète de 18 à 60 ans, études comprises (P767). ECO : 40 ans dans l'accord avec LFI (P746). RN : 40 à 42 ans (P36). HOR : 45 ans (P2040). NE : 43 ans et demi (R01). REC : un an de plus en 2022 (P704)."
+    manquants: "PP, LFH, REN, LR, DLF"
+    chercher: "Détail des projets de REN, LFH et PP ; LR supprime la condition de durée à 65 ans (P1536)."
+  - sous_theme: Q2
+    titre: Pension minimale
+    A: Garantir une pension au moins égale au SMIC après une carrière complète
+    B: Garder un minimum inférieur au SMIC
+    raison: "Six positions seraient imputées."
+    contexte: "Le minimum vieillesse et le minimum pour une carrière complète sont tous deux inférieurs au SMIC."
+    connus: "LFI et PCF : au moins le SMIC (P1478, P1003). LO : 2 000 € par mois dans les textes précédents (P794). ECO : aller vers le seuil de pauvreté (P457). NE : 1 000 € (P357). RN : 1 000 € pour le minimum vieillesse (P1722). DLF : 1 200 € (P269)."
+    manquants: "PP, LFH, REN, HOR, LR, REC"
+    chercher: "Montant de la « retraite minimum » de LFH ; montant des « pensions décentes » de PP."
   - sous_theme: Q6
     titre: Aides à la culture et parité
     A: Attribuer les aides en tenant compte de la parité
@@ -858,7 +1028,6 @@ documenter:
     remarques:
       - ["Vous", "26/12/2026", "Enlever le choix du rédacteur."]
 a_rediger:  # sujets de départ, repris des indicateurs de l'ancienne version
-  Q2: âge de départ, financement, calcul de la pension
   Q3: autoroutes et trains, banques, entreprises publiques, gestion des services publics
   Q4: temps de travail, contrats et licenciements, négociation des règles, allocations chômage
   Q9: nucléaire, éoliennes et solaire, économies d'énergie, pétrole et gaz
