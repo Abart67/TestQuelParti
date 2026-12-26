@@ -482,7 +482,7 @@ Q7:
       pourA: "Plus d'entreprises concernées, c'est plus d'écarts connus et corrigés."
       pourB: "Les petites entreprises ne doivent pas avoir plus d'obligations que leurs voisines européennes."
       partis:
-        LO: [-1, "", "Juge le projet de loi trop faible : « énième loi non contraignante pour le patronat » ; seuil non précisé", "P1955;P168"]
+        LO: [-2, "", "Clause révolutionnaire (−1 sans elle) : juge la loi « non contraignante pour le patronat », seule voie « la lutte […] contre leurs exploiteurs »", "P1955;P168"]
         LFI: [-2, "", "Veut aller plus loin : prime payée par l'employeur en cas d'écart", "P1942;P1841"]
         PCF: [-2, "", "Égalité imposée en un an ; sanctions pour les entreprises sans données", "P767;P1941"]
         ECO: [-2, "", "Vote pour la directive ; « sanctions financières dissuasives »", "P457;P1937"]
