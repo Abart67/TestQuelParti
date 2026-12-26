@@ -183,7 +183,7 @@ Q5:
       pourA: Les étudiants sont adultes et libres de leur tenue.
       pourB: Une université publique doit rester neutre sur la religion.
       partis:
-        LO: [-1, "imputée", "Rien trouvé sur l'université ; dénonce une « surenchère contre le voile » (2025), mais défendait son interdiction à l'école (2003)", "P1883;P1863"]
+        LO: [-2, "à vérifier", "Clause révolutionnaire (−1 imputé sans elle) : rien trouvé sur l'université ; dénonce une « surenchère contre le voile » (2025), mais défendait son interdiction à l'école (2003)", "P1883;P1863"]
         LFI: [-2, "", "Interdire le voile à l'université, « je suis contre » (2022)", "P1864"]
         PCF: [-1, "imputée", "Rien trouvé sur l'université ; pour F. Roussel, « ce n'est pas le voile qui pose problème » dans l'espace public (2026)", "P166"]
         ECO: [-2, "", "La neutralité s'impose aux agents publics, pas aux usagers", "P457"]
@@ -201,6 +201,8 @@ Q5:
         - ["Claude", "25/12/2026", "Un éditorial de 2025 critique la « surenchère contre le voile » (P1883). Je propose donc −1."]
         - ["Vous", "25/12/2026", "Je valide."]
         - ["Claude", "25/12/2026", "La mesure parle de tous les signes religieux, alors que LR et RN ne citent que le voile. La formulation plus large évite de viser une seule religion."]
+        - ["Vous", "26/12/2026", "Immigration : clause révolutionnaire aussi pour LO."]
+        - ["Claude", "26/12/2026", "Appliqué : LO passe à −2 sur cette mesure, seule réponse changée. Le code reste « à vérifier », car rien n'est sourcé sur l'université."]
   reserve:  # mesures codées mais non affichées
     - titre: Regroupement familial
       A: Garder ou assouplir les conditions actuelles
