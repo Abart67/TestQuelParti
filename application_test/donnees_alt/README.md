@@ -51,3 +51,12 @@ restent celles de `positions.csv`.
 
 - `scripts_alt/generer_notice_mo.py` écrit `../notice/classification_mo.odt` : classification d'origine, avec pour chaque
   question les indicateurs, puis chaque modalité, son texte, ses partis et leurs notes M/O. Ne recalcule rien.
+
+## Contre-expertise par un autre modèle
+
+- `prompt_contre_expertise.md` : consigne à donner à ChatGPT ou Gemini, à l'aveugle (nos notes ne sont pas montrées).
+- `../scripts_alt/exporter_contre_expertise.py DOSSIER` : écrit hors du dépôt un dossier par question (cadre, indicateurs,
+  modalités, extraits par parti) et un classeur (extraits, sources, grille vide). Mots cherchés : `mots_indicateurs.yaml`.
+  Ne pas publier ces fichiers : ils reprennent des extraits de presse.
+- `../scripts_alt/comparer_contre_expertise.py REPONSE.txt` : compare la réponse à nos notes et vérifie ses citations.
+  Ne modifie aucune note.
