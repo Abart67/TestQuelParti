@@ -2,7 +2,7 @@
 
 Un indicateur d'origine = une question à 4 réponses graduées (A à D). Les lettres de
 donnees/positions.csv sont la référence : le script compare, il ne reclasse pas.
-Usage, depuis application_test/ : python3 scripts_alt/generer_notice_v4.py [--odt] [--force]
+Usage, depuis application_test/ : python3 scripts_alt/generer_notice_v4.py [--odt] [--nom=fichier.odt] [--force]
 """
 import csv
 import itertools
@@ -42,6 +42,10 @@ def controler(D, S):
                 n = [p for p, v in q["partis"].items() if v[0] == l]
                 if len(n) < 2:
                     seuls.append(f"{i}{l} : {n}")
+            if not q.get("cadre"):
+                err.append(f"{i} : cadre absent")
+            else:
+                err += [f"{i} cadre : source {s} absente" for s in q["cadre"][2].split(";") if s not in S]
             for p, (l, statut, motif, src) in q["partis"].items():
                 if l not in CODE or statut not in STATUTS or not motif:
                     err.append(f"{i} {p} : {l} {statut}")
@@ -65,6 +69,10 @@ def fr(x):
     return f"{x:+.2f}".replace(".", ",").replace("-", "−")
 
 
+def liens(src, S):
+    return ", ".join(f"[{s}]({S[s]['url']})" if S[s]["url"] else s for s in src.split(";"))
+
+
 def markdown(D, S, R):
     L = ["---", 'title: "Version 4 : questions graduées, test sur l\'économie"', "lang: fr-FR",
          "toc-title: Table des matières", "---", "",
@@ -73,6 +81,8 @@ def markdown(D, S, R):
          "sur un seul sujet. Les partis sont indiqués pour la relecture ; ils ne seront pas montrés au répondant.", "",
          "Les lettres de la version actuelle restent la référence. Le tableau « Comparaison » montre seulement si les "
          "nouvelles questions vont dans le même sens.", "",
+         "Le **cadre de référence** décrit la situation actuelle. Un parti qui ne veut rien changer est placé sur la "
+         "réponse qui y correspond.", "",
          "- **imputée** : position déduite, faute de source directe dans la base.",
          "- **à vérifier** : source indirecte, ancienne, ou qui ne correspond qu'en partie à la réponse.",
          "- **clause** : clause révolutionnaire de Lutte ouvrière.", ""]
@@ -82,14 +92,17 @@ def markdown(D, S, R):
         for q in st["questions"]:
             L += [f"\n## {q['id']} {q['question']}\n", f"*Indicateur : {q['indicateur']}. {q['dimension']}*\n",
                   f"**(?)** {q['aide']}\n"]
+            if q.get("cadre"):
+                txt, rep, src = q["cadre"]
+                L.append(f"**Cadre de référence (situation actuelle) :** {txt} *Réponse correspondante : {rep}.* "
+                         f"Sources : {liens(src, S)}\n")
             for l in "ABCD":
                 ps = ", ".join(p + ("" if not v[1] else f" ({v[1]})") for p, v in q["partis"].items() if v[0] == l)
                 L.append(f"- **{l}.** {q[l]} — *{ps}*")
             L += ["", "| Parti | Rép. | Position retenue | Sources |", "|:---|:---|:------------------------|:------|"]
             for p in sorted(SIGLES, key=lambda p: (q["partis"][p][0], SIGLES.index(p))):
                 l, statut, motif, src = q["partis"][p]
-                liens = ", ".join(f"[{s}]({S[s]['url']})" if S[s]["url"] else s for s in src.split(";"))
-                L.append(f"| {p} | {l} | {motif}{f' **({statut})**' if statut else ''} | {liens} |")
+                L.append(f"| {p} | {l} | {motif}{f' **({statut})**' if statut else ''} | {liens(src, S)} |")
             if q["remarques"]:
                 L += ["", "**Remarques**", ""] + [f"- {r}" for r in q["remarques"]]
             L += ["", "**Vos remarques :**", ""]
@@ -116,7 +129,8 @@ def main():
         print("  inversions :", len(inv), "/", paires, inv)
     if err or "--odt" not in sys.argv:
         return 1 if err else 0
-    cible = RACINE / "notice" / "notice_v4.odt"
+    nom = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--nom=")), "notice_v4.odt")
+    cible = RACINE / "notice" / nom
     if cible.exists() and "--force" not in sys.argv:
         print(cible, "existe déjà : --force pour l'écraser")
         return 1

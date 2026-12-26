@@ -2,6 +2,7 @@
 # Chaque question ne mesure qu'une dimension, de A (premier pôle) à D (second pôle).
 # partis : [réponse, statut, motif, sources]. Statut : '' (sourcé), 'imputée', 'à vérifier'.
 # Clause révolutionnaire : 'clause' dans le statut (LO, tout l'axe économique) quand elle sert.
+# cadre : [situation actuelle, réponse qui y correspond, sources] : repère pour coder un parti qui ne veut rien changer.
 # Les lettres de donnees/positions.csv restent la référence ; ce fichier ne les modifie pas.
 # Décision de l'utilisateur (26/12/2026) : pas de question à part sur les héritages, la flat tax ni la CSG,
 # corrélés aux autres questions de fiscalité.
@@ -12,6 +13,7 @@ Q1:
     indicateur: Patrimoine
     question: "Que faire de l'impôt sur la fortune ?"
     aide: "Aujourd'hui, seul le patrimoine immobilier de plus de 1,3 million d'euros est soumis à un impôt sur la fortune."
+    cadre: ["Impôt sur la fortune immobilière au-dessus de 1,3 million d'euros, avec des taux de 0,5 à 1,5 %. Il a remplacé en 2018 l'impôt sur toute la fortune. Toujours prévu dans le budget 2027.", "C", P2080;P2095]
     dimension: "Part de la fortune soumise à l'impôt : de toute la fortune à aucune."
     A: "Taxer toutes les grandes fortunes, y compris la valeur des entreprises possédées"
     B: "Taxer davantage les grandes fortunes, mais pas la valeur des entreprises possédées"
@@ -37,6 +39,7 @@ Q1:
     indicateur: Capital et production
     question: "Comment faire évoluer les impôts payés par les entreprises ?"
     aide: "Il s'agit de l'impôt sur les bénéfices et des impôts de production, payés même sans bénéfice."
+    cadre: ["Impôt sur les bénéfices à 25 % (15 % sur une partie des bénéfices des petites entreprises). Impôt de production sur la valeur ajoutée (CVAE) de 0 à 0,28 %. Contribution exceptionnelle des grandes entreprises encore prévue en 2027.", "aucune : pas de réponse « ne rien changer »", P2081;P2082;P2095]
     dimension: "Niveau des impôts des entreprises : de la hausse à la forte baisse."
     A: "Les augmenter pour les grandes entreprises"
     B: "Garder le même total, mais le répartir autrement entre les entreprises"
@@ -63,6 +66,7 @@ Q1:
     indicateur: Impôt sur le revenu
     question: "Comment faire évoluer l'impôt sur le revenu ?"
     aide: "Il compte cinq tranches, de 0 à 45 %. Seule la part du revenu qui dépasse un seuil paie le taux supérieur."
+    cadre: ["Cinq tranches, de 0 à 45 % ; le taux de 45 % s'applique au-delà de 181 917 euros par part.", "C", P2083]
     dimension: "Effort demandé aux hauts revenus : de fortement accru à réduit."
     A: "Créer de nouvelles tranches et taxer nettement plus les hauts revenus"
     B: "Demander un effort limité aux plus hauts revenus"
@@ -88,6 +92,7 @@ Q1:
     indicateur: TVA
     question: "Comment faire évoluer la TVA, la taxe payée sur les achats ?"
     aide: "Le taux normal est de 20 %. Il est de 5,5 % sur la plupart des produits alimentaires."
+    cadre: ["Taux normal de 20 %. Dans l'alimentation, 5,5 % sur les produits à conserver et 10 % sur la consommation immédiate.", "C", P2084]
     dimension: "Niveau de la taxe sur les achats : de la suppression partielle à la hausse."
     A: "La supprimer sur les produits de première nécessité"
     B: "La baisser sur certains produits seulement, comme l'énergie"
@@ -115,7 +120,8 @@ Q2:
   - id: Q2.1
     indicateur: Âge et durée
     question: "À quel âge pouvoir partir à la retraite ?"
-    aide: "La réforme de 2023 porte l'âge à 64 ans. Elle est suspendue : l'âge est de 62 ans et 9 mois."
+    aide: "La réforme de 2023 porte l'âge à 64 ans. Elle est suspendue jusqu'à fin 2027."
+    cadre: ["64 ans pour les personnes nées à partir de 1969 (réforme de 2023). La réforme est suspendue pour les départs jusqu'à fin 2027 : 62 ans et 9 mois à 63 ans et 9 mois selon l'année de naissance.", "aucune : 64 ans se situe entre B et D", P2085;P126;P2096]
     dimension: "Âge de départ : du plus bas au plus élevé."
     A: "60 ans"
     B: "62 ans environ, avec des départs plus tôt pour les métiers pénibles ou les longues carrières"
@@ -141,6 +147,7 @@ Q2:
     indicateur: Financement
     question: "Faut-il ajouter une part d'épargne au système de retraite ?"
     aide: "Aujourd'hui, les cotisations des actifs paient les pensions (répartition). Avec la capitalisation, chacun épargne pour plus tard."
+    cadre: ["Répartition : les cotisations des actifs paient les pensions. L'épargne retraite reste un complément facultatif.", "A", P121]
     dimension: "Place de l'épargne : d'aucune à principale."
     A: "Non : les cotisations des actifs doivent payer toutes les pensions"
     B: "Oui, avec un fonds public alimenté par l'État"
@@ -167,6 +174,7 @@ Q2:
     indicateur: Calcul et ajustements
     question: "Comment calculer le montant des pensions ?"
     aide: "Dans le privé, la pension dépend du salaire des 25 meilleures années et de la durée de cotisation."
+    cadre: ["Dans le privé : moyenne des 25 meilleures années, taux de 50 % au plus, réduit s'il manque des trimestres.", "B", P2086]
     dimension: "Lien entre la pension et ce que chacun a versé : du plus faible au plus fort."
     A: "Garantir au moins le Smic pour une carrière complète, quel que soit le salaire passé"
     B: "Garder le calcul actuel et relever les petites pensions"
@@ -194,6 +202,7 @@ Q3:
     indicateur: Infrastructures de transport
     question: "Qui doit gérer les autoroutes et les trains ?"
     aide: "Des entreprises privées gèrent la plupart des autoroutes jusqu'en 2031-2036. La SNCF est publique, avec des concurrents."
+    cadre: ["Autoroutes : contrats avec des entreprises privées jusqu'en 2031-2036. SNCF : sociétés à capitaux publics, trains de voyageurs ouverts à la concurrence (loi de 2018).", "C", P1728;P1730]
     dimension: "Place du public : de toute la gestion à la plus réduite."
     A: "L'État seul, pour les autoroutes comme pour les trains"
     B: "L'État pour les autoroutes ; pour les trains, garder la situation actuelle"
@@ -220,6 +229,7 @@ Q3:
     indicateur: Banques et épargne
     question: "Quel rôle l'État doit-il jouer dans les banques et l'épargne ?"
     aide: "Les grandes banques sont privées. L'État agit par la Caisse des dépôts, Bpifrance et le livret A."
+    cadre: ["Grandes banques privées. L'État agit par la Caisse des dépôts et Bpifrance.", "D est la plus proche", P1729]
     dimension: "Place du public dans la finance : de la propriété des banques au retrait."
     A: "Nationaliser de grandes banques"
     B: "Renforcer les banques et les livrets publics, pour financer des projets jugés utiles"
@@ -245,6 +255,7 @@ Q3:
     indicateur: Entreprises publiques
     question: "Quelle place l'État doit-il prendre dans les grandes entreprises ?"
     aide: "L'État possède EDF et la SNCF, et des parts dans Orange, Airbus ou Engie, par exemple."
+    cadre: ["L'État garde des participations, gérées par une agence, la Caisse des dépôts ou Bpifrance. La loi Pacte de 2019 a autorisé la privatisation de la Française des jeux et d'Aéroports de Paris.", "C", P1729;P1731]
     dimension: "Propriété publique : de l'extension à la vente."
     A: "Nationaliser de nombreuses grandes entreprises"
     B: "Reprendre le contrôle de quelques entreprises stratégiques, comme dans l'énergie"
@@ -270,6 +281,7 @@ Q3:
     indicateur: Gestion des services
     question: "Qui doit gérer les services comme l'eau, les crèches ou les maisons de retraite ?"
     aide: "Aujourd'hui, la gestion est publique, associative ou privée selon les services et les communes."
+    cadre: ["Une collectivité choisit librement entre gérer elle-même un service et le confier à une entreprise.", "C", P1732]
     dimension: "Place du privé dans les services : d'aucune à principale."
     A: "Le public ou des associations, jamais des entreprises à but lucratif"
     B: "Surtout le public, en limitant la place des entreprises privées"
@@ -297,6 +309,7 @@ Q4:
     indicateur: Temps de travail
     question: "Quelle durée de travail par semaine ?"
     aide: "La durée légale est de 35 heures. Au-delà, les heures sont payées davantage."
+    cadre: ["Durée légale de 35 heures par semaine. Un accord peut prévoir une durée différente ; au-delà de 35 heures, les heures sont supplémentaires.", "C est la plus proche", P2090;P2087]
     dimension: "Durée du travail : de la baisse pour tous à la fin de la durée légale."
     A: "Aller vers 32 heures pour tous, sans baisse de salaire"
     B: "Garder 35 heures et travailler moins dans les métiers pénibles"
@@ -322,6 +335,7 @@ Q4:
     indicateur: Contrats et licenciement
     question: "Quelles règles pour les licenciements économiques ?"
     aide: "Depuis 2017, les motifs admis sont plus larges et les indemnités pour licenciement injustifié sont plafonnées."
+    cadre: ["Licenciement économique : motifs fixés par la loi, dont la baisse durable des commandes. Licenciement injustifié : indemnité plafonnée de 1 à 20 mois de salaire selon l'ancienneté (ordonnances de 2017).", "C", P2091;P2092;P2088;P2066]
     dimension: "Facilité de licencier : de l'interdiction à la simplification."
     A: "Les interdire dans les entreprises qui font des bénéfices, ou donner un veto aux salariés"
     B: "Les rendre plus difficiles, avec davantage d'obligations pour l'employeur"
@@ -347,6 +361,7 @@ Q4:
     indicateur: Hiérarchie et négociation
     question: "Qui doit fixer les règles du travail dans une entreprise ?"
     aide: "Une branche réunit les entreprises d'un même métier. Aujourd'hui, l'accord d'entreprise l'emporte sur beaucoup de sujets."
+    cadre: ["Lois de 2016 et 2017 : l'accord d'entreprise l'emporte sur la branche, sauf dans des domaines réservés, comme les salaires minimums.", "C", P2093;P2094;P2066]
     dimension: "Niveau qui décide : de la loi, la même pour tous, à l'entreprise."
     A: "La loi d'abord : un accord ne peut qu'améliorer les droits des salariés"
     B: "D'abord les accords entre syndicats et employeurs d'un même métier"
@@ -373,6 +388,7 @@ Q4:
     indicateur: Assurance chômage
     question: "Comment indemniser les personnes au chômage ?"
     aide: "Avant 55 ans, l'indemnisation dure 18 mois au plus. Les réformes récentes ont réduit la durée et durci les conditions."
+    cadre: ["Avant 55 ans, 18 mois au plus ; 15 mois après une rupture conventionnelle depuis septembre 2026.", "C", P2089;P58;P2070]
     dimension: "Droits au chômage : de l'extension à la réduction."
     A: "Plus longtemps, mieux, et en couvrant plus de personnes"
     B: "En revenant aux droits qui existaient avant les réformes récentes"
