@@ -4,7 +4,7 @@
 # remarques : échanges de la notice, dans l'ordre, [auteur, date, texte] ; auteur « Vous » (l'utilisateur) ou « Claude ».
 # Statut : "" position sourcée ; "imputée" ; "à vérifier" (source ambiguë ou indirecte).
 Q1:
-  note: "« Baisse de la TVA » est à afficher à chaque fois : c'est la seule mesure où le RN et REC répondent comme la gauche. LFI et PCF ont les mêmes réponses aux six mesures. Les mesures sur les grandes fortunes, les dividendes et les hauts revenus reçoivent presque les mêmes réponses : n'en afficher qu'une à la fois."
+  note: "« Baisse de la TVA » est à afficher à chaque fois : c'est la seule mesure où le RN et REC répondent comme la gauche. LFI et PCF ont les mêmes réponses aux six mesures ; LR et NE aussi. Les mesures sur les grandes fortunes, les dividendes et les hauts revenus reçoivent presque les mêmes réponses : n'en afficher qu'une à la fois."
   mesures:
     - titre: Impôt sur les grandes fortunes
       A: Taxer davantage les grandes fortunes
@@ -25,7 +25,7 @@ Q1:
         HOR: [2, "", "« Tout à fait contre » la taxe Zucman ; aucun nouvel impôt", "P1775;P1777;P1999"]
         LR: [2, "", "Juge la taxe Zucman « confiscatoire » ; vote contre", "P1405;P297;P1999"]
         NE: [2, "", "Supprimer l'impôt sur la fortune immobilière ; taxe Zucman, « illusion dangereuse »", "P617;P2013"]
-        DLF: [-1, "", "Rétablir un impôt sur les très grandes fortunes, déductible si l'argent est investi en France", "R02;P573;P2025"]
+        DLF: [-1, "", "Rétablir un impôt sur les très grandes fortunes, déductible si l'argent est investi en France", "P2026;P78;R02"]
         RN: [1, "", "Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière ; vote contre la taxe Zucman", "P1800;P1405;P1999"]
         REC: [2, "", "Supprimer l'impôt sur la fortune immobilière ; contre la taxe Zucman", "R02;P1405"]
       remarques:
@@ -41,7 +41,7 @@ Q1:
       pourA: "Les chances dans la vie ne doivent pas dépendre de la richesse des parents."
       pourB: "Chacun doit pouvoir transmettre à ses proches ce qu'il a gagné et déjà déclaré."
       partis:
-        LO: [-1, "imputée", "Favorable à toute taxe sur les plus riches ; rien sur les héritages en particulier", "P1743;P1408"]
+        LO: [-2, "", "« Tout à fait pour » taxer davantage les héritages de plus de 2 millions d'euros, d'après un comparateur", "P1743;P2030"]
         LFI: [-2, "", "Pas d'héritage au-delà de 12 millions d'euros ; plus aucun impôt en dessous de 150 000 euros", "R02;P1396;P1185"]
         PCF: [-2, "", "Taxer les plus gros héritages ; aucun impôt en dessous de 200 000 euros", "P1885;P767;P2000"]
         ECO: [-2, "", "Deux tranches de plus, à partir de 4 millions d'euros", "P984;P1399;P2000"]
@@ -76,12 +76,12 @@ Q1:
         HOR: [2, "", "Aucun nouvel impôt ; flat tax étendue aux loyers ; votes contre les hausses", "P1777;P1396;P2008;P2009"]
         LR: [2, "", "Aucun impôt nouveau ; votes contre les hausses de 2025", "R02;P1783;P2008;P2009"]
         NE: [2, "", "Flat tax baissée à 25 % et étendue aux loyers", "P2013;P2014"]
-        DLF: [-1, "à vérifier", "Taxer le capital comme le travail : demande ancienne, absente du programme de 2026", "P329;P78"]
+        DLF: [1, "à vérifier", "Juge correct l'impôt payé par les plus aisés ; baisse l'impôt sur les plus-values immobilières ; rien de récent sur les dividendes", "P271;P1396;P78"]
         RN: [1, "", "Ramener la flat tax à 30 % ; mais taxe sur les plus gros dividendes", "P1800;P1802;P2009"]
-        REC: [1, "imputée", "« Baisser massivement les impôts » ; rien sur les dividendes", "P1405;R02"]
+        REC: [1, "imputée", "Baisser fortement les impôts des plus aisés et ne pas taxer davantage les gros profits ; rien sur les dividendes eux-mêmes", "P265;P2032;P1405"]
       remarques:
         - ["Claude", "26/12/2026", "RN a 1 : il baisse la flat tax et a voté contre la hausse de 2025, mais propose aussi de taxer les « superdividendes » et les rachats d'actions."]
-        - ["Claude", "26/12/2026", "DLF est à vérifier : la seule source est Wikipédia, à partir de textes anciens. Sans elle, le code serait plutôt 1."]
+        - ["Claude", "26/12/2026", "DLF passe de −1 à 1. Taxer le capital comme le travail était une demande ancienne, absente du programme de 2026. À vérifier : aucune source récente ne parle des dividendes."]
     - titre: Impôt sur les hauts revenus
       A: Augmenter l'impôt sur le revenu des plus aisés
       B: Ne pas augmenter l'impôt sur le revenu des plus aisés
@@ -91,21 +91,21 @@ Q1:
       pourA: "Un effort plus grand des plus aisés est plus juste."
       pourB: "Les plus aisés paient déjà une grande partie de cet impôt."
       partis:
-        LO: [-2, "à vérifier", "Impôt « fortement progressif » sur « les très gros revenus » (2017)", "P2015"]
+        LO: [-2, "", "Impôt « fortement progressif » sur « les très gros revenus » ; augmenter fortement les impôts des plus aisés", "P2015;P2030"]
         LFI: [-2, "", "14 tranches au lieu de 5", "P1185;R02;P2011"]
         PCF: [-2, "", "15 tranches, avec des taux plus élevés en haut", "P767;P1395;R02"]
         ECO: [-2, "", "Nouvelle tranche de 60 % au-delà de 250 000 euros par an", "P457"]
         PP: [-1, "", "Contribution des plus hauts revenus ; vote des députés socialistes pour une hausse", "P477;P2010;P2001"]
-        LFH: [-1, "imputée", "Favorable à une « contribution des plus riches » et à la fin des niches fiscales ; rien sur les taux", "P1405;P1700;P1404"]
+        LFH: [-1, "", "« Une augmentation des impôts visant à ce que les plus riches prennent leur part » (28 août 2026) ; fin des niches fiscales ; taux non précisés", "P1404;P278;P1700"]
         REN: [2, "", "Aucune hausse d'impôt ; votes contre", "P1769;P518;P2010;P2001"]
         HOR: [2, "", "Aucun nouvel impôt pendant cinq ans ; votes contre", "R02;P2010;P2001"]
         LR: [2, "", "« Il n'y aura pas d'impôt nouveau » ; votes contre", "R02;P2010;P2001"]
-        NE: [1, "imputée", "Veut baisser l'ensemble des prélèvements ; aucun barème publié", "P2013;P1407"]
-        DLF: [-1, "à vérifier", "Nouvelle tranche à 50 % : demande ancienne, absente du programme de 2026", "P329;P271"]
+        NE: [2, "", "Contre une hausse sur les hauts revenus ; baisse de tous les prélèvements, sans barème publié", "P1825;P234;P2013"]
+        DLF: [1, "", "« Le niveau actuel est correct » pour les plus aisés ; la tranche à 50 % proposée en 2012 n'est plus dans son programme", "P271;P78;P329"]
         RN: [2, "", "Exclut toute hausse d'impôt pour les ménages ; votes contre en 2025 et 2026", "R02;P2010;P2001"]
-        REC: [1, "imputée", "« Baisser massivement les impôts » ; rien sur les hauts revenus", "P1405;R02"]
+        REC: [2, "", "Baisser fortement les impôts des plus aisés ; « baisser massivement les impôts »", "P265;P2032;P1405"]
       remarques:
-        - ["Claude", "26/12/2026", "DLF est à vérifier : même source ancienne que pour les dividendes. Un comparateur indique au contraire que « le niveau actuel est correct » pour les plus aisés (P271)."]
+        - ["Claude", "26/12/2026", "Codes revus à partir des sources déjà rattachées à la question : plus aucune position imputée. DLF passe de −1 à 1, NE et REC de 1 à 2. Pour LO, NE et REC, l'appui principal est un comparateur."]
     - titre: Impôts de production
       A: Garder les impôts de production des entreprises, ou les augmenter
       B: Baisser ou supprimer les impôts de production des entreprises
@@ -115,11 +115,11 @@ Q1:
       pourA: "Les entreprises profitent des routes, des écoles et des services publics ; elles doivent y contribuer."
       pourB: "Ces impôts sont plus élevés que chez nos voisins et freinent les usines françaises."
       partis:
-        LO: [-1, "imputée", "Contre les baisses d'impôts des entreprises : « prendre sur les profits »", "P1743;P1405"]
+        LO: [-1, "", "Augmenter les impôts des grandes entreprises : « prendre sur les profits » ; rien sur ces impôts en particulier", "P2030;P1743"]
         LFI: [-2, "", "Rétablir la CVAE pour les plus grandes entreprises", "P1185"]
         PCF: [-2, "", "Rétablir la CVAE ; nouvel impôt local sur le capital des entreprises", "P2003;P2022;P767"]
         ECO: [-2, "", "Rétablir la CVAE au niveau d'avant 2021 : amendement au Sénat, novembre 2026", "P2003"]
-        PP: [-1, "à vérifier", "Plutôt contre de nouvelles baisses d'après un comparateur ; les sénateurs socialistes veulent rétablir la CVAE", "P477;P2003"]
+        PP: [-1, "", "Plutôt contre de nouvelles baisses, d'après deux comparateurs ; les sénateurs socialistes veulent rétablir la CVAE", "P476;P477;P2003"]
         LFH: [1, "", "Supprimer ces impôts, en les intégrant à l'impôt sur les sociétés", "P1453;P1700"]
         REN: [1, "", "Finir de supprimer la CVAE, par étapes", "P1769;P2019;P2003"]
         HOR: [2, "", "50 milliards d'euros d'impôts en moins, contre 50 milliards d'aides en moins", "P1777;R02"]
@@ -127,10 +127,10 @@ Q1:
         NE: [2, "", "40 milliards d'euros de baisse ; supprimer la CVAE et la C3S", "R02;P1407;P1789"]
         DLF: [1, "", "Baisser ces impôts de 5 milliards d'euros par an", "P78;P1390"]
         RN: [2, "", "Supprimer la CVAE, la C3S et la CFE", "P2021;P1802;P2003"]
-        REC: [2, "", "Supprimer ces impôts, soit 16 milliards d'euros", "R02;P261"]
+        REC: [2, "", "Supprimer ces impôts, soit 16 milliards d'euros", "R02;P261;P2029"]
       remarques:
         - ["Claude", "26/12/2026", "LFH a 1 et non 2 : ces impôts disparaissent, mais l'impôt sur les bénéfices les « absorbe ». Le total payé par les entreprises n'est pas précisé."]
-        - ["Claude", "26/12/2026", "PP est à vérifier : je n'ai trouvé aucune déclaration directe de R. Glucksmann."]
+        - ["Claude", "26/12/2026", "PP : deux comparateurs concordent, mais je n'ai trouvé aucune déclaration directe de R. Glucksmann. LO a −1 et non −2 : ses sources parlent des impôts des entreprises en général."]
     - titre: Baisse de la TVA
       A: Baisser la TVA sur l'énergie ou les produits essentiels
       B: Garder la TVA actuelle sur l'énergie et les produits essentiels

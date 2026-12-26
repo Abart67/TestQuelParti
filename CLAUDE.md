@@ -110,6 +110,8 @@ consulté avant toute recherche.
 
 1. **Partir de la base** : filtrer `sources.csv` sur les colonnes `questions` et `partis`, dresser
    la matrice parti × indicateur et repérer les cases vides. Ne chercher que ces trous.
+   Les sources rattachées à la question sont prioritaires pour décider d'un code et suffisent
+   normalement : les relire toutes, page complète, avant d'imputer ou de chercher ailleurs.
 2. **Une recherche par parti** (programme, déclarations des responsables, réseaux sociaux) plutôt
    qu'une par indicateur ; lire les pages elles-mêmes (le réseau de l'environnement est ouvert)
    plutôt que les résumés du moteur de recherche. Textes officiels sur Légifrance, Sénat, Assemblée.
