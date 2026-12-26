@@ -226,10 +226,6 @@ Q5,1,Entrée et séjour,1,HOR,2,-2,0,0.0,0,-1.33,C,C
 Q5,2,Nationalité,1,HOR,1,-1,0,0.0,0,-1.33,C,C
 Q5,3,Égalité des droits,1,HOR,1,-1,0,0.0,0,-1.33,C,C
 Q5,4,Intégration et laïcité,1,HOR,0,0,0,0.0,0,-1.33,C,C
-Q5,1,Entrée et séjour,1,RN,2,-2,0,0.0,0,-2.92,D,D
-Q5,2,Nationalité,1,RN,2,-2,0,0.0,0,-2.92,D,D
-Q5,3,Égalité des droits,1,RN,3,-2,0,0.0,0,-2.92,D,D
-Q5,4,Intégration et laïcité,1,RN,1,-1,0,0.0,0,-2.92,D,D
 Q5,1,Entrée et séjour,1,DLF,2,-2,0,0.0,0,-2.92,D,D
 Q5,2,Nationalité,1,DLF,3,-2,0,0.0,0,-2.92,D,D
 Q5,3,Égalité des droits,1,DLF,2,-2,0,0.0,0,-2.92,D,D
@@ -238,6 +234,10 @@ Q5,1,Entrée et séjour,1,LR,2,-2,0,0.0,0,-3.94,D,D
 Q5,2,Nationalité,1,LR,3,-3,0,0.0,0,-3.94,D,D
 Q5,3,Égalité des droits,1,LR,2,-2,0,0.0,0,-3.94,D,D
 Q5,4,Intégration et laïcité,1,LR,2,-2,0,0.0,0,-3.94,D,D
+Q5,1,Entrée et séjour,1,RN,2,-2,0,0.0,0,-4.12,D,D
+Q5,2,Nationalité,1,RN,3,-3,0,0.0,0,-4.12,D,D
+Q5,3,Égalité des droits,1,RN,3,-2,0,0.0,0,-4.12,D,D
+Q5,4,Intégration et laïcité,1,RN,2,-2,0,0.0,0,-4.12,D,D
 Q5,1,Entrée et séjour,1,NE,3,-3,0,0.0,0,-4.58,D,D
 Q5,2,Nationalité,1,NE,3,-3,0,0.0,0,-4.58,D,D
 Q5,3,Égalité des droits,1,NE,2,-2,0,0.0,0,-4.58,D,D
@@ -564,11 +564,11 @@ Q11,2,Sévérité,1,NE,2,-2,0,0.0,0,-3.77,D,D
 Q11,3,Exécution,0.5,NE,2,-2,0,0.0,0,-3.77,D,D
 Q11,4,Prison,0.75,NE,1,-2,0,0.0,0,-3.77,D,D
 Q11,5,Mineurs,1,NE,3,-3,0,0.0,0,-3.77,D,D
-Q11,1,Réponse pénale,1,RN,2,-2,0,0.0,0,-4.17,D,D
-Q11,2,Sévérité,1,RN,2,-3,0,0.0,0,-4.17,D,D
-Q11,3,Exécution,0.5,RN,2,-2,0,0.0,0,-4.17,D,D
-Q11,4,Prison,0.75,RN,1,-2,0,0.0,0,-4.17,D,D
-Q11,5,Mineurs,1,RN,3,-3,0,0.0,0,-4.17,D,D
+Q11,1,Réponse pénale,1,RN,2,-2,0,0.0,0,-4.47,D,D
+Q11,2,Sévérité,1,RN,2,-3,0,0.0,0,-4.47,D,D
+Q11,3,Exécution,0.5,RN,3,-3,0,0.0,0,-4.47,D,D
+Q11,4,Prison,0.75,RN,1,-2,0,0.0,0,-4.47,D,D
+Q11,5,Mineurs,1,RN,3,-3,0,0.0,0,-4.47,D,D
 Q11,1,Réponse pénale,1,REC,2,-2,1,0.0,0,-4.93,D,D
 Q11,2,Sévérité,1,REC,2,-3,0,0.0,0,-4.93,D,D
 Q11,3,Exécution,0.5,REC,3,-3,0,0.0,0,-4.93,D,D
