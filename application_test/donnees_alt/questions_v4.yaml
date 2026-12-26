@@ -3,6 +3,8 @@
 # partis : [réponse, statut, motif, sources]. Statut : '' (sourcé), 'imputée', 'à vérifier'.
 # Clause révolutionnaire : 'clause' dans le statut (LO, tout l'axe économique) quand elle sert.
 # Les lettres de donnees/positions.csv restent la référence ; ce fichier ne les modifie pas.
+# Décision de l'utilisateur (26/12/2026) : pas de question à part sur les héritages, la flat tax ni la CSG,
+# corrélés aux autres questions de fiscalité.
 Q1:
   titre: Fiscalité
   questions:
