@@ -4,7 +4,7 @@
 # remarques : échanges de la notice, dans l'ordre, [auteur, date, texte] ; auteur « Vous » (l'utilisateur) ou « Claude ».
 # Statut : "" position sourcée ; "imputée" ; "à vérifier" (source ambiguë ou indirecte).
 Q1:
-  note: "« Baisse de la TVA » est à afficher à chaque fois : c'est la seule mesure où le RN et REC répondent comme la gauche. LFI et PCF ont les mêmes réponses aux six mesures ; LR et NE aussi. Les mesures sur les grandes fortunes, les dividendes et les hauts revenus reçoivent presque les mêmes réponses : n'en afficher qu'une à la fois."
+  note: "« Baisse de la TVA » est à afficher à chaque fois : c'est la seule mesure où DLF, le RN et REC répondent comme la gauche. LO, LFI et PCF ont les mêmes réponses aux six mesures ; LR et NE aussi. Les mesures sur les grandes fortunes, les dividendes et les hauts revenus reçoivent presque les mêmes réponses : n'en afficher qu'une à la fois."
   mesures:
     - titre: Impôt sur les grandes fortunes
       A: Taxer davantage les grandes fortunes
@@ -25,12 +25,13 @@ Q1:
         HOR: [2, "", "« Tout à fait contre » la taxe Zucman ; aucun nouvel impôt", "P1775;P1777;P1999"]
         LR: [2, "", "Juge la taxe Zucman « confiscatoire » ; vote contre", "P1405;P297;P1999"]
         NE: [2, "", "Supprimer l'impôt sur la fortune immobilière ; taxe Zucman, « illusion dangereuse »", "P617;P2013"]
-        DLF: [-1, "à vérifier", "Impôt sur les très grandes fortunes, au programme le 10 octobre 2026 ; absent du livret et de la page du 15 décembre", "P2026;P1390;P78;P567"]
+        DLF: [1, "à vérifier", "Impôt sur les très grandes fortunes retiré du programme entre le 10 octobre et le 15 décembre 2026", "P2026;P1390;P78;P567"]
         RN: [1, "", "Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière ; vote contre la taxe Zucman", "P1800;P1405;P1999"]
         REC: [2, "", "Supprimer l'impôt sur la fortune immobilière ; contre la taxe Zucman", "R02;P1405"]
       remarques:
         - ["Claude", "26/12/2026", "PP a −1 : R. Glucksmann faisait de la taxe Zucman une condition en 2025 (P1405), puis propose en novembre 2026 une contribution d'une seule année (P1396)."]
-        - ["Claude", "26/12/2026", "DLF est à vérifier. L'impôt sur les très grandes fortunes figurait dans son programme le 10 octobre 2026 (P2026). Il n'est plus dans le livret ni sur la page du 15 décembre (P1390, P78). Seule une page de 2024 en parle encore (P567). Je garde −1, car aucun abandon n'a été annoncé. S'il est abandonné, le code passe à 1. À vous de trancher."]
+        - ["Claude", "26/12/2026", "DLF est à vérifier. L'impôt sur les très grandes fortunes figurait dans son programme le 10 octobre 2026 (P2026). Il n'est plus dans le livret ni sur la page du 15 décembre (P1390, P78). Seule une page de 2024 en parle encore (P567). Aucun abandon n'a été annoncé."]
+        - ["Vous", "26/12/2026", "Passer à 1 pour DLF."]
         - ["Claude", "26/12/2026", "RN a 1 et non 2 : il refuse la taxe Zucman, mais garde un impôt sur la fortune en changeant ce qu'il touche."]
     - titre: Héritages
       A: Augmenter l'impôt sur les plus gros héritages
@@ -115,7 +116,7 @@ Q1:
       pourA: "Les entreprises profitent des routes, des écoles et des services publics ; elles doivent y contribuer."
       pourB: "Ces impôts sont plus élevés que chez nos voisins et freinent les usines françaises."
       partis:
-        LO: [-1, "", "Augmenter les impôts des grandes entreprises : « prendre sur les profits » ; rien sur ces impôts en particulier", "P2030;P1743"]
+        LO: [-2, "", "Clause révolutionnaire (−1 sans elle) : augmenter les impôts des grandes entreprises, « prendre sur les profits » ; rien sur ces impôts en particulier", "P2030;P1743"]
         LFI: [-2, "", "Rétablir la CVAE pour les plus grandes entreprises", "P1185"]
         PCF: [-2, "", "Rétablir la CVAE ; nouvel impôt local sur le capital des entreprises", "P2003;P2022;P767"]
         ECO: [-2, "", "Rétablir la CVAE au niveau d'avant 2021 : amendement au Sénat, novembre 2026", "P2003"]
@@ -130,7 +131,9 @@ Q1:
         REC: [2, "", "Supprimer ces impôts, soit 16 milliards d'euros", "R02;P261;P2029"]
       remarques:
         - ["Claude", "26/12/2026", "LFH a 1 et non 2 : ces impôts disparaissent, mais l'impôt sur les bénéfices les « absorbe ». Le total payé par les entreprises n'est pas précisé."]
-        - ["Claude", "26/12/2026", "PP : deux comparateurs concordent, mais je n'ai trouvé aucune déclaration directe de R. Glucksmann. LO a −1 et non −2 : ses sources parlent des impôts des entreprises en général."]
+        - ["Claude", "26/12/2026", "PP : deux comparateurs concordent, mais je n'ai trouvé aucune déclaration directe de R. Glucksmann. Sans la clause révolutionnaire, LO aurait −1 : ses sources parlent des impôts des entreprises en général."]
+        - ["Vous", "26/12/2026", "LO, clause révolutionnaire sur tout l'axe économique."]
+        - ["Claude", "26/12/2026", "Appliqué à Q1 : seule cette mesure change (de −1 à −2). La clause vaudra aussi pour Q2, Q3 et Q4."]
     - titre: Baisse de la TVA
       A: Baisser la TVA sur l'énergie ou les produits essentiels
       B: Garder la TVA actuelle sur l'énergie et les produits essentiels

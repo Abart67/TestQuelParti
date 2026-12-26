@@ -56,6 +56,8 @@ consulté avant toute recherche.
   autres partis). Le score de LO est alors porté au maximum de gauche des autres partis, sans le
   dépasser, et LO est classée la plus à gauche à égalité. Application sur décision de
   l'utilisateur, question par question (`application_test/METHODOLOGIE.md` § 1.4).
+  Version 3 : décidée pour tout l'axe économique (Q1 à Q4), l'immigration (Q5), les écarts de salaire
+  entre femmes et hommes (Q7) et les médias (Q8).
 - **Classification à chaque classement** : pour chaque question, proposer en plus des seuils les
   découpages de Jenks sur S, de la classification hiérarchique et des k-médoïdes, avec un test de
   sensibilité aux poids ; l'utilisateur choisit.
