@@ -37,6 +37,6 @@ RÉPONSE ATTENDUE
 Traite une seule question à la fois, en commençant par {q}.1. Arrête-toi après ses 13 lignes et attends que j'écrive « suite ».
 Donne un bloc de code, une ligne par parti dans l'ordre de la liste, sans point-virgule ni guillemets dans les textes :
 {q};numéro de la question;sigle;position;moyens;nature;adresse web complète;citation exacte de 30 mots au plus;confiance;motif de 20 mots au plus
-Exemple de forme : {q};1;LO;-1;-1;programme;https://exemple.fr/page;texte cité;moyenne;motif
+Exemple de forme, avec un parti fictif : {q};1;XYZ;1;-1;programme;https://exemple.fr/page;texte cité;moyenne;motif
 Nature : programme, déclaration, vote, rapportée ou déduite. Confiance : haute, moyenne ou faible.
 Après la dernière question, ajoute cinq lignes au plus : cases fragiles et défauts des questions.

@@ -17,7 +17,7 @@ def propre(t):
     """Retire les renvois internes (identifiants de sources, numéros d'autres questions)."""
     t = re.sub(r"\s*\((?:[PR]\d+(?:, | à | et )?)+\)", "", t)
     t = re.sub(r"\s*[:;]\s*[PR]\d+(?:(?:, | à | et )[PR]\d+)*", "", t)
-    t = re.sub(r"\s*\(Q\d+\)", "", t)
+    t = re.sub(r"\s*\(Q\d+[^)]*\)|\s*Le contrôle de la police \(IGPN\) sert d'ajustement\.", "", t)
     t = re.sub(r"\s*Charge croisée[^.]*\.", "", t)
     t = re.sub(r"\s*O mesure [^.]*\.|^Droit en vigueur fin 2026 : |\s*; accord de coalition LFI-Écologistes[^;]*", "", t)
     t = t.replace("« flat tax » à 30 %", "« flat tax » à 31,4 %").strip()
