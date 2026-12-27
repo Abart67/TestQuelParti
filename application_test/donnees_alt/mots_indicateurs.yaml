@@ -1,6 +1,6 @@
 # Mots cherchés dans les sources pour chaque indicateur, dans l'ordre de notice_contenu.yaml (expressions régulières).
 Q1:
-  - 'ISF|IFI\b|impôt sur la fortune|taxe Zucman|(droits? de|l.impôt sur les?) successions?|héritage|ultra.?riches|patrimoines?\b'
+  - 'ISF|IFI\b|impôt sur la fortune|taxe Zucman|(droits? de|l.impôt sur les?) successions?|héritages?.{0,60}(tax|impôt|impos|plafon|milli|transm)|(tax|impôt|impos|plafon|milli|transm)\w*.{0,60}héritages?|ultra.?riches|patrimoines?\b'
   - 'flat.?tax|prélèvement forfaitaire|dividendes|impôt sur les sociétés|impôts? de production|CVAE|C3S|superprofits|plus-values|exonérations? de cotisations'
   - 'impôt sur le revenu|\bCSG\b|tranches|niches fiscales|barème'
   - '\bTVA\b'
@@ -12,21 +12,21 @@ Q3:
   - 'autoroutes?|SNCF|ferroviaire|aéroports?|barrages|concessions'
   - '(nationalis|pôle|publique?s?).{0,40}banqu|banque publique|Caisse des dépôts|livret A|épargne des Français|fonds souverain|\bBPI\b|Bpifrance'
   - 'nationalis|privatis|participations? (de l.État|publiques?)|entreprises publiques|\bEDF\b|entreprises stratégiques'
-  - 'régie|délégation de service public|crèches|Ehpad|externalis|agences de l.État|services publics.{0,60}(privé|lucratif)|gestion de l.eau'
+  - 'régie|délégation de service public|crèches(?! de (No|la Nat))|Ehpad|externalis|agences de l.État|services publics.{0,60}(privé|lucratif)|gestion de l.eau'
 Q4:
   - '3[259] heures|temps de travail|heures supplémentaires|durée légale|semaine de (4|quatre) jours|cinquième semaine|jours? fériés?'
   - 'licenciements?|\bCDI\b|\bCDD\b|intérim|prud.hom|contrat de travail|contrats courts|administrateurs salariés|ordonnances Macron'
   - 'accords? (de branche|d.entreprise)|hiérarchie des normes|principe de faveur|\bSMIC\b|index(ation|er) (d|l)es salaires|négociation collective|conventions? collectives?|code du travail'
-  - 'assurance.?chômage|allocations? chômage|indemnisation|garantie d.emploi|France Travail|\bRSA\b'
+  - 'assurance.?chômage|allocations? chômage|indemnis.{0,60}(chôm)|(chôm)\w*.{0,60}indemnis|durée d.indemnisation|garantie d.emploi|France Travail|\bRSA\b'
 Q5:
   - 'régularis|titres? de séjour|quotas|regroupement familial|OQTF|clandestins|immigration (légale|zéro|de travail|négative)|voies légales|centres? de rétention'
-  - 'droit du sol|naturalisation|acquisition de la nationalité|déchéance de (la )?nationalité'
-  - '\bAME\b|aide médicale|préférence nationale|priorité nationale|droit de vote.{0,30}étrang|vote des étrangers|(aides|prestations|allocations).{0,50}étrang|cinq ans.{0,40}(travail|résid|séjour)'
+  - 'droit du sol|naturalisation|nationalité française|déchéance de (la )?nationalité'
+  - 'préférence nationale|priorité nationale|droit de vote.{0,30}étrang|vote des étrangers|(aides|prestations|allocations).{0,50}étrang|cinq ans.{0,40}(travail|résid|séjour)'
   - 'voile|signes religieux|laïcité|assimilation|frères musulmans|entrisme|séparatisme|cours de français'
 Q6:
   - 'repentance|roman national|récit national|mémoires?\b.{0,40}coloni|passé colonial|colonisation|racines (judéo-)?chrétiennes|crèches de Noël|patrimoine religieux'
-  - 'intermitten|budget de la culture|ministère de la Culture|patrimoine|pass culture|1 ?% (du PIB )?pour la culture|création artistique|mécénat|spectacle vivant'
-  - 'liberté de (création|programmation)|wokisme|woke|censure|subventions?.{0,60}(culturel|artist|œuvres|spectacle)|déprogramm|idéologi'
+  - 'intermitten|budget de la culture|ministère de la Culture|patrimoine (cultur|histor|national|archit|religieux|français|bâti|local)|(protég|restaur|sauveg|entret|rénov)\w*.{0,30}patrimoine|pass culture|1 ?% (du PIB )?pour la culture|création artistique|mécénat|spectacle vivant'
+  - 'liberté de (création|programmation)|wokisme|woke|censur.{0,60}(cultur|artist|création|théâtre|musée|spectacle|cinéma|œuvre|livre|biblioth)|(cultur|artist|création|théâtre|musée|spectacle|cinéma|œuvre|livre|biblioth)\w*.{0,60}censur|subventions?.{0,60}(culturel|artist|œuvres|spectacle)|déprogramm|idéologi.{0,80}(cultur|artist|création|théâtre|musée|spectacle|cinéma|œuvre|livre|biblioth)|(cultur|artist|création|théâtre|musée|spectacle|cinéma|œuvre|livre|biblioth)\w*.{0,80}idéologi'
   - 'écriture inclusive|langues? régionales?|langue française|loi Toubon|francophonie|point médian'
 Q7:
   - '\bPMA\b|\bGPA\b|gestation pour autrui|procréation|bioéthique|\bROPA\b'
@@ -37,7 +37,7 @@ Q8:
   - 'audiovisuel public|France Télévisions|Radio France|holding|redevance|France Médias|France Inter'
   - 'concentration (des|dans les) médias|milliardaires?.{0,60}(médias|presse)|Bolloré|propriété des médias|loi de 1986|anti-concentration'
   - 'aides à la presse|droits voisins|\bGAFAM\b|plateformes?.{0,40}(tax|presse)|financement de la presse'
-  - '\bArcom\b|\bCSA\b|droit de veto|rédactions?\b.{0,40}(indépend|journalist)|indépendance (des (rédactions|médias|journalistes)|éditoriale)|pluralisme|neutralité|désinformation'
+  - '\bArcom\b|\bCSA\b|droit de veto|rédactions?\b.{0,40}(indépend|journalist)|indépendance (des (rédactions|médias|journalistes)|éditoriale)|pluralisme|neutralité.{0,60}(audiovisuel|média|informa|chaîne|antenne|journalis)|(audiovisuel|média|informa|chaîne|antenne|journalis)\w*.{0,60}neutralité|désinformation'
 Q9:
   - 'nucléaire|réacteurs?|\bEPR|centrales?\b'
   - 'éolien|solaire|renouvelables?|photovoltaïque|moratoire'
@@ -46,22 +46,22 @@ Q9:
 Q10:
   - 'planification (écologique|de la transition)|règle verte|neutralité carbone|objectifs? climati|accord de Paris|stratégie nationale bas'
   - 'Pacte vert|Green Deal|pesticides?|glyphosate|acétamipride|néonicotinoïdes?|surtransposition|normes? (environnementales?|écologiques?|agricoles?)|devoir de vigilance|loi Duplomb|mégabassines?|\bOFB\b'
-  - 'jets? privés?|vols? (intérieurs|courts)|publicité|consommation de viande|repas végétari|écologie punitive|modes? de vie|fast.?fashion'
+  - 'jets? privés?|vols? (intérieurs|courts)|publicité.{0,80}(écolog|pollu|avion|SUV|climat|fossile|jet|lumineu|viande)|(interdi|régul|encadr|limit)\w*.{0,50}publicit|consommation de viande|repas végétari|écologie punitive|modes? de vie|fast.?fashion'
   - 'pouvoir d.achat.{0,120}(climat|écolog)|(climat|écolog)\w*.{0,120}pouvoir d.achat|croissance verte|décroissance|écologie (populaire|du bon sens|du progrès|des solutions)|adaptation au changement'
   - 'taxe carbone|(financ|invest)\w*.{0,60}(transition|climat|écolog)|ISF climatique|pollueurs?|MaPrimeRénov|milliards.{0,60}(climat|transition|écolog)'
 Q11:
-  - 'travail d.intérêt général|\bTIG\b|probation|justice restaurative|peines? alternatives?|courtes peines|ultra-?courtes|premier délit|tout.carcéral|prévention'
-  - 'peines? planchers?|perpétuité|peines? minimales?|récidiv|sévérité|cumul des peines|durcir'
+  - 'travail d.intérêt général|\bTIG\b|probation|justice restaurative|peines? alternatives?|courtes peines|ultra-?courtes|premier délit|tout.carcéral|prévention.{0,60}(délinquan|récidiv|crimin|peine|prison)|(délinquan|récidiv|crimin|peine|prison)\w*.{0,60}prévention'
+  - 'peines? planchers?|perpétuité|peines? minimales?|récidiv|sévérité|cumul des peines|durcir.{0,40}(peine|sanction|justice)'
   - 'aménagements? (de peine|automatique)|exécution des peines|application des peines|réductions? de peine|bracelet|libération conditionnelle'
   - 'places? de prison|surpopulation|encellulement|numerus clausus|régulation carcérale|conditions de détention|établissements pénitentiaires'
   - 'justice des mineurs|excuse de minorité|majorité pénale|mineurs délinquants|centres? éducatifs?|protection judiciaire|ordonnance de 1945|parents.{0,60}(sanction|allocations)'
 Q12:
-  - 'police de proximité|désescalade|maintien de l.ordre|BRAV|\bBAC\b|dissoudre|effectifs? (de police|policiers)|policiers? supplémentaires|polices? municipales?|\bIGPN\b|récépissé|contrôles? (au faciès|d.identité)'
-  - 'légitime défense|présomption|usage (de l.arme|des armes)|L\.? ?435-1|\bLBD\b|grenades?|armement|permis de tuer|loi Cazeneuve'
+  - 'police de proximité|désescalade|maintien de l.ordre|BRAV|(?-i:\bBAC\b)|dissoudre|effectifs? (de police|policiers)|policiers? supplémentaires|polices? municipales?|\bIGPN\b|récépissé|contrôles? (au faciès|d.identité)'
+  - 'légitime défense|présomption|usage (de l.arme|des armes)|L\.? ?435-1|\bLBD\b|grenades?|(armement|armer|armée?s?).{0,30}polic(e|iers) municip|polic(e|iers|es) municipales?.{0,40}arm|permis de tuer|loi Cazeneuve'
   - 'vidéosurveillance|vidéoprotection|reconnaissance faciale|algorithmique|drones?|caméras?'
 Q13:
   - 'parquet|procureurs?|instructions? individuelles?|garde des Sceaux|politique pénale|indépendance de la justice|circulaire pénale|décision politique'
-  - 'Conseil constitutionnel|\bCEDH\b|Cour européenne|article (11|55)\b|primauté|gouvernement des juges|référendum|État de droit'
+  - 'Conseil constitutionnel|\bCEDH\b|Cour européenne|article (11|55)\b|primauté|gouvernement des juges|référendum.{0,60}(constitution|juge|justice|CEDH|article 11|souverain|initiative)|(constitution|juge|justice|CEDH|article 11|souverain|initiative)\w*.{0,60}référendum|État de droit'
   - 'syndicats? de (la )?magistrat|Syndicat de la magistrature|Conseil supérieur de la magistrature|\bCSM\b|responsabilité des magistrats|cour disciplinaire|élection des juges|Cour de justice de la République'
   - 'article 16|état d.urgence|pouvoirs? (exceptionnels?|d.exception|de crise)|loi SILT|procédures? d.exception|49\.3'
 Q14:
@@ -70,17 +70,17 @@ Q14:
   - 'budget (militaire|de la défense|des armées)|3,5 ?%|3 ?% du PIB|5 ?% du PIB|programmation militaire|réarm|service (militaire|national)|économie de guerre'
   - 'Ukraine|Russie|Poutine|Kiev|Zelensky'
 Q15:
-  - 'traités|désobé(ir|issance)|Frexit|sort(ir|ie) de l.(UE|Union)|Europe des nations|pacte de stabilité|règles? budgétaires?|3 ?% (de )?déficit|nouveau traité|Constitution européenne'
-  - 'primauté|supériorité (du droit|de la Constitution)|droit (national|européen)|CJUE|Cour de justice de l.Union|souveraineté'
-  - 'majorité qualifiée|unanimité|droit de veto|élargissement|adhésion|fédéral|Commission européenne'
+  - 'traités? (europ|budg|actuels|de l.Union|de Lisbonne)|(révis|sort|romp|renégoci|respect|dérog|nouveau)\w*.{0,30}traités|désobé(ir|issance)|Frexit|sort(ir|ie) de l.(UE|Union)|Europe des nations|pacte de stabilité|règles? budgétaires?|3 ?% (de )?déficit|nouveau traité|Constitution européenne'
+  - 'primauté|supériorité (du droit|de la Constitution)|droit (national|européen)|CJUE|Cour de justice de l.Union|souveraineté (nationale|juridique|populaire|du peuple|de la France)|(partage|transfert|délégation|abandon|reprendre|retrouver)\w*.{0,30}souveraineté'
+  - 'majorité qualifiée|unanimité|droit de veto|élargissement|adhésion.{0,60}(Ukraine|Turquie|Union|\bUE\b|Balkans|Moldavie|nouveaux pays)|(Ukraine|Turquie|Union|\bUE\b|Balkans|Moldavie|nouveaux pays)\w*.{0,60}adhésion|Europe fédérale|fédéralis|(État|saut|budget|union) fédéral|Commission européenne'
   - 'contribution (de la France|française|nette|au budget)|budget (européen|de l.Union|de l.UE)|ressources propres|eurobonds|dette commune|emprunts? (communs?|européens?)'
 Q16:
-  - 'uniforme|autorité (des professeurs|du maître|à l.école)|sanctions?|internats?|conseils? de discipline|harcèlement|téléphones?|exclusion'
-  - 'Parcoursup|collège unique|groupes? de niveau|classes? de niveau|sélection|baccalauréat|certificat d.études|apprentissage|lycée professionnel|redoublement|brevet'
+  - 'uniforme|autorité (des professeurs|du maître|à l.école)|sanctions?.{0,60}(élève|scolaire|école|collège|lycée|parent|professeur|enseign)|(élève|scolaire|école|collège|lycée|parent|professeur|enseign)\w*.{0,60}sanctions?|internats?|conseils? de discipline|harcèlement|téléphones?|exclusion.{0,40}(élève|scolaire|école|collège)|(élève|scolaire|école|collège)\w*.{0,40}exclusion'
+  - 'Parcoursup|collège unique|groupes? de niveau|classes? de niveau|sélecti.{0,60}(universit|étudiant|supérieur|mérite|fac\b|lycée)|(universit|étudiant|supérieur|mérite|fac\b|lycée)\w*.{0,60}sélecti|baccalauréat|certificat d.études|(filière|voie|contrat|places?|âge)\w*.{0,25}apprentissage|apprentissage.{0,30}(dès|14|15|jeune|patron)|lycée professionnel|redoublement|brevet'
   - 'écoles? privées?|enseignement privé|privé sous contrat|mixité sociale|carte scolaire|chèque éducation|autonomie des établissements|libre choix'
-  - 'éducation à la sexualité|EVARS|vie affective|histoire de France|savoirs fondamentaux|programmes scolaires|laïcité à l.école|abaya|neutralité'
+  - 'éducation à la sexualité|EVARS|vie affective|histoire de France|savoirs fondamentaux|programmes scolaires|laïcité à l.école|abaya|neutralité.{0,60}(élève|scolaire|école|collège|lycée|parent|professeur|enseign)|(élève|scolaire|école|collège|lycée|parent|professeur|enseign)\w*.{0,60}neutralité'
 Q17:
-  - '\bCETA\b|Mercosur|accords? (de libre-échange|commercial|commerciaux) (existants|en vigueur|conclus)|dénoncer'
-  - 'accords? de libre-échange|nouveaux accords|traités? de libre-échange|ratifi|Indonésie|Mexique|Australie|Inde\b'
-  - 'droits? de douane|protectionnisme|taxe carbone aux frontières|MACF|barrières?|contingent|quotas? d.import|préférence européenne|achat français|surtax'
+  - '\bCETA\b|Mercosur|accords? (de libre-échange|commercial|commerciaux) (existants|en vigueur|conclus)|dénoncer.{0,40}(accord|traité|CETA)'
+  - 'accords? de libre-échange|nouveaux accords|traités? de libre-échange|ratifi\w*.{0,50}(accord|traité|Mercosur|CETA)|Indonésie|Mexique|Australie|Inde\b'
+  - 'droits? de douane|protectionnisme|taxe carbone aux frontières|MACF|barrières? (douan|commerc|tarif|protec|à l.entrée|aux front|écolog)|contingent|quotas? d.import|préférence européenne|achat français|surtax'
   - 'libre-échange|clauses? miroirs?|réciprocité|mondialisation|concurrence déloyale|souveraineté (industrielle|alimentaire|économique)'

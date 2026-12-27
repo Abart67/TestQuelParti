@@ -91,7 +91,11 @@ def main():
         print("\nRéponse manquante selon l'autre modèle :", manquantes)
     print("\n=== Citations")
     T = pickle.load(open(TEXTES, "rb")) if TEXTES.exists() else {}
-    ids, bilan = {r["id"] for r in lire("donnees/sources.csv")}, defaultdict(list)
+    ids, bilan, PAR_PARTI = set(), defaultdict(list), defaultdict(list)
+    for r in lire("donnees/sources.csv"):
+        ids.add(r["id"])
+        for p in re.split(r"\s*;\s*", r["partis"]):
+            PAR_PARTI[p].append(r["id"])
     for (q, k, p), g in G.items():
         src, cit = g["source"], g["citation"]
         if not cit:
@@ -104,6 +108,15 @@ def main():
             morceaux = [simple(x) for x in re.split(r"\[?…\]?|\[?\.\.\.\]?", cit) if len(simple(x)) > 8]
             t = simple(T.get(src) or "")
             ok = bool(morceaux) and all(x in t for x in morceaux)
+            if not ok and morceaux:  # numéro de page au milieu de la phrase, ou mauvais identifiant
+                sans = lambda x: re.sub(r"\d+|\s", "", x)
+                if all(sans(x) in sans(t) for x in morceaux):
+                    ok = True
+                else:
+                    vraie = next((s for s in PAR_PARTI[p] if all(x in simple(T.get(s) or "") for x in morceaux)), None)
+                    if vraie:
+                        bilan["MAUVAIS IDENTIFIANT (citation réelle)"].append(f"{q}.{k} {p} {src} → {vraie}")
+                        continue
             bilan["retrouvée mot pour mot" if ok else "INTROUVABLE dans la source" if t else "source illisible"].append(f"{q}.{k} {p} {src}")
     for k, v in bilan.items():
         print(f"{k} : {len(v)}", "" if k.startswith("retrouvée") else v[:12])

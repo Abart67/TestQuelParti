@@ -2,14 +2,20 @@
 
 Produit dans DOSSIER : un dossier texte par question (cadre, indicateurs et leurs quatre réponses, extraits par parti),
 un classeur (extraits, sources, grille) et une grille vide. Nos notes, lettres et justifications n'y figurent jamais.
+Choix des extraits : mots de l'indicateur, mots des quatre réponses, verbe de position, propos directs, sources récentes et
+sources citées dans nos justifications (sans dire comment elles ont été lues). Chaque nouvel extrait doit apporter un
+terme qui manque. Test : part des citations de citations.csv retrouvées (Q5).
 Les extraits reprennent des textes de presse : les garder pour un usage privé, ne pas les publier.
-Usage, depuis application_test/ : python3 scripts_alt/exporter_contre_expertise.py DOSSIER
+Usage, depuis application_test/ : python3 scripts_alt/exporter_contre_expertise.py DOSSIER [Q6 Q7 ...]
 """
 import csv
 import pickle
 import re
 import sys
+import unicodedata
+from bisect import bisect_right
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
 import yaml
@@ -26,21 +32,26 @@ from generer_notice_qualitative import cadres  # noqa: E402
 
 TEXTES = Path.home() / ".cache" / "sources_textes.pkl"
 PARTIS = {"LO": "Lutte ouvrière, Nathalie Arthaud", "LFI": "La France insoumise, Jean-Luc Mélenchon",
-          "PCF": "Parti communiste français, Fabien Roussel", "ECO": "Les Écologistes, Marine Tondelier",
+          "PCF": "Parti communiste français, Fabien Roussel", "ECO": "Les Écologistes ; candidature de Marine Tondelier retirée le 13/12/2026 : noter le programme propre du parti",
           "PP": "Place publique, Raphaël Glucksmann", "LFH": "La France humaniste, Dominique de Villepin",
           "REN": "Renaissance, Gabriel Attal", "HOR": "Horizons, Édouard Philippe",
           "LR": "Les Républicains, Bruno Retailleau", "NE": "Nouvelle Énergie, David Lisnard",
           "DLF": "Debout la France, Nicolas Dupont-Aignan", "RN": "Rassemblement national, Marine Le Pen",
           "REC": "Reconquête, Éric Zemmour"}
 RANG = {"programme": 0, "document": 1, "vote": 1, "presse": 2, "comparateur": 3}
-BRUIT = re.compile(r"cookies?\b|newsletter|Se connecter|abonne[zr]|Mentions légales|Fil d'Ariane|Partager (sur|cet)|"
+BRUIT = re.compile(r"\bdit : \d{1,2} \w+ 20\d\d|\bRépondre\b.{0,40} dit :|cookies?\b|newsletter|Se connecter|abonne[zr]|Mentions légales|Fil d'Ariane|Partager (sur|cet)|"
                    r"Avocat .{0,40}Avocat|Lire aussi|Playlist|vidéo \d|publicité est", re.I)
 POSITION = re.compile(r"\b(propos\w*|veut|veulent|voulons|souhait\w*|défend\w*|refus\w*|s'oppos\w*|oppos[ée]\w*|favorable|"
                       r"contre|pour (la|le|l'|une?)\b|vot[ée]\w*|doit|doivent|il faut|nous \w+(rons|ons)|réclam\w*|estim\w*|promet\w*|"
                       r"supprimer|interdire|abroger|rétablir|créer|instaurer|augmenter|baisser|réduire|garantir|maintenir|abaisser|"
-                      r"renforcer|limiter|réserver|sortir|nationaliser|privatiser|garder|relever|taxer|exonérer|lancer|construire)\b", re.I)
+                      r"renforcer|sera|seront|\w{4,}(era|erai|eront|erons)|garanti\w*|inscri\w*|limiter|réserver|sortir|nationaliser|privatiser|garder|relever|taxer|exonérer|lancer|construire)\b", re.I)
+QUIZ = re.compile(r"\bQ\d+ [^«]*$|êtes-vous favorable|Estimez-vous|Considérez-vous|Position (inconnue|non documentée)")
+SANS_REPONSE = re.compile(r"Position (inconnue|non documentée)|\bQ\d+ [^?]{0,200}\bQ\d+ |êtes-vous favorable|Estimez-vous|Considérez-vous|\d+ sources?$|Accord Q\d+ [^«]*$|^((Q\d+|[A-ZÉ]\w+) )?(Il faut|Faut-il|Doit-on) [^«»]*$")
 COUPURE = re.compile(r"🔗 Voir la source ?\??|Position inconnue|Lire la suite|Source ↗")
-PAR_SOURCE, PAR_INDICATEUR, AVANT, APRES = 2, 5, 150, 330
+PAR_SOURCE, PAR_INDICATEUR, TAILLE, COURT, LONG = 4, 8, 1450, 90, 340
+FIN = re.compile(r"[.!?…][»”\"]? +(?=[A-ZÉÈÀÊÎÔÇ«“\"•→–-])| [•🔗·] | (?=“)|(?<=”) ")
+DIRECT = re.compile(r"\b(nous|je|j'|mon|ma|mes|notre|nos)\b", re.I)
+VIDES = set("comme contre doivent faire faut france francais francaise france leurs moins mieux notre plus pour quand toutes toute tous cette ceux celles entre dans avec sans elles faudrait garder".split())
 
 
 def liste(s):
@@ -62,11 +73,40 @@ def textes(R):
     return T
 
 
-def passage(t, m, apres):
-    a, b = max(0, m.start() - AVANT), min(len(t), m.end() + apres)
-    d = max(t.rfind(". ", a, m.start()), t.rfind("» ", a, m.start()))
-    f = t.rfind(". ", m.end(), b)
-    return t[d + 2 if d > 0 else a:f + 1 if f > 0 else b].strip()
+@lru_cache(maxsize=None)
+def phrases(s):
+    """Bornes des phrases du texte de la source s."""
+    t = TEXTE.get(s) or ""
+    d, B = 0, []
+    for m in FIN.finditer(t):
+        if m.end() - d > 25:
+            B.append((d, m.end()))
+            d = m.end()
+    return B + [(d, len(t))]
+
+
+@lru_cache(maxsize=None)
+def trouves(motif, s):
+    """Mots de l'indicateur dans la source s : lus une seule fois pour les 13 partis."""
+    return [(m.start(), m.end()) for m in re.finditer(motif, TEXTE.get(s) or "", re.I)]
+
+
+def passage(t, B, i, pos):
+    """La phrase i, complétée par la suivante si elle est courte, coupée autour du mot si elle est longue."""
+    a, b = B[i]
+    if b - a < COURT and i + 1 < len(B):
+        b = min(B[i + 1][1], a + LONG)
+    if b - a > LONG:
+        a = max(a, pos - LONG // 3)
+        b = min(b, a + LONG)
+        a, b = (t.find(" ", a) + 1 if a > B[i][0] else a), (t.rfind(" ", a, b) if b < B[i][1] else b)
+    q = [m.start() for m in re.finditer(r"\bQ\d+ [A-ZÉÀ]", t[max(0, a - 260):a])]
+    if q and "🔗" not in t[max(0, a - 260) + q[-1]:a]:
+        a = max(0, a - 260) + q[-1]
+    if t.rfind("«", a, b) > t.rfind("»", a, b):
+        f = t.find("»", b, b + 220)
+        b = f + 1 if f > 0 else b
+    return t[a:b].strip(" ▾·•→–-")
 
 
 def lisible(x):
@@ -74,35 +114,72 @@ def lisible(x):
     return len(mots) > 7 and not BRUIT.search(x) and sum(w[0].isupper() for w in mots) / len(mots) < 0.36
 
 
-def extraits(sources, rx, parti, comparateur_long=300):
-    """Meilleurs passages : termes de l'indicateur et verbe de position. Dans une page sur plusieurs partis,
-    seulement près du nom du parti. L'ordre des sources (programme d'abord, récent d'abord) départage."""
-    rx, nom, cand = re.compile(rx, re.I), re.compile(NOMS[parti]), []
-    for rang, r in enumerate(sources):
-        t, fin = TEXTE.get(r["id"]) or "", -1
+def racines(s):
+    s = "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c))
+    return {m[:7] for m in re.findall(r"[a-z]{5,}", s) if m not in VIDES}
+
+
+def extraits(sources, rx, parti, reponses, citees):
+    """Phrases choisies une à une : la meilleure, puis celle qui apporte le plus de termes nouveaux. Dans une page sur
+    plusieurs partis, seulement près du nom du parti."""
+    motif, rx, nom, cand = rx, re.compile(rx, re.I), re.compile(NOMS[parti]), []
+    for r in sources:
+        t = TEXTE.get(r["id"]) or ""
         commun = len(liste(r["partis"])) != 1
-        for m in rx.finditer(t):
-            if m.start() < fin or commun and not nom.search(t, max(0, m.start() - 450), m.end() + 150):
+        an = int(r["date"][:4]) if r["date"][:4].isdigit() else 2025
+        fixe = 1.5 * (r["id"] in citees) + 1.5 * (not commun) - RANG.get(r["type"], 4) * 0.4
+        fixe += {2026: 1, 2025: 0.5, 2024: 0, 2023: -0.5}.get(an, -1.5) + 1.5 * THEME[parti, r["id"]]
+        B, vues = None, set()
+        for debut, bout in trouves(motif, r["id"]):
+            if commun and not nom.search(t, max(0, debut - 450), bout + 150):
                 continue
-            x = passage(t, m, APRES + (comparateur_long if r["type"] == "comparateur" else 0))
-            x = max(COUPURE.split(x), key=lambda y: (bool(rx.search(y)), len(y))).strip(" ▾·")
+            B = B or phrases(r["id"])
+            i = bisect_right(B, (debut, len(t))) - 1
+            if i in vues:
+                continue
+            vues.add(i)
+            x = passage(t, B, i, debut)
             if not lisible(x) or not rx.search(x):
                 continue
-            fin = m.end() + APRES // 2
-            note = 2 * min(3, len({y.group(0).lower() for y in rx.finditer(x)})) + min(3, len(POSITION.findall(x)))
-            note += 2 * bool(not commun or nom.search(x)) - RANG.get(r["type"], 4) * 0.5 - min(rang, 20) * 0.1
-            cand.append((-note, len(cand), r, x))
-    vus, par, out = set(), {}, []
-    for _, _, r, x in sorted(cand, key=lambda c: c[:2]):
-        cle = re.sub(r"\W", "", x.lower())
-        if par.get(r["id"], 0) == PAR_SOURCE or any(cle[20:90] in v or v[20:90] in cle for v in vus):
-            continue
-        vus.add(cle)
-        par[r["id"]] = par.get(r["id"], 0) + 1
-        out.append((r, x))
-        if len(out) == PAR_INDICATEUR:
+            if not POSITION.search(x) and not DIRECT.search(x) and not racines(x) & reponses:
+                continue  # le mot est là, mais rien n'indique une position
+            sujet = re.match(r"Q\d+ ([^.?]*)", x)
+            termes = {re.sub(r"\W", "", y.group(0).lower())[:9] for y in rx.finditer(x)}
+            note = fixe + 0.7 * min(3, len(POSITION.findall(x))) + 0.8 * min(4, len(racines(x) & reponses))
+            note += 1.5 * bool(DIRECT.search(x)) + 0.5 * bool(commun and nom.search(x)) - 2 * x.endswith("?") - 3 * bool(commun is False and QUIZ.search(x) or commun and SANS_REPONSE.search(x)) - len(x) / 400 - 3 * bool(sujet and not rx.search(sujet[1]) and len(racines(sujet[1]) & reponses) < 2)
+            cand.append((note, termes, r, x))
+    cand = sorted(cand, key=lambda c: -c[0] - 1.6 * min(3, len(c[1])))[:120]
+    out, par, vus, cles, total, seuil = [], {}, set(), [], 0, 0
+    while cand and len(out) < PAR_INDICATEUR and total < TAILLE:
+        c = max(cand, key=lambda c: c[0] + 1.6 * min(3, len(c[1] - vus)) - 0.7 * par.get(c[2]["id"], 0))
+        cand.remove(c)
+        _, termes, r, x = c
+        seuil = max(seuil, c[0])
+        if len(out) > 2 and c[0] < 0.5 * seuil:
             break
+        cle = re.sub(r"\W", "", x.lower())
+        if par.get(r["id"], 0) == (PAR_SOURCE if len(liste(r["partis"])) == 1 else 2) or any(
+                cle[k:k + 60] in v for v in cles for k in (0, 40, 90) if len(cle) > k + 60):
+            continue
+        cles.append(cle)
+        vus |= termes
+        par[r["id"]] = par.get(r["id"], 0) + 1
+        total += len(x)
+        out.append((r, x))
     return out
+
+
+THEME = {}
+
+
+def citees():
+    """Sources citées dans nos justifications : {(Q6, LO): ids} et, pour Q1 à Q4, {(Q1, 2, LO): ids}."""
+    C = {(r["question"], r["parti"]): set(liste(r["sources"])) for r in lire("donnees/positions.csv")}
+    for q, t in yaml.safe_load(open(RACINE / "donnees_alt/questions_v4.yaml", encoding="utf-8")).items():
+        for x in t["questions"]:
+            for p, v in x["partis"].items():
+                C[q, int(x["id"].split(".")[1]), p] = set(re.findall(r"\b[PR]\d+\b", str(v)))
+    return C
 
 
 def dossier(q):
@@ -124,12 +201,11 @@ def dossier(q):
     for p, nom in PARTIS.items():
         L += ["", f"=== {p} ({nom}) ==="]
         siennes = [r for r in SOURCES if p in liste(r["partis"])]
+        THEME.update({(p, r["id"]): i in liste(r["questions"]) for r in siennes})
         prio = sorted((r for r in siennes if i in liste(r["questions"])), key=ordre)
-        autres = sorted((r for r in siennes if i not in liste(r["questions"])), key=ordre)
         for k, (d, rx) in enumerate(zip(c["indicateurs"], MOTS[i]), 1):
-            X = extraits(prio, rx, p)
-            if len(X) < 2:
-                X += extraits(autres, rx, p)[:3 - len(X)]
+            mots = racines(" ".join(REPONSES[i, k][a] for a in ("question", "A", "B", "C", "D")))
+            X = extraits(siennes, rx, p, mots, CITEES.get((i, p), set()) | CITEES.get((i, k, p), set()))
             bilan.append((i, k, d[0], p, [(r["id"], x) for r, x in X]))
             L.append(f"-- {i}.{k} {d[0]}")
             L += [f"[{r['id']}, {r['type']}, {r['date']}] {x}" for r, x in X] or ["(aucun extrait dans la base)"]
@@ -141,19 +217,20 @@ def dossier(q):
 
 
 def main():
-    global TEXTE, SOURCES, CONTENU, MOTS, CADRE, REPONSES
-    if len(sys.argv) != 2:
+    global TEXTE, SOURCES, CONTENU, MOTS, CADRE, REPONSES, CITEES
+    if len(sys.argv) < 2:
         sys.exit(__doc__)
     sortie = Path(sys.argv[1])
     (sortie / "dossiers").mkdir(parents=True, exist_ok=True)
     SOURCES = lire("donnees/sources.csv")
     CONTENU = yaml.safe_load(open(RACINE / "donnees_alt/notice_contenu.yaml", encoding="utf-8"))
     MOTS = yaml.safe_load(open(RACINE / "donnees_alt/mots_indicateurs.yaml", encoding="utf-8"))
-    CADRE, REPONSES = cadres(), questions()
+    CADRE, REPONSES, CITEES = cadres(), questions(), citees()
     for q in CONTENU:
         assert len(MOTS[q]) == len(CONTENU[q]["indicateurs"]) == sum(k[0] == q for k in REPONSES), q
     TEXTE = textes(SOURCES)
     Q = yaml.safe_load(open(RACINE / "donnees/questions.yaml", encoding="utf-8"))["questions"]
+    Q = [q for q in Q if len(sys.argv) == 2 or q["id"] in sys.argv[2:]]
     with ProcessPoolExecutor() as ex:
         res = list(ex.map(dossier, Q))
     vides, lignes, src = [], [], {r["id"]: r for r in SOURCES}

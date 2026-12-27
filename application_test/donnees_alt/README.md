@@ -63,8 +63,10 @@ restent celles de `positions.csv`.
 - `prompt_contre_expertise.md` : consigne à donner à ChatGPT ou Gemini, à l'aveugle (nos notes ne sont pas montrées).
 - `../scripts_alt/exporter_contre_expertise.py DOSSIER` : écrit hors du dépôt un dossier par question (cadre, indicateurs
   et leurs quatre réponses, extraits par parti) et un classeur (extraits, sources, grille vide). Mots cherchés : `mots_indicateurs.yaml`.
+  Les phrases sont choisies une à une ; les sources citées dans nos justifications passent d'abord, sans dire quelle note elles fondent.
   Ne pas publier ces fichiers : ils reprennent des extraits de presse.
-- `../scripts_alt/comparer_contre_expertise.py REPONSE.txt` : compare la réponse à nos notes et vérifie ses citations.
+- `../scripts_alt/comparer_contre_expertise.py REPONSE.txt` : compare la réponse à nos notes et vérifie ses citations,
+  y compris quand l'identifiant donné n'est pas le bon.
   Ne modifie aucune note.
 - `contre_expertise/` : réponses des autres modèles (Q5 : Claude Code, Claude en conversation, ChatGPT, Gemini) et synthèse
   des écarts avec nos notes (`Q5_synthese.md`), dont ce qui est appliqué et ce qui reste à valider.

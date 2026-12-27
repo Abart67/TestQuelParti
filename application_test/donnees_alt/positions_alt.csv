@@ -213,7 +213,7 @@ Q5.2,Nationalité,PCF,B,-1,0,0,0
 Q5.2,Nationalité,ECO,A,-2,0,0,0
 Q5.2,Nationalité,PP,B,-1,0,0,0
 Q5.2,Nationalité,LFH,B,-1,0,0,0
-Q5.2,Nationalité,REN,B,-1,0,0,1
+Q5.2,Nationalité,REN,B,-1,0,0,0
 Q5.2,Nationalité,HOR,C,1,0,0,0
 Q5.2,Nationalité,LR,D,2,0,0,0
 Q5.2,Nationalité,NE,C,1,0,0,0
@@ -230,7 +230,7 @@ Q5.3,Égalité des droits,REN,B,-1,0,0,1
 Q5.3,Égalité des droits,HOR,C,1,0,0,0
 Q5.3,Égalité des droits,LR,C,1,0,0,0
 Q5.3,Égalité des droits,NE,C,1,0,0,0
-Q5.3,Égalité des droits,DLF,C,1,0,0,1
+Q5.3,Égalité des droits,DLF,C,1,0,0,0
 Q5.3,Égalité des droits,RN,D,2,0,0,0
 Q5.3,Égalité des droits,REC,D,2,0,0,0
 Q5.4,Intégration et laïcité,LO,B,-1,0,0,1

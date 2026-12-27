@@ -24,12 +24,12 @@
 | Q5.2 PCF | A | B | B | B | A | **B** | Refuse la remise en cause du droit actuel (P532, P2124, P2125) |
 | Q5.2 ECO | B | B | B | B | A | **A** | « Garanti de manière intégrale » (P1857), extrait absent du dossier |
 | Q5.2 LFH | C | B | B | B | B | **B** | « Profondément attachés au droit du sol » (P1851) |
-| Q5.2 REN | C | B | C | C | B | **B**, fragile | « Nous ne changerons pas les conditions » (P1852, candidat, 2026) contre un relevé de 2025 (P2063) |
+| Q5.2 REN | C | B | C | C | B | **B**, validé | « Nous ne changerons pas les conditions » (P1852, candidat, 2026) contre un relevé de 2025 (P2063) |
 | Q5.2 NE | D | C | C | C | D | **C** | Fin de l'automaticité, pas suppression (P1663) |
 | Q5.3 PP | A | A | B | B | B | A | Vote local des étrangers extra-communautaires (P535), extrait absent du dossier |
 | Q5.3 REN | B | B | C | B | C | B | Sénateurs contre le délai d'un an (P2118) ; décret de 2024 plus strict (P518) |
 | Q5.3 LR | D | C | C | C | D | **C** | Cinq ans de séjour et de travail (P1524) |
-| Q5.3 DLF | D | D | C | C | D | **C**, à vérifier | Cinq ans de résidence (P1390, P78, P161) ; suppression aussi écrite dans P161 |
+| Q5.3 DLF | D | D | C | C | D | **C**, validé | Cinq ans de résidence (P1390, P78, P161) ; suppression aussi écrite dans P161 |
 | Q5.4 HOR | C | B | B | B | B | **B** | Pas d'interdiction, même pour les mineures (P1887) |
 | Q5.4 LR | D | D | C | C | C | **C** | Cas ciblés, refus dans la rue (P1888, P1889) |
 | Q5.4 NE | D | D | D | C | C | **C** | Université, plages, sorties scolaires (P357, P617) |

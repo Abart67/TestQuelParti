@@ -83,13 +83,13 @@ C Fixer chaque année un nombre maximal d'arrivées | REN HOR
 D Réduire fortement les arrivées et expulser tous les sans-papiers | LR DLF NE RN REC
 [Q5.2] Un enfant né en France de parents étrangers doit-il devenir français ?
 A Oui, automatiquement dès la naissance | LO LFI ECO
-B Oui, à sa majorité comme aujourd'hui, avec moins de démarches | PCF PP LFH REN?
+B Oui, à sa majorité comme aujourd'hui, avec moins de démarches | PCF PP LFH REN
 C Oui, à sa majorité, s'il remplit les conditions ou en fait la demande | HOR NE
 D Non, naître en France ne doit plus suffire | LR DLF RN REC
 [Q5.3] Les étrangers en situation régulière doivent-ils avoir les mêmes droits que les Français ?
 A Oui, y compris le droit de vote aux élections locales | LO LFI PCF ECO PP
 B Oui pour les aides et les soins, mais pas pour le vote | LFH REN?
-C Oui, mais après quelques années de résidence pour certaines aides | HOR LR NE DLF?
+C Oui, mais après quelques années de résidence pour certaines aides | HOR LR NE DLF
 D Non, certaines aides doivent être réservées aux Français | RN REC
 [Q5.4] Faut-il interdire davantage les signes religieux, comme le voile ?
 A Non, et il faut mieux défendre la liberté de les porter | LFI ECO
