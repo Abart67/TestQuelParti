@@ -29,9 +29,9 @@ Les réponses ne doivent donc jamais être taillées pour un parti. Commence par
 - **Q1 Fiscalité**
   - Q1.1 Impôts sur la fortune, le patrimoine et l'héritage
   - Q1.2 Impôts sur les entreprises et la production
-  - Q1.3 Impôt sur le revenu
+  - Q1.3 Impôt sur le revenu, y compris les revenus du capital (« flat tax » sur les dividendes, intérêts et plus-values)
 
-Hors sujet pour Q1 : TVA, CSG, « flat tax » sur les revenus du capital, protectionnisme et taxes aux frontières.
+Hors sujet pour Q1 : TVA, CSG, protectionnisme et taxes aux frontières.
 
 Un indicateur = une question posée au public, avec ses quatre réponses.
 
@@ -63,7 +63,7 @@ Arrête-toi à la fin de chaque étape, montre le résultat et attends mon accor
 - écris la question (120 caractères au plus) et quatre réponses (130 caractères au plus chacune), en mots simples et neutres ;
 - écris une fiche par réponse : définition, ce qui y entre, ce qui n'y entre pas, frontière avec la réponse voisine ;
 - dis où va le maintien du droit actuel ;
-- écris la règle à suivre quand un programme combine des mesures de sens contraire. Exemple : taxer la fortune mais alléger les héritages (Q1.1), ou baisser un impôt en le compensant par un autre (Q1.2). Raisonne sur l'effet d'ensemble.
+- écris la règle à suivre quand un programme combine des mesures de sens contraire. Exemple : taxer la fortune mais alléger les héritages (Q1.1), baisser un impôt en le compensant par un autre (Q1.2), ou augmenter la « flat tax » sans toucher au barème de l'impôt sur le revenu (Q1.3). Raisonne sur l'effet d'ensemble.
 
 Écris aussi quatre définitions générales pour Q1 dans son ensemble, de A à D.
 
