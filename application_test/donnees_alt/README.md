@@ -77,3 +77,6 @@ restent celles de `positions.csv`.
 
 - `scripts_alt/pertinence.py` classe les questions de chaque sous-thème par pertinence (lien avec les lettres d'origine,
   séparation des partis, solidité des notes) et mesure l'effet du retrait de chacune. Descriptif, n'écrit rien.
+
+- `prompt_classement_supervise.md` : prompt pour une nouvelle conversation. Les réponses A à D sont construites à partir de
+  mesures anonymes puis figées, et les partis n'y sont classés qu'ensuite. Premier exemple : Q1 Fiscalité.
