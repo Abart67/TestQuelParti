@@ -77,25 +77,25 @@ B Annuler les dernières baisses | ECO PP LFH RN
 C Les réduire un peu, avec une durée maximale d'environ 15 mois | REN DLF?
 D Les réduire nettement, avec une durée maximale d'un an environ | HOR LR NE? REC
 [Q5.1] Que faire sur l'immigration ?
-A Régulariser tous les sans-papiers et faciliter les arrivées | LO LFI PCF
-B Régulariser les sans-papiers qui travaillent | ECO PP
-C Fixer chaque année un nombre maximal d'arrivées | LFH REN HOR
+A Régulariser largement les sans-papiers : travailleurs, familles, étudiants | LO LFI PCF ECO
+B Régulariser seulement ceux qui travaillent, sous conditions | PP LFH
+C Fixer chaque année un nombre maximal d'arrivées | REN HOR
 D Réduire fortement les arrivées et expulser tous les sans-papiers | LR DLF NE RN REC
 [Q5.2] Un enfant né en France de parents étrangers doit-il devenir français ?
-A Oui, automatiquement dès la naissance | LO LFI PCF
-B Oui, à sa majorité comme aujourd'hui, avec moins de démarches | ECO PP
-C Oui, à sa majorité, s'il remplit les conditions ou en fait la demande | LFH REN HOR
-D Non, naître en France ne doit plus suffire | LR DLF NE RN REC
+A Oui, automatiquement dès la naissance | LO LFI ECO
+B Oui, à sa majorité comme aujourd'hui, avec moins de démarches | PCF PP LFH REN?
+C Oui, à sa majorité, s'il remplit les conditions ou en fait la demande | HOR NE
+D Non, naître en France ne doit plus suffire | LR DLF RN REC
 [Q5.3] Les étrangers en situation régulière doivent-ils avoir les mêmes droits que les Français ?
 A Oui, y compris le droit de vote aux élections locales | LO LFI PCF ECO PP
 B Oui pour les aides et les soins, mais pas pour le vote | LFH REN?
-C Oui, mais après quelques années de résidence pour certaines aides | HOR NE
-D Non, certaines aides doivent être réservées aux Français | LR DLF RN REC
+C Oui, mais après quelques années de résidence pour certaines aides | HOR LR NE DLF?
+D Non, certaines aides doivent être réservées aux Français | RN REC
 [Q5.4] Faut-il interdire davantage les signes religieux, comme le voile ?
 A Non, et il faut mieux défendre la liberté de les porter | LFI ECO
-B Non, la loi actuelle suffit et il faut d'abord lutter contre les discriminations | PCF PP LFH LO?
-C Seulement quelques cas de plus, par exemple pour les mineures | REN HOR?
-D Oui, dans beaucoup plus de lieux publics | LR DLF NE RN REC
+B Non, la loi actuelle suffit et il faut d'abord lutter contre les discriminations | PCF PP LFH HOR LO?
+C Oui, dans certains cas : mineures, université, sport ou services publics | REN LR NE DLF
+D Oui, dans tout l'espace public, y compris la rue | RN REC
 [Q6.1] Comment parler du passé colonial de la France ?
 A Reconnaître officiellement les crimes coloniaux | LO LFI PCF ECO
 B Mieux enseigner cette histoire et honorer la mémoire des victimes | PP LFH

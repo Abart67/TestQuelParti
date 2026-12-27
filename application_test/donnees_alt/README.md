@@ -65,3 +65,5 @@ restent celles de `positions.csv`.
   Ne pas publier ces fichiers : ils reprennent des extraits de presse.
 - `../scripts_alt/comparer_contre_expertise.py REPONSE.txt` : compare la réponse à nos notes et vérifie ses citations.
   Ne modifie aucune note.
+- `contre_expertise/` : réponses des autres modèles (Q5 : Claude Code, Claude en conversation, ChatGPT, Gemini) et synthèse
+  des écarts avec nos notes (`Q5_synthese.md`), dont ce qui est appliqué et ce qui reste à valider.

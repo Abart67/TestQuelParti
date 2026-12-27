@@ -1,6 +1,7 @@
 # Q5, synthèse des quatre contre-expertises (27/12/2026)
 
-**Proposition, rien n'est appliqué.** Réponses : `Q5_claude_code.csv`, `Q5_claude_conversation.csv`, `Q5_chatgpt.csv`, `Q5_gemini.csv`.
+**Les 13 positions en gras et les 4 réponses reformulées sont appliquées à la version alternative (accord du 27/12/2026 sur les
+positions). Les moyens restent à valider.** `positions.csv` n'est pas modifié. Réponses : `Q5_claude_code.csv`, `Q5_claude_conversation.csv`, `Q5_chatgpt.csv`, `Q5_gemini.csv`.
 Échelle : A = −2, B = −1, C = 1, D = 2.
 
 | Accord avec nos positions (52 cases) | Même note | Même côté | Kappa |
@@ -44,7 +45,7 @@ identiques aux nôtres ; les 3 autres sont PCF en Q5.1, LFH en Q5.2 et HOR en Q5
 **Poids de Gemini : réduit sur Q5.3.** Il classe LR et DLF en D en citant « cinq ans », qui est la réponse C, et note REN et NE d'après
 l'AME, qui concerne les sans-papiers et non les étrangers en situation régulière.
 
-## Reformulations proposées
+## Réponses reformulées
 
 - Q5.1 A : « Régulariser largement les sans-papiers : travailleurs, familles, étudiants »
 - Q5.1 B : « Régulariser seulement ceux qui travaillent, sous conditions »
