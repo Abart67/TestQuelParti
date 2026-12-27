@@ -1,0 +1,27 @@
+# Q1 Fiscalité, classement supervisé. PROJET (étape 2) : textes non gelés.
+# Notes : A = -2, B = -1, C = 1, D = 2. Pas de 0. Maintien du droit actuel : C pour les trois indicateurs.
+Q1:
+  dimension: L'effort d'impôt demandé aux plus aisés et aux grandes entreprises, par rapport au droit en vigueur.
+  definitions:
+    A: "Redistribuer fortement : nettement plus d'impôt pour les plus aisés et les grandes entreprises, avec de nouvelles règles."
+    B: "Redistribuer un peu plus : demander davantage aux plus aisés, en gardant l'essentiel des règles actuelles."
+    C: "Ne pas demander plus : garder les règles actuelles, ou alléger certains impôts sans en changer la logique."
+    D: "Baisser fortement l'impôt pour tous, y compris pour les plus aisés et les grandes entreprises, avec de nouvelles règles."
+Q1.1:
+  question: "Comment faire évoluer les impôts sur la fortune et l'héritage ?"
+  A: "Les augmenter fortement pour les plus riches, sur toute leur fortune et sur leurs héritages."
+  B: "Les augmenter de façon mesurée pour les plus riches, en gardant l'essentiel des règles actuelles."
+  C: "Ne pas les augmenter : garder les règles actuelles, ou les alléger en partie."
+  D: "Les baisser fortement pour tous, jusqu'à ne plus taxer l'héritage entre parents et enfants."
+Q1.2:
+  question: "Comment faire évoluer les impôts payés par les entreprises ?"
+  A: "Les augmenter fortement pour les grandes entreprises, surtout quand leurs bénéfices sont élevés."
+  B: "Les augmenter de façon mesurée pour les grandes entreprises, en gardant l'essentiel des règles actuelles."
+  C: "Ne pas les augmenter : garder les règles actuelles, ou les alléger en partie."
+  D: "Les baisser fortement pour toutes les entreprises, petites et grandes."
+Q1.3:
+  question: "Comment faire évoluer l'impôt sur les revenus, du travail comme des placements ?"
+  A: "L'augmenter fortement pour les hauts revenus, et taxer les placements comme les salaires."
+  B: "L'augmenter de façon mesurée pour les hauts revenus ou les placements, en gardant l'essentiel des règles."
+  C: "Ne pas l'augmenter : garder les règles actuelles, ou l'alléger en partie."
+  D: "Le baisser fortement pour tous, y compris pour les hauts revenus et les placements."
