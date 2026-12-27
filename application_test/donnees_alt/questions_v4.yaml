@@ -57,11 +57,11 @@ Q1:
       LR: [D, '', "40 milliards d'euros de baisse dès le début du mandat", P297;P1783]
       NE: [D, '', "Impôt sur les bénéfices de 25 à 20 % ; deux impôts de production supprimés", P191;P1407;P1789]
       DLF: [C, '', "5 milliards d'euros de baisse par an ; impôt sur les bénéfices réduit pour ceux qui investissent en France", P78;P1390;P1723]
-      RN: [D, '', "Supprimer les trois principaux impôts de production", P2021;P1802;P2065]
+      RN: [C, '', "17,1 milliards d'euros d'impôts de production en moins, compensés par 15,85 milliards de taxes nouvelles ; impôt progressif sur les bénéfices « à enveloppe constante »", P2134;P2161;P2180]
       REC: [D, '', "« Baisser massivement les impôts de production »", P2032;P1733;P261]
     remarques:
     - "La taxation des dividendes (« flat tax ») faisait partie du même indicateur. Elle n'est pas dans la question, pour garder un seul sujet."
-    - "RN en D alors que sa lettre d'origine est C : c'est le seul point où ses sources le placent au niveau de LR et de NE sur l'impôt."
+    - "RN passé de D à C par décision de l'utilisateur (27/12/2026) : la baisse des impôts de production est compensée en grande partie, le total baisse peu."
   - id: Q1.3
     indicateur: Impôt sur le revenu
     question: "Comment faire évoluer l'impôt sur le revenu ?"
