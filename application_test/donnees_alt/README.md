@@ -74,3 +74,6 @@ restent celles de `positions.csv`.
   Ne modifie aucune note.
 - `contre_expertise/` : réponses des autres modèles (Q5 : Claude Code, Claude en conversation, ChatGPT, Gemini) et synthèse
   des écarts avec nos notes (`Q5_synthese.md`), dont ce qui est appliqué et ce qui reste à valider.
+
+- `scripts_alt/pertinence.py` classe les questions de chaque sous-thème par pertinence (lien avec les lettres d'origine,
+  séparation des partis, solidité des notes) et mesure l'effet du retrait de chacune. Descriptif, n'écrit rien.
