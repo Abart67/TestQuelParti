@@ -1,7 +1,6 @@
 # Q5, synthèse des quatre contre-expertises (27/12/2026)
 
-**Les 13 positions en gras et les 4 réponses reformulées sont appliquées à la version alternative (accord du 27/12/2026 sur les
-positions). Les moyens restent à valider.** `positions.csv` n'est pas modifié. Réponses : `Q5_claude_code.csv`, `Q5_claude_conversation.csv`, `Q5_chatgpt.csv`, `Q5_gemini.csv`.
+**Appliqué à la version alternative le 27/12/2026 : les 13 positions en gras, les 4 réponses reformulées et 15 notes de moyens.** `positions.csv` n'est pas modifié. Réponses : `Q5_claude_code.csv`, `Q5_claude_conversation.csv`, `Q5_chatgpt.csv`, `Q5_gemini.csv`.
 Échelle : A = −2, B = −1, C = 1, D = 2.
 
 | Accord avec nos positions (52 cases) | Même note | Même côté | Kappa |
@@ -22,7 +21,7 @@ positions). Les moyens restent à valider.** `positions.csv` n'est pas modifié.
 | Q5.1 HOR | C | C | D | C | C | C | Quotas, régularisation au cas par cas (P1853) |
 | Q5.2 LO | A | A | A | B | A | A | « La naissance en France devrait suffire » (P2030, relevé) |
 | Q5.2 LFI | A | A | A | B | A | A | Droit du sol « intégral » (P323, P624) |
-| Q5.2 PCF | A | B | B | B | A | **B** | Refuse la remise en cause du droit actuel (P532) |
+| Q5.2 PCF | A | B | B | B | A | **B** | Refuse la remise en cause du droit actuel (P532, P2124, P2125) |
 | Q5.2 ECO | B | B | B | B | A | **A** | « Garanti de manière intégrale » (P1857), extrait absent du dossier |
 | Q5.2 LFH | C | B | B | B | B | **B** | « Profondément attachés au droit du sol » (P1851) |
 | Q5.2 REN | C | B | C | C | B | **B**, fragile | « Nous ne changerons pas les conditions » (P1852, candidat, 2026) contre un relevé de 2025 (P2063) |
@@ -54,8 +53,9 @@ l'AME, qui concerne les sans-papiers et non les étrangers en situation réguli�
 
 ## Moyens
 
-Nos notes viennent d'une conversion automatique. Proposition : prendre la note majoritaire des quatre avis, et garder la nôtre
-en cas d'égalité (17 notes changent).
+Note majoritaire des quatre avis, la nôtre en cas d'égalité : 15 notes changées, détail dans `../moyens_revus.csv`. Deux notes
+sont gardées contre la majorité : REN en Q5.2 (ne veut pas changer les conditions, P1852) et DLF en Q5.3 (simple condition de cinq
+ans, P1390, comme NE).
 
 ## Citations
 

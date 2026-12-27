@@ -3,6 +3,7 @@
 Position : la réponse A, B, C ou D du parti à la question de l'indicateur (questions_v4.yaml pour Q1 à Q4,
 questions_alt.txt et positions_alt.csv pour Q5 à Q17). Moyens : convertis de l'ancienne note M (0 à 3), côté de la position :
 2 si rupture (M = 3) ou si M est le plus élevé de ce côté sur l'indicateur (M ≥ 1), 1 sinon. Conversion à relire.
+Les notes de moyens relues (moyens_revus.csv, Q5 pour l'instant) remplacent la conversion.
 Écrit donnees_alt/notes_echelle.csv et, avec --odt, notice/classification_echelle.odt. Ne touche pas à donnees/.
 Usage, depuis application_test/ : python3 scripts_alt/coder_echelle.py [--odt]
 """
@@ -20,7 +21,7 @@ RACINE = Path(__file__).resolve().parent.parent
 ALT = RACINE / "donnees_alt"
 CODE = {"A": -2, "B": -1, "C": 1, "D": 2}
 ORDRE = "LO LFI PCF ECO PP LFH REN HOR LR NE DLF RN REC".split()
-CHAMPS = "question n_indicateur indicateur poids parti reponse position moyens score statut ancien_M ancien_O alerte".split()
+CHAMPS = "question n_indicateur indicateur poids parti reponse position moyens score statut ancien_M ancien_O alerte moyens_origine".split()
 
 
 def lire(p):
@@ -61,6 +62,7 @@ def reponses():
 
 def coder():
     R, ancien, groupe = reponses(), {}, defaultdict(list)
+    revus = {(r["question"], int(r["n_indicateur"]), r["parti"]): int(r["moyens"]) for r in lire(ALT / "moyens_revus.csv")}
     for r in lire(ALT / "notes_indicateurs.csv"):
         k = r["question"], int(r["n_indicateur"]), r["parti"]
         ancien[k] = r
@@ -73,10 +75,12 @@ def coder():
         cote = 1 if pos > 0 else -1
         m = int(r["M"]) if r["M"] != "" else 0
         moy = cote * (2 if m == 3 or 1 <= m == max(groupe[k[0], k[1], cote > 0], default=0) else 1)
+        moy = revus.get(k, moy)
         o = int(r["O"]) if r["O"] != "" else 0
         L.append(dict(question=k[0], n_indicateur=k[1], indicateur=r["indicateur"], poids=r["poids"], parti=k[2], reponse=lettre,
                       position=pos, moyens=moy, score=f"{(pos + moy) / 2:g}", statut=statut, ancien_M=r["M"], ancien_O=r["O"],
-                      alerte="côté opposé à l'ancienne note" if o * pos > 0 else ""))
+                      alerte="côté opposé à l'ancienne note" if o * pos > 0 else "",
+                      moyens_origine="relue" if k in revus else "convertie"))
     return L
 
 
@@ -96,8 +100,8 @@ Chaque indicateur est une question à quatre réponses. La réponse d'un parti e
 - **1** : statu quo conservateur, ou changement modéré s'il existe une position plus à droite.
 - **2** : rupture à droite avec le cadre actuel, ou position la plus à droite.
 
-Après chaque parti, entre parenthèses : sa **note de moyens**, sur la même échelle. Elle est convertie automatiquement
-de l'ancienne note M et reste à relire. Pour la défense, l'Europe et le commerce, « à gauche » se lit « vers A » et « à droite » « vers D ».
+Après chaque parti, entre parenthèses : sa **note de moyens**, sur la même échelle. Elle est relue pour l'immigration (Q5) ;
+ailleurs, elle est convertie automatiquement de l'ancienne note M et reste à relire. Pour la défense, l'Europe et le commerce, « à gauche » se lit « vers A » et « à droite » « vers D ».
 
 **?** : position à vérifier. **\\*** : position imputée. **R** : clause révolutionnaire. **≠** : côté opposé à l'ancienne note, à arbitrer.
 """]

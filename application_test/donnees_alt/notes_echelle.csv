@@ -1,885 +1,885 @@
-﻿question,n_indicateur,indicateur,poids,parti,reponse,position,moyens,score,statut,ancien_M,ancien_O,alerte
-Q1,1,Patrimoine,1,LO,A,-2,-2,-2,,3,3,
-Q1,1,Patrimoine,1,LFI,A,-2,-2,-2,,3,3,
-Q1,1,Patrimoine,1,PCF,A,-2,-2,-2,,3,3,
-Q1,1,Patrimoine,1,ECO,A,-2,-2,-2,,3,3,
-Q1,1,Patrimoine,1,PP,B,-1,-1,-1,,2,2,
-Q1,1,Patrimoine,1,LFH,B,-1,-2,-1.5,,3,2,
-Q1,1,Patrimoine,1,REN,C,1,1,1,,1,-1,
-Q1,1,Patrimoine,1,HOR,C,1,1,1,,1,-1,
-Q1,1,Patrimoine,1,LR,D,2,1,1.5,,1,-2,
-Q1,1,Patrimoine,1,NE,D,2,1,1.5,,2,-3,
-Q1,1,Patrimoine,1,DLF,C,1,1,1,à vérifier,1,0,
-Q1,1,Patrimoine,1,RN,C,1,1,1,,2,0,
-Q1,1,Patrimoine,1,REC,D,2,2,2,,3,-3,
-Q1,2,Capital et production,1,LO,A,-2,-2,-2,,3,3,
-Q1,2,Capital et production,1,LFI,A,-2,-2,-2,,3,3,
-Q1,2,Capital et production,1,PCF,A,-2,-1,-1.5,,2,3,
-Q1,2,Capital et production,1,ECO,A,-2,-2,-2,,3,3,
-Q1,2,Capital et production,1,PP,B,-1,-1,-1,,1,2,
-Q1,2,Capital et production,1,LFH,B,-1,-1,-1,à vérifier,2,0,
-Q1,2,Capital et production,1,REN,C,1,1,1,,1,-1,
-Q1,2,Capital et production,1,HOR,C,1,1,1,,2,-2,
-Q1,2,Capital et production,1,LR,D,2,1,1.5,,2,-2,
-Q1,2,Capital et production,1,NE,D,2,1,1.5,,2,-3,
-Q1,2,Capital et production,1,DLF,C,1,1,1,,1,-1,
-Q1,2,Capital et production,1,RN,D,2,1,1.5,,2,-1,
-Q1,2,Capital et production,1,REC,D,2,2,2,,3,-2,
-Q1,3,IR et CSG,1,LO,A,-2,-2,-2,,3,3,
-Q1,3,IR et CSG,1,LFI,A,-2,-2,-2,,3,3,
-Q1,3,IR et CSG,1,PCF,A,-2,-2,-2,,3,3,
-Q1,3,IR et CSG,1,ECO,A,-2,-1,-1.5,,2,2,
-Q1,3,IR et CSG,1,PP,B,-1,-1,-1,,2,2,
-Q1,3,IR et CSG,1,LFH,B,-1,-2,-1.5,,3,1,
-Q1,3,IR et CSG,1,REN,C,1,2,1.5,,3,1,côté opposé à l'ancienne note
-Q1,3,IR et CSG,1,HOR,C,1,1,1,,1,0,
-Q1,3,IR et CSG,1,LR,C,1,1,1,,1,-1,
-Q1,3,IR et CSG,1,NE,D,2,1,1.5,à vérifier,2,-2,
-Q1,3,IR et CSG,1,DLF,C,1,1,1,à vérifier,1,1,côté opposé à l'ancienne note
-Q1,3,IR et CSG,1,RN,C,1,1,1,,0,0,
-Q1,3,IR et CSG,1,REC,D,2,2,2,à vérifier,3,-1,
-Q1,4,TVA,1,LO,A,-2,-2,-2,,3,3,
-Q1,4,TVA,1,LFI,A,-2,-1,-1.5,,2,3,
-Q1,4,TVA,1,PCF,A,-2,-1,-1.5,,2,3,
-Q1,4,TVA,1,ECO,B,-1,-1,-1,,2,2,
-Q1,4,TVA,1,PP,C,1,1,1,,1,1,côté opposé à l'ancienne note
-Q1,4,TVA,1,LFH,C,1,1,1,,0,0,
-Q1,4,TVA,1,REN,D,2,2,2,à vérifier,2,-2,
-Q1,4,TVA,1,HOR,C,1,1,1,,0,0,
-Q1,4,TVA,1,LR,C,1,2,1.5,,2,-2,
-Q1,4,TVA,1,NE,D,2,2,2,à vérifier,2,1,côté opposé à l'ancienne note
-Q1,4,TVA,1,DLF,A,-2,-1,-1.5,,2,2,
-Q1,4,TVA,1,RN,A,-2,-1,-1.5,,2,2,
-Q1,4,TVA,1,REC,B,-1,-1,-1,,1,1,
-Q2,1,Âge et durée,1,LO,A,-2,-1,-1.5,,1,3,
-Q2,1,Âge et durée,1,LFI,A,-2,-2,-2,,2,3,
-Q2,1,Âge et durée,1,PCF,A,-2,-1,-1.5,,1,3,
-Q2,1,Âge et durée,1,ECO,B,-1,-2,-1.5,,2,2,
-Q2,1,Âge et durée,1,PP,B,-1,-2,-1.5,,2,2,
-Q2,1,Âge et durée,1,LFH,C,1,1,1,,1,2,côté opposé à l'ancienne note
-Q2,1,Âge et durée,1,REN,C,1,2,1.5,,2,0,
-Q2,1,Âge et durée,1,HOR,D,2,1,1.5,,1,-3,
-Q2,1,Âge et durée,1,LR,D,2,2,2,,2,-3,
-Q2,1,Âge et durée,1,NE,D,2,2,2,,2,-3,
-Q2,1,Âge et durée,1,DLF,B,-1,-1,-1,,1,2,
-Q2,1,Âge et durée,1,RN,B,-1,-1,-1,,1,2,
-Q2,1,Âge et durée,1,REC,D,2,2,2,,2,-3,
-Q2,2,Financement,1,LO,A,-2,-1,-1.5,,,,
-Q2,2,Financement,1,LFI,A,-2,-2,-2,,2,3,
-Q2,2,Financement,1,PCF,A,-2,-2,-2,,2,3,
-Q2,2,Financement,1,ECO,A,-2,-2,-2,,2,2,
-Q2,2,Financement,1,PP,A,-2,-1,-1.5,,1,2,
-Q2,2,Financement,1,LFH,B,-1,-2,-1.5,,2,-1,côté opposé à l'ancienne note
-Q2,2,Financement,1,REN,C,1,1,1,,2,-1,
-Q2,2,Financement,1,HOR,C,1,2,1.5,,3,-2,
-Q2,2,Financement,1,LR,C,1,2,1.5,,3,-2,
-Q2,2,Financement,1,NE,D,2,2,2,,3,-2,
-Q2,2,Financement,1,DLF,B,-1,-2,-1.5,,2,-1,côté opposé à l'ancienne note
-Q2,2,Financement,1,RN,C,1,2,1.5,,3,-2,
-Q2,2,Financement,1,REC,D,2,2,2,,3,-3,
-Q2,3,Calcul et ajustements,1,LO,A,-2,-2,-2,imputée,2,3,
-Q2,3,Calcul et ajustements,1,LFI,A,-2,-2,-2,,2,3,
-Q2,3,Calcul et ajustements,1,PCF,A,-2,-2,-2,,2,3,
-Q2,3,Calcul et ajustements,1,ECO,B,-1,-1,-1,,1,2,
-Q2,3,Calcul et ajustements,1,PP,B,-1,-1,-1,,1,1,
-Q2,3,Calcul et ajustements,1,LFH,C,1,2,1.5,,3,-2,
-Q2,3,Calcul et ajustements,1,REN,C,1,1,1,,0,0,
-Q2,3,Calcul et ajustements,1,HOR,C,1,1,1,,0,0,
-Q2,3,Calcul et ajustements,1,LR,C,1,1,1,,2,-2,
-Q2,3,Calcul et ajustements,1,NE,D,2,2,2,,3,-2,
-Q2,3,Calcul et ajustements,1,DLF,B,-1,-1,-1,,1,1,
-Q2,3,Calcul et ajustements,1,RN,B,-1,-2,-1.5,,2,-2,côté opposé à l'ancienne note
-Q2,3,Calcul et ajustements,1,REC,D,2,1,1.5,imputée,2,-1,
-Q3,1,Infrastructures de transport,1.0,LO,A,-2,-2,-2,,3,3,
-Q3,1,Infrastructures de transport,1.0,LFI,A,-2,-2,-2,,3,3,
-Q3,1,Infrastructures de transport,1.0,PCF,A,-2,-1,-1.5,,2,3,
-Q3,1,Infrastructures de transport,1.0,ECO,A,-2,-1,-1.5,,2,2,
-Q3,1,Infrastructures de transport,1.0,PP,C,1,2,1.5,,1,1,côté opposé à l'ancienne note
-Q3,1,Infrastructures de transport,1.0,LFH,B,-1,-1,-1,,1,2,
-Q3,1,Infrastructures de transport,1.0,REN,C,1,1,1,imputée,0,0,
-Q3,1,Infrastructures de transport,1.0,HOR,D,2,2,2,à vérifier,1,-1,
-Q3,1,Infrastructures de transport,1.0,LR,C,1,2,1.5,à vérifier,1,0,
-Q3,1,Infrastructures de transport,1.0,NE,D,2,2,2,à vérifier,1,-2,
-Q3,1,Infrastructures de transport,1.0,DLF,B,-1,-2,-1.5,,3,3,
-Q3,1,Infrastructures de transport,1.0,RN,B,-1,-1,-1,,2,2,
-Q3,1,Infrastructures de transport,1.0,REC,C,1,1,1,,0,0,
-Q3,2,Banques et épargne,1.0,LO,A,-2,-2,-2,,3,3,
-Q3,2,Banques et épargne,1.0,LFI,A,-2,-1,-1.5,,2,3,
-Q3,2,Banques et épargne,1.0,PCF,A,-2,-2,-2,,3,3,
-Q3,2,Banques et épargne,1.0,ECO,B,-1,-1,-1,,2,2,
-Q3,2,Banques et épargne,1.0,PP,B,-1,-1,-1,,1,1,
-Q3,2,Banques et épargne,1.0,LFH,B,-1,-1,-1,,2,1,
-Q3,2,Banques et épargne,1.0,REN,D,2,1,1.5,imputée,1,-1,
-Q3,2,Banques et épargne,1.0,HOR,D,2,2,2,imputée,2,-1,
-Q3,2,Banques et épargne,1.0,LR,C,1,2,1.5,,2,-1,
-Q3,2,Banques et épargne,1.0,NE,D,2,1,1.5,imputée,0,0,
-Q3,2,Banques et épargne,1.0,DLF,C,1,1,1,,1,1,côté opposé à l'ancienne note
-Q3,2,Banques et épargne,1.0,RN,C,1,1,1,,1,1,côté opposé à l'ancienne note
-Q3,2,Banques et épargne,1.0,REC,C,1,2,1.5,,2,-2,
-Q3,3,Entreprises publiques,1.0,LO,A,-2,-2,-2,,3,3,
-Q3,3,Entreprises publiques,1.0,LFI,A,-2,-1,-1.5,,2,3,
-Q3,3,Entreprises publiques,1.0,PCF,A,-2,-2,-2,,3,3,
-Q3,3,Entreprises publiques,1.0,ECO,B,-1,-1,-1,,2,2,
-Q3,3,Entreprises publiques,1.0,PP,C,1,1,1,,0,1,côté opposé à l'ancienne note
-Q3,3,Entreprises publiques,1.0,LFH,C,1,1,1,à vérifier,1,1,côté opposé à l'ancienne note
-Q3,3,Entreprises publiques,1.0,REN,C,1,2,1.5,,2,-1,
-Q3,3,Entreprises publiques,1.0,HOR,C,1,2,1.5,à vérifier,2,-1,
-Q3,3,Entreprises publiques,1.0,LR,D,2,2,2,à vérifier,2,-1,
-Q3,3,Entreprises publiques,1.0,NE,D,2,1,1.5,,1,-2,
-Q3,3,Entreprises publiques,1.0,DLF,B,-1,-2,-1.5,,3,2,
-Q3,3,Entreprises publiques,1.0,RN,B,-1,-1,-1,,1,1,
-Q3,3,Entreprises publiques,1.0,REC,C,1,1,1,,1,1,côté opposé à l'ancienne note
-Q3,4,Gestion des services (régie ou délégation),1.0,LO,A,-2,-2,-2,,3,3,
-Q3,4,Gestion des services (régie ou délégation),1.0,LFI,A,-2,-2,-2,,3,3,
-Q3,4,Gestion des services (régie ou délégation),1.0,PCF,A,-2,-1,-1.5,,2,3,
-Q3,4,Gestion des services (régie ou délégation),1.0,ECO,B,-1,-1,-1,,2,2,
-Q3,4,Gestion des services (régie ou délégation),1.0,PP,B,-1,-1,-1,,2,2,
-Q3,4,Gestion des services (régie ou délégation),1.0,LFH,B,-1,-1,-1,,0,0,
-Q3,4,Gestion des services (régie ou délégation),1.0,REN,C,1,1,1,à vérifier,0,0,
-Q3,4,Gestion des services (régie ou délégation),1.0,HOR,D,2,2,2,,2,-2,
-Q3,4,Gestion des services (régie ou délégation),1.0,LR,D,2,2,2,,2,-1,
-Q3,4,Gestion des services (régie ou délégation),1.0,NE,D,2,2,2,,2,-3,
-Q3,4,Gestion des services (régie ou délégation),1.0,DLF,B,-1,-1,-1,à vérifier,1,1,
-Q3,4,Gestion des services (régie ou délégation),1.0,RN,C,1,1,1,à vérifier,1,-1,
-Q3,4,Gestion des services (régie ou délégation),1.0,REC,D,2,1,1.5,,1,-2,
-Q4,1,Temps de travail,1,LO,A,-2,-2,-2,,3,3,
-Q4,1,Temps de travail,1,LFI,A,-2,-1,-1.5,,2,3,
-Q4,1,Temps de travail,1,PCF,A,-2,-1,-1.5,,2,3,
-Q4,1,Temps de travail,1,ECO,B,-1,-1,-1,,1,2,
-Q4,1,Temps de travail,1,PP,B,-1,-1,-1,imputée,1,1,
-Q4,1,Temps de travail,1,LFH,B,-1,-1,-1,à vérifier,2,1,
-Q4,1,Temps de travail,1,REN,C,1,1,1,,1,-1,
-Q4,1,Temps de travail,1,HOR,D,2,1,1.5,,1,-2,
-Q4,1,Temps de travail,1,LR,D,2,2,2,,2,-2,
-Q4,1,Temps de travail,1,NE,D,2,2,2,,2,-2,
-Q4,1,Temps de travail,1,DLF,C,1,1,1,,0,0,
-Q4,1,Temps de travail,1,RN,C,1,1,1,,0,0,
-Q4,1,Temps de travail,1,REC,C,1,1,1,,1,-2,
-Q4,2,Contrats et licenciement,1,LO,A,-2,-2,-2,,3,3,
-Q4,2,Contrats et licenciement,1,LFI,A,-2,-2,-2,,3,3,
-Q4,2,Contrats et licenciement,1,PCF,A,-2,-1,-1.5,,2,3,
-Q4,2,Contrats et licenciement,1,ECO,B,-1,-1,-1,,1,2,
-Q4,2,Contrats et licenciement,1,PP,B,-1,-1,-1,,1,1,
-Q4,2,Contrats et licenciement,1,LFH,C,1,1,1,à vérifier,1,2,côté opposé à l'ancienne note
-Q4,2,Contrats et licenciement,1,REN,C,1,1,1,,0,0,
-Q4,2,Contrats et licenciement,1,HOR,C,1,1,1,,0,0,
-Q4,2,Contrats et licenciement,1,LR,D,2,1,1.5,,2,-2,
-Q4,2,Contrats et licenciement,1,NE,D,2,2,2,,3,-3,
-Q4,2,Contrats et licenciement,1,DLF,C,1,1,1,à vérifier,0,0,
-Q4,2,Contrats et licenciement,1,RN,C,1,1,1,,0,0,
-Q4,2,Contrats et licenciement,1,REC,C,1,1,1,à vérifier,1,-2,
-Q4,3,Hiérarchie et négociation salariale,1,LO,A,-2,-2,-2,clause révolutionnaire,3,3,
-Q4,3,Hiérarchie et négociation salariale,1,LFI,A,-2,-2,-2,,3,3,
-Q4,3,Hiérarchie et négociation salariale,1,PCF,A,-2,-2,-2,,3,3,
-Q4,3,Hiérarchie et négociation salariale,1,ECO,A,-2,-1,-1.5,,2,2,
-Q4,3,Hiérarchie et négociation salariale,1,PP,B,-1,-1,-1,,2,2,
-Q4,3,Hiérarchie et négociation salariale,1,LFH,B,-1,-2,-1.5,,3,2,
-Q4,3,Hiérarchie et négociation salariale,1,REN,D,2,1,1.5,,0,0,
-Q4,3,Hiérarchie et négociation salariale,1,HOR,C,1,1,1,,1,-1,
-Q4,3,Hiérarchie et négociation salariale,1,LR,D,2,2,2,,3,-3,
-Q4,3,Hiérarchie et négociation salariale,1,NE,D,2,1,1.5,,2,-3,
-Q4,3,Hiérarchie et négociation salariale,1,DLF,C,1,1,1,imputée,0,0,
-Q4,3,Hiérarchie et négociation salariale,1,RN,C,1,1,1,imputée,1,1,côté opposé à l'ancienne note
-Q4,3,Hiérarchie et négociation salariale,1,REC,C,1,1,1,imputée,2,-2,
-Q4,4,Assurance chômage,1,LO,A,-2,-2,-2,,3,3,
-Q4,4,Assurance chômage,1,LFI,A,-2,-1,-1.5,,2,3,
-Q4,4,Assurance chômage,1,PCF,A,-2,-1,-1.5,,2,3,
-Q4,4,Assurance chômage,1,ECO,B,-1,-1,-1,,2,2,
-Q4,4,Assurance chômage,1,PP,B,-1,-1,-1,,1,2,
-Q4,4,Assurance chômage,1,LFH,C,1,2,1.5,à vérifier,2,2,côté opposé à l'ancienne note
-Q4,4,Assurance chômage,1,REN,D,2,1,1.5,,1,-1,
-Q4,4,Assurance chômage,1,HOR,D,2,1,1.5,,1,-2,
-Q4,4,Assurance chômage,1,LR,D,2,1,1.5,,1,-2,
-Q4,4,Assurance chômage,1,NE,D,2,1,1.5,,1,-2,
-Q4,4,Assurance chômage,1,DLF,C,1,1,1,à vérifier,0,0,
-Q4,4,Assurance chômage,1,RN,B,-1,-1,-1,,1,1,
-Q4,4,Assurance chômage,1,REC,D,2,2,2,,2,-2,
-Q5,1,Entrée et séjour,1,LO,A,-2,-2,-2,,3,3,
-Q5,1,Entrée et séjour,1,LFI,A,-2,-2,-2,,3,3,
-Q5,1,Entrée et séjour,1,PCF,A,-2,-1,-1.5,,2,3,
-Q5,1,Entrée et séjour,1,ECO,A,-2,-1,-1.5,,2,2,
-Q5,1,Entrée et séjour,1,PP,B,-1,-1,-1,,2,2,
-Q5,1,Entrée et séjour,1,LFH,B,-1,-1,-1,,1,-1,côté opposé à l'ancienne note
-Q5,1,Entrée et séjour,1,REN,C,1,1,1,,2,-2,
-Q5,1,Entrée et séjour,1,HOR,C,1,1,1,,2,-2,
-Q5,1,Entrée et séjour,1,LR,D,2,1,1.5,,2,-2,
-Q5,1,Entrée et séjour,1,NE,D,2,2,2,,3,-3,
-Q5,1,Entrée et séjour,1,DLF,D,2,1,1.5,,2,-2,
-Q5,1,Entrée et séjour,1,RN,D,2,1,1.5,,2,-2,
-Q5,1,Entrée et séjour,1,REC,D,2,2,2,,3,-3,
-Q5,2,Nationalité,1,LO,A,-2,-2,-2,,3,3,
-Q5,2,Nationalité,1,LFI,A,-2,-2,-2,,3,3,
-Q5,2,Nationalité,1,PCF,B,-1,-2,-1.5,,3,3,
-Q5,2,Nationalité,1,ECO,A,-2,-1,-1.5,,2,2,
-Q5,2,Nationalité,1,PP,B,-1,-1,-1,,1,1,
-Q5,2,Nationalité,1,LFH,B,-1,-1,-1,,0,0,
-Q5,2,Nationalité,1,REN,B,-1,-1,-1,à vérifier,0,0,
-Q5,2,Nationalité,1,HOR,C,1,1,1,,1,-1,
-Q5,2,Nationalité,1,LR,D,2,2,2,,3,-3,
-Q5,2,Nationalité,1,NE,C,1,2,1.5,,3,-3,
-Q5,2,Nationalité,1,DLF,D,2,2,2,,3,-2,
-Q5,2,Nationalité,1,RN,D,2,2,2,,3,-3,
-Q5,2,Nationalité,1,REC,D,2,2,2,,3,-3,
-Q5,3,Égalité des droits,1,LO,A,-2,-2,-2,,3,3,
-Q5,3,Égalité des droits,1,LFI,A,-2,-2,-2,,3,3,
-Q5,3,Égalité des droits,1,PCF,A,-2,-2,-2,,3,3,
-Q5,3,Égalité des droits,1,ECO,A,-2,-1,-1.5,,2,2,
-Q5,3,Égalité des droits,1,PP,A,-2,-1,-1.5,,2,2,
-Q5,3,Égalité des droits,1,LFH,B,-1,-1,-1,,1,1,
-Q5,3,Égalité des droits,1,REN,B,-1,-1,-1,à vérifier,0,0,
-Q5,3,Égalité des droits,1,HOR,C,1,1,1,,1,-1,
-Q5,3,Égalité des droits,1,LR,C,1,1,1,,2,-2,
-Q5,3,Égalité des droits,1,NE,C,1,1,1,,2,-2,
-Q5,3,Égalité des droits,1,DLF,C,1,1,1,à vérifier,2,-2,
-Q5,3,Égalité des droits,1,RN,D,2,2,2,,3,-2,
-Q5,3,Égalité des droits,1,REC,D,2,2,2,,3,-3,
-Q5,4,Intégration et laïcité,1,LO,B,-1,-2,-1.5,à vérifier,3,3,
-Q5,4,Intégration et laïcité,1,LFI,A,-2,-1,-1.5,,2,3,
-Q5,4,Intégration et laïcité,1,PCF,B,-1,-1,-1,,2,2,
-Q5,4,Intégration et laïcité,1,ECO,A,-2,-1,-1.5,,2,2,
-Q5,4,Intégration et laïcité,1,PP,B,-1,-1,-1,,1,1,
-Q5,4,Intégration et laïcité,1,LFH,B,-1,-1,-1,,1,0,
-Q5,4,Intégration et laïcité,1,REN,C,1,1,1,,0,0,
-Q5,4,Intégration et laïcité,1,HOR,B,-1,-1,-1,,0,0,
-Q5,4,Intégration et laïcité,1,LR,C,1,2,1.5,,2,-2,
-Q5,4,Intégration et laïcité,1,NE,C,1,2,1.5,,2,-2,
-Q5,4,Intégration et laïcité,1,DLF,C,1,1,1,,1,-1,
-Q5,4,Intégration et laïcité,1,RN,D,2,2,2,,2,-2,
-Q5,4,Intégration et laïcité,1,REC,D,2,2,2,,2,-2,
-Q6,1,Héritage et identité,1,LO,A,-2,-1,-1.5,,1,2,
-Q6,1,Héritage et identité,1,LFI,A,-2,-2,-2,,2,3,
-Q6,1,Héritage et identité,1,PCF,A,-2,-2,-2,,2,2,
-Q6,1,Héritage et identité,1,ECO,A,-2,-1,-1.5,,1,2,
-Q6,1,Héritage et identité,1,PP,B,-1,-1,-1,,1,2,
-Q6,1,Héritage et identité,1,LFH,B,-1,-1,-1,,1,2,
-Q6,1,Héritage et identité,1,REN,C,1,1,1,,0,-1,
-Q6,1,Héritage et identité,1,HOR,C,1,1,1,,0,-1,
-Q6,1,Héritage et identité,1,LR,D,2,1,1.5,,1,-2,
-Q6,1,Héritage et identité,1,NE,D,2,1,1.5,,1,-2,
-Q6,1,Héritage et identité,1,DLF,D,2,2,2,,2,-3,
-Q6,1,Héritage et identité,1,RN,D,2,2,2,,2,-2,
-Q6,1,Héritage et identité,1,REC,D,2,2,2,,2,-3,
-Q6,2,Arbitrage budgétaire,1,LO,B,-1,-1,-1,à vérifier,1,2,
-Q6,2,Arbitrage budgétaire,1,LFI,A,-2,-2,-2,,2,3,
-Q6,2,Arbitrage budgétaire,1,PCF,B,-1,-2,-1.5,,2,2,
-Q6,2,Arbitrage budgétaire,1,ECO,A,-2,-2,-2,,2,2,
-Q6,2,Arbitrage budgétaire,1,PP,B,-1,-1,-1,,1,2,
-Q6,2,Arbitrage budgétaire,1,LFH,B,-1,-2,-1.5,,2,2,
-Q6,2,Arbitrage budgétaire,1,REN,C,1,1,1,,1,-1,
-Q6,2,Arbitrage budgétaire,1,HOR,C,1,1,1,,1,-1,
-Q6,2,Arbitrage budgétaire,1,LR,D,2,1,1.5,,1,-2,
-Q6,2,Arbitrage budgétaire,1,NE,D,2,1,1.5,,1,-2,
-Q6,2,Arbitrage budgétaire,1,DLF,D,2,2,2,,2,-2,
-Q6,2,Arbitrage budgétaire,1,RN,D,2,2,2,,2,-3,
-Q6,2,Arbitrage budgétaire,1,REC,D,2,2,2,,2,-3,
-Q6,3,Œuvres à thèmes critiques,1,LO,B,-1,-1,-1,"imputée, à vérifier",0,1,
-Q6,3,Œuvres à thèmes critiques,1,LFI,A,-2,-2,-2,,2,3,
-Q6,3,Œuvres à thèmes critiques,1,PCF,B,-1,-1,-1,,1,2,
-Q6,3,Œuvres à thèmes critiques,1,ECO,A,-2,-1,-1.5,,1,3,
-Q6,3,Œuvres à thèmes critiques,1,PP,B,-1,-1,-1,,1,2,
-Q6,3,Œuvres à thèmes critiques,1,LFH,B,-1,-1,-1,,0,1,
-Q6,3,Œuvres à thèmes critiques,1,REN,C,1,1,1,,0,0,
-Q6,3,Œuvres à thèmes critiques,1,HOR,C,1,1,1,imputée,0,0,
-Q6,3,Œuvres à thèmes critiques,1,LR,C,1,1,1,"imputée, à vérifier",1,-1,
-Q6,3,Œuvres à thèmes critiques,1,NE,D,2,2,2,,2,-2,
-Q6,3,Œuvres à thèmes critiques,1,DLF,D,2,1,1.5,"imputée, à vérifier",1,-2,
-Q6,3,Œuvres à thèmes critiques,1,RN,D,2,2,2,,2,-3,
-Q6,3,Œuvres à thèmes critiques,1,REC,D,2,2,2,,2,-3,
-Q6,4,Langue,1,LO,A,-2,-1,-1.5,à vérifier,1,2,
-Q6,4,Langue,1,LFI,A,-2,-1,-1.5,,1,2,
-Q6,4,Langue,1,PCF,B,-1,-1,-1,,1,1,
-Q6,4,Langue,1,ECO,A,-2,-2,-2,,2,3,
-Q6,4,Langue,1,PP,B,-1,-1,-1,"imputée, à vérifier",1,1,
-Q6,4,Langue,1,LFH,B,-1,-1,-1,"imputée, à vérifier",0,0,
-Q6,4,Langue,1,REN,C,1,1,1,,0,0,
-Q6,4,Langue,1,HOR,C,1,1,1,,0,0,
-Q6,4,Langue,1,LR,D,2,2,2,,2,-2,
-Q6,4,Langue,1,NE,D,2,1,1.5,"imputée, à vérifier",1,-2,
-Q6,4,Langue,1,DLF,D,2,2,2,,2,-3,
-Q6,4,Langue,1,RN,D,2,2,2,,2,-2,
-Q6,4,Langue,1,REC,D,2,2,2,imputée,2,-3,
-Q7,1,Bioéthique,1,LO,A,-2,-2,-2,à vérifier,2,3,
-Q7,1,Bioéthique,1,LFI,A,-2,-2,-2,,2,2,
-Q7,1,Bioéthique,1,PCF,A,-2,-2,-2,,2,2,
-Q7,1,Bioéthique,1,ECO,A,-2,-2,-2,,2,2,
-Q7,1,Bioéthique,1,PP,B,-1,-2,-1.5,,2,2,
-Q7,1,Bioéthique,1,LFH,C,1,1,1,,0,0,
-Q7,1,Bioéthique,1,REN,B,-1,-1,-1,,1,1,
-Q7,1,Bioéthique,1,HOR,C,1,1,1,,0,0,
-Q7,1,Bioéthique,1,LR,C,1,1,1,,1,-1,
-Q7,1,Bioéthique,1,NE,C,1,1,1,,0,0,
-Q7,1,Bioéthique,1,DLF,D,2,2,2,,2,-2,
-Q7,1,Bioéthique,1,RN,C,1,1,1,,1,-1,
-Q7,1,Bioéthique,1,REC,D,2,2,2,,2,-3,
-Q7,2,LGBTQI+ et état civil,1,LO,A,-2,-2,-2,à vérifier,3,3,
-Q7,2,LGBTQI+ et état civil,1,LFI,A,-2,-2,-2,,3,3,
-Q7,2,LGBTQI+ et état civil,1,PCF,A,-2,-1,-1.5,,2,3,
-Q7,2,LGBTQI+ et état civil,1,ECO,A,-2,-1,-1.5,,2,3,
-Q7,2,LGBTQI+ et état civil,1,PP,B,-1,-1,-1,,2,2,
-Q7,2,LGBTQI+ et état civil,1,LFH,B,-1,-1,-1,à vérifier,1,1,
-Q7,2,LGBTQI+ et état civil,1,REN,C,1,1,1,,0,0,
-Q7,2,LGBTQI+ et état civil,1,HOR,C,1,1,1,,1,-1,
-Q7,2,LGBTQI+ et état civil,1,LR,D,2,2,2,,2,-2,
-Q7,2,LGBTQI+ et état civil,1,NE,D,2,2,2,à vérifier,2,-2,
-Q7,2,LGBTQI+ et état civil,1,DLF,D,2,2,2,,2,-2,
-Q7,2,LGBTQI+ et état civil,1,RN,D,2,1,1.5,,1,-1,
-Q7,2,LGBTQI+ et état civil,1,REC,D,2,2,2,,2,-3,
-Q7,3,"Femmes, IVG et violences",1,LO,A,-2,-2,-2,,3,3,
-Q7,3,"Femmes, IVG et violences",1,LFI,A,-2,-2,-2,,3,3,
-Q7,3,"Femmes, IVG et violences",1,PCF,A,-2,-2,-2,,3,2,
-Q7,3,"Femmes, IVG et violences",1,ECO,A,-2,-1,-1.5,,2,2,
-Q7,3,"Femmes, IVG et violences",1,PP,A,-2,-1,-1.5,,2,2,
-Q7,3,"Femmes, IVG et violences",1,LFH,B,-1,-1,-1,,2,2,
-Q7,3,"Femmes, IVG et violences",1,REN,B,-1,-1,-1,,0,0,
-Q7,3,"Femmes, IVG et violences",1,HOR,B,-1,-1,-1,,0,0,
-Q7,3,"Femmes, IVG et violences",1,LR,D,2,1,1.5,,0,0,
-Q7,3,"Femmes, IVG et violences",1,NE,C,1,1,1,à vérifier,0,0,
-Q7,3,"Femmes, IVG et violences",1,DLF,D,2,1,1.5,,1,-1,
-Q7,3,"Femmes, IVG et violences",1,RN,C,1,1,1,,0,0,
-Q7,3,"Femmes, IVG et violences",1,REC,D,2,2,2,,2,-2,
-Q7,4,Égalité et famille,1,LO,A,-2,-2,-2,,2,3,
-Q7,4,Égalité et famille,1,LFI,A,-2,-2,-2,,2,3,
-Q7,4,Égalité et famille,1,PCF,A,-2,-2,-2,,2,2,
-Q7,4,Égalité et famille,1,ECO,B,-1,-2,-1.5,,2,2,
-Q7,4,Égalité et famille,1,PP,B,-1,-2,-1.5,,2,2,
-Q7,4,Égalité et famille,1,LFH,B,-1,-1,-1,,1,1,
-Q7,4,Égalité et famille,1,REN,C,1,1,1,,1,1,côté opposé à l'ancienne note
-Q7,4,Égalité et famille,1,HOR,C,1,1,1,,1,-1,
-Q7,4,Égalité et famille,1,LR,D,2,1,1.5,,1,-1,
-Q7,4,Égalité et famille,1,NE,D,2,2,2,à vérifier,2,-2,
-Q7,4,Égalité et famille,1,DLF,C,1,2,1.5,,2,-2,
-Q7,4,Égalité et famille,1,RN,D,2,1,1.5,,1,-1,
-Q7,4,Égalité et famille,1,REC,D,2,2,2,,2,-3,
-Q8,1,Audiovisuel public,1,LO,A,-2,-2,-2,"clause révolutionnaire, à vérifier",3,3,
-Q8,1,Audiovisuel public,1,LFI,A,-2,-1,-1.5,,2,2,
-Q8,1,Audiovisuel public,1,PCF,A,-2,-1,-1.5,,2,2,
-Q8,1,Audiovisuel public,1,ECO,B,-1,-1,-1,,2,2,
-Q8,1,Audiovisuel public,1,PP,B,-1,-1,-1,,2,2,
-Q8,1,Audiovisuel public,1,LFH,B,-1,-1,-1,,2,2,
-Q8,1,Audiovisuel public,1,REN,C,1,1,1,,1,-1,
-Q8,1,Audiovisuel public,1,HOR,C,1,1,1,,1,-1,
-Q8,1,Audiovisuel public,1,LR,C,1,1,1,,2,-2,
-Q8,1,Audiovisuel public,1,NE,D,2,1,1.5,,2,-2,
-Q8,1,Audiovisuel public,1,DLF,C,1,1,1,à vérifier,1,-1,
-Q8,1,Audiovisuel public,1,RN,D,2,2,2,,3,-3,
-Q8,1,Audiovisuel public,1,REC,D,2,2,2,,3,-3,
-Q8,2,Concentration,1,LO,A,-2,-2,-2,,3,3,
-Q8,2,Concentration,1,LFI,A,-2,-2,-2,,3,3,
-Q8,2,Concentration,1,PCF,A,-2,-2,-2,,3,3,
-Q8,2,Concentration,1,ECO,B,-1,-1,-1,,2,2,
-Q8,2,Concentration,1,PP,B,-1,-1,-1,,2,2,
-Q8,2,Concentration,1,LFH,B,-1,-1,-1,,1,1,
-Q8,2,Concentration,1,REN,C,1,1,1,,0,0,
-Q8,2,Concentration,1,HOR,C,1,1,1,,0,0,
-Q8,2,Concentration,1,LR,C,1,1,1,,0,0,
-Q8,2,Concentration,1,NE,D,2,2,2,,1,-1,
-Q8,2,Concentration,1,DLF,B,-1,-1,-1,,0,0,
-Q8,2,Concentration,1,RN,C,1,1,1,,0,0,
-Q8,2,Concentration,1,REC,D,2,2,2,à vérifier,1,-1,
-Q8,3,Aides à la presse,1,LO,A,-2,-2,-2,"clause révolutionnaire, à vérifier",2,3,
-Q8,3,Aides à la presse,1,LFI,A,-2,-2,-2,,2,3,
-Q8,3,Aides à la presse,1,PCF,A,-2,-2,-2,,2,3,
-Q8,3,Aides à la presse,1,ECO,B,-1,-2,-1.5,,2,2,
-Q8,3,Aides à la presse,1,PP,B,-1,-2,-1.5,,2,2,
-Q8,3,Aides à la presse,1,LFH,B,-1,-1,-1,,1,1,
-Q8,3,Aides à la presse,1,REN,C,1,1,1,,0,0,
-Q8,3,Aides à la presse,1,HOR,C,1,1,1,,0,0,
-Q8,3,Aides à la presse,1,LR,C,1,1,1,,1,-1,
-Q8,3,Aides à la presse,1,NE,D,2,2,2,,2,-2,
-Q8,3,Aides à la presse,1,DLF,C,1,1,1,à vérifier,1,-1,
-Q8,3,Aides à la presse,1,RN,D,2,2,2,,2,-2,
-Q8,3,Aides à la presse,1,REC,D,2,2,2,,2,-2,
-Q8,4,Gouvernance et régulation,1,LO,A,-2,-2,-2,"clause révolutionnaire, à vérifier",3,3,
-Q8,4,Gouvernance et régulation,1,LFI,A,-2,-2,-2,,3,3,
-Q8,4,Gouvernance et régulation,1,PCF,A,-2,-2,-2,,3,3,
-Q8,4,Gouvernance et régulation,1,ECO,B,-1,-1,-1,,2,2,
-Q8,4,Gouvernance et régulation,1,PP,B,-1,-1,-1,,2,2,
-Q8,4,Gouvernance et régulation,1,LFH,B,-1,-1,-1,,1,1,
-Q8,4,Gouvernance et régulation,1,REN,C,1,1,1,,0,0,
-Q8,4,Gouvernance et régulation,1,HOR,C,1,1,1,,0,0,
-Q8,4,Gouvernance et régulation,1,LR,D,2,1,1.5,,1,-1,
-Q8,4,Gouvernance et régulation,1,NE,D,2,1,1.5,,1,-1,
-Q8,4,Gouvernance et régulation,1,DLF,D,2,1,1.5,à vérifier,1,-1,
-Q8,4,Gouvernance et régulation,1,RN,D,2,2,2,,2,-2,
-Q8,4,Gouvernance et régulation,1,REC,D,2,2,2,,2,-2,
-Q9,1,Nucléaire,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,0,
-Q9,1,Nucléaire,1,LFI,A,-2,-2,-2,,3,3,
-Q9,1,Nucléaire,1,PCF,D,2,1,1.5,,2,-2,
-Q9,1,Nucléaire,1,ECO,A,-2,-2,-2,,3,3,
-Q9,1,Nucléaire,1,PP,B,-1,-1,-1,,1,-1,côté opposé à l'ancienne note
-Q9,1,Nucléaire,1,LFH,B,-1,-1,-1,,1,-1,côté opposé à l'ancienne note
-Q9,1,Nucléaire,1,REN,C,1,1,1,,2,-2,
-Q9,1,Nucléaire,1,HOR,C,1,2,1.5,,3,-3,
-Q9,1,Nucléaire,1,LR,C,1,1,1,,2,-2,
-Q9,1,Nucléaire,1,NE,C,1,1,1,,2,-2,
-Q9,1,Nucléaire,1,DLF,D,2,2,2,,3,-3,
-Q9,1,Nucléaire,1,RN,D,2,1,1.5,,2,-3,
-Q9,1,Nucléaire,1,REC,C,1,2,1.5,,3,-3,
-Q9,2,Renouvelables,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,
-Q9,2,Renouvelables,1,LFI,A,-2,-2,-2,,3,3,
-Q9,2,Renouvelables,1,PCF,B,-1,-1,-1,,1,1,
-Q9,2,Renouvelables,1,ECO,A,-2,-2,-2,,3,3,
-Q9,2,Renouvelables,1,PP,B,-1,-1,-1,,2,2,
-Q9,2,Renouvelables,1,LFH,B,-1,-1,-1,,1,1,
-Q9,2,Renouvelables,1,REN,B,-1,-1,-1,,1,1,
-Q9,2,Renouvelables,1,HOR,C,1,1,1,,1,-1,
-Q9,2,Renouvelables,1,LR,C,1,1,1,,2,-2,
-Q9,2,Renouvelables,1,NE,C,1,1,1,,2,-2,
-Q9,2,Renouvelables,1,DLF,D,2,1,1.5,,2,-2,
-Q9,2,Renouvelables,1,RN,D,2,2,2,,3,-3,
-Q9,2,Renouvelables,1,REC,D,2,2,2,,3,-3,
-Q9,3,Sobriété,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,
-Q9,3,Sobriété,0.75,LFI,A,-2,-1,-1.5,,2,3,
-Q9,3,Sobriété,0.75,PCF,C,1,2,1.5,,1,-1,
-Q9,3,Sobriété,0.75,ECO,A,-2,-2,-2,,3,3,
-Q9,3,Sobriété,0.75,PP,B,-1,-1,-1,,1,1,
-Q9,3,Sobriété,0.75,LFH,B,-1,-1,-1,,1,1,
-Q9,3,Sobriété,0.75,REN,B,-1,-1,-1,,1,0,
-Q9,3,Sobriété,0.75,HOR,C,1,2,1.5,,1,0,
-Q9,3,Sobriété,0.75,LR,C,1,2,1.5,,1,-1,
-Q9,3,Sobriété,0.75,NE,D,2,2,2,,1,-1,
-Q9,3,Sobriété,0.75,DLF,D,2,2,2,à vérifier,1,0,
-Q9,3,Sobriété,0.75,RN,C,1,2,1.5,à vérifier,1,-1,
-Q9,3,Sobriété,0.75,REC,D,2,2,2,,1,-2,
-Q9,4,Fossiles,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,
-Q9,4,Fossiles,0.75,LFI,A,-2,-1,-1.5,,2,3,
-Q9,4,Fossiles,0.75,PCF,B,-1,-1,-1,,1,1,
-Q9,4,Fossiles,0.75,ECO,A,-2,-2,-2,,3,3,
-Q9,4,Fossiles,0.75,PP,B,-1,-1,-1,,2,2,
-Q9,4,Fossiles,0.75,LFH,B,-1,-1,-1,à vérifier,1,1,
-Q9,4,Fossiles,0.75,REN,B,-1,-1,-1,,2,1,
-Q9,4,Fossiles,0.75,HOR,C,1,1,1,,1,1,côté opposé à l'ancienne note
-Q9,4,Fossiles,0.75,LR,C,1,1,1,imputée,0,0,
-Q9,4,Fossiles,0.75,NE,C,1,1,1,,1,0,
-Q9,4,Fossiles,0.75,DLF,D,2,2,2,,2,-2,
-Q9,4,Fossiles,0.75,RN,D,2,1,1.5,imputée,1,-1,
-Q9,4,Fossiles,0.75,REC,D,2,2,2,,2,-3,
-Q10,1,Planif.,1,LO,A,-2,-1,-1.5,clause révolutionnaire,2,3,
-Q10,1,Planif.,1,LFI,A,-2,-2,-2,,3,3,
-Q10,1,Planif.,1,PCF,B,-1,-1,-1,imputée,2,2,
-Q10,1,Planif.,1,ECO,A,-2,-2,-2,,3,3,
-Q10,1,Planif.,1,PP,B,-1,-1,-1,,2,2,
-Q10,1,Planif.,1,LFH,B,-1,-1,-1,,2,2,
-Q10,1,Planif.,1,REN,B,-1,-1,-1,,1,1,
-Q10,1,Planif.,1,HOR,C,1,1,1,,1,-1,
-Q10,1,Planif.,1,LR,D,2,1,1.5,à vérifier,2,-2,
-Q10,1,Planif.,1,NE,C,1,1,1,,2,-2,
-Q10,1,Planif.,1,DLF,C,1,1,1,,2,-1,
-Q10,1,Planif.,1,RN,D,2,1,1.5,,2,-3,
-Q10,1,Planif.,1,REC,D,2,2,2,,3,-3,
-Q10,2,Normes,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",1,2,
-Q10,2,Normes,1,LFI,A,-2,-2,-2,,3,3,
-Q10,2,Normes,1,PCF,B,-1,-1,-1,,1,2,
-Q10,2,Normes,1,ECO,A,-2,-2,-2,,3,3,
-Q10,2,Normes,1,PP,B,-1,-1,-1,,1,2,
-Q10,2,Normes,1,LFH,B,-1,-1,-1,,2,1,
-Q10,2,Normes,1,REN,C,1,1,1,,1,-1,
-Q10,2,Normes,1,HOR,C,1,1,1,,2,-2,
-Q10,2,Normes,1,LR,D,2,2,2,,3,-3,
-Q10,2,Normes,1,NE,D,2,1,1.5,,2,-3,
-Q10,2,Normes,1,DLF,C,1,1,1,,1,-1,
-Q10,2,Normes,1,RN,D,2,2,2,,3,-3,
-Q10,2,Normes,1,REC,D,2,2,2,,3,-3,
-Q10,3,Modes de vie,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,
-Q10,3,Modes de vie,1,LFI,A,-2,-2,-2,,3,3,
-Q10,3,Modes de vie,1,PCF,C,1,1,1,imputée,1,-1,
-Q10,3,Modes de vie,1,ECO,A,-2,-2,-2,,3,3,
-Q10,3,Modes de vie,1,PP,A,-2,-1,-1.5,,1,1,
-Q10,3,Modes de vie,1,LFH,B,-1,-1,-1,imputée,1,1,
-Q10,3,Modes de vie,1,REN,B,-1,-1,-1,"imputée, à vérifier",1,0,
-Q10,3,Modes de vie,1,HOR,C,1,2,1.5,,2,-2,
-Q10,3,Modes de vie,1,LR,D,2,2,2,,2,-2,
-Q10,3,Modes de vie,1,NE,C,1,1,1,,1,-2,
-Q10,3,Modes de vie,1,DLF,D,2,2,2,,2,-3,
-Q10,3,Modes de vie,1,RN,D,2,2,2,,2,-3,
-Q10,3,Modes de vie,1,REC,D,2,2,2,,2,-2,
-Q10,4,Climat / pouv. d'achat,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",1,1,
-Q10,4,Climat / pouv. d'achat,0.75,LFI,A,-2,-1,-1.5,,2,2,
-Q10,4,Climat / pouv. d'achat,0.75,PCF,C,1,1,1,,1,-1,
-Q10,4,Climat / pouv. d'achat,0.75,ECO,A,-2,-2,-2,,3,3,
-Q10,4,Climat / pouv. d'achat,0.75,PP,B,-1,-1,-1,,1,1,
-Q10,4,Climat / pouv. d'achat,0.75,LFH,B,-1,-1,-1,,1,1,
-Q10,4,Climat / pouv. d'achat,0.75,REN,C,1,1,1,,1,0,
-Q10,4,Climat / pouv. d'achat,0.75,HOR,C,1,2,1.5,,2,-1,
-Q10,4,Climat / pouv. d'achat,0.75,LR,D,2,1,1.5,,1,-2,
-Q10,4,Climat / pouv. d'achat,0.75,NE,D,2,2,2,,2,-2,
-Q10,4,Climat / pouv. d'achat,0.75,DLF,D,2,2,2,,2,-2,
-Q10,4,Climat / pouv. d'achat,0.75,RN,D,2,2,2,,2,-3,
-Q10,4,Climat / pouv. d'achat,0.75,REC,D,2,2,2,,2,-3,
-Q10,5,Qui paie,0.75,LO,A,-2,-2,-2,,3,3,
-Q10,5,Qui paie,0.75,LFI,A,-2,-2,-2,,3,3,
-Q10,5,Qui paie,0.75,PCF,A,-2,-1,-1.5,,2,2,
-Q10,5,Qui paie,0.75,ECO,A,-2,-2,-2,,3,3,
-Q10,5,Qui paie,0.75,PP,B,-1,-2,-1.5,,3,3,
-Q10,5,Qui paie,0.75,LFH,B,-1,-1,-1,,2,1,
-Q10,5,Qui paie,0.75,REN,C,1,1,1,,2,-1,
-Q10,5,Qui paie,0.75,HOR,C,1,1,1,,2,-2,
-Q10,5,Qui paie,0.75,LR,D,2,1,1.5,,2,-2,
-Q10,5,Qui paie,0.75,NE,D,2,1,1.5,,2,-3,
-Q10,5,Qui paie,0.75,DLF,C,1,1,1,,2,-1,
-Q10,5,Qui paie,0.75,RN,D,2,2,2,,3,-3,
-Q10,5,Qui paie,0.75,REC,D,2,1,1.5,,2,-2,
-Q11,1,Réponse pénale,1,LO,A,-2,-2,-2,,3,3,
-Q11,1,Réponse pénale,1,LFI,A,-2,-1,-1.5,,2,3,
-Q11,1,Réponse pénale,1,PCF,B,-1,-1,-1,,1,2,
-Q11,1,Réponse pénale,1,ECO,A,-2,-1,-1.5,,2,3,
-Q11,1,Réponse pénale,1,PP,B,-1,-1,-1,,1,2,
-Q11,1,Réponse pénale,1,LFH,C,1,1,1,,1,-1,
-Q11,1,Réponse pénale,1,REN,C,1,1,1,imputée,1,-1,
-Q11,1,Réponse pénale,1,HOR,D,2,1,1.5,,2,-2,
-Q11,1,Réponse pénale,1,LR,D,2,1,1.5,,2,-2,
-Q11,1,Réponse pénale,1,NE,D,2,1,1.5,,2,-2,
-Q11,1,Réponse pénale,1,DLF,D,2,2,2,,3,-3,
-Q11,1,Réponse pénale,1,RN,D,2,1,1.5,,2,-2,
-Q11,1,Réponse pénale,1,REC,D,2,1,1.5,imputée,2,-2,
-Q11,2,Sévérité,1,LO,A,-2,-2,-2,,3,3,
-Q11,2,Sévérité,1,LFI,A,-2,-1,-1.5,,0,2,
-Q11,2,Sévérité,1,PCF,B,-1,-1,-1,,0,1,
-Q11,2,Sévérité,1,ECO,B,-1,-1,-1,imputée,0,1,
-Q11,2,Sévérité,1,PP,B,-1,-1,-1,"imputée, à vérifier",0,1,
-Q11,2,Sévérité,1,LFH,B,-1,-1,-1,imputée,0,0,
-Q11,2,Sévérité,1,REN,C,1,1,1,,1,-1,
-Q11,2,Sévérité,1,HOR,C,1,1,1,,2,-1,
-Q11,2,Sévérité,1,LR,D,2,2,2,,3,-3,
-Q11,2,Sévérité,1,NE,D,2,1,1.5,,2,-2,
-Q11,2,Sévérité,1,DLF,D,2,2,2,,3,-3,
-Q11,2,Sévérité,1,RN,D,2,1,1.5,,2,-3,
-Q11,2,Sévérité,1,REC,D,2,1,1.5,,2,-3,
-Q11,3,Exécution,0.5,LO,A,-2,-2,-2,imputée,3,3,
-Q11,3,Exécution,0.5,LFI,A,-2,-1,-1.5,,2,2,
-Q11,3,Exécution,0.5,PCF,B,-1,-1,-1,,1,2,
-Q11,3,Exécution,0.5,ECO,A,-2,-2,-2,,3,3,
-Q11,3,Exécution,0.5,PP,B,-1,-1,-1,"imputée, à vérifier",0,0,
-Q11,3,Exécution,0.5,LFH,C,1,1,1,,1,-1,
-Q11,3,Exécution,0.5,REN,D,2,1,1.5,,2,-3,
-Q11,3,Exécution,0.5,HOR,D,2,1,1.5,,2,-3,
-Q11,3,Exécution,0.5,LR,D,2,2,2,,3,-3,
-Q11,3,Exécution,0.5,NE,C,1,1,1,,2,-2,
-Q11,3,Exécution,0.5,DLF,C,1,1,1,,2,-2,
-Q11,3,Exécution,0.5,RN,D,2,2,2,,3,-3,
-Q11,3,Exécution,0.5,REC,D,2,2,2,,3,-3,
-Q11,4,Prison,0.75,LO,A,-2,-2,-2,,3,3,
-Q11,4,Prison,0.75,LFI,A,-2,-2,-2,,3,3,
-Q11,4,Prison,0.75,PCF,B,-1,-1,-1,,2,2,
-Q11,4,Prison,0.75,ECO,A,-2,-2,-2,,3,3,
-Q11,4,Prison,0.75,PP,B,-1,-1,-1,,1,1,
-Q11,4,Prison,0.75,LFH,B,-1,-1,-1,imputée,1,1,
-Q11,4,Prison,0.75,REN,C,1,1,1,"imputée, à vérifier",0,-1,
-Q11,4,Prison,0.75,HOR,C,1,1,1,,1,-2,
-Q11,4,Prison,0.75,LR,D,2,1,1.5,,1,-3,
-Q11,4,Prison,0.75,NE,C,1,1,1,,1,-2,
-Q11,4,Prison,0.75,DLF,D,2,2,2,,2,-3,
-Q11,4,Prison,0.75,RN,C,1,1,1,,1,-2,
-Q11,4,Prison,0.75,REC,D,2,2,2,,2,-3,
-Q11,5,Mineurs,1,LO,A,-2,-2,-2,,3,3,
-Q11,5,Mineurs,1,LFI,A,-2,-2,-2,,3,3,
-Q11,5,Mineurs,1,PCF,A,-2,-1,-1.5,,2,2,
-Q11,5,Mineurs,1,ECO,A,-2,-1,-1.5,,2,2,
-Q11,5,Mineurs,1,PP,B,-1,-1,-1,"imputée, à vérifier",0,1,
-Q11,5,Mineurs,1,LFH,B,-1,-1,-1,"imputée, à vérifier",1,1,
-Q11,5,Mineurs,1,REN,C,1,1,1,,2,-2,
-Q11,5,Mineurs,1,HOR,C,1,1,1,,1,-1,
-Q11,5,Mineurs,1,LR,D,2,2,2,,3,-3,
-Q11,5,Mineurs,1,NE,D,2,2,2,,3,-3,
-Q11,5,Mineurs,1,DLF,D,2,2,2,,3,-3,
-Q11,5,Mineurs,1,RN,D,2,2,2,,3,-3,
-Q11,5,Mineurs,1,REC,D,2,2,2,,3,-3,
-Q12,1,Doctrine et moyens,1,LO,A,-2,-2,-2,,3,3,
-Q12,1,Doctrine et moyens,1,LFI,A,-2,-2,-2,,3,3,
-Q12,1,Doctrine et moyens,1,PCF,B,-1,-1,-1,,2,1,
-Q12,1,Doctrine et moyens,1,ECO,A,-2,-2,-2,,3,2,
-Q12,1,Doctrine et moyens,1,PP,B,-1,-1,-1,,2,1,
-Q12,1,Doctrine et moyens,1,LFH,B,-1,-1,-1,,2,1,
-Q12,1,Doctrine et moyens,1,REN,C,1,1,1,,2,-1,
-Q12,1,Doctrine et moyens,1,HOR,C,1,1,1,,2,-1,
-Q12,1,Doctrine et moyens,1,LR,D,2,1,1.5,,2,-2,
-Q12,1,Doctrine et moyens,1,NE,D,2,2,2,,3,-2,
-Q12,1,Doctrine et moyens,1,DLF,D,2,2,2,,3,-2,
-Q12,1,Doctrine et moyens,1,RN,D,2,1,1.5,,2,-2,
-Q12,1,Doctrine et moyens,1,REC,D,2,1,1.5,,2,-2,
-Q12,2,Force et armement,1,LO,A,-2,-2,-2,imputée,3,3,
-Q12,2,Force et armement,1,LFI,A,-2,-2,-2,,3,3,
-Q12,2,Force et armement,1,PCF,B,-1,-1,-1,,2,1,
-Q12,2,Force et armement,1,ECO,A,-2,-2,-2,,3,2,
-Q12,2,Force et armement,1,PP,B,-1,-1,-1,,2,1,
-Q12,2,Force et armement,1,LFH,B,-1,-1,-1,à vérifier,0,1,
-Q12,2,Force et armement,1,REN,C,1,1,1,,1,-1,
-Q12,2,Force et armement,1,HOR,C,1,1,1,,0,-1,
-Q12,2,Force et armement,1,LR,D,2,1,1.5,,2,-2,
-Q12,2,Force et armement,1,NE,C,1,1,1,,0,-1,
-Q12,2,Force et armement,1,DLF,D,2,1,1.5,,2,-2,
-Q12,2,Force et armement,1,RN,D,2,1,1.5,,2,-3,
-Q12,2,Force et armement,1,REC,D,2,2,2,,3,-3,
-Q12,3,Surveillance,0.75,LO,A,-2,-2,-2,imputée,3,3,
-Q12,3,Surveillance,0.75,LFI,A,-2,-1,-1.5,,2,3,
-Q12,3,Surveillance,0.75,PCF,A,-2,-1,-1.5,,1,1,
-Q12,3,Surveillance,0.75,ECO,A,-2,-1,-1.5,,2,3,
-Q12,3,Surveillance,0.75,PP,A,-2,-1,-1.5,,1,1,
-Q12,3,Surveillance,0.75,LFH,B,-1,-1,-1,,0,1,
-Q12,3,Surveillance,0.75,REN,C,1,1,1,,2,-1,
-Q12,3,Surveillance,0.75,HOR,D,2,1,1.5,,2,-2,
-Q12,3,Surveillance,0.75,LR,D,2,1,1.5,,2,-1,
-Q12,3,Surveillance,0.75,NE,D,2,2,2,,3,-2,
-Q12,3,Surveillance,0.75,DLF,B,-1,-1,-1,,2,0,
-Q12,3,Surveillance,0.75,RN,D,2,1,1.5,,2,-2,
-Q12,3,Surveillance,0.75,REC,C,1,1,1,à vérifier,1,-1,
-Q13,1,Parquet,1,LO,A,-2,-2,-2,imputée,3,3,
-Q13,1,Parquet,1,LFI,A,-2,-1,-1.5,,2,3,
-Q13,1,Parquet,1,PCF,B,-1,-1,-1,,2,2,
-Q13,1,Parquet,1,ECO,A,-2,-2,-2,,3,3,
-Q13,1,Parquet,1,PP,B,-1,-1,-1,"imputée, à vérifier",1,1,
-Q13,1,Parquet,1,LFH,A,-2,-2,-2,,3,3,
-Q13,1,Parquet,1,REN,C,1,1,1,"imputée, à vérifier",1,-1,
-Q13,1,Parquet,1,HOR,D,2,2,2,,2,-3,
-Q13,1,Parquet,1,LR,D,2,2,2,"imputée, à vérifier",2,-2,
-Q13,1,Parquet,1,NE,C,1,1,1,"imputée, à vérifier",1,-1,
-Q13,1,Parquet,1,DLF,C,1,1,1,"imputée, à vérifier",1,-1,
-Q13,1,Parquet,1,RN,C,1,1,1,"imputée, à vérifier",1,-1,
-Q13,1,Parquet,1,REC,D,2,2,2,"imputée, à vérifier",2,-2,
-Q13,2,Juges const. et europ.,1,LO,A,-2,-2,-2,"clause révolutionnaire, imputée, à vérifier",3,3,
-Q13,2,Juges const. et europ.,1,LFI,B,-1,-1,-1,imputée,1,1,
-Q13,2,Juges const. et europ.,1,PCF,B,-1,-1,-1,,0,1,
-Q13,2,Juges const. et europ.,1,ECO,A,-2,-1,-1.5,,1,1,
-Q13,2,Juges const. et europ.,1,PP,B,-1,-1,-1,,1,1,
-Q13,2,Juges const. et europ.,1,LFH,A,-2,-1,-1.5,imputée,0,2,
-Q13,2,Juges const. et europ.,1,REN,C,1,1,1,à vérifier,2,-1,
-Q13,2,Juges const. et europ.,1,HOR,C,1,1,1,imputée,0,-1,
-Q13,2,Juges const. et europ.,1,LR,D,2,2,2,,3,-3,
-Q13,2,Juges const. et europ.,1,NE,D,2,2,2,,3,-3,
-Q13,2,Juges const. et europ.,1,DLF,D,2,2,2,,3,-3,
-Q13,2,Juges const. et europ.,1,RN,D,2,2,2,,3,-3,
-Q13,2,Juges const. et europ.,1,REC,D,2,2,2,,3,-3,
-Q13,3,Statut,0.75,LO,A,-2,-2,-2,imputée,3,3,
-Q13,3,Statut,0.75,LFI,A,-2,-1,-1.5,,2,2,
-Q13,3,Statut,0.75,PCF,B,-1,-1,-1,,1,1,
-Q13,3,Statut,0.75,ECO,A,-2,-1,-1.5,imputée,0,1,
-Q13,3,Statut,0.75,PP,B,-1,-1,-1,"imputée, à vérifier",0,0,
-Q13,3,Statut,0.75,LFH,B,-1,-1,-1,,1,1,
-Q13,3,Statut,0.75,REN,C,1,1,1,,1,-1,
-Q13,3,Statut,0.75,HOR,D,2,1,1.5,,2,-3,
-Q13,3,Statut,0.75,LR,D,2,2,2,,3,-3,
-Q13,3,Statut,0.75,NE,C,1,1,1,,2,-2,
-Q13,3,Statut,0.75,DLF,D,2,1,1.5,,2,-2,
-Q13,3,Statut,0.75,RN,D,2,1,1.5,,2,-2,
-Q13,3,Statut,0.75,REC,D,2,1,1.5,,2,-3,
-Q13,4,Exception,1,LO,A,-2,-2,-2,imputée,3,3,
-Q13,4,Exception,1,LFI,A,-2,-2,-2,,3,3,
-Q13,4,Exception,1,PCF,B,-1,-1,-1,"imputée, à vérifier",1,1,
-Q13,4,Exception,1,ECO,A,-2,-2,-2,,3,3,
-Q13,4,Exception,1,PP,B,-1,-1,-1,imputée,0,1,
-Q13,4,Exception,1,LFH,B,-1,-1,-1,,0,1,
-Q13,4,Exception,1,REN,C,1,1,1,,1,-1,
-Q13,4,Exception,1,HOR,D,2,1,1.5,,2,-2,
-Q13,4,Exception,1,LR,D,2,2,2,,3,-3,
-Q13,4,Exception,1,NE,C,1,1,1,"imputée, à vérifier",1,-1,
-Q13,4,Exception,1,DLF,C,1,1,1,"imputée, à vérifier",1,-1,
-Q13,4,Exception,1,RN,C,1,1,1,"imputée, à vérifier",1,-2,
-Q13,4,Exception,1,REC,D,2,1,1.5,"imputée, à vérifier",1,-2,
-Q14,1,OTAN,1,LO,A,-2,-2,-2,,3,3,
-Q14,1,OTAN,1,LFI,A,-2,-2,-2,,3,2,
-Q14,1,OTAN,1,PCF,A,-2,-2,-2,,3,3,
-Q14,1,OTAN,1,ECO,C,1,1,1,à vérifier,2,1,côté opposé à l'ancienne note
-Q14,1,OTAN,1,PP,C,1,1,1,,2,-1,
-Q14,1,OTAN,1,LFH,C,1,1,1,,2,-1,
-Q14,1,OTAN,1,REN,D,2,1,1.5,,2,-2,
-Q14,1,OTAN,1,HOR,D,2,2,2,,3,-3,
-Q14,1,OTAN,1,LR,C,1,2,1.5,,3,-2,
-Q14,1,OTAN,1,NE,D,2,1,1.5,,2,-2,
-Q14,1,OTAN,1,DLF,B,-1,-2,-1.5,,3,2,
-Q14,1,OTAN,1,RN,B,-1,-1,-1,,2,1,
-Q14,1,OTAN,1,REC,B,-1,-1,-1,,2,1,
-Q14,2,Déf. eur.,1,LO,A,-2,-1,-1.5,,2,3,
-Q14,2,Déf. eur.,1,LFI,A,-2,-1,-1.5,,2,0,
-Q14,2,Déf. eur.,1,PCF,A,-2,-1,-1.5,,2,2,
-Q14,2,Déf. eur.,1,ECO,C,1,2,1.5,,3,-2,
-Q14,2,Déf. eur.,1,PP,D,2,2,2,,3,-3,
-Q14,2,Déf. eur.,1,LFH,C,1,2,1.5,,3,-2,
-Q14,2,Déf. eur.,1,REN,D,2,2,2,,3,-3,
-Q14,2,Déf. eur.,1,HOR,C,1,1,1,,2,-2,
-Q14,2,Déf. eur.,1,LR,B,-1,-1,-1,,2,-1,côté opposé à l'ancienne note
-Q14,2,Déf. eur.,1,NE,B,-1,-1,-1,,2,0,
-Q14,2,Déf. eur.,1,DLF,A,-2,-2,-2,,3,3,
-Q14,2,Déf. eur.,1,RN,A,-2,-2,-2,,3,2,
-Q14,2,Déf. eur.,1,REC,A,-2,-2,-2,,3,3,
-Q14,3,Effort,0.75,LO,A,-2,-2,-2,,3,3,
-Q14,3,Effort,0.75,LFI,B,-1,-1,-1,à vérifier,2,2,
-Q14,3,Effort,0.75,PCF,A,-2,-2,-2,,3,3,
-Q14,3,Effort,0.75,ECO,B,-1,-1,-1,"imputée, à vérifier",1,0,
-Q14,3,Effort,0.75,PP,C,1,1,1,,2,-2,
-Q14,3,Effort,0.75,LFH,C,1,1,1,,2,-2,
-Q14,3,Effort,0.75,REN,D,2,2,2,,3,-3,
-Q14,3,Effort,0.75,HOR,D,2,2,2,,3,-3,
-Q14,3,Effort,0.75,LR,D,2,2,2,,3,-3,
-Q14,3,Effort,0.75,NE,D,2,1,1.5,,2,-2,
-Q14,3,Effort,0.75,DLF,C,1,1,1,,2,-1,
-Q14,3,Effort,0.75,RN,C,1,1,1,,2,-1,
-Q14,3,Effort,0.75,REC,D,2,1,1.5,,2,-2,
-Q14,4,Ukraine,0.75,LO,A,-2,-1,-1.5,,2,2,
-Q14,4,Ukraine,0.75,LFI,B,-1,-1,-1,,2,0,
-Q14,4,Ukraine,0.75,PCF,A,-2,-1,-1.5,,2,2,
-Q14,4,Ukraine,0.75,ECO,D,2,2,2,,3,-3,
-Q14,4,Ukraine,0.75,PP,D,2,2,2,,3,-3,
-Q14,4,Ukraine,0.75,LFH,C,1,1,1,,2,-2,
-Q14,4,Ukraine,0.75,REN,D,2,2,2,,3,-3,
-Q14,4,Ukraine,0.75,HOR,D,2,2,2,,3,-3,
-Q14,4,Ukraine,0.75,LR,C,1,1,1,,2,-2,
-Q14,4,Ukraine,0.75,NE,C,1,1,1,,2,-2,
-Q14,4,Ukraine,0.75,DLF,A,-2,-2,-2,,3,3,
-Q14,4,Ukraine,0.75,RN,B,-1,-2,-1.5,,3,2,
-Q14,4,Ukraine,0.75,REC,B,-1,-1,-1,à vérifier,2,1,
-Q15,1,Traités,1,LO,B,-1,-2,-1.5,"imputée, à vérifier",3,1,
-Q15,1,Traités,1,LFI,B,-1,-2,-1.5,,3,1,
-Q15,1,Traités,1,PCF,B,-1,-1,-1,,2,2,
-Q15,1,Traités,1,ECO,D,2,2,2,,3,-3,
-Q15,1,Traités,1,PP,D,2,2,2,,3,-3,
-Q15,1,Traités,1,LFH,C,1,1,1,,1,0,
-Q15,1,Traités,1,REN,D,2,2,2,,3,-3,
-Q15,1,Traités,1,HOR,C,1,1,1,,2,-1,
-Q15,1,Traités,1,LR,B,-1,-1,-1,,2,1,
-Q15,1,Traités,1,NE,B,-1,-1,-1,,2,1,
-Q15,1,Traités,1,DLF,A,-2,-2,-2,,3,3,
-Q15,1,Traités,1,RN,A,-2,-1,-1.5,à vérifier,2,1,
-Q15,1,Traités,1,REC,A,-2,-2,-2,à vérifier,3,2,
-Q15,2,Primauté,0.75,LO,B,-1,-1,-1,"imputée, à vérifier",2,2,
-Q15,2,Primauté,0.75,LFI,B,-1,-1,-1,,2,2,
-Q15,2,Primauté,0.75,PCF,B,-1,-1,-1,"imputée, à vérifier",1,1,
-Q15,2,Primauté,0.75,ECO,C,1,2,1.5,,1,0,
-Q15,2,Primauté,0.75,PP,D,2,2,2,"imputée, à vérifier",1,-1,
-Q15,2,Primauté,0.75,LFH,C,1,2,1.5,,1,0,
-Q15,2,Primauté,0.75,REN,D,2,2,2,"imputée, à vérifier",1,-1,
-Q15,2,Primauté,0.75,HOR,C,1,2,1.5,"imputée, à vérifier",1,-1,
-Q15,2,Primauté,0.75,LR,A,-2,-2,-2,,3,3,
-Q15,2,Primauté,0.75,NE,B,-1,-1,-1,,2,2,
-Q15,2,Primauté,0.75,DLF,A,-2,-2,-2,,3,3,
-Q15,2,Primauté,0.75,RN,A,-2,-2,-2,,3,3,
-Q15,2,Primauté,0.75,REC,A,-2,-2,-2,,3,3,
-Q15,3,Décisions,1,LO,B,-1,-1,-1,"imputée, à vérifier",2,1,
-Q15,3,Décisions,1,LFI,B,-1,-1,-1,,2,1,
-Q15,3,Décisions,1,PCF,B,-1,-1,-1,imputée,1,1,
-Q15,3,Décisions,1,ECO,D,2,2,2,,3,-3,
-Q15,3,Décisions,1,PP,D,2,2,2,,3,-3,
-Q15,3,Décisions,1,LFH,C,1,1,1,,2,-1,
-Q15,3,Décisions,1,REN,D,2,1,1.5,,2,-2,
-Q15,3,Décisions,1,HOR,C,1,1,1,,2,-1,
-Q15,3,Décisions,1,LR,A,-2,-1,-1.5,,2,2,
-Q15,3,Décisions,1,NE,B,-1,-1,-1,,1,1,
-Q15,3,Décisions,1,DLF,A,-2,-2,-2,,3,3,
-Q15,3,Décisions,1,RN,A,-2,-1,-1.5,,2,2,
-Q15,3,Décisions,1,REC,A,-2,-2,-2,,3,3,
-Q15,4,Budget,1,LO,B,-1,-1,-1,"imputée, à vérifier",2,0,
-Q15,4,Budget,1,LFI,B,-1,-1,-1,,2,0,
-Q15,4,Budget,1,PCF,B,-1,-1,-1,"imputée, à vérifier",1,1,
-Q15,4,Budget,1,ECO,D,2,2,2,,3,-3,
-Q15,4,Budget,1,PP,D,2,2,2,,3,-3,
-Q15,4,Budget,1,LFH,C,1,1,1,,2,-1,
-Q15,4,Budget,1,REN,D,2,2,2,,3,-3,
-Q15,4,Budget,1,HOR,C,1,1,1,,2,-2,
-Q15,4,Budget,1,LR,B,-1,-1,-1,,2,1,
-Q15,4,Budget,1,NE,C,1,1,1,,1,0,
-Q15,4,Budget,1,DLF,A,-2,-2,-2,,3,3,
-Q15,4,Budget,1,RN,A,-2,-2,-2,,3,3,
-Q15,4,Budget,1,REC,B,-1,-1,-1,,1,1,
-Q16,1,Autorité,1,LO,A,-2,-1,-1.5,,1,3,
-Q16,1,Autorité,1,LFI,A,-2,-2,-2,,2,3,
-Q16,1,Autorité,1,PCF,B,-1,-1,-1,"imputée, à vérifier",0,1,
-Q16,1,Autorité,1,ECO,A,-2,-1,-1.5,,1,2,
-Q16,1,Autorité,1,PP,B,-1,-1,-1,à vérifier,0,1,
-Q16,1,Autorité,1,LFH,B,-1,-1,-1,,0,1,
-Q16,1,Autorité,1,REN,C,1,1,1,,2,-2,
-Q16,1,Autorité,1,HOR,C,1,1,1,,1,-1,
-Q16,1,Autorité,1,LR,D,2,1,1.5,,2,-2,
-Q16,1,Autorité,1,NE,C,1,1,1,à vérifier,1,-2,
-Q16,1,Autorité,1,DLF,D,2,2,2,,3,-3,
-Q16,1,Autorité,1,RN,D,2,1,1.5,,2,-3,
-Q16,1,Autorité,1,REC,D,2,1,1.5,,2,-2,
-Q16,2,Sélection,1,LO,A,-2,-2,-2,imputée,3,3,
-Q16,2,Sélection,1,LFI,A,-2,-2,-2,,3,3,
-Q16,2,Sélection,1,PCF,A,-2,-1,-1.5,,2,2,
-Q16,2,Sélection,1,ECO,A,-2,-1,-1.5,,2,2,
-Q16,2,Sélection,1,PP,B,-1,-1,-1,imputée,0,1,
-Q16,2,Sélection,1,LFH,B,-1,-1,-1,,1,1,
-Q16,2,Sélection,1,REN,C,1,1,1,,2,-2,
-Q16,2,Sélection,1,HOR,C,1,1,1,,1,-1,
-Q16,2,Sélection,1,LR,D,2,2,2,,3,-3,
-Q16,2,Sélection,1,NE,D,2,1,1.5,,2,-3,
-Q16,2,Sélection,1,DLF,D,2,2,2,,3,-3,
-Q16,2,Sélection,1,RN,D,2,2,2,,3,-2,
-Q16,2,Sélection,1,REC,D,2,2,2,,3,-3,
-Q16,3,Mixité et privé,1,LO,A,-2,-2,-2,imputée,3,3,
-Q16,3,Mixité et privé,1,LFI,A,-2,-1,-1.5,,2,3,
-Q16,3,Mixité et privé,1,PCF,B,-1,-1,-1,"imputée, à vérifier",1,2,
-Q16,3,Mixité et privé,1,ECO,A,-2,-2,-2,,3,3,
-Q16,3,Mixité et privé,1,PP,B,-1,-1,-1,,2,2,
-Q16,3,Mixité et privé,1,LFH,B,-1,-1,-1,,2,2,
-Q16,3,Mixité et privé,1,REN,C,1,1,1,"imputée, à vérifier",0,0,
-Q16,3,Mixité et privé,1,HOR,C,1,1,1,imputée,0,0,
-Q16,3,Mixité et privé,1,LR,D,2,1,1.5,,2,-3,
-Q16,3,Mixité et privé,1,NE,D,2,2,2,,3,-3,
-Q16,3,Mixité et privé,1,DLF,C,1,1,1,,1,-1,
-Q16,3,Mixité et privé,1,RN,C,1,1,1,"imputée, à vérifier",0,-1,
-Q16,3,Mixité et privé,1,REC,D,2,1,1.5,"imputée, à vérifier",1,-2,
-Q16,4,Contenus,0.75,LO,A,-2,-2,-2,imputée,1,2,
-Q16,4,Contenus,0.75,LFI,A,-2,-2,-2,,1,2,
-Q16,4,Contenus,0.75,PCF,B,-1,-2,-1.5,,1,1,
-Q16,4,Contenus,0.75,ECO,A,-2,-2,-2,,1,2,
-Q16,4,Contenus,0.75,PP,B,-1,-1,-1,à vérifier,0,1,
-Q16,4,Contenus,0.75,LFH,B,-1,-2,-1.5,,1,1,
-Q16,4,Contenus,0.75,REN,C,1,1,1,,1,-1,
-Q16,4,Contenus,0.75,HOR,C,1,1,1,,1,-1,
-Q16,4,Contenus,0.75,LR,D,2,1,1.5,,1,-2,
-Q16,4,Contenus,0.75,NE,D,2,1,1.5,,1,-2,
-Q16,4,Contenus,0.75,DLF,D,2,2,2,,2,-3,
-Q16,4,Contenus,0.75,RN,D,2,1,1.5,,1,-2,
-Q16,4,Contenus,0.75,REC,D,2,2,2,,2,-3,
-Q17,1,En vigueur,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée, à vérifier",,,
-Q17,1,En vigueur,0.75,LFI,A,-2,-2,-2,,3,3,
-Q17,1,En vigueur,0.75,PCF,A,-2,-2,-2,,3,3,
-Q17,1,En vigueur,0.75,ECO,B,-1,-1,-1,,2,1,
-Q17,1,En vigueur,0.75,PP,B,-1,-1,-1,,2,1,
-Q17,1,En vigueur,0.75,LFH,B,-1,-1,-1,,1,1,
-Q17,1,En vigueur,0.75,REN,D,2,1,1.5,,2,-1,
-Q17,1,En vigueur,0.75,HOR,D,2,1,1.5,,2,-1,
-Q17,1,En vigueur,0.75,LR,C,1,2,1.5,,3,2,côté opposé à l'ancienne note
-Q17,1,En vigueur,0.75,NE,C,1,1,1,,2,1,côté opposé à l'ancienne note
-Q17,1,En vigueur,0.75,DLF,A,-2,-2,-2,,3,3,
-Q17,1,En vigueur,0.75,RN,B,-1,-2,-1.5,,3,2,
-Q17,1,En vigueur,0.75,REC,A,-2,-2,-2,,3,2,
-Q17,2,Nouveaux,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée, à vérifier",,,
-Q17,2,Nouveaux,1,LFI,A,-2,-2,-2,,3,3,
-Q17,2,Nouveaux,1,PCF,A,-2,-1,-1.5,,2,3,
-Q17,2,Nouveaux,1,ECO,B,-1,-2,-1.5,,3,2,
-Q17,2,Nouveaux,1,PP,B,-1,-2,-1.5,,3,2,
-Q17,2,Nouveaux,1,LFH,B,-1,-1,-1,imputée,1,2,
-Q17,2,Nouveaux,1,REN,D,2,2,2,,3,-3,
-Q17,2,Nouveaux,1,HOR,D,2,2,2,,3,-3,
-Q17,2,Nouveaux,1,LR,C,1,2,1.5,,3,-1,
-Q17,2,Nouveaux,1,NE,C,1,1,1,,2,-2,
-Q17,2,Nouveaux,1,DLF,A,-2,-2,-2,,3,3,
-Q17,2,Nouveaux,1,RN,A,-2,-2,-2,,3,2,
-Q17,2,Nouveaux,1,REC,A,-2,-2,-2,,3,3,
-Q17,3,Barrières,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, à vérifier",0,-1,côté opposé à l'ancienne note
-Q17,3,Barrières,1,LFI,A,-2,-2,-2,,3,3,
-Q17,3,Barrières,1,PCF,B,-1,-1,-1,à vérifier,2,2,
-Q17,3,Barrières,1,ECO,B,-1,-2,-1.5,,3,2,
-Q17,3,Barrières,1,PP,B,-1,-2,-1.5,,3,1,
-Q17,3,Barrières,1,LFH,B,-1,-2,-1.5,,3,2,
-Q17,3,Barrières,1,REN,D,2,1,1.5,,2,1,côté opposé à l'ancienne note
-Q17,3,Barrières,1,HOR,D,2,2,2,,3,1,côté opposé à l'ancienne note
-Q17,3,Barrières,1,LR,C,1,2,1.5,,3,1,côté opposé à l'ancienne note
-Q17,3,Barrières,1,NE,C,1,1,1,,2,1,côté opposé à l'ancienne note
-Q17,3,Barrières,1,DLF,A,-2,-2,-2,,3,3,
-Q17,3,Barrières,1,RN,A,-2,-2,-2,,3,3,
-Q17,3,Barrières,1,REC,A,-2,-2,-2,,3,3,
-Q17,4,Principe,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, à vérifier",1,0,
-Q17,4,Principe,0.75,LFI,A,-2,-2,-2,,3,3,
-Q17,4,Principe,0.75,PCF,A,-2,-1,-1.5,,2,3,
-Q17,4,Principe,0.75,ECO,B,-1,-1,-1,,2,2,
-Q17,4,Principe,0.75,PP,B,-1,-1,-1,,2,1,
-Q17,4,Principe,0.75,LFH,C,1,2,1.5,,2,0,
-Q17,4,Principe,0.75,REN,D,2,2,2,,2,-1,
-Q17,4,Principe,0.75,HOR,D,2,2,2,,2,-1,
-Q17,4,Principe,0.75,LR,C,1,2,1.5,,2,-1,
-Q17,4,Principe,0.75,NE,D,2,2,2,,2,-3,
-Q17,4,Principe,0.75,DLF,A,-2,-1,-1.5,,2,2,
-Q17,4,Principe,0.75,RN,A,-2,-1,-1.5,,2,2,
-Q17,4,Principe,0.75,REC,A,-2,-1,-1.5,,2,2,
+﻿question,n_indicateur,indicateur,poids,parti,reponse,position,moyens,score,statut,ancien_M,ancien_O,alerte,moyens_origine
+Q1,1,Patrimoine,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q1,1,Patrimoine,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q1,1,Patrimoine,1,PCF,A,-2,-2,-2,,3,3,,convertie
+Q1,1,Patrimoine,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q1,1,Patrimoine,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q1,1,Patrimoine,1,LFH,B,-1,-2,-1.5,,3,2,,convertie
+Q1,1,Patrimoine,1,REN,C,1,1,1,,1,-1,,convertie
+Q1,1,Patrimoine,1,HOR,C,1,1,1,,1,-1,,convertie
+Q1,1,Patrimoine,1,LR,D,2,1,1.5,,1,-2,,convertie
+Q1,1,Patrimoine,1,NE,D,2,1,1.5,,2,-3,,convertie
+Q1,1,Patrimoine,1,DLF,C,1,1,1,à vérifier,1,0,,convertie
+Q1,1,Patrimoine,1,RN,C,1,1,1,,2,0,,convertie
+Q1,1,Patrimoine,1,REC,D,2,2,2,,3,-3,,convertie
+Q1,2,Capital et production,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q1,2,Capital et production,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q1,2,Capital et production,1,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q1,2,Capital et production,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q1,2,Capital et production,1,PP,B,-1,-1,-1,,1,2,,convertie
+Q1,2,Capital et production,1,LFH,B,-1,-1,-1,à vérifier,2,0,,convertie
+Q1,2,Capital et production,1,REN,C,1,1,1,,1,-1,,convertie
+Q1,2,Capital et production,1,HOR,C,1,1,1,,2,-2,,convertie
+Q1,2,Capital et production,1,LR,D,2,1,1.5,,2,-2,,convertie
+Q1,2,Capital et production,1,NE,D,2,1,1.5,,2,-3,,convertie
+Q1,2,Capital et production,1,DLF,C,1,1,1,,1,-1,,convertie
+Q1,2,Capital et production,1,RN,D,2,1,1.5,,2,-1,,convertie
+Q1,2,Capital et production,1,REC,D,2,2,2,,3,-2,,convertie
+Q1,3,IR et CSG,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q1,3,IR et CSG,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q1,3,IR et CSG,1,PCF,A,-2,-2,-2,,3,3,,convertie
+Q1,3,IR et CSG,1,ECO,A,-2,-1,-1.5,,2,2,,convertie
+Q1,3,IR et CSG,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q1,3,IR et CSG,1,LFH,B,-1,-2,-1.5,,3,1,,convertie
+Q1,3,IR et CSG,1,REN,C,1,2,1.5,,3,1,côté opposé à l'ancienne note,convertie
+Q1,3,IR et CSG,1,HOR,C,1,1,1,,1,0,,convertie
+Q1,3,IR et CSG,1,LR,C,1,1,1,,1,-1,,convertie
+Q1,3,IR et CSG,1,NE,D,2,1,1.5,à vérifier,2,-2,,convertie
+Q1,3,IR et CSG,1,DLF,C,1,1,1,à vérifier,1,1,côté opposé à l'ancienne note,convertie
+Q1,3,IR et CSG,1,RN,C,1,1,1,,0,0,,convertie
+Q1,3,IR et CSG,1,REC,D,2,2,2,à vérifier,3,-1,,convertie
+Q1,4,TVA,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q1,4,TVA,1,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q1,4,TVA,1,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q1,4,TVA,1,ECO,B,-1,-1,-1,,2,2,,convertie
+Q1,4,TVA,1,PP,C,1,1,1,,1,1,côté opposé à l'ancienne note,convertie
+Q1,4,TVA,1,LFH,C,1,1,1,,0,0,,convertie
+Q1,4,TVA,1,REN,D,2,2,2,à vérifier,2,-2,,convertie
+Q1,4,TVA,1,HOR,C,1,1,1,,0,0,,convertie
+Q1,4,TVA,1,LR,C,1,2,1.5,,2,-2,,convertie
+Q1,4,TVA,1,NE,D,2,2,2,à vérifier,2,1,côté opposé à l'ancienne note,convertie
+Q1,4,TVA,1,DLF,A,-2,-1,-1.5,,2,2,,convertie
+Q1,4,TVA,1,RN,A,-2,-1,-1.5,,2,2,,convertie
+Q1,4,TVA,1,REC,B,-1,-1,-1,,1,1,,convertie
+Q2,1,Âge et durée,1,LO,A,-2,-1,-1.5,,1,3,,convertie
+Q2,1,Âge et durée,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q2,1,Âge et durée,1,PCF,A,-2,-1,-1.5,,1,3,,convertie
+Q2,1,Âge et durée,1,ECO,B,-1,-2,-1.5,,2,2,,convertie
+Q2,1,Âge et durée,1,PP,B,-1,-2,-1.5,,2,2,,convertie
+Q2,1,Âge et durée,1,LFH,C,1,1,1,,1,2,côté opposé à l'ancienne note,convertie
+Q2,1,Âge et durée,1,REN,C,1,2,1.5,,2,0,,convertie
+Q2,1,Âge et durée,1,HOR,D,2,1,1.5,,1,-3,,convertie
+Q2,1,Âge et durée,1,LR,D,2,2,2,,2,-3,,convertie
+Q2,1,Âge et durée,1,NE,D,2,2,2,,2,-3,,convertie
+Q2,1,Âge et durée,1,DLF,B,-1,-1,-1,,1,2,,convertie
+Q2,1,Âge et durée,1,RN,B,-1,-1,-1,,1,2,,convertie
+Q2,1,Âge et durée,1,REC,D,2,2,2,,2,-3,,convertie
+Q2,2,Financement,1,LO,A,-2,-1,-1.5,,,,,convertie
+Q2,2,Financement,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q2,2,Financement,1,PCF,A,-2,-2,-2,,2,3,,convertie
+Q2,2,Financement,1,ECO,A,-2,-2,-2,,2,2,,convertie
+Q2,2,Financement,1,PP,A,-2,-1,-1.5,,1,2,,convertie
+Q2,2,Financement,1,LFH,B,-1,-2,-1.5,,2,-1,côté opposé à l'ancienne note,convertie
+Q2,2,Financement,1,REN,C,1,1,1,,2,-1,,convertie
+Q2,2,Financement,1,HOR,C,1,2,1.5,,3,-2,,convertie
+Q2,2,Financement,1,LR,C,1,2,1.5,,3,-2,,convertie
+Q2,2,Financement,1,NE,D,2,2,2,,3,-2,,convertie
+Q2,2,Financement,1,DLF,B,-1,-2,-1.5,,2,-1,côté opposé à l'ancienne note,convertie
+Q2,2,Financement,1,RN,C,1,2,1.5,,3,-2,,convertie
+Q2,2,Financement,1,REC,D,2,2,2,,3,-3,,convertie
+Q2,3,Calcul et ajustements,1,LO,A,-2,-2,-2,imputée,2,3,,convertie
+Q2,3,Calcul et ajustements,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q2,3,Calcul et ajustements,1,PCF,A,-2,-2,-2,,2,3,,convertie
+Q2,3,Calcul et ajustements,1,ECO,B,-1,-1,-1,,1,2,,convertie
+Q2,3,Calcul et ajustements,1,PP,B,-1,-1,-1,,1,1,,convertie
+Q2,3,Calcul et ajustements,1,LFH,C,1,2,1.5,,3,-2,,convertie
+Q2,3,Calcul et ajustements,1,REN,C,1,1,1,,0,0,,convertie
+Q2,3,Calcul et ajustements,1,HOR,C,1,1,1,,0,0,,convertie
+Q2,3,Calcul et ajustements,1,LR,C,1,1,1,,2,-2,,convertie
+Q2,3,Calcul et ajustements,1,NE,D,2,2,2,,3,-2,,convertie
+Q2,3,Calcul et ajustements,1,DLF,B,-1,-1,-1,,1,1,,convertie
+Q2,3,Calcul et ajustements,1,RN,B,-1,-2,-1.5,,2,-2,côté opposé à l'ancienne note,convertie
+Q2,3,Calcul et ajustements,1,REC,D,2,1,1.5,imputée,2,-1,,convertie
+Q3,1,Infrastructures de transport,1.0,LO,A,-2,-2,-2,,3,3,,convertie
+Q3,1,Infrastructures de transport,1.0,LFI,A,-2,-2,-2,,3,3,,convertie
+Q3,1,Infrastructures de transport,1.0,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q3,1,Infrastructures de transport,1.0,ECO,A,-2,-1,-1.5,,2,2,,convertie
+Q3,1,Infrastructures de transport,1.0,PP,C,1,2,1.5,,1,1,côté opposé à l'ancienne note,convertie
+Q3,1,Infrastructures de transport,1.0,LFH,B,-1,-1,-1,,1,2,,convertie
+Q3,1,Infrastructures de transport,1.0,REN,C,1,1,1,imputée,0,0,,convertie
+Q3,1,Infrastructures de transport,1.0,HOR,D,2,2,2,à vérifier,1,-1,,convertie
+Q3,1,Infrastructures de transport,1.0,LR,C,1,2,1.5,à vérifier,1,0,,convertie
+Q3,1,Infrastructures de transport,1.0,NE,D,2,2,2,à vérifier,1,-2,,convertie
+Q3,1,Infrastructures de transport,1.0,DLF,B,-1,-2,-1.5,,3,3,,convertie
+Q3,1,Infrastructures de transport,1.0,RN,B,-1,-1,-1,,2,2,,convertie
+Q3,1,Infrastructures de transport,1.0,REC,C,1,1,1,,0,0,,convertie
+Q3,2,Banques et épargne,1.0,LO,A,-2,-2,-2,,3,3,,convertie
+Q3,2,Banques et épargne,1.0,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q3,2,Banques et épargne,1.0,PCF,A,-2,-2,-2,,3,3,,convertie
+Q3,2,Banques et épargne,1.0,ECO,B,-1,-1,-1,,2,2,,convertie
+Q3,2,Banques et épargne,1.0,PP,B,-1,-1,-1,,1,1,,convertie
+Q3,2,Banques et épargne,1.0,LFH,B,-1,-1,-1,,2,1,,convertie
+Q3,2,Banques et épargne,1.0,REN,D,2,1,1.5,imputée,1,-1,,convertie
+Q3,2,Banques et épargne,1.0,HOR,D,2,2,2,imputée,2,-1,,convertie
+Q3,2,Banques et épargne,1.0,LR,C,1,2,1.5,,2,-1,,convertie
+Q3,2,Banques et épargne,1.0,NE,D,2,1,1.5,imputée,0,0,,convertie
+Q3,2,Banques et épargne,1.0,DLF,C,1,1,1,,1,1,côté opposé à l'ancienne note,convertie
+Q3,2,Banques et épargne,1.0,RN,C,1,1,1,,1,1,côté opposé à l'ancienne note,convertie
+Q3,2,Banques et épargne,1.0,REC,C,1,2,1.5,,2,-2,,convertie
+Q3,3,Entreprises publiques,1.0,LO,A,-2,-2,-2,,3,3,,convertie
+Q3,3,Entreprises publiques,1.0,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q3,3,Entreprises publiques,1.0,PCF,A,-2,-2,-2,,3,3,,convertie
+Q3,3,Entreprises publiques,1.0,ECO,B,-1,-1,-1,,2,2,,convertie
+Q3,3,Entreprises publiques,1.0,PP,C,1,1,1,,0,1,côté opposé à l'ancienne note,convertie
+Q3,3,Entreprises publiques,1.0,LFH,C,1,1,1,à vérifier,1,1,côté opposé à l'ancienne note,convertie
+Q3,3,Entreprises publiques,1.0,REN,C,1,2,1.5,,2,-1,,convertie
+Q3,3,Entreprises publiques,1.0,HOR,C,1,2,1.5,à vérifier,2,-1,,convertie
+Q3,3,Entreprises publiques,1.0,LR,D,2,2,2,à vérifier,2,-1,,convertie
+Q3,3,Entreprises publiques,1.0,NE,D,2,1,1.5,,1,-2,,convertie
+Q3,3,Entreprises publiques,1.0,DLF,B,-1,-2,-1.5,,3,2,,convertie
+Q3,3,Entreprises publiques,1.0,RN,B,-1,-1,-1,,1,1,,convertie
+Q3,3,Entreprises publiques,1.0,REC,C,1,1,1,,1,1,côté opposé à l'ancienne note,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,LO,A,-2,-2,-2,,3,3,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,LFI,A,-2,-2,-2,,3,3,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,ECO,B,-1,-1,-1,,2,2,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,PP,B,-1,-1,-1,,2,2,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,LFH,B,-1,-1,-1,,0,0,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,REN,C,1,1,1,à vérifier,0,0,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,HOR,D,2,2,2,,2,-2,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,LR,D,2,2,2,,2,-1,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,NE,D,2,2,2,,2,-3,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,DLF,B,-1,-1,-1,à vérifier,1,1,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,RN,C,1,1,1,à vérifier,1,-1,,convertie
+Q3,4,Gestion des services (régie ou délégation),1.0,REC,D,2,1,1.5,,1,-2,,convertie
+Q4,1,Temps de travail,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q4,1,Temps de travail,1,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q4,1,Temps de travail,1,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q4,1,Temps de travail,1,ECO,B,-1,-1,-1,,1,2,,convertie
+Q4,1,Temps de travail,1,PP,B,-1,-1,-1,imputée,1,1,,convertie
+Q4,1,Temps de travail,1,LFH,B,-1,-1,-1,à vérifier,2,1,,convertie
+Q4,1,Temps de travail,1,REN,C,1,1,1,,1,-1,,convertie
+Q4,1,Temps de travail,1,HOR,D,2,1,1.5,,1,-2,,convertie
+Q4,1,Temps de travail,1,LR,D,2,2,2,,2,-2,,convertie
+Q4,1,Temps de travail,1,NE,D,2,2,2,,2,-2,,convertie
+Q4,1,Temps de travail,1,DLF,C,1,1,1,,0,0,,convertie
+Q4,1,Temps de travail,1,RN,C,1,1,1,,0,0,,convertie
+Q4,1,Temps de travail,1,REC,C,1,1,1,,1,-2,,convertie
+Q4,2,Contrats et licenciement,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q4,2,Contrats et licenciement,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q4,2,Contrats et licenciement,1,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q4,2,Contrats et licenciement,1,ECO,B,-1,-1,-1,,1,2,,convertie
+Q4,2,Contrats et licenciement,1,PP,B,-1,-1,-1,,1,1,,convertie
+Q4,2,Contrats et licenciement,1,LFH,C,1,1,1,à vérifier,1,2,côté opposé à l'ancienne note,convertie
+Q4,2,Contrats et licenciement,1,REN,C,1,1,1,,0,0,,convertie
+Q4,2,Contrats et licenciement,1,HOR,C,1,1,1,,0,0,,convertie
+Q4,2,Contrats et licenciement,1,LR,D,2,1,1.5,,2,-2,,convertie
+Q4,2,Contrats et licenciement,1,NE,D,2,2,2,,3,-3,,convertie
+Q4,2,Contrats et licenciement,1,DLF,C,1,1,1,à vérifier,0,0,,convertie
+Q4,2,Contrats et licenciement,1,RN,C,1,1,1,,0,0,,convertie
+Q4,2,Contrats et licenciement,1,REC,C,1,1,1,à vérifier,1,-2,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,LO,A,-2,-2,-2,clause révolutionnaire,3,3,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,PCF,A,-2,-2,-2,,3,3,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,ECO,A,-2,-1,-1.5,,2,2,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,LFH,B,-1,-2,-1.5,,3,2,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,REN,D,2,1,1.5,,0,0,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,HOR,C,1,1,1,,1,-1,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,LR,D,2,2,2,,3,-3,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,NE,D,2,1,1.5,,2,-3,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,DLF,C,1,1,1,imputée,0,0,,convertie
+Q4,3,Hiérarchie et négociation salariale,1,RN,C,1,1,1,imputée,1,1,côté opposé à l'ancienne note,convertie
+Q4,3,Hiérarchie et négociation salariale,1,REC,C,1,1,1,imputée,2,-2,,convertie
+Q4,4,Assurance chômage,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q4,4,Assurance chômage,1,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q4,4,Assurance chômage,1,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q4,4,Assurance chômage,1,ECO,B,-1,-1,-1,,2,2,,convertie
+Q4,4,Assurance chômage,1,PP,B,-1,-1,-1,,1,2,,convertie
+Q4,4,Assurance chômage,1,LFH,C,1,2,1.5,à vérifier,2,2,côté opposé à l'ancienne note,convertie
+Q4,4,Assurance chômage,1,REN,D,2,1,1.5,,1,-1,,convertie
+Q4,4,Assurance chômage,1,HOR,D,2,1,1.5,,1,-2,,convertie
+Q4,4,Assurance chômage,1,LR,D,2,1,1.5,,1,-2,,convertie
+Q4,4,Assurance chômage,1,NE,D,2,1,1.5,,1,-2,,convertie
+Q4,4,Assurance chômage,1,DLF,C,1,1,1,à vérifier,0,0,,convertie
+Q4,4,Assurance chômage,1,RN,B,-1,-1,-1,,1,1,,convertie
+Q4,4,Assurance chômage,1,REC,D,2,2,2,,2,-2,,convertie
+Q5,1,Entrée et séjour,1,LO,A,-2,-2,-2,,3,3,,relue
+Q5,1,Entrée et séjour,1,LFI,A,-2,-2,-2,,3,3,,relue
+Q5,1,Entrée et séjour,1,PCF,A,-2,-1,-1.5,,2,3,,relue
+Q5,1,Entrée et séjour,1,ECO,A,-2,-1,-1.5,,2,2,,relue
+Q5,1,Entrée et séjour,1,PP,B,-1,-1,-1,,2,2,,relue
+Q5,1,Entrée et séjour,1,LFH,B,-1,1,0,,1,-1,côté opposé à l'ancienne note,relue
+Q5,1,Entrée et séjour,1,REN,C,1,1,1,,2,-2,,relue
+Q5,1,Entrée et séjour,1,HOR,C,1,1,1,,2,-2,,relue
+Q5,1,Entrée et séjour,1,LR,D,2,2,2,,2,-2,,relue
+Q5,1,Entrée et séjour,1,NE,D,2,2,2,,3,-3,,relue
+Q5,1,Entrée et séjour,1,DLF,D,2,2,2,,2,-2,,relue
+Q5,1,Entrée et séjour,1,RN,D,2,2,2,,2,-2,,relue
+Q5,1,Entrée et séjour,1,REC,D,2,2,2,,3,-3,,relue
+Q5,2,Nationalité,1,LO,A,-2,-1,-1.5,,3,3,,relue
+Q5,2,Nationalité,1,LFI,A,-2,-2,-2,,3,3,,relue
+Q5,2,Nationalité,1,PCF,B,-1,-1,-1,,3,3,,relue
+Q5,2,Nationalité,1,ECO,A,-2,-1,-1.5,,2,2,,relue
+Q5,2,Nationalité,1,PP,B,-1,-1,-1,,1,1,,relue
+Q5,2,Nationalité,1,LFH,B,-1,-1,-1,,0,0,,relue
+Q5,2,Nationalité,1,REN,B,-1,-1,-1,à vérifier,0,0,,relue
+Q5,2,Nationalité,1,HOR,C,1,1,1,,1,-1,,relue
+Q5,2,Nationalité,1,LR,D,2,2,2,,3,-3,,relue
+Q5,2,Nationalité,1,NE,C,1,1,1,,3,-3,,relue
+Q5,2,Nationalité,1,DLF,D,2,2,2,,3,-2,,relue
+Q5,2,Nationalité,1,RN,D,2,2,2,,3,-3,,relue
+Q5,2,Nationalité,1,REC,D,2,2,2,,3,-3,,relue
+Q5,3,Égalité des droits,1,LO,A,-2,-2,-2,,3,3,,relue
+Q5,3,Égalité des droits,1,LFI,A,-2,-2,-2,,3,3,,relue
+Q5,3,Égalité des droits,1,PCF,A,-2,-2,-2,,3,3,,relue
+Q5,3,Égalité des droits,1,ECO,A,-2,-2,-2,,2,2,,relue
+Q5,3,Égalité des droits,1,PP,A,-2,-1,-1.5,,2,2,,relue
+Q5,3,Égalité des droits,1,LFH,B,-1,-1,-1,,1,1,,relue
+Q5,3,Égalité des droits,1,REN,B,-1,1,0,à vérifier,0,0,,relue
+Q5,3,Égalité des droits,1,HOR,C,1,1,1,,1,-1,,relue
+Q5,3,Égalité des droits,1,LR,C,1,2,1.5,,2,-2,,relue
+Q5,3,Égalité des droits,1,NE,C,1,1,1,,2,-2,,relue
+Q5,3,Égalité des droits,1,DLF,C,1,1,1,à vérifier,2,-2,,relue
+Q5,3,Égalité des droits,1,RN,D,2,2,2,,3,-2,,relue
+Q5,3,Égalité des droits,1,REC,D,2,2,2,,3,-3,,relue
+Q5,4,Intégration et laïcité,1,LO,B,-1,-1,-1,à vérifier,3,3,,relue
+Q5,4,Intégration et laïcité,1,LFI,A,-2,-2,-2,,2,3,,relue
+Q5,4,Intégration et laïcité,1,PCF,B,-1,-1,-1,,2,2,,relue
+Q5,4,Intégration et laïcité,1,ECO,A,-2,-1,-1.5,,2,2,,relue
+Q5,4,Intégration et laïcité,1,PP,B,-1,-1,-1,,1,1,,relue
+Q5,4,Intégration et laïcité,1,LFH,B,-1,-1,-1,,1,0,,relue
+Q5,4,Intégration et laïcité,1,REN,C,1,1,1,,0,0,,relue
+Q5,4,Intégration et laïcité,1,HOR,B,-1,-1,-1,,0,0,,relue
+Q5,4,Intégration et laïcité,1,LR,C,1,1,1,,2,-2,,relue
+Q5,4,Intégration et laïcité,1,NE,C,1,1,1,,2,-2,,relue
+Q5,4,Intégration et laïcité,1,DLF,C,1,2,1.5,,1,-1,,relue
+Q5,4,Intégration et laïcité,1,RN,D,2,2,2,,2,-2,,relue
+Q5,4,Intégration et laïcité,1,REC,D,2,2,2,,2,-2,,relue
+Q6,1,Héritage et identité,1,LO,A,-2,-1,-1.5,,1,2,,convertie
+Q6,1,Héritage et identité,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q6,1,Héritage et identité,1,PCF,A,-2,-2,-2,,2,2,,convertie
+Q6,1,Héritage et identité,1,ECO,A,-2,-1,-1.5,,1,2,,convertie
+Q6,1,Héritage et identité,1,PP,B,-1,-1,-1,,1,2,,convertie
+Q6,1,Héritage et identité,1,LFH,B,-1,-1,-1,,1,2,,convertie
+Q6,1,Héritage et identité,1,REN,C,1,1,1,,0,-1,,convertie
+Q6,1,Héritage et identité,1,HOR,C,1,1,1,,0,-1,,convertie
+Q6,1,Héritage et identité,1,LR,D,2,1,1.5,,1,-2,,convertie
+Q6,1,Héritage et identité,1,NE,D,2,1,1.5,,1,-2,,convertie
+Q6,1,Héritage et identité,1,DLF,D,2,2,2,,2,-3,,convertie
+Q6,1,Héritage et identité,1,RN,D,2,2,2,,2,-2,,convertie
+Q6,1,Héritage et identité,1,REC,D,2,2,2,,2,-3,,convertie
+Q6,2,Arbitrage budgétaire,1,LO,B,-1,-1,-1,à vérifier,1,2,,convertie
+Q6,2,Arbitrage budgétaire,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q6,2,Arbitrage budgétaire,1,PCF,B,-1,-2,-1.5,,2,2,,convertie
+Q6,2,Arbitrage budgétaire,1,ECO,A,-2,-2,-2,,2,2,,convertie
+Q6,2,Arbitrage budgétaire,1,PP,B,-1,-1,-1,,1,2,,convertie
+Q6,2,Arbitrage budgétaire,1,LFH,B,-1,-2,-1.5,,2,2,,convertie
+Q6,2,Arbitrage budgétaire,1,REN,C,1,1,1,,1,-1,,convertie
+Q6,2,Arbitrage budgétaire,1,HOR,C,1,1,1,,1,-1,,convertie
+Q6,2,Arbitrage budgétaire,1,LR,D,2,1,1.5,,1,-2,,convertie
+Q6,2,Arbitrage budgétaire,1,NE,D,2,1,1.5,,1,-2,,convertie
+Q6,2,Arbitrage budgétaire,1,DLF,D,2,2,2,,2,-2,,convertie
+Q6,2,Arbitrage budgétaire,1,RN,D,2,2,2,,2,-3,,convertie
+Q6,2,Arbitrage budgétaire,1,REC,D,2,2,2,,2,-3,,convertie
+Q6,3,Œuvres à thèmes critiques,1,LO,B,-1,-1,-1,"imputée, à vérifier",0,1,,convertie
+Q6,3,Œuvres à thèmes critiques,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q6,3,Œuvres à thèmes critiques,1,PCF,B,-1,-1,-1,,1,2,,convertie
+Q6,3,Œuvres à thèmes critiques,1,ECO,A,-2,-1,-1.5,,1,3,,convertie
+Q6,3,Œuvres à thèmes critiques,1,PP,B,-1,-1,-1,,1,2,,convertie
+Q6,3,Œuvres à thèmes critiques,1,LFH,B,-1,-1,-1,,0,1,,convertie
+Q6,3,Œuvres à thèmes critiques,1,REN,C,1,1,1,,0,0,,convertie
+Q6,3,Œuvres à thèmes critiques,1,HOR,C,1,1,1,imputée,0,0,,convertie
+Q6,3,Œuvres à thèmes critiques,1,LR,C,1,1,1,"imputée, à vérifier",1,-1,,convertie
+Q6,3,Œuvres à thèmes critiques,1,NE,D,2,2,2,,2,-2,,convertie
+Q6,3,Œuvres à thèmes critiques,1,DLF,D,2,1,1.5,"imputée, à vérifier",1,-2,,convertie
+Q6,3,Œuvres à thèmes critiques,1,RN,D,2,2,2,,2,-3,,convertie
+Q6,3,Œuvres à thèmes critiques,1,REC,D,2,2,2,,2,-3,,convertie
+Q6,4,Langue,1,LO,A,-2,-1,-1.5,à vérifier,1,2,,convertie
+Q6,4,Langue,1,LFI,A,-2,-1,-1.5,,1,2,,convertie
+Q6,4,Langue,1,PCF,B,-1,-1,-1,,1,1,,convertie
+Q6,4,Langue,1,ECO,A,-2,-2,-2,,2,3,,convertie
+Q6,4,Langue,1,PP,B,-1,-1,-1,"imputée, à vérifier",1,1,,convertie
+Q6,4,Langue,1,LFH,B,-1,-1,-1,"imputée, à vérifier",0,0,,convertie
+Q6,4,Langue,1,REN,C,1,1,1,,0,0,,convertie
+Q6,4,Langue,1,HOR,C,1,1,1,,0,0,,convertie
+Q6,4,Langue,1,LR,D,2,2,2,,2,-2,,convertie
+Q6,4,Langue,1,NE,D,2,1,1.5,"imputée, à vérifier",1,-2,,convertie
+Q6,4,Langue,1,DLF,D,2,2,2,,2,-3,,convertie
+Q6,4,Langue,1,RN,D,2,2,2,,2,-2,,convertie
+Q6,4,Langue,1,REC,D,2,2,2,imputée,2,-3,,convertie
+Q7,1,Bioéthique,1,LO,A,-2,-2,-2,à vérifier,2,3,,convertie
+Q7,1,Bioéthique,1,LFI,A,-2,-2,-2,,2,2,,convertie
+Q7,1,Bioéthique,1,PCF,A,-2,-2,-2,,2,2,,convertie
+Q7,1,Bioéthique,1,ECO,A,-2,-2,-2,,2,2,,convertie
+Q7,1,Bioéthique,1,PP,B,-1,-2,-1.5,,2,2,,convertie
+Q7,1,Bioéthique,1,LFH,C,1,1,1,,0,0,,convertie
+Q7,1,Bioéthique,1,REN,B,-1,-1,-1,,1,1,,convertie
+Q7,1,Bioéthique,1,HOR,C,1,1,1,,0,0,,convertie
+Q7,1,Bioéthique,1,LR,C,1,1,1,,1,-1,,convertie
+Q7,1,Bioéthique,1,NE,C,1,1,1,,0,0,,convertie
+Q7,1,Bioéthique,1,DLF,D,2,2,2,,2,-2,,convertie
+Q7,1,Bioéthique,1,RN,C,1,1,1,,1,-1,,convertie
+Q7,1,Bioéthique,1,REC,D,2,2,2,,2,-3,,convertie
+Q7,2,LGBTQI+ et état civil,1,LO,A,-2,-2,-2,à vérifier,3,3,,convertie
+Q7,2,LGBTQI+ et état civil,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q7,2,LGBTQI+ et état civil,1,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q7,2,LGBTQI+ et état civil,1,ECO,A,-2,-1,-1.5,,2,3,,convertie
+Q7,2,LGBTQI+ et état civil,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q7,2,LGBTQI+ et état civil,1,LFH,B,-1,-1,-1,à vérifier,1,1,,convertie
+Q7,2,LGBTQI+ et état civil,1,REN,C,1,1,1,,0,0,,convertie
+Q7,2,LGBTQI+ et état civil,1,HOR,C,1,1,1,,1,-1,,convertie
+Q7,2,LGBTQI+ et état civil,1,LR,D,2,2,2,,2,-2,,convertie
+Q7,2,LGBTQI+ et état civil,1,NE,D,2,2,2,à vérifier,2,-2,,convertie
+Q7,2,LGBTQI+ et état civil,1,DLF,D,2,2,2,,2,-2,,convertie
+Q7,2,LGBTQI+ et état civil,1,RN,D,2,1,1.5,,1,-1,,convertie
+Q7,2,LGBTQI+ et état civil,1,REC,D,2,2,2,,2,-3,,convertie
+Q7,3,"Femmes, IVG et violences",1,LO,A,-2,-2,-2,,3,3,,convertie
+Q7,3,"Femmes, IVG et violences",1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q7,3,"Femmes, IVG et violences",1,PCF,A,-2,-2,-2,,3,2,,convertie
+Q7,3,"Femmes, IVG et violences",1,ECO,A,-2,-1,-1.5,,2,2,,convertie
+Q7,3,"Femmes, IVG et violences",1,PP,A,-2,-1,-1.5,,2,2,,convertie
+Q7,3,"Femmes, IVG et violences",1,LFH,B,-1,-1,-1,,2,2,,convertie
+Q7,3,"Femmes, IVG et violences",1,REN,B,-1,-1,-1,,0,0,,convertie
+Q7,3,"Femmes, IVG et violences",1,HOR,B,-1,-1,-1,,0,0,,convertie
+Q7,3,"Femmes, IVG et violences",1,LR,D,2,1,1.5,,0,0,,convertie
+Q7,3,"Femmes, IVG et violences",1,NE,C,1,1,1,à vérifier,0,0,,convertie
+Q7,3,"Femmes, IVG et violences",1,DLF,D,2,1,1.5,,1,-1,,convertie
+Q7,3,"Femmes, IVG et violences",1,RN,C,1,1,1,,0,0,,convertie
+Q7,3,"Femmes, IVG et violences",1,REC,D,2,2,2,,2,-2,,convertie
+Q7,4,Égalité et famille,1,LO,A,-2,-2,-2,,2,3,,convertie
+Q7,4,Égalité et famille,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q7,4,Égalité et famille,1,PCF,A,-2,-2,-2,,2,2,,convertie
+Q7,4,Égalité et famille,1,ECO,B,-1,-2,-1.5,,2,2,,convertie
+Q7,4,Égalité et famille,1,PP,B,-1,-2,-1.5,,2,2,,convertie
+Q7,4,Égalité et famille,1,LFH,B,-1,-1,-1,,1,1,,convertie
+Q7,4,Égalité et famille,1,REN,C,1,1,1,,1,1,côté opposé à l'ancienne note,convertie
+Q7,4,Égalité et famille,1,HOR,C,1,1,1,,1,-1,,convertie
+Q7,4,Égalité et famille,1,LR,D,2,1,1.5,,1,-1,,convertie
+Q7,4,Égalité et famille,1,NE,D,2,2,2,à vérifier,2,-2,,convertie
+Q7,4,Égalité et famille,1,DLF,C,1,2,1.5,,2,-2,,convertie
+Q7,4,Égalité et famille,1,RN,D,2,1,1.5,,1,-1,,convertie
+Q7,4,Égalité et famille,1,REC,D,2,2,2,,2,-3,,convertie
+Q8,1,Audiovisuel public,1,LO,A,-2,-2,-2,"clause révolutionnaire, à vérifier",3,3,,convertie
+Q8,1,Audiovisuel public,1,LFI,A,-2,-1,-1.5,,2,2,,convertie
+Q8,1,Audiovisuel public,1,PCF,A,-2,-1,-1.5,,2,2,,convertie
+Q8,1,Audiovisuel public,1,ECO,B,-1,-1,-1,,2,2,,convertie
+Q8,1,Audiovisuel public,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q8,1,Audiovisuel public,1,LFH,B,-1,-1,-1,,2,2,,convertie
+Q8,1,Audiovisuel public,1,REN,C,1,1,1,,1,-1,,convertie
+Q8,1,Audiovisuel public,1,HOR,C,1,1,1,,1,-1,,convertie
+Q8,1,Audiovisuel public,1,LR,C,1,1,1,,2,-2,,convertie
+Q8,1,Audiovisuel public,1,NE,D,2,1,1.5,,2,-2,,convertie
+Q8,1,Audiovisuel public,1,DLF,C,1,1,1,à vérifier,1,-1,,convertie
+Q8,1,Audiovisuel public,1,RN,D,2,2,2,,3,-3,,convertie
+Q8,1,Audiovisuel public,1,REC,D,2,2,2,,3,-3,,convertie
+Q8,2,Concentration,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q8,2,Concentration,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q8,2,Concentration,1,PCF,A,-2,-2,-2,,3,3,,convertie
+Q8,2,Concentration,1,ECO,B,-1,-1,-1,,2,2,,convertie
+Q8,2,Concentration,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q8,2,Concentration,1,LFH,B,-1,-1,-1,,1,1,,convertie
+Q8,2,Concentration,1,REN,C,1,1,1,,0,0,,convertie
+Q8,2,Concentration,1,HOR,C,1,1,1,,0,0,,convertie
+Q8,2,Concentration,1,LR,C,1,1,1,,0,0,,convertie
+Q8,2,Concentration,1,NE,D,2,2,2,,1,-1,,convertie
+Q8,2,Concentration,1,DLF,B,-1,-1,-1,,0,0,,convertie
+Q8,2,Concentration,1,RN,C,1,1,1,,0,0,,convertie
+Q8,2,Concentration,1,REC,D,2,2,2,à vérifier,1,-1,,convertie
+Q8,3,Aides à la presse,1,LO,A,-2,-2,-2,"clause révolutionnaire, à vérifier",2,3,,convertie
+Q8,3,Aides à la presse,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q8,3,Aides à la presse,1,PCF,A,-2,-2,-2,,2,3,,convertie
+Q8,3,Aides à la presse,1,ECO,B,-1,-2,-1.5,,2,2,,convertie
+Q8,3,Aides à la presse,1,PP,B,-1,-2,-1.5,,2,2,,convertie
+Q8,3,Aides à la presse,1,LFH,B,-1,-1,-1,,1,1,,convertie
+Q8,3,Aides à la presse,1,REN,C,1,1,1,,0,0,,convertie
+Q8,3,Aides à la presse,1,HOR,C,1,1,1,,0,0,,convertie
+Q8,3,Aides à la presse,1,LR,C,1,1,1,,1,-1,,convertie
+Q8,3,Aides à la presse,1,NE,D,2,2,2,,2,-2,,convertie
+Q8,3,Aides à la presse,1,DLF,C,1,1,1,à vérifier,1,-1,,convertie
+Q8,3,Aides à la presse,1,RN,D,2,2,2,,2,-2,,convertie
+Q8,3,Aides à la presse,1,REC,D,2,2,2,,2,-2,,convertie
+Q8,4,Gouvernance et régulation,1,LO,A,-2,-2,-2,"clause révolutionnaire, à vérifier",3,3,,convertie
+Q8,4,Gouvernance et régulation,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q8,4,Gouvernance et régulation,1,PCF,A,-2,-2,-2,,3,3,,convertie
+Q8,4,Gouvernance et régulation,1,ECO,B,-1,-1,-1,,2,2,,convertie
+Q8,4,Gouvernance et régulation,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q8,4,Gouvernance et régulation,1,LFH,B,-1,-1,-1,,1,1,,convertie
+Q8,4,Gouvernance et régulation,1,REN,C,1,1,1,,0,0,,convertie
+Q8,4,Gouvernance et régulation,1,HOR,C,1,1,1,,0,0,,convertie
+Q8,4,Gouvernance et régulation,1,LR,D,2,1,1.5,,1,-1,,convertie
+Q8,4,Gouvernance et régulation,1,NE,D,2,1,1.5,,1,-1,,convertie
+Q8,4,Gouvernance et régulation,1,DLF,D,2,1,1.5,à vérifier,1,-1,,convertie
+Q8,4,Gouvernance et régulation,1,RN,D,2,2,2,,2,-2,,convertie
+Q8,4,Gouvernance et régulation,1,REC,D,2,2,2,,2,-2,,convertie
+Q9,1,Nucléaire,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,0,,convertie
+Q9,1,Nucléaire,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q9,1,Nucléaire,1,PCF,D,2,1,1.5,,2,-2,,convertie
+Q9,1,Nucléaire,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q9,1,Nucléaire,1,PP,B,-1,-1,-1,,1,-1,côté opposé à l'ancienne note,convertie
+Q9,1,Nucléaire,1,LFH,B,-1,-1,-1,,1,-1,côté opposé à l'ancienne note,convertie
+Q9,1,Nucléaire,1,REN,C,1,1,1,,2,-2,,convertie
+Q9,1,Nucléaire,1,HOR,C,1,2,1.5,,3,-3,,convertie
+Q9,1,Nucléaire,1,LR,C,1,1,1,,2,-2,,convertie
+Q9,1,Nucléaire,1,NE,C,1,1,1,,2,-2,,convertie
+Q9,1,Nucléaire,1,DLF,D,2,2,2,,3,-3,,convertie
+Q9,1,Nucléaire,1,RN,D,2,1,1.5,,2,-3,,convertie
+Q9,1,Nucléaire,1,REC,C,1,2,1.5,,3,-3,,convertie
+Q9,2,Renouvelables,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,,convertie
+Q9,2,Renouvelables,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q9,2,Renouvelables,1,PCF,B,-1,-1,-1,,1,1,,convertie
+Q9,2,Renouvelables,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q9,2,Renouvelables,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q9,2,Renouvelables,1,LFH,B,-1,-1,-1,,1,1,,convertie
+Q9,2,Renouvelables,1,REN,B,-1,-1,-1,,1,1,,convertie
+Q9,2,Renouvelables,1,HOR,C,1,1,1,,1,-1,,convertie
+Q9,2,Renouvelables,1,LR,C,1,1,1,,2,-2,,convertie
+Q9,2,Renouvelables,1,NE,C,1,1,1,,2,-2,,convertie
+Q9,2,Renouvelables,1,DLF,D,2,1,1.5,,2,-2,,convertie
+Q9,2,Renouvelables,1,RN,D,2,2,2,,3,-3,,convertie
+Q9,2,Renouvelables,1,REC,D,2,2,2,,3,-3,,convertie
+Q9,3,Sobriété,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,,convertie
+Q9,3,Sobriété,0.75,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q9,3,Sobriété,0.75,PCF,C,1,2,1.5,,1,-1,,convertie
+Q9,3,Sobriété,0.75,ECO,A,-2,-2,-2,,3,3,,convertie
+Q9,3,Sobriété,0.75,PP,B,-1,-1,-1,,1,1,,convertie
+Q9,3,Sobriété,0.75,LFH,B,-1,-1,-1,,1,1,,convertie
+Q9,3,Sobriété,0.75,REN,B,-1,-1,-1,,1,0,,convertie
+Q9,3,Sobriété,0.75,HOR,C,1,2,1.5,,1,0,,convertie
+Q9,3,Sobriété,0.75,LR,C,1,2,1.5,,1,-1,,convertie
+Q9,3,Sobriété,0.75,NE,D,2,2,2,,1,-1,,convertie
+Q9,3,Sobriété,0.75,DLF,D,2,2,2,à vérifier,1,0,,convertie
+Q9,3,Sobriété,0.75,RN,C,1,2,1.5,à vérifier,1,-1,,convertie
+Q9,3,Sobriété,0.75,REC,D,2,2,2,,1,-2,,convertie
+Q9,4,Fossiles,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,,convertie
+Q9,4,Fossiles,0.75,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q9,4,Fossiles,0.75,PCF,B,-1,-1,-1,,1,1,,convertie
+Q9,4,Fossiles,0.75,ECO,A,-2,-2,-2,,3,3,,convertie
+Q9,4,Fossiles,0.75,PP,B,-1,-1,-1,,2,2,,convertie
+Q9,4,Fossiles,0.75,LFH,B,-1,-1,-1,à vérifier,1,1,,convertie
+Q9,4,Fossiles,0.75,REN,B,-1,-1,-1,,2,1,,convertie
+Q9,4,Fossiles,0.75,HOR,C,1,1,1,,1,1,côté opposé à l'ancienne note,convertie
+Q9,4,Fossiles,0.75,LR,C,1,1,1,imputée,0,0,,convertie
+Q9,4,Fossiles,0.75,NE,C,1,1,1,,1,0,,convertie
+Q9,4,Fossiles,0.75,DLF,D,2,2,2,,2,-2,,convertie
+Q9,4,Fossiles,0.75,RN,D,2,1,1.5,imputée,1,-1,,convertie
+Q9,4,Fossiles,0.75,REC,D,2,2,2,,2,-3,,convertie
+Q10,1,Planif.,1,LO,A,-2,-1,-1.5,clause révolutionnaire,2,3,,convertie
+Q10,1,Planif.,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q10,1,Planif.,1,PCF,B,-1,-1,-1,imputée,2,2,,convertie
+Q10,1,Planif.,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q10,1,Planif.,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q10,1,Planif.,1,LFH,B,-1,-1,-1,,2,2,,convertie
+Q10,1,Planif.,1,REN,B,-1,-1,-1,,1,1,,convertie
+Q10,1,Planif.,1,HOR,C,1,1,1,,1,-1,,convertie
+Q10,1,Planif.,1,LR,D,2,1,1.5,à vérifier,2,-2,,convertie
+Q10,1,Planif.,1,NE,C,1,1,1,,2,-2,,convertie
+Q10,1,Planif.,1,DLF,C,1,1,1,,2,-1,,convertie
+Q10,1,Planif.,1,RN,D,2,1,1.5,,2,-3,,convertie
+Q10,1,Planif.,1,REC,D,2,2,2,,3,-3,,convertie
+Q10,2,Normes,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",1,2,,convertie
+Q10,2,Normes,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q10,2,Normes,1,PCF,B,-1,-1,-1,,1,2,,convertie
+Q10,2,Normes,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q10,2,Normes,1,PP,B,-1,-1,-1,,1,2,,convertie
+Q10,2,Normes,1,LFH,B,-1,-1,-1,,2,1,,convertie
+Q10,2,Normes,1,REN,C,1,1,1,,1,-1,,convertie
+Q10,2,Normes,1,HOR,C,1,1,1,,2,-2,,convertie
+Q10,2,Normes,1,LR,D,2,2,2,,3,-3,,convertie
+Q10,2,Normes,1,NE,D,2,1,1.5,,2,-3,,convertie
+Q10,2,Normes,1,DLF,C,1,1,1,,1,-1,,convertie
+Q10,2,Normes,1,RN,D,2,2,2,,3,-3,,convertie
+Q10,2,Normes,1,REC,D,2,2,2,,3,-3,,convertie
+Q10,3,Modes de vie,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,,convertie
+Q10,3,Modes de vie,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q10,3,Modes de vie,1,PCF,C,1,1,1,imputée,1,-1,,convertie
+Q10,3,Modes de vie,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q10,3,Modes de vie,1,PP,A,-2,-1,-1.5,,1,1,,convertie
+Q10,3,Modes de vie,1,LFH,B,-1,-1,-1,imputée,1,1,,convertie
+Q10,3,Modes de vie,1,REN,B,-1,-1,-1,"imputée, à vérifier",1,0,,convertie
+Q10,3,Modes de vie,1,HOR,C,1,2,1.5,,2,-2,,convertie
+Q10,3,Modes de vie,1,LR,D,2,2,2,,2,-2,,convertie
+Q10,3,Modes de vie,1,NE,C,1,1,1,,1,-2,,convertie
+Q10,3,Modes de vie,1,DLF,D,2,2,2,,2,-3,,convertie
+Q10,3,Modes de vie,1,RN,D,2,2,2,,2,-3,,convertie
+Q10,3,Modes de vie,1,REC,D,2,2,2,,2,-2,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",1,1,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,LFI,A,-2,-1,-1.5,,2,2,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,PCF,C,1,1,1,,1,-1,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,ECO,A,-2,-2,-2,,3,3,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,PP,B,-1,-1,-1,,1,1,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,LFH,B,-1,-1,-1,,1,1,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,REN,C,1,1,1,,1,0,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,HOR,C,1,2,1.5,,2,-1,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,LR,D,2,1,1.5,,1,-2,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,NE,D,2,2,2,,2,-2,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,DLF,D,2,2,2,,2,-2,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,RN,D,2,2,2,,2,-3,,convertie
+Q10,4,Climat / pouv. d'achat,0.75,REC,D,2,2,2,,2,-3,,convertie
+Q10,5,Qui paie,0.75,LO,A,-2,-2,-2,,3,3,,convertie
+Q10,5,Qui paie,0.75,LFI,A,-2,-2,-2,,3,3,,convertie
+Q10,5,Qui paie,0.75,PCF,A,-2,-1,-1.5,,2,2,,convertie
+Q10,5,Qui paie,0.75,ECO,A,-2,-2,-2,,3,3,,convertie
+Q10,5,Qui paie,0.75,PP,B,-1,-2,-1.5,,3,3,,convertie
+Q10,5,Qui paie,0.75,LFH,B,-1,-1,-1,,2,1,,convertie
+Q10,5,Qui paie,0.75,REN,C,1,1,1,,2,-1,,convertie
+Q10,5,Qui paie,0.75,HOR,C,1,1,1,,2,-2,,convertie
+Q10,5,Qui paie,0.75,LR,D,2,1,1.5,,2,-2,,convertie
+Q10,5,Qui paie,0.75,NE,D,2,1,1.5,,2,-3,,convertie
+Q10,5,Qui paie,0.75,DLF,C,1,1,1,,2,-1,,convertie
+Q10,5,Qui paie,0.75,RN,D,2,2,2,,3,-3,,convertie
+Q10,5,Qui paie,0.75,REC,D,2,1,1.5,,2,-2,,convertie
+Q11,1,Réponse pénale,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q11,1,Réponse pénale,1,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q11,1,Réponse pénale,1,PCF,B,-1,-1,-1,,1,2,,convertie
+Q11,1,Réponse pénale,1,ECO,A,-2,-1,-1.5,,2,3,,convertie
+Q11,1,Réponse pénale,1,PP,B,-1,-1,-1,,1,2,,convertie
+Q11,1,Réponse pénale,1,LFH,C,1,1,1,,1,-1,,convertie
+Q11,1,Réponse pénale,1,REN,C,1,1,1,imputée,1,-1,,convertie
+Q11,1,Réponse pénale,1,HOR,D,2,1,1.5,,2,-2,,convertie
+Q11,1,Réponse pénale,1,LR,D,2,1,1.5,,2,-2,,convertie
+Q11,1,Réponse pénale,1,NE,D,2,1,1.5,,2,-2,,convertie
+Q11,1,Réponse pénale,1,DLF,D,2,2,2,,3,-3,,convertie
+Q11,1,Réponse pénale,1,RN,D,2,1,1.5,,2,-2,,convertie
+Q11,1,Réponse pénale,1,REC,D,2,1,1.5,imputée,2,-2,,convertie
+Q11,2,Sévérité,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q11,2,Sévérité,1,LFI,A,-2,-1,-1.5,,0,2,,convertie
+Q11,2,Sévérité,1,PCF,B,-1,-1,-1,,0,1,,convertie
+Q11,2,Sévérité,1,ECO,B,-1,-1,-1,imputée,0,1,,convertie
+Q11,2,Sévérité,1,PP,B,-1,-1,-1,"imputée, à vérifier",0,1,,convertie
+Q11,2,Sévérité,1,LFH,B,-1,-1,-1,imputée,0,0,,convertie
+Q11,2,Sévérité,1,REN,C,1,1,1,,1,-1,,convertie
+Q11,2,Sévérité,1,HOR,C,1,1,1,,2,-1,,convertie
+Q11,2,Sévérité,1,LR,D,2,2,2,,3,-3,,convertie
+Q11,2,Sévérité,1,NE,D,2,1,1.5,,2,-2,,convertie
+Q11,2,Sévérité,1,DLF,D,2,2,2,,3,-3,,convertie
+Q11,2,Sévérité,1,RN,D,2,1,1.5,,2,-3,,convertie
+Q11,2,Sévérité,1,REC,D,2,1,1.5,,2,-3,,convertie
+Q11,3,Exécution,0.5,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q11,3,Exécution,0.5,LFI,A,-2,-1,-1.5,,2,2,,convertie
+Q11,3,Exécution,0.5,PCF,B,-1,-1,-1,,1,2,,convertie
+Q11,3,Exécution,0.5,ECO,A,-2,-2,-2,,3,3,,convertie
+Q11,3,Exécution,0.5,PP,B,-1,-1,-1,"imputée, à vérifier",0,0,,convertie
+Q11,3,Exécution,0.5,LFH,C,1,1,1,,1,-1,,convertie
+Q11,3,Exécution,0.5,REN,D,2,1,1.5,,2,-3,,convertie
+Q11,3,Exécution,0.5,HOR,D,2,1,1.5,,2,-3,,convertie
+Q11,3,Exécution,0.5,LR,D,2,2,2,,3,-3,,convertie
+Q11,3,Exécution,0.5,NE,C,1,1,1,,2,-2,,convertie
+Q11,3,Exécution,0.5,DLF,C,1,1,1,,2,-2,,convertie
+Q11,3,Exécution,0.5,RN,D,2,2,2,,3,-3,,convertie
+Q11,3,Exécution,0.5,REC,D,2,2,2,,3,-3,,convertie
+Q11,4,Prison,0.75,LO,A,-2,-2,-2,,3,3,,convertie
+Q11,4,Prison,0.75,LFI,A,-2,-2,-2,,3,3,,convertie
+Q11,4,Prison,0.75,PCF,B,-1,-1,-1,,2,2,,convertie
+Q11,4,Prison,0.75,ECO,A,-2,-2,-2,,3,3,,convertie
+Q11,4,Prison,0.75,PP,B,-1,-1,-1,,1,1,,convertie
+Q11,4,Prison,0.75,LFH,B,-1,-1,-1,imputée,1,1,,convertie
+Q11,4,Prison,0.75,REN,C,1,1,1,"imputée, à vérifier",0,-1,,convertie
+Q11,4,Prison,0.75,HOR,C,1,1,1,,1,-2,,convertie
+Q11,4,Prison,0.75,LR,D,2,1,1.5,,1,-3,,convertie
+Q11,4,Prison,0.75,NE,C,1,1,1,,1,-2,,convertie
+Q11,4,Prison,0.75,DLF,D,2,2,2,,2,-3,,convertie
+Q11,4,Prison,0.75,RN,C,1,1,1,,1,-2,,convertie
+Q11,4,Prison,0.75,REC,D,2,2,2,,2,-3,,convertie
+Q11,5,Mineurs,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q11,5,Mineurs,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q11,5,Mineurs,1,PCF,A,-2,-1,-1.5,,2,2,,convertie
+Q11,5,Mineurs,1,ECO,A,-2,-1,-1.5,,2,2,,convertie
+Q11,5,Mineurs,1,PP,B,-1,-1,-1,"imputée, à vérifier",0,1,,convertie
+Q11,5,Mineurs,1,LFH,B,-1,-1,-1,"imputée, à vérifier",1,1,,convertie
+Q11,5,Mineurs,1,REN,C,1,1,1,,2,-2,,convertie
+Q11,5,Mineurs,1,HOR,C,1,1,1,,1,-1,,convertie
+Q11,5,Mineurs,1,LR,D,2,2,2,,3,-3,,convertie
+Q11,5,Mineurs,1,NE,D,2,2,2,,3,-3,,convertie
+Q11,5,Mineurs,1,DLF,D,2,2,2,,3,-3,,convertie
+Q11,5,Mineurs,1,RN,D,2,2,2,,3,-3,,convertie
+Q11,5,Mineurs,1,REC,D,2,2,2,,3,-3,,convertie
+Q12,1,Doctrine et moyens,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q12,1,Doctrine et moyens,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q12,1,Doctrine et moyens,1,PCF,B,-1,-1,-1,,2,1,,convertie
+Q12,1,Doctrine et moyens,1,ECO,A,-2,-2,-2,,3,2,,convertie
+Q12,1,Doctrine et moyens,1,PP,B,-1,-1,-1,,2,1,,convertie
+Q12,1,Doctrine et moyens,1,LFH,B,-1,-1,-1,,2,1,,convertie
+Q12,1,Doctrine et moyens,1,REN,C,1,1,1,,2,-1,,convertie
+Q12,1,Doctrine et moyens,1,HOR,C,1,1,1,,2,-1,,convertie
+Q12,1,Doctrine et moyens,1,LR,D,2,1,1.5,,2,-2,,convertie
+Q12,1,Doctrine et moyens,1,NE,D,2,2,2,,3,-2,,convertie
+Q12,1,Doctrine et moyens,1,DLF,D,2,2,2,,3,-2,,convertie
+Q12,1,Doctrine et moyens,1,RN,D,2,1,1.5,,2,-2,,convertie
+Q12,1,Doctrine et moyens,1,REC,D,2,1,1.5,,2,-2,,convertie
+Q12,2,Force et armement,1,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q12,2,Force et armement,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q12,2,Force et armement,1,PCF,B,-1,-1,-1,,2,1,,convertie
+Q12,2,Force et armement,1,ECO,A,-2,-2,-2,,3,2,,convertie
+Q12,2,Force et armement,1,PP,B,-1,-1,-1,,2,1,,convertie
+Q12,2,Force et armement,1,LFH,B,-1,-1,-1,à vérifier,0,1,,convertie
+Q12,2,Force et armement,1,REN,C,1,1,1,,1,-1,,convertie
+Q12,2,Force et armement,1,HOR,C,1,1,1,,0,-1,,convertie
+Q12,2,Force et armement,1,LR,D,2,1,1.5,,2,-2,,convertie
+Q12,2,Force et armement,1,NE,C,1,1,1,,0,-1,,convertie
+Q12,2,Force et armement,1,DLF,D,2,1,1.5,,2,-2,,convertie
+Q12,2,Force et armement,1,RN,D,2,1,1.5,,2,-3,,convertie
+Q12,2,Force et armement,1,REC,D,2,2,2,,3,-3,,convertie
+Q12,3,Surveillance,0.75,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q12,3,Surveillance,0.75,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q12,3,Surveillance,0.75,PCF,A,-2,-1,-1.5,,1,1,,convertie
+Q12,3,Surveillance,0.75,ECO,A,-2,-1,-1.5,,2,3,,convertie
+Q12,3,Surveillance,0.75,PP,A,-2,-1,-1.5,,1,1,,convertie
+Q12,3,Surveillance,0.75,LFH,B,-1,-1,-1,,0,1,,convertie
+Q12,3,Surveillance,0.75,REN,C,1,1,1,,2,-1,,convertie
+Q12,3,Surveillance,0.75,HOR,D,2,1,1.5,,2,-2,,convertie
+Q12,3,Surveillance,0.75,LR,D,2,1,1.5,,2,-1,,convertie
+Q12,3,Surveillance,0.75,NE,D,2,2,2,,3,-2,,convertie
+Q12,3,Surveillance,0.75,DLF,B,-1,-1,-1,,2,0,,convertie
+Q12,3,Surveillance,0.75,RN,D,2,1,1.5,,2,-2,,convertie
+Q12,3,Surveillance,0.75,REC,C,1,1,1,à vérifier,1,-1,,convertie
+Q13,1,Parquet,1,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q13,1,Parquet,1,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q13,1,Parquet,1,PCF,B,-1,-1,-1,,2,2,,convertie
+Q13,1,Parquet,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q13,1,Parquet,1,PP,B,-1,-1,-1,"imputée, à vérifier",1,1,,convertie
+Q13,1,Parquet,1,LFH,A,-2,-2,-2,,3,3,,convertie
+Q13,1,Parquet,1,REN,C,1,1,1,"imputée, à vérifier",1,-1,,convertie
+Q13,1,Parquet,1,HOR,D,2,2,2,,2,-3,,convertie
+Q13,1,Parquet,1,LR,D,2,2,2,"imputée, à vérifier",2,-2,,convertie
+Q13,1,Parquet,1,NE,C,1,1,1,"imputée, à vérifier",1,-1,,convertie
+Q13,1,Parquet,1,DLF,C,1,1,1,"imputée, à vérifier",1,-1,,convertie
+Q13,1,Parquet,1,RN,C,1,1,1,"imputée, à vérifier",1,-1,,convertie
+Q13,1,Parquet,1,REC,D,2,2,2,"imputée, à vérifier",2,-2,,convertie
+Q13,2,Juges const. et europ.,1,LO,A,-2,-2,-2,"clause révolutionnaire, imputée, à vérifier",3,3,,convertie
+Q13,2,Juges const. et europ.,1,LFI,B,-1,-1,-1,imputée,1,1,,convertie
+Q13,2,Juges const. et europ.,1,PCF,B,-1,-1,-1,,0,1,,convertie
+Q13,2,Juges const. et europ.,1,ECO,A,-2,-1,-1.5,,1,1,,convertie
+Q13,2,Juges const. et europ.,1,PP,B,-1,-1,-1,,1,1,,convertie
+Q13,2,Juges const. et europ.,1,LFH,A,-2,-1,-1.5,imputée,0,2,,convertie
+Q13,2,Juges const. et europ.,1,REN,C,1,1,1,à vérifier,2,-1,,convertie
+Q13,2,Juges const. et europ.,1,HOR,C,1,1,1,imputée,0,-1,,convertie
+Q13,2,Juges const. et europ.,1,LR,D,2,2,2,,3,-3,,convertie
+Q13,2,Juges const. et europ.,1,NE,D,2,2,2,,3,-3,,convertie
+Q13,2,Juges const. et europ.,1,DLF,D,2,2,2,,3,-3,,convertie
+Q13,2,Juges const. et europ.,1,RN,D,2,2,2,,3,-3,,convertie
+Q13,2,Juges const. et europ.,1,REC,D,2,2,2,,3,-3,,convertie
+Q13,3,Statut,0.75,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q13,3,Statut,0.75,LFI,A,-2,-1,-1.5,,2,2,,convertie
+Q13,3,Statut,0.75,PCF,B,-1,-1,-1,,1,1,,convertie
+Q13,3,Statut,0.75,ECO,A,-2,-1,-1.5,imputée,0,1,,convertie
+Q13,3,Statut,0.75,PP,B,-1,-1,-1,"imputée, à vérifier",0,0,,convertie
+Q13,3,Statut,0.75,LFH,B,-1,-1,-1,,1,1,,convertie
+Q13,3,Statut,0.75,REN,C,1,1,1,,1,-1,,convertie
+Q13,3,Statut,0.75,HOR,D,2,1,1.5,,2,-3,,convertie
+Q13,3,Statut,0.75,LR,D,2,2,2,,3,-3,,convertie
+Q13,3,Statut,0.75,NE,C,1,1,1,,2,-2,,convertie
+Q13,3,Statut,0.75,DLF,D,2,1,1.5,,2,-2,,convertie
+Q13,3,Statut,0.75,RN,D,2,1,1.5,,2,-2,,convertie
+Q13,3,Statut,0.75,REC,D,2,1,1.5,,2,-3,,convertie
+Q13,4,Exception,1,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q13,4,Exception,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q13,4,Exception,1,PCF,B,-1,-1,-1,"imputée, à vérifier",1,1,,convertie
+Q13,4,Exception,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q13,4,Exception,1,PP,B,-1,-1,-1,imputée,0,1,,convertie
+Q13,4,Exception,1,LFH,B,-1,-1,-1,,0,1,,convertie
+Q13,4,Exception,1,REN,C,1,1,1,,1,-1,,convertie
+Q13,4,Exception,1,HOR,D,2,1,1.5,,2,-2,,convertie
+Q13,4,Exception,1,LR,D,2,2,2,,3,-3,,convertie
+Q13,4,Exception,1,NE,C,1,1,1,"imputée, à vérifier",1,-1,,convertie
+Q13,4,Exception,1,DLF,C,1,1,1,"imputée, à vérifier",1,-1,,convertie
+Q13,4,Exception,1,RN,C,1,1,1,"imputée, à vérifier",1,-2,,convertie
+Q13,4,Exception,1,REC,D,2,1,1.5,"imputée, à vérifier",1,-2,,convertie
+Q14,1,OTAN,1,LO,A,-2,-2,-2,,3,3,,convertie
+Q14,1,OTAN,1,LFI,A,-2,-2,-2,,3,2,,convertie
+Q14,1,OTAN,1,PCF,A,-2,-2,-2,,3,3,,convertie
+Q14,1,OTAN,1,ECO,C,1,1,1,à vérifier,2,1,côté opposé à l'ancienne note,convertie
+Q14,1,OTAN,1,PP,C,1,1,1,,2,-1,,convertie
+Q14,1,OTAN,1,LFH,C,1,1,1,,2,-1,,convertie
+Q14,1,OTAN,1,REN,D,2,1,1.5,,2,-2,,convertie
+Q14,1,OTAN,1,HOR,D,2,2,2,,3,-3,,convertie
+Q14,1,OTAN,1,LR,C,1,2,1.5,,3,-2,,convertie
+Q14,1,OTAN,1,NE,D,2,1,1.5,,2,-2,,convertie
+Q14,1,OTAN,1,DLF,B,-1,-2,-1.5,,3,2,,convertie
+Q14,1,OTAN,1,RN,B,-1,-1,-1,,2,1,,convertie
+Q14,1,OTAN,1,REC,B,-1,-1,-1,,2,1,,convertie
+Q14,2,Déf. eur.,1,LO,A,-2,-1,-1.5,,2,3,,convertie
+Q14,2,Déf. eur.,1,LFI,A,-2,-1,-1.5,,2,0,,convertie
+Q14,2,Déf. eur.,1,PCF,A,-2,-1,-1.5,,2,2,,convertie
+Q14,2,Déf. eur.,1,ECO,C,1,2,1.5,,3,-2,,convertie
+Q14,2,Déf. eur.,1,PP,D,2,2,2,,3,-3,,convertie
+Q14,2,Déf. eur.,1,LFH,C,1,2,1.5,,3,-2,,convertie
+Q14,2,Déf. eur.,1,REN,D,2,2,2,,3,-3,,convertie
+Q14,2,Déf. eur.,1,HOR,C,1,1,1,,2,-2,,convertie
+Q14,2,Déf. eur.,1,LR,B,-1,-1,-1,,2,-1,côté opposé à l'ancienne note,convertie
+Q14,2,Déf. eur.,1,NE,B,-1,-1,-1,,2,0,,convertie
+Q14,2,Déf. eur.,1,DLF,A,-2,-2,-2,,3,3,,convertie
+Q14,2,Déf. eur.,1,RN,A,-2,-2,-2,,3,2,,convertie
+Q14,2,Déf. eur.,1,REC,A,-2,-2,-2,,3,3,,convertie
+Q14,3,Effort,0.75,LO,A,-2,-2,-2,,3,3,,convertie
+Q14,3,Effort,0.75,LFI,B,-1,-1,-1,à vérifier,2,2,,convertie
+Q14,3,Effort,0.75,PCF,A,-2,-2,-2,,3,3,,convertie
+Q14,3,Effort,0.75,ECO,B,-1,-1,-1,"imputée, à vérifier",1,0,,convertie
+Q14,3,Effort,0.75,PP,C,1,1,1,,2,-2,,convertie
+Q14,3,Effort,0.75,LFH,C,1,1,1,,2,-2,,convertie
+Q14,3,Effort,0.75,REN,D,2,2,2,,3,-3,,convertie
+Q14,3,Effort,0.75,HOR,D,2,2,2,,3,-3,,convertie
+Q14,3,Effort,0.75,LR,D,2,2,2,,3,-3,,convertie
+Q14,3,Effort,0.75,NE,D,2,1,1.5,,2,-2,,convertie
+Q14,3,Effort,0.75,DLF,C,1,1,1,,2,-1,,convertie
+Q14,3,Effort,0.75,RN,C,1,1,1,,2,-1,,convertie
+Q14,3,Effort,0.75,REC,D,2,1,1.5,,2,-2,,convertie
+Q14,4,Ukraine,0.75,LO,A,-2,-1,-1.5,,2,2,,convertie
+Q14,4,Ukraine,0.75,LFI,B,-1,-1,-1,,2,0,,convertie
+Q14,4,Ukraine,0.75,PCF,A,-2,-1,-1.5,,2,2,,convertie
+Q14,4,Ukraine,0.75,ECO,D,2,2,2,,3,-3,,convertie
+Q14,4,Ukraine,0.75,PP,D,2,2,2,,3,-3,,convertie
+Q14,4,Ukraine,0.75,LFH,C,1,1,1,,2,-2,,convertie
+Q14,4,Ukraine,0.75,REN,D,2,2,2,,3,-3,,convertie
+Q14,4,Ukraine,0.75,HOR,D,2,2,2,,3,-3,,convertie
+Q14,4,Ukraine,0.75,LR,C,1,1,1,,2,-2,,convertie
+Q14,4,Ukraine,0.75,NE,C,1,1,1,,2,-2,,convertie
+Q14,4,Ukraine,0.75,DLF,A,-2,-2,-2,,3,3,,convertie
+Q14,4,Ukraine,0.75,RN,B,-1,-2,-1.5,,3,2,,convertie
+Q14,4,Ukraine,0.75,REC,B,-1,-1,-1,à vérifier,2,1,,convertie
+Q15,1,Traités,1,LO,B,-1,-2,-1.5,"imputée, à vérifier",3,1,,convertie
+Q15,1,Traités,1,LFI,B,-1,-2,-1.5,,3,1,,convertie
+Q15,1,Traités,1,PCF,B,-1,-1,-1,,2,2,,convertie
+Q15,1,Traités,1,ECO,D,2,2,2,,3,-3,,convertie
+Q15,1,Traités,1,PP,D,2,2,2,,3,-3,,convertie
+Q15,1,Traités,1,LFH,C,1,1,1,,1,0,,convertie
+Q15,1,Traités,1,REN,D,2,2,2,,3,-3,,convertie
+Q15,1,Traités,1,HOR,C,1,1,1,,2,-1,,convertie
+Q15,1,Traités,1,LR,B,-1,-1,-1,,2,1,,convertie
+Q15,1,Traités,1,NE,B,-1,-1,-1,,2,1,,convertie
+Q15,1,Traités,1,DLF,A,-2,-2,-2,,3,3,,convertie
+Q15,1,Traités,1,RN,A,-2,-1,-1.5,à vérifier,2,1,,convertie
+Q15,1,Traités,1,REC,A,-2,-2,-2,à vérifier,3,2,,convertie
+Q15,2,Primauté,0.75,LO,B,-1,-1,-1,"imputée, à vérifier",2,2,,convertie
+Q15,2,Primauté,0.75,LFI,B,-1,-1,-1,,2,2,,convertie
+Q15,2,Primauté,0.75,PCF,B,-1,-1,-1,"imputée, à vérifier",1,1,,convertie
+Q15,2,Primauté,0.75,ECO,C,1,2,1.5,,1,0,,convertie
+Q15,2,Primauté,0.75,PP,D,2,2,2,"imputée, à vérifier",1,-1,,convertie
+Q15,2,Primauté,0.75,LFH,C,1,2,1.5,,1,0,,convertie
+Q15,2,Primauté,0.75,REN,D,2,2,2,"imputée, à vérifier",1,-1,,convertie
+Q15,2,Primauté,0.75,HOR,C,1,2,1.5,"imputée, à vérifier",1,-1,,convertie
+Q15,2,Primauté,0.75,LR,A,-2,-2,-2,,3,3,,convertie
+Q15,2,Primauté,0.75,NE,B,-1,-1,-1,,2,2,,convertie
+Q15,2,Primauté,0.75,DLF,A,-2,-2,-2,,3,3,,convertie
+Q15,2,Primauté,0.75,RN,A,-2,-2,-2,,3,3,,convertie
+Q15,2,Primauté,0.75,REC,A,-2,-2,-2,,3,3,,convertie
+Q15,3,Décisions,1,LO,B,-1,-1,-1,"imputée, à vérifier",2,1,,convertie
+Q15,3,Décisions,1,LFI,B,-1,-1,-1,,2,1,,convertie
+Q15,3,Décisions,1,PCF,B,-1,-1,-1,imputée,1,1,,convertie
+Q15,3,Décisions,1,ECO,D,2,2,2,,3,-3,,convertie
+Q15,3,Décisions,1,PP,D,2,2,2,,3,-3,,convertie
+Q15,3,Décisions,1,LFH,C,1,1,1,,2,-1,,convertie
+Q15,3,Décisions,1,REN,D,2,1,1.5,,2,-2,,convertie
+Q15,3,Décisions,1,HOR,C,1,1,1,,2,-1,,convertie
+Q15,3,Décisions,1,LR,A,-2,-1,-1.5,,2,2,,convertie
+Q15,3,Décisions,1,NE,B,-1,-1,-1,,1,1,,convertie
+Q15,3,Décisions,1,DLF,A,-2,-2,-2,,3,3,,convertie
+Q15,3,Décisions,1,RN,A,-2,-1,-1.5,,2,2,,convertie
+Q15,3,Décisions,1,REC,A,-2,-2,-2,,3,3,,convertie
+Q15,4,Budget,1,LO,B,-1,-1,-1,"imputée, à vérifier",2,0,,convertie
+Q15,4,Budget,1,LFI,B,-1,-1,-1,,2,0,,convertie
+Q15,4,Budget,1,PCF,B,-1,-1,-1,"imputée, à vérifier",1,1,,convertie
+Q15,4,Budget,1,ECO,D,2,2,2,,3,-3,,convertie
+Q15,4,Budget,1,PP,D,2,2,2,,3,-3,,convertie
+Q15,4,Budget,1,LFH,C,1,1,1,,2,-1,,convertie
+Q15,4,Budget,1,REN,D,2,2,2,,3,-3,,convertie
+Q15,4,Budget,1,HOR,C,1,1,1,,2,-2,,convertie
+Q15,4,Budget,1,LR,B,-1,-1,-1,,2,1,,convertie
+Q15,4,Budget,1,NE,C,1,1,1,,1,0,,convertie
+Q15,4,Budget,1,DLF,A,-2,-2,-2,,3,3,,convertie
+Q15,4,Budget,1,RN,A,-2,-2,-2,,3,3,,convertie
+Q15,4,Budget,1,REC,B,-1,-1,-1,,1,1,,convertie
+Q16,1,Autorité,1,LO,A,-2,-1,-1.5,,1,3,,convertie
+Q16,1,Autorité,1,LFI,A,-2,-2,-2,,2,3,,convertie
+Q16,1,Autorité,1,PCF,B,-1,-1,-1,"imputée, à vérifier",0,1,,convertie
+Q16,1,Autorité,1,ECO,A,-2,-1,-1.5,,1,2,,convertie
+Q16,1,Autorité,1,PP,B,-1,-1,-1,à vérifier,0,1,,convertie
+Q16,1,Autorité,1,LFH,B,-1,-1,-1,,0,1,,convertie
+Q16,1,Autorité,1,REN,C,1,1,1,,2,-2,,convertie
+Q16,1,Autorité,1,HOR,C,1,1,1,,1,-1,,convertie
+Q16,1,Autorité,1,LR,D,2,1,1.5,,2,-2,,convertie
+Q16,1,Autorité,1,NE,C,1,1,1,à vérifier,1,-2,,convertie
+Q16,1,Autorité,1,DLF,D,2,2,2,,3,-3,,convertie
+Q16,1,Autorité,1,RN,D,2,1,1.5,,2,-3,,convertie
+Q16,1,Autorité,1,REC,D,2,1,1.5,,2,-2,,convertie
+Q16,2,Sélection,1,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q16,2,Sélection,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q16,2,Sélection,1,PCF,A,-2,-1,-1.5,,2,2,,convertie
+Q16,2,Sélection,1,ECO,A,-2,-1,-1.5,,2,2,,convertie
+Q16,2,Sélection,1,PP,B,-1,-1,-1,imputée,0,1,,convertie
+Q16,2,Sélection,1,LFH,B,-1,-1,-1,,1,1,,convertie
+Q16,2,Sélection,1,REN,C,1,1,1,,2,-2,,convertie
+Q16,2,Sélection,1,HOR,C,1,1,1,,1,-1,,convertie
+Q16,2,Sélection,1,LR,D,2,2,2,,3,-3,,convertie
+Q16,2,Sélection,1,NE,D,2,1,1.5,,2,-3,,convertie
+Q16,2,Sélection,1,DLF,D,2,2,2,,3,-3,,convertie
+Q16,2,Sélection,1,RN,D,2,2,2,,3,-2,,convertie
+Q16,2,Sélection,1,REC,D,2,2,2,,3,-3,,convertie
+Q16,3,Mixité et privé,1,LO,A,-2,-2,-2,imputée,3,3,,convertie
+Q16,3,Mixité et privé,1,LFI,A,-2,-1,-1.5,,2,3,,convertie
+Q16,3,Mixité et privé,1,PCF,B,-1,-1,-1,"imputée, à vérifier",1,2,,convertie
+Q16,3,Mixité et privé,1,ECO,A,-2,-2,-2,,3,3,,convertie
+Q16,3,Mixité et privé,1,PP,B,-1,-1,-1,,2,2,,convertie
+Q16,3,Mixité et privé,1,LFH,B,-1,-1,-1,,2,2,,convertie
+Q16,3,Mixité et privé,1,REN,C,1,1,1,"imputée, à vérifier",0,0,,convertie
+Q16,3,Mixité et privé,1,HOR,C,1,1,1,imputée,0,0,,convertie
+Q16,3,Mixité et privé,1,LR,D,2,1,1.5,,2,-3,,convertie
+Q16,3,Mixité et privé,1,NE,D,2,2,2,,3,-3,,convertie
+Q16,3,Mixité et privé,1,DLF,C,1,1,1,,1,-1,,convertie
+Q16,3,Mixité et privé,1,RN,C,1,1,1,"imputée, à vérifier",0,-1,,convertie
+Q16,3,Mixité et privé,1,REC,D,2,1,1.5,"imputée, à vérifier",1,-2,,convertie
+Q16,4,Contenus,0.75,LO,A,-2,-2,-2,imputée,1,2,,convertie
+Q16,4,Contenus,0.75,LFI,A,-2,-2,-2,,1,2,,convertie
+Q16,4,Contenus,0.75,PCF,B,-1,-2,-1.5,,1,1,,convertie
+Q16,4,Contenus,0.75,ECO,A,-2,-2,-2,,1,2,,convertie
+Q16,4,Contenus,0.75,PP,B,-1,-1,-1,à vérifier,0,1,,convertie
+Q16,4,Contenus,0.75,LFH,B,-1,-2,-1.5,,1,1,,convertie
+Q16,4,Contenus,0.75,REN,C,1,1,1,,1,-1,,convertie
+Q16,4,Contenus,0.75,HOR,C,1,1,1,,1,-1,,convertie
+Q16,4,Contenus,0.75,LR,D,2,1,1.5,,1,-2,,convertie
+Q16,4,Contenus,0.75,NE,D,2,1,1.5,,1,-2,,convertie
+Q16,4,Contenus,0.75,DLF,D,2,2,2,,2,-3,,convertie
+Q16,4,Contenus,0.75,RN,D,2,1,1.5,,1,-2,,convertie
+Q16,4,Contenus,0.75,REC,D,2,2,2,,2,-3,,convertie
+Q17,1,En vigueur,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée, à vérifier",,,,convertie
+Q17,1,En vigueur,0.75,LFI,A,-2,-2,-2,,3,3,,convertie
+Q17,1,En vigueur,0.75,PCF,A,-2,-2,-2,,3,3,,convertie
+Q17,1,En vigueur,0.75,ECO,B,-1,-1,-1,,2,1,,convertie
+Q17,1,En vigueur,0.75,PP,B,-1,-1,-1,,2,1,,convertie
+Q17,1,En vigueur,0.75,LFH,B,-1,-1,-1,,1,1,,convertie
+Q17,1,En vigueur,0.75,REN,D,2,1,1.5,,2,-1,,convertie
+Q17,1,En vigueur,0.75,HOR,D,2,1,1.5,,2,-1,,convertie
+Q17,1,En vigueur,0.75,LR,C,1,2,1.5,,3,2,côté opposé à l'ancienne note,convertie
+Q17,1,En vigueur,0.75,NE,C,1,1,1,,2,1,côté opposé à l'ancienne note,convertie
+Q17,1,En vigueur,0.75,DLF,A,-2,-2,-2,,3,3,,convertie
+Q17,1,En vigueur,0.75,RN,B,-1,-2,-1.5,,3,2,,convertie
+Q17,1,En vigueur,0.75,REC,A,-2,-2,-2,,3,2,,convertie
+Q17,2,Nouveaux,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée, à vérifier",,,,convertie
+Q17,2,Nouveaux,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q17,2,Nouveaux,1,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q17,2,Nouveaux,1,ECO,B,-1,-2,-1.5,,3,2,,convertie
+Q17,2,Nouveaux,1,PP,B,-1,-2,-1.5,,3,2,,convertie
+Q17,2,Nouveaux,1,LFH,B,-1,-1,-1,imputée,1,2,,convertie
+Q17,2,Nouveaux,1,REN,D,2,2,2,,3,-3,,convertie
+Q17,2,Nouveaux,1,HOR,D,2,2,2,,3,-3,,convertie
+Q17,2,Nouveaux,1,LR,C,1,2,1.5,,3,-1,,convertie
+Q17,2,Nouveaux,1,NE,C,1,1,1,,2,-2,,convertie
+Q17,2,Nouveaux,1,DLF,A,-2,-2,-2,,3,3,,convertie
+Q17,2,Nouveaux,1,RN,A,-2,-2,-2,,3,2,,convertie
+Q17,2,Nouveaux,1,REC,A,-2,-2,-2,,3,3,,convertie
+Q17,3,Barrières,1,LO,A,-2,-1,-1.5,"clause révolutionnaire, à vérifier",0,-1,côté opposé à l'ancienne note,convertie
+Q17,3,Barrières,1,LFI,A,-2,-2,-2,,3,3,,convertie
+Q17,3,Barrières,1,PCF,B,-1,-1,-1,à vérifier,2,2,,convertie
+Q17,3,Barrières,1,ECO,B,-1,-2,-1.5,,3,2,,convertie
+Q17,3,Barrières,1,PP,B,-1,-2,-1.5,,3,1,,convertie
+Q17,3,Barrières,1,LFH,B,-1,-2,-1.5,,3,2,,convertie
+Q17,3,Barrières,1,REN,D,2,1,1.5,,2,1,côté opposé à l'ancienne note,convertie
+Q17,3,Barrières,1,HOR,D,2,2,2,,3,1,côté opposé à l'ancienne note,convertie
+Q17,3,Barrières,1,LR,C,1,2,1.5,,3,1,côté opposé à l'ancienne note,convertie
+Q17,3,Barrières,1,NE,C,1,1,1,,2,1,côté opposé à l'ancienne note,convertie
+Q17,3,Barrières,1,DLF,A,-2,-2,-2,,3,3,,convertie
+Q17,3,Barrières,1,RN,A,-2,-2,-2,,3,3,,convertie
+Q17,3,Barrières,1,REC,A,-2,-2,-2,,3,3,,convertie
+Q17,4,Principe,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, à vérifier",1,0,,convertie
+Q17,4,Principe,0.75,LFI,A,-2,-2,-2,,3,3,,convertie
+Q17,4,Principe,0.75,PCF,A,-2,-1,-1.5,,2,3,,convertie
+Q17,4,Principe,0.75,ECO,B,-1,-1,-1,,2,2,,convertie
+Q17,4,Principe,0.75,PP,B,-1,-1,-1,,2,1,,convertie
+Q17,4,Principe,0.75,LFH,C,1,2,1.5,,2,0,,convertie
+Q17,4,Principe,0.75,REN,D,2,2,2,,2,-1,,convertie
+Q17,4,Principe,0.75,HOR,D,2,2,2,,2,-1,,convertie
+Q17,4,Principe,0.75,LR,C,1,2,1.5,,2,-1,,convertie
+Q17,4,Principe,0.75,NE,D,2,2,2,,2,-3,,convertie
+Q17,4,Principe,0.75,DLF,A,-2,-1,-1.5,,2,2,,convertie
+Q17,4,Principe,0.75,RN,A,-2,-1,-1.5,,2,2,,convertie
+Q17,4,Principe,0.75,REC,A,-2,-1,-1.5,,2,2,,convertie
