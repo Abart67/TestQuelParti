@@ -88,6 +88,9 @@ Q1:
       REC: [D, à vérifier, "Baisser fortement les impôts des plus aisés, d'après un comparateur ; « baisser massivement les impôts »", P2032;P265;P1405]
     remarques:
     - "La CSG était dans le même indicateur. PP, REN et REC proposent de la baisser pour des raisons différentes : elle demanderait une question à part."
+  # Décision de l'utilisateur (27/12/2026) : la TVA sort du questionnaire. DLF et RN y répondent comme LO et LFI :
+  # elle ne suit pas l'ordre des partis du reste de la fiscalité. Conservée ici pour mémoire, non comptée.
+  retirees:
   - id: Q1.4
     indicateur: TVA
     question: "Comment faire évoluer la TVA, la taxe payée sur les achats ?"

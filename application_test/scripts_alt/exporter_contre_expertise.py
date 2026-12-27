@@ -26,7 +26,7 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE.parent / ".claude/skills/coder-question/scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from chercher_base import NOMS, texte  # noqa: E402
-from coder_echelle import questions  # noqa: E402
+from coder_echelle import questions, retirees  # noqa: E402
 from controler_citations import lire_source  # noqa: E402
 from generer_notice_qualitative import cadres  # noqa: E402
 
@@ -198,6 +198,8 @@ def dossier(q):
         L.append("HORS CHAMP : " + c["hors_champ"])
     L += ["", "INDICATEURS : une question et quatre réponses, celles que le public verra"]
     for k, d in enumerate(c["indicateurs"], 1):
+        if (i, k) not in REPONSES:  # question retirée
+            continue
         x = REPONSES[i, k]
         L.append(f"\n{i}.{k} {d[0]} : {x['question']}")
         L += [f"  {n} = {a}. {x[a]}" for a, n in (("A", "-2"), ("B", "-1"), ("C", " 1"), ("D", " 2"))]
@@ -209,6 +211,8 @@ def dossier(q):
         THEME.update({(p, r["id"]): i in liste(r["questions"]) for r in siennes})
         prio = sorted((r for r in siennes if i in liste(r["questions"])), key=ordre)
         for k, (d, rx) in enumerate(zip(c["indicateurs"], MOTS[i]), 1):
+            if (i, k) not in REPONSES:
+                continue
             mots = racines(" ".join(REPONSES[i, k][a] for a in ("question", "A", "B", "C", "D")))
             X = extraits(siennes, rx, p, mots, CITEES.get((i, p), set()) | CITEES.get((i, k, p), set()))
             bilan.append((i, k, d[0], p, [(r["id"], x) for r, x in X]))
@@ -232,7 +236,7 @@ def main():
     MOTS = yaml.safe_load(open(RACINE / "donnees_alt/mots_indicateurs.yaml", encoding="utf-8"))
     CADRE, REPONSES, CITEES = cadres(), questions(), citees()
     for q in CONTENU:
-        assert len(MOTS[q]) == len(CONTENU[q]["indicateurs"]) == sum(k[0] == q for k in REPONSES), q
+        assert len(MOTS[q]) == len(CONTENU[q]["indicateurs"]) == sum(k[0] == q for k in {*REPONSES, *retirees()}), q
     TEXTE = textes(SOURCES)
     Q = yaml.safe_load(open(RACINE / "donnees/questions.yaml", encoding="utf-8"))["questions"]
     Q = [q for q in Q if len(sys.argv) == 2 or q["id"] in sys.argv[2:]]
@@ -247,7 +251,7 @@ def main():
                        for s, x in X]
         print(i, len(t), "caractères ;", sum(len(b[4]) for b in bilan), "extraits")
     print("cases sans extrait :", len(vides), "/", sum(len(b) for _, _, b in res), vides)
-    grille = [[q["id"], k, p] + [""] * 7 for q in Q for k in range(1, len(MOTS[q["id"]]) + 1) for p in PARTIS]
+    grille = [[q["id"], k, p] + [""] * 7 for q in Q for k in range(1, len(MOTS[q["id"]]) + 1) if (q["id"], k) in REPONSES for p in PARTIS]
     colonnes = "question indicateur parti position moyens nature source citation confiance motif".split()
     with open(sortie / "grille_vide.csv", "w", encoding="utf-8-sig", newline="") as f:
         csv.writer(f, delimiter=";").writerows([colonnes] + grille)

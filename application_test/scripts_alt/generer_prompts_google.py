@@ -39,6 +39,8 @@ def main():
         axe = e.lire_axe(c) + ("\nHors sujet : " + c["hors_champ"] if c.get("hors_champ") else "")
         qs = []
         for n in range(1, len(c["indicateurs"]) + 1):
+            if (i, n) not in e.REPONSES:  # question retirée
+                continue
             x = e.REPONSES[i, n]
             qs.append(f"{i}.{n} {x['question']}")
             qs += [f"{a} ({v}) {x[a]}" for a, v in zip("ABCD", ("-2", "-1", "1", "2"))]
@@ -48,7 +50,7 @@ def main():
             t = t.replace("{" + cle + "}", v)
         assert not re.search(r"\{\w+\}|\b[PR]\d{2,4}\b", t), (i, re.findall(r"\{\w+\}|\b[PR]\d{2,4}\b", t))
         (sortie / f"{i}_google.txt").write_text(t, encoding="utf-8")
-        print(i, n, "questions,", len(t), "caractères")
+        print(i, len(qs) // 5, "questions,", len(t), "caractères")
 
 
 if __name__ == "__main__":

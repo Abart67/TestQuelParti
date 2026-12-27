@@ -45,6 +45,8 @@ restent celles de `positions.csv`.
   4 réponses graduées de A à D sur un seul sujet, avec la réponse de chaque parti, son motif et ses sources.
   Les lettres de `positions.csv` restent la référence. `scripts_alt/generer_notice_v4.py` contrôle le fichier,
   compare avec ces lettres sans reclasser, et écrit `../notice/notice_v4.odt` (`--odt`, `--force` pour écraser).
+  Les questions placées sous `retirees` (Q1.4 TVA, décision du 27/12/2026) sont gardées pour mémoire : ni codées,
+  ni comptées, ni envoyées aux autres modèles. Il reste 67 indicateurs actifs ; `questions_alt.txt` garde les 68 d'origine.
   `scripts_alt/classer_acp.py` : ACP (2 axes) puis CAH et k-médoïdes en 4 et 5 classes, sans parti seul, pour les
   17 sous-thèmes (version 4 pour l'économie, `notes_echelle.csv` ailleurs) ; descriptif, n'écrit rien.
   À faire plus tard : l'international (Q14 défense et alliances, Q15 Union européenne, Q17 commerce) selon la même

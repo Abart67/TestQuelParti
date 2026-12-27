@@ -1,8 +1,9 @@
-"""Notes de chaque parti sur l'échelle −2, −1, 1, 2 (position et moyens), pour les 68 indicateurs.
+"""Notes de chaque parti sur l'échelle −2, −1, 1, 2 (position et moyens), pour les 67 indicateurs.
 
 Position : la réponse A, B, C ou D du parti à la question de l'indicateur (questions_v4.yaml pour Q1 à Q4,
 questions_alt.txt et positions_alt.csv pour Q5 à Q17). Moyens : convertis de l'ancienne note M (0 à 3), côté de la position :
 2 si rupture (M = 3) ou si M est le plus élevé de ce côté sur l'indicateur (M ≥ 1), 1 sinon. Conversion à relire.
+Les questions rangées sous « retirees » dans questions_v4.yaml (Q1.4 TVA) ne sont ni codées ni comptées.
 Les notes de moyens relues (moyens_revus.csv, Q5 pour l'instant) remplacent la conversion.
 Écrit donnees_alt/notes_echelle.csv et, avec --odt, notice/classification_echelle.odt. Ne touche pas à donnees/.
 Usage, depuis application_test/ : python3 scripts_alt/coder_echelle.py [--odt]
@@ -29,6 +30,12 @@ def lire(p):
         return list(csv.DictReader(f))
 
 
+def retirees():
+    """Questions sorties du questionnaire, gardées pour mémoire dans questions_v4.yaml : {(Q1, 4)}."""
+    D = yaml.safe_load((ALT / "questions_v4.yaml").read_text(encoding="utf-8"))
+    return {(q, int(x["id"].split(".")[1])) for q, t in D.items() for x in t.get("retirees", [])}
+
+
 def questions():
     """{(Q5, 1): {question, A, B, C, D}} : les questions et réponses montrées au répondant."""
     T, cle = {}, None
@@ -42,6 +49,8 @@ def questions():
     for q, t in yaml.safe_load((ALT / "questions_v4.yaml").read_text(encoding="utf-8")).items():
         for x in t["questions"]:
             T[q, int(x["id"].split(".")[1])] = {k: x[k] for k in ("question", "A", "B", "C", "D")}
+    for k in retirees():
+        T.pop(k, None)
     return T
 
 
@@ -61,10 +70,12 @@ def reponses():
 
 
 def coder():
-    R, ancien, groupe = reponses(), {}, defaultdict(list)
+    R, ancien, groupe, hors = reponses(), {}, defaultdict(list), retirees()
     revus = {(r["question"], int(r["n_indicateur"]), r["parti"]): int(r["moyens"]) for r in lire(ALT / "moyens_revus.csv")}
     for r in lire(ALT / "notes_indicateurs.csv"):
         k = r["question"], int(r["n_indicateur"]), r["parti"]
+        if k[:2] in hors:
+            continue
         ancien[k] = r
         if r["M"] != "":
             groupe[k[0], k[1], CODE[R[k][0]] > 0].append(int(r["M"]))
