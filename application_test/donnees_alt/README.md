@@ -65,6 +65,8 @@ restent celles de `positions.csv`.
   et leurs quatre réponses, extraits par parti) et un classeur (extraits, sources, grille vide). Mots cherchés : `mots_indicateurs.yaml`.
   Les phrases sont choisies une à une ; les sources citées dans nos justifications passent d'abord, sans dire quelle note elles fondent.
   Ne pas publier ces fichiers : ils reprennent des extraits de presse.
+- `prompt_google.md` et `../scripts_alt/generer_prompts_google.py DOSSIER` : un prompt autonome par thème pour le mode IA
+  de Google (méthode, droit en vigueur, questions et réponses), sans fichier joint ni aucune de nos notes.
 - `../scripts_alt/comparer_contre_expertise.py REPONSE.txt` : compare la réponse à nos notes et vérifie ses citations,
   y compris quand l'identifiant donné n'est pas le bon.
   Ne modifie aucune note.

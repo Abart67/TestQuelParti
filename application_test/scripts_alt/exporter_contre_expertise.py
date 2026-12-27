@@ -182,11 +182,16 @@ def citees():
     return C
 
 
-def dossier(q):
-    i, c, bilan = q["id"], CONTENU[q["id"]], []
+def lire_axe(c):
+    """Axe du thème, sans la note sur l'étalonnage de nos notes."""
     axe = re.sub(r"(É|Les quatre groupes)[^.]*\.?$" if "talonnage" in c["axe"] or "groupes" in c["axe"] else r"$^", "", c["axe"]).strip()
     axe = axe.replace("(+)", "(vers A)").replace("(−)", "(vers D)")
-    axe = re.sub(r"^\+ ", "vers A : ", re.sub(r"; − ", "; vers D : ", axe))
+    return re.sub(r"^\+ ", "vers A : ", re.sub(r"; − ", "; vers D : ", axe))
+
+
+def dossier(q):
+    i, c, bilan = q["id"], CONTENU[q["id"]], []
+    axe = lire_axe(c)
     L = [f"THÈME {i} : {q['question']}", "", "CADRE DE RÉFÉRENCE (niveau 0, droit en vigueur) : " + (c.get("cadre") or CADRE[i]),
          "", "AXE : " + axe]
     if c.get("hors_champ"):
