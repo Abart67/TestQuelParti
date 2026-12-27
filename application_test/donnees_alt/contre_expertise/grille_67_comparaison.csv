@@ -1,0 +1,872 @@
+n_grille_67,sous_indicateur,question_alt,parti,lettre_grille_67,base_grille_67,source_grille_67,lettre_alt,comparaison
+1.1,Patrimoine & Fortune,Q1.1,LO,A,Documentée,,A,même lettre
+1.1,Patrimoine & Fortune,Q1.1,LFI,A,Documentée,,A,même lettre
+1.1,Patrimoine & Fortune,Q1.1,PCF,A,Documentée,,A,même lettre
+1.1,Patrimoine & Fortune,Q1.1,ECO,A,Documentée,P457,A,même lettre
+1.1,Patrimoine & Fortune,Q1.1,PP,B,Documentée,P2062,B,même lettre
+1.1,Patrimoine & Fortune,Q1.1,LFH,B,Documentée,P1700,B,même lettre
+1.1,Patrimoine & Fortune,Q1.1,REN,C,Documentée,,C,même lettre
+1.1,Patrimoine & Fortune,Q1.1,HOR,C,Documentée,P2135,C,même lettre
+1.1,Patrimoine & Fortune,Q1.1,LR,C,Documentée,P2139 ; P2135 ; P1403,C,même lettre
+1.1,Patrimoine & Fortune,Q1.1,NE,D,Documentée,P2149,D,même lettre
+1.1,Patrimoine & Fortune,Q1.1,DLF,C,Documentée,P78 ; P2150 ; P1390,C,même lettre
+1.1,Patrimoine & Fortune,Q1.1,RN,C,Documentée,P1654 ; P1405,B,côté opposé
+1.1,Patrimoine & Fortune,Q1.1,REC,D,Documentée,P107,D,même lettre
+1.2,Entreprises & Capital,Q1.2,LO,A,Documentée,,A,même lettre
+1.2,Entreprises & Capital,Q1.2,LFI,A,Documentée,,A,même lettre
+1.2,Entreprises & Capital,Q1.2,PCF,A,Documentée,,A,même lettre
+1.2,Entreprises & Capital,Q1.2,ECO,A,Documentée,,A,même lettre
+1.2,Entreprises & Capital,Q1.2,PP,B,Documentée,,B,même lettre
+1.2,Entreprises & Capital,Q1.2,LFH,C,Documentée,,B,côté opposé
+1.2,Entreprises & Capital,Q1.2,REN,C,Documentée,,C,même lettre
+1.2,Entreprises & Capital,Q1.2,HOR,C,Documentée,P2018,C,même lettre
+1.2,Entreprises & Capital,Q1.2,LR,C,Documentée,P2190,D,même côté
+1.2,Entreprises & Capital,Q1.2,NE,D,Documentée,P2159 ; P2013,D,même lettre
+1.2,Entreprises & Capital,Q1.2,DLF,C,Documentée,,C,même lettre
+1.2,Entreprises & Capital,Q1.2,RN,C,Documentée,P1654,C,même lettre
+1.2,Entreprises & Capital,Q1.2,REC,D,Documentée,,D,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,LO,A,Documentée,,A,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,LFI,A,Documentée,,A,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,PCF,A,Documentée,,A,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,ECO,B,Documentée,,A,même côté
+1.3,Impôt sur le revenu (IR),Q1.3,PP,B,Documentée,,B,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,LFH,B,Déduite,P1700 ; P1404,B,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,REN,C,Documentée,,C,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,HOR,C,Documentée,,C,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,LR,C,Documentée,P2167 ; P2190,C,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,NE,D,Documentée,P2159,D,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,DLF,C,Documentée,,C,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,RN,C,Documentée,P1654,C,même lettre
+1.3,Impôt sur le revenu (IR),Q1.3,REC,D,Documentée,P2024 ; P2170,D,même lettre
+1.4,TVA & Fiscalité indirecte,aucun équivalent,LO,A,Documentée,,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,LFI,A,Documentée,,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,PCF,A,Documentée,,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,ECO,B,Documentée,,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,PP,B,Documentée,,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,LFH,C,Documentée,https://aucrible2027.com/candidat/dominique-de-villepin/idees/,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,REN,C,Documentée,P2136 ; P2019,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,HOR,C,Documentée,P2018,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,LR,C,Documentée,P2020,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,NE,D,Documentée,P1811 ; P2023,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,DLF,A,Documentée,P1390,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,RN,A,Documentée,P1654 ; P2002,,
+1.4,TVA & Fiscalité indirecte,aucun équivalent,REC,A,Documentée,P2024,,
+2.1,Âge légal de départ,Q2.1,LO,A,Documentée,,A,même lettre
+2.1,Âge légal de départ,Q2.1,LFI,A,Documentée,,A,même lettre
+2.1,Âge légal de départ,Q2.1,PCF,A,Documentée,,A,même lettre
+2.1,Âge légal de départ,Q2.1,ECO,B,Documentée,,B,même lettre
+2.1,Âge légal de départ,Q2.1,PP,B,Documentée,,B,même lettre
+2.1,Âge légal de départ,Q2.1,LFH,B,Documentée,P43,C,côté opposé
+2.1,Âge légal de départ,Q2.1,REN,C,Documentée,P68,C,même lettre
+2.1,Âge légal de départ,Q2.1,HOR,D,Documentée,P2040,D,même lettre
+2.1,Âge légal de départ,Q2.1,LR,D,Documentée,P1536,D,même lettre
+2.1,Âge légal de départ,Q2.1,NE,D,Documentée,,D,même lettre
+2.1,Âge légal de départ,Q2.1,DLF,B,Documentée,P2026,B,même lettre
+2.1,Âge légal de départ,Q2.1,RN,B,Documentée,P2041,B,même lettre
+2.1,Âge légal de départ,Q2.1,REC,D,Documentée,P39,D,même lettre
+2.2,Durée de cotisation,aucun équivalent,LO,A,Documentée,,,
+2.2,Durée de cotisation,aucun équivalent,LFI,A,Documentée,,,
+2.2,Durée de cotisation,aucun équivalent,PCF,A,Documentée,,,
+2.2,Durée de cotisation,aucun équivalent,ECO,B,Déduite,,,
+2.2,Durée de cotisation,aucun équivalent,PP,B,Déduite,,,
+2.2,Durée de cotisation,aucun équivalent,LFH,C,Déduite,,,
+2.2,Durée de cotisation,aucun équivalent,REN,C,Déduite,,,
+2.2,Durée de cotisation,aucun équivalent,HOR,D,Documentée,P2040,,
+2.2,Durée de cotisation,aucun équivalent,LR,C,Déduite,P1536,,
+2.2,Durée de cotisation,aucun équivalent,NE,D,Documentée,,,
+2.2,Durée de cotisation,aucun équivalent,DLF,C,Documentée,,,
+2.2,Durée de cotisation,aucun équivalent,RN,B,Documentée,P2041,,
+2.2,Durée de cotisation,aucun équivalent,REC,C,Déduite,,,
+2.3,Financement du système,Q2.2,LO,A,Documentée,,A,même lettre
+2.3,Financement du système,Q2.2,LFI,A,Documentée,,A,même lettre
+2.3,Financement du système,Q2.2,PCF,A,Documentée,,A,même lettre
+2.3,Financement du système,Q2.2,ECO,A,Documentée,,A,même lettre
+2.3,Financement du système,Q2.2,PP,B,Documentée,,A,même côté
+2.3,Financement du système,Q2.2,LFH,D,Documentée,https://aucrible2027.com/candidat/dominique-de-villepin/idees/,B,côté opposé
+2.3,Financement du système,Q2.2,REN,D,Documentée,,C,même côté
+2.3,Financement du système,Q2.2,HOR,D,Documentée,,C,même côté
+2.3,Financement du système,Q2.2,LR,D,Documentée,,C,même côté
+2.3,Financement du système,Q2.2,NE,D,Documentée,,D,même lettre
+2.3,Financement du système,Q2.2,DLF,C,Déduite,P1390,B,côté opposé
+2.3,Financement du système,Q2.2,RN,D,Documentée,P2041,C,même côté
+2.3,Financement du système,Q2.2,REC,D,Documentée,P37 ; P38,D,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,LO,A,Documentée,,A,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,LFI,A,Documentée,,A,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,PCF,A,Documentée,P2048,A,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,ECO,B,Documentée,,B,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,PP,B,Documentée,P2055,B,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,LFH,B,Documentée,P2053,C,côté opposé
+2.4,Calcul & Niveau des pensions,Q2.3,REN,D,Documentée,P2054,C,même côté
+2.4,Calcul & Niveau des pensions,Q2.3,HOR,C,Documentée,P2040 ; P2044,C,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,LR,B,Documentée,P2046 ; P2047,C,côté opposé
+2.4,Calcul & Niveau des pensions,Q2.3,NE,D,Documentée,https://programmes-2027.fr/candidats/lisnard/,D,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,DLF,B,Documentée,,B,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,RN,B,Documentée,P2041,B,même lettre
+2.4,Calcul & Niveau des pensions,Q2.3,REC,C,Déduite,,D,même côté
+3.1,"Transports (rail, autoroutes)",Q3.1,LO,A,Documentée,,A,même lettre
+3.1,"Transports (rail, autoroutes)",Q3.1,LFI,A,Documentée,,A,même lettre
+3.1,"Transports (rail, autoroutes)",Q3.1,PCF,A,Documentée,,A,même lettre
+3.1,"Transports (rail, autoroutes)",Q3.1,ECO,A,Documentée,P457,A,même lettre
+3.1,"Transports (rail, autoroutes)",Q3.1,PP,B,Documentée,P1720,C,côté opposé
+3.1,"Transports (rail, autoroutes)",Q3.1,LFH,B,Documentée,P1721,B,même lettre
+3.1,"Transports (rail, autoroutes)",Q3.1,REN,C,Documentée,,C,même lettre
+3.1,"Transports (rail, autoroutes)",Q3.1,HOR,C,Documentée,,D,même côté
+3.1,"Transports (rail, autoroutes)",Q3.1,LR,C,Documentée,,C,même lettre
+3.1,"Transports (rail, autoroutes)",Q3.1,NE,C,Documentée,,D,même côté
+3.1,"Transports (rail, autoroutes)",Q3.1,DLF,A,Documentée,P1723,B,même côté
+3.1,"Transports (rail, autoroutes)",Q3.1,RN,A,Documentée,P1722 ; P1724,B,même côté
+3.1,"Transports (rail, autoroutes)",Q3.1,REC,C,Documentée,,C,même lettre
+3.2,Banques & Épargne,Q3.2,LO,A,Documentée,,A,même lettre
+3.2,Banques & Épargne,Q3.2,LFI,A,Documentée,,A,même lettre
+3.2,Banques & Épargne,Q3.2,PCF,A,Documentée,,A,même lettre
+3.2,Banques & Épargne,Q3.2,ECO,A,Documentée,,B,même côté
+3.2,Banques & Épargne,Q3.2,PP,B,Documentée,https://votons-2027.fr/candidats/glucksmann/programme/economie,B,même lettre
+3.2,Banques & Épargne,Q3.2,LFH,B,Documentée,P1721,B,même lettre
+3.2,Banques & Épargne,Q3.2,REN,C,Documentée,,D,même côté
+3.2,Banques & Épargne,Q3.2,HOR,C,Documentée,,D,même côté
+3.2,Banques & Épargne,Q3.2,LR,C,Documentée,,C,même lettre
+3.2,Banques & Épargne,Q3.2,NE,C,Documentée,,D,même côté
+3.2,Banques & Épargne,Q3.2,DLF,B,Documentée,P1390,C,côté opposé
+3.2,Banques & Épargne,Q3.2,RN,B,Documentée,P1722,C,côté opposé
+3.2,Banques & Épargne,Q3.2,REC,C,Documentée,,C,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,LO,A,Documentée,,A,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,LFI,A,Documentée,,A,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,PCF,A,Documentée,,A,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,ECO,B,Documentée,,B,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,PP,B,Documentée,,C,côté opposé
+3.3,Entreprises publiques & Énergie,Q3.3,LFH,B,Documentée,,C,côté opposé
+3.3,Entreprises publiques & Énergie,Q3.3,REN,B,Documentée,,C,côté opposé
+3.3,Entreprises publiques & Énergie,Q3.3,HOR,C,Documentée,,C,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,LR,C,Documentée,,D,même côté
+3.3,Entreprises publiques & Énergie,Q3.3,NE,D,Documentée,P139,D,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,DLF,A,Documentée,P2033,B,même côté
+3.3,Entreprises publiques & Énergie,Q3.3,RN,B,Documentée,https://programmes-2027.fr/candidats/le-pen/ ; P1817,B,même lettre
+3.3,Entreprises publiques & Énergie,Q3.3,REC,D,Documentée,P1733 ; P1727,C,même côté
+3.4,Gestion des services publics,Q3.4,LO,A,Documentée,,A,même lettre
+3.4,Gestion des services publics,Q3.4,LFI,A,Documentée,,A,même lettre
+3.4,Gestion des services publics,Q3.4,PCF,A,Documentée,,A,même lettre
+3.4,Gestion des services publics,Q3.4,ECO,A,Documentée,,B,même côté
+3.4,Gestion des services publics,Q3.4,PP,B,Documentée,,B,même lettre
+3.4,Gestion des services publics,Q3.4,LFH,B,Documentée,,B,même lettre
+3.4,Gestion des services publics,Q3.4,REN,C,Documentée,,C,même lettre
+3.4,Gestion des services publics,Q3.4,HOR,C,Documentée,P17,D,même côté
+3.4,Gestion des services publics,Q3.4,LR,D,Documentée,P1499,D,même lettre
+3.4,Gestion des services publics,Q3.4,NE,D,Documentée,,D,même lettre
+3.4,Gestion des services publics,Q3.4,DLF,B,Documentée,P1390,B,même lettre
+3.4,Gestion des services publics,Q3.4,RN,C,Documentée,,C,même lettre
+3.4,Gestion des services publics,Q3.4,REC,D,Documentée,,D,même lettre
+4.1,Temps de travail,Q4.1,LO,A,Documentée,,A,même lettre
+4.1,Temps de travail,Q4.1,LFI,B,Documentée,P323,A,même côté
+4.1,Temps de travail,Q4.1,PCF,A,Documentée,P166,A,même lettre
+4.1,Temps de travail,Q4.1,ECO,B,Documentée,,B,même lettre
+4.1,Temps de travail,Q4.1,PP,B,Documentée,P2062,B,même lettre
+4.1,Temps de travail,Q4.1,LFH,C,Documentée,,B,côté opposé
+4.1,Temps de travail,Q4.1,REN,C,Documentée,P69,C,même lettre
+4.1,Temps de travail,Q4.1,HOR,D,Documentée,P2064,D,même lettre
+4.1,Temps de travail,Q4.1,LR,D,Documentée,P296 ; P1494,D,même lettre
+4.1,Temps de travail,Q4.1,NE,D,Documentée,P55,D,même lettre
+4.1,Temps de travail,Q4.1,DLF,C,Documentée,,C,même lettre
+4.1,Temps de travail,Q4.1,RN,C,Documentée,,C,même lettre
+4.1,Temps de travail,Q4.1,REC,C,Déduite,P262,C,même lettre
+4.2,Contrats & Licenciement,Q4.2,LO,A,Documentée,,A,même lettre
+4.2,Contrats & Licenciement,Q4.2,LFI,A,Documentée,,A,même lettre
+4.2,Contrats & Licenciement,Q4.2,PCF,A,Documentée,,A,même lettre
+4.2,Contrats & Licenciement,Q4.2,ECO,A,Documentée,,B,même côté
+4.2,Contrats & Licenciement,Q4.2,PP,B,Documentée,,B,même lettre
+4.2,Contrats & Licenciement,Q4.2,LFH,B,Documentée,,C,côté opposé
+4.2,Contrats & Licenciement,Q4.2,REN,C,Déduite,P2063,C,même lettre
+4.2,Contrats & Licenciement,Q4.2,HOR,C,Documentée,,C,même lettre
+4.2,Contrats & Licenciement,Q4.2,LR,D,Déduite,P75,D,même lettre
+4.2,Contrats & Licenciement,Q4.2,NE,D,Documentée,P2077,D,même lettre
+4.2,Contrats & Licenciement,Q4.2,DLF,C,Documentée,,C,même lettre
+4.2,Contrats & Licenciement,Q4.2,RN,C,Documentée,,C,même lettre
+4.2,Contrats & Licenciement,Q4.2,REC,C,Déduite,,C,même lettre
+4.3,Négociation collective,Q4.3,LO,A,Documentée,,A,même lettre
+4.3,Négociation collective,Q4.3,LFI,A,Documentée,,A,même lettre
+4.3,Négociation collective,Q4.3,PCF,A,Documentée,,A,même lettre
+4.3,Négociation collective,Q4.3,ECO,A,Documentée,,A,même lettre
+4.3,Négociation collective,Q4.3,PP,B,Documentée,P94,B,même lettre
+4.3,Négociation collective,Q4.3,LFH,B,Documentée,,B,même lettre
+4.3,Négociation collective,Q4.3,REN,C,Documentée,,D,même côté
+4.3,Négociation collective,Q4.3,HOR,C,Documentée,,C,même lettre
+4.3,Négociation collective,Q4.3,LR,D,Documentée,P1494,D,même lettre
+4.3,Négociation collective,Q4.3,NE,D,Documentée,,D,même lettre
+4.3,Négociation collective,Q4.3,DLF,A,Documentée,P2078 ; P2066,C,côté opposé
+4.3,Négociation collective,Q4.3,RN,B,Documentée,P2066 ; P90,C,côté opposé
+4.3,Négociation collective,Q4.3,REC,D,Déduite,,C,même côté
+4.4,Assurance chômage,Q4.4,LO,A,Documentée,,A,même lettre
+4.4,Assurance chômage,Q4.4,LFI,A,Documentée,,A,même lettre
+4.4,Assurance chômage,Q4.4,PCF,A,Documentée,,A,même lettre
+4.4,Assurance chômage,Q4.4,ECO,A,Documentée,,B,même côté
+4.4,Assurance chômage,Q4.4,PP,A,Documentée,P2062,B,même côté
+4.4,Assurance chômage,Q4.4,LFH,B,Documentée,,C,côté opposé
+4.4,Assurance chômage,Q4.4,REN,C,Documentée,https://programmes-2027.fr/candidats/attal/,D,même côté
+4.4,Assurance chômage,Q4.4,HOR,D,Documentée,P18,D,même lettre
+4.4,Assurance chômage,Q4.4,LR,D,Documentée,P1621,D,même lettre
+4.4,Assurance chômage,Q4.4,NE,D,Documentée,,D,même lettre
+4.4,Assurance chômage,Q4.4,DLF,B,Documentée,P2068,C,côté opposé
+4.4,Assurance chômage,Q4.4,RN,B,Documentée,P2065 ; P2070,B,même lettre
+4.4,Assurance chômage,Q4.4,REC,D,Documentée,P87 ; P86,D,même lettre
+5.1,Entrée & Séjour,Q5.1,LO,A,Documentée,,A,même lettre
+5.1,Entrée & Séjour,Q5.1,LFI,A,Documentée,,A,même lettre
+5.1,Entrée & Séjour,Q5.1,PCF,B,Documentée,,A,même côté
+5.1,Entrée & Séjour,Q5.1,ECO,A,Documentée,,A,même lettre
+5.1,Entrée & Séjour,Q5.1,PP,B,Documentée,,B,même lettre
+5.1,Entrée & Séjour,Q5.1,LFH,C,Documentée,P1765,B,côté opposé
+5.1,Entrée & Séjour,Q5.1,REN,C,Documentée,,C,même lettre
+5.1,Entrée & Séjour,Q5.1,HOR,C,Documentée,,C,même lettre
+5.1,Entrée & Séjour,Q5.1,LR,C,Documentée,,D,même côté
+5.1,Entrée & Séjour,Q5.1,NE,D,Documentée,,D,même lettre
+5.1,Entrée & Séjour,Q5.1,DLF,D,Documentée,P161,D,même lettre
+5.1,Entrée & Séjour,Q5.1,RN,D,Documentée,,D,même lettre
+5.1,Entrée & Séjour,Q5.1,REC,D,Documentée,,D,même lettre
+5.2,Nationalité,Q5.2,LO,A,Documentée,,A,même lettre
+5.2,Nationalité,Q5.2,LFI,A,Documentée,,A,même lettre
+5.2,Nationalité,Q5.2,PCF,B,Documentée,,B,même lettre
+5.2,Nationalité,Q5.2,ECO,A,Documentée,,A,même lettre
+5.2,Nationalité,Q5.2,PP,B,Documentée,,B,même lettre
+5.2,Nationalité,Q5.2,LFH,B,Documentée,,B,même lettre
+5.2,Nationalité,Q5.2,REN,B,Documentée,,B,même lettre
+5.2,Nationalité,Q5.2,HOR,C,Documentée,,C,même lettre
+5.2,Nationalité,Q5.2,LR,D,Documentée,P1644,D,même lettre
+5.2,Nationalité,Q5.2,NE,C,Documentée,,C,même lettre
+5.2,Nationalité,Q5.2,DLF,D,Documentée,P161,D,même lettre
+5.2,Nationalité,Q5.2,RN,D,Documentée,,D,même lettre
+5.2,Nationalité,Q5.2,REC,D,Documentée,,D,même lettre
+5.3,Égalité des droits sociaux,Q5.3,LO,A,Documentée,,A,même lettre
+5.3,Égalité des droits sociaux,Q5.3,LFI,A,Documentée,,A,même lettre
+5.3,Égalité des droits sociaux,Q5.3,PCF,A,Documentée,,A,même lettre
+5.3,Égalité des droits sociaux,Q5.3,ECO,A,Documentée,,A,même lettre
+5.3,Égalité des droits sociaux,Q5.3,PP,B,Documentée,,A,même côté
+5.3,Égalité des droits sociaux,Q5.3,LFH,B,Documentée,,B,même lettre
+5.3,Égalité des droits sociaux,Q5.3,REN,B,Documentée,,B,même lettre
+5.3,Égalité des droits sociaux,Q5.3,HOR,C,Documentée,,C,même lettre
+5.3,Égalité des droits sociaux,Q5.3,LR,C,Documentée,,C,même lettre
+5.3,Égalité des droits sociaux,Q5.3,NE,C,Documentée,,C,même lettre
+5.3,Égalité des droits sociaux,Q5.3,DLF,D,Documentée,P161,C,même côté
+5.3,Égalité des droits sociaux,Q5.3,RN,D,Documentée,,D,même lettre
+5.3,Égalité des droits sociaux,Q5.3,REC,D,Documentée,,D,même lettre
+5.4,Intégration & Laïcité,Q5.4,LO,B,Documentée,,B,même lettre
+5.4,Intégration & Laïcité,Q5.4,LFI,A,Documentée,,A,même lettre
+5.4,Intégration & Laïcité,Q5.4,PCF,B,Documentée,,B,même lettre
+5.4,Intégration & Laïcité,Q5.4,ECO,A,Documentée,,A,même lettre
+5.4,Intégration & Laïcité,Q5.4,PP,B,Documentée,,B,même lettre
+5.4,Intégration & Laïcité,Q5.4,LFH,B,Documentée,,B,même lettre
+5.4,Intégration & Laïcité,Q5.4,REN,C,Documentée,,C,même lettre
+5.4,Intégration & Laïcité,Q5.4,HOR,B,Documentée,P1869,B,même lettre
+5.4,Intégration & Laïcité,Q5.4,LR,C,Documentée,P1867 ; P1520,C,même lettre
+5.4,Intégration & Laïcité,Q5.4,NE,C,Documentée,,C,même lettre
+5.4,Intégration & Laïcité,Q5.4,DLF,D,Documentée,P161,C,même côté
+5.4,Intégration & Laïcité,Q5.4,RN,D,Documentée,,D,même lettre
+5.4,Intégration & Laïcité,Q5.4,REC,D,Documentée,,D,même lettre
+6.1,Héritage & Identité,Q6.1,LO,A,Documentée,,A,même lettre
+6.1,Héritage & Identité,Q6.1,LFI,A,Documentée,,A,même lettre
+6.1,Héritage & Identité,Q6.1,PCF,B,Documentée,,A,même côté
+6.1,Héritage & Identité,Q6.1,ECO,A,Documentée,,A,même lettre
+6.1,Héritage & Identité,Q6.1,PP,B,Documentée,,B,même lettre
+6.1,Héritage & Identité,Q6.1,LFH,B,Documentée,,B,même lettre
+6.1,Héritage & Identité,Q6.1,REN,C,Documentée,,C,même lettre
+6.1,Héritage & Identité,Q6.1,HOR,C,Documentée,,C,même lettre
+6.1,Héritage & Identité,Q6.1,LR,C,Documentée,,D,même côté
+6.1,Héritage & Identité,Q6.1,NE,C,Documentée,,D,même côté
+6.1,Héritage & Identité,Q6.1,DLF,D,Documentée,,D,même lettre
+6.1,Héritage & Identité,Q6.1,RN,D,Documentée,,D,même lettre
+6.1,Héritage & Identité,Q6.1,REC,D,Documentée,,D,même lettre
+6.2,Budget & Intermittence,Q6.2,LO,B,Documentée,,B,même lettre
+6.2,Budget & Intermittence,Q6.2,LFI,A,Documentée,,A,même lettre
+6.2,Budget & Intermittence,Q6.2,PCF,B,Documentée,,B,même lettre
+6.2,Budget & Intermittence,Q6.2,ECO,A,Documentée,P302,A,même lettre
+6.2,Budget & Intermittence,Q6.2,PP,B,Documentée,,B,même lettre
+6.2,Budget & Intermittence,Q6.2,LFH,B,Documentée,,B,même lettre
+6.2,Budget & Intermittence,Q6.2,REN,C,Documentée,,C,même lettre
+6.2,Budget & Intermittence,Q6.2,HOR,C,Documentée,,C,même lettre
+6.2,Budget & Intermittence,Q6.2,LR,C,Documentée,,D,même côté
+6.2,Budget & Intermittence,Q6.2,NE,C,Documentée,,D,même côté
+6.2,Budget & Intermittence,Q6.2,DLF,C,Documentée,P327 ; P328,D,même côté
+6.2,Budget & Intermittence,Q6.2,RN,D,Documentée,P1817 ; P444,D,même lettre
+6.2,Budget & Intermittence,Q6.2,REC,D,Documentée,,D,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,LO,B,Documentée,,B,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,LFI,A,Documentée,,A,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,PCF,B,Documentée,,B,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,ECO,A,Documentée,,A,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,PP,B,Documentée,,B,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,LFH,B,Documentée,,B,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,REN,B,Documentée,,C,côté opposé
+6.3,Œuvres à thèmes critiques,Q6.3,HOR,C,Déduite,,C,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,LR,C,Documentée,,C,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,NE,D,Documentée,,D,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,DLF,D,Documentée,,D,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,RN,D,Documentée,,D,même lettre
+6.3,Œuvres à thèmes critiques,Q6.3,REC,D,Documentée,,D,même lettre
+6.4,Langue française,Q6.4,LO,B,Documentée,,A,même côté (sujet partiellement différent)
+6.4,Langue française,Q6.4,LFI,A,Documentée,,A,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,PCF,B,Documentée,,B,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,ECO,A,Documentée,,A,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,PP,B,Déduite,,B,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,LFH,B,Déduite,,B,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,REN,C,Documentée,,C,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,HOR,C,Documentée,,C,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,LR,C,Documentée,,D,même côté (sujet partiellement différent)
+6.4,Langue française,Q6.4,NE,C,Déduite,,D,même côté (sujet partiellement différent)
+6.4,Langue française,Q6.4,DLF,D,Documentée,,D,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,RN,D,Documentée,,D,même lettre (sujet partiellement différent)
+6.4,Langue française,Q6.4,REC,D,Documentée,,D,même lettre (sujet partiellement différent)
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,LO,B,Documentée,,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,LFI,B,Documentée,P323,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,PCF,B,Documentée,,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,ECO,B,Documentée,,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,PP,A,Documentée,P177,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,LFH,C,Déduite,,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,REN,A,Documentée,P518 ; P1915 ; P176,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,HOR,C,Documentée,P1775,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,LR,D,Documentée,P296 ; P170,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,NE,C,Documentée,P291 ; P190,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,DLF,D,Documentée,,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,RN,C,Documentée,P1800,,
+7.1,"Bioéthique (fin de vie, GPA)",aucun équivalent,REC,D,Documentée,,,
+7.2,LGBTQI+ & État civil,Q7.2,LO,A,Documentée,,A,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,LFI,A,Documentée,,A,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,PCF,A,Documentée,,A,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,ECO,A,Documentée,,A,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,PP,B,Documentée,,B,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,LFH,B,Déduite,,B,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,REN,B,Documentée,P1944,C,côté opposé
+7.2,LGBTQI+ & État civil,Q7.2,HOR,C,Documentée,,C,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,LR,D,Documentée,,D,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,NE,D,Documentée,,D,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,DLF,D,Documentée,,D,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,RN,D,Documentée,,D,même lettre
+7.2,LGBTQI+ & État civil,Q7.2,REC,D,Documentée,,D,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,LO,A,Documentée,,A,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,LFI,A,Documentée,,A,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,PCF,A,Documentée,,A,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,ECO,A,Documentée,,A,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,PP,A,Documentée,https://programmes-2027.fr/candidats/glucksmann/,A,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,LFH,B,Documentée,,B,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,REN,B,Documentée,,B,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,HOR,B,Documentée,P1775,B,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,LR,C,Documentée,P296 ; P1958,D,même côté
+7.3,"Femmes, IVG & Violences",Q7.3,NE,C,Documentée,,C,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,DLF,C,Documentée,,D,même côté
+7.3,"Femmes, IVG & Violences",Q7.3,RN,C,Documentée,,C,même lettre
+7.3,"Femmes, IVG & Violences",Q7.3,REC,D,Documentée,,D,même lettre
+7.4,Égalité & Politique familiale,aucun équivalent,LO,A,Déduite,,,
+7.4,Égalité & Politique familiale,aucun équivalent,LFI,A,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,PCF,A,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,ECO,A,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,PP,B,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,LFH,B,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,REN,B,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,HOR,C,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,LR,C,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,NE,C,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,DLF,C,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,RN,D,Documentée,,,
+7.4,Égalité & Politique familiale,aucun équivalent,REC,D,Documentée,,,
+8.1,Audiovisuel public,Q8.1,LO,A,Déduite,,A,même lettre
+8.1,Audiovisuel public,Q8.1,LFI,A,Documentée,,A,même lettre
+8.1,Audiovisuel public,Q8.1,PCF,A,Documentée,,A,même lettre
+8.1,Audiovisuel public,Q8.1,ECO,A,Documentée,,B,même côté
+8.1,Audiovisuel public,Q8.1,PP,B,Documentée,,B,même lettre
+8.1,Audiovisuel public,Q8.1,LFH,A,Documentée,P448,B,même côté
+8.1,Audiovisuel public,Q8.1,REN,C,Documentée,,C,même lettre
+8.1,Audiovisuel public,Q8.1,HOR,C,Documentée,,C,même lettre
+8.1,Audiovisuel public,Q8.1,LR,C,Documentée,,C,même lettre
+8.1,Audiovisuel public,Q8.1,NE,D,Documentée,P140,D,même lettre
+8.1,Audiovisuel public,Q8.1,DLF,C,Documentée,,C,même lettre
+8.1,Audiovisuel public,Q8.1,RN,D,Documentée,,D,même lettre
+8.1,Audiovisuel public,Q8.1,REC,D,Documentée,,D,même lettre
+8.2,Concentration des médias,Q8.2,LO,A,Documentée,,A,même lettre
+8.2,Concentration des médias,Q8.2,LFI,A,Documentée,,A,même lettre
+8.2,Concentration des médias,Q8.2,PCF,B,Documentée,P166,A,même côté
+8.2,Concentration des médias,Q8.2,ECO,B,Documentée,P457,B,même lettre
+8.2,Concentration des médias,Q8.2,PP,B,Documentée,,B,même lettre
+8.2,Concentration des médias,Q8.2,LFH,B,Documentée,P448,B,même lettre
+8.2,Concentration des médias,Q8.2,REN,C,Documentée,,C,même lettre
+8.2,Concentration des médias,Q8.2,HOR,C,Documentée,,C,même lettre
+8.2,Concentration des médias,Q8.2,LR,C,Documentée,,C,même lettre
+8.2,Concentration des médias,Q8.2,NE,C,Documentée,,D,même côté
+8.2,Concentration des médias,Q8.2,DLF,B,Documentée,P573,B,même lettre
+8.2,Concentration des médias,Q8.2,RN,C,Documentée,,C,même lettre
+8.2,Concentration des médias,Q8.2,REC,C,Documentée,,D,même côté
+8.3,Aides à la presse,Q8.3,LO,A,Déduite,,A,même lettre
+8.3,Aides à la presse,Q8.3,LFI,A,Documentée,,A,même lettre
+8.3,Aides à la presse,Q8.3,PCF,B,Documentée,,A,même côté
+8.3,Aides à la presse,Q8.3,ECO,B,Documentée,,B,même lettre
+8.3,Aides à la presse,Q8.3,PP,B,Documentée,,B,même lettre
+8.3,Aides à la presse,Q8.3,LFH,B,Documentée,,B,même lettre
+8.3,Aides à la presse,Q8.3,REN,C,Documentée,,C,même lettre
+8.3,Aides à la presse,Q8.3,HOR,C,Documentée,,C,même lettre
+8.3,Aides à la presse,Q8.3,LR,C,Documentée,,C,même lettre
+8.3,Aides à la presse,Q8.3,NE,D,Documentée,,D,même lettre
+8.3,Aides à la presse,Q8.3,DLF,C,Documentée,,C,même lettre
+8.3,Aides à la presse,Q8.3,RN,D,Documentée,P1817 ; P1971,D,même lettre
+8.3,Aides à la presse,Q8.3,REC,D,Documentée,,D,même lettre
+8.4,Régulation (Arcom & Réseaux),Q8.4,LO,A,Déduite,,A,même lettre (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,LFI,A,Documentée,,A,même lettre (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,PCF,A,Documentée,,A,même lettre (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,ECO,A,Documentée,,B,même côté (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,PP,B,Documentée,,B,même lettre (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,LFH,B,Documentée,,B,même lettre (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,REN,B,Documentée,,C,côté opposé (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,HOR,B,Documentée,,C,côté opposé (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,LR,C,Documentée,,D,même côté (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,NE,C,Documentée,,D,même côté (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,DLF,D,Documentée,,D,même lettre (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,RN,D,Documentée,,D,même lettre (sujet partiellement différent)
+8.4,Régulation (Arcom & Réseaux),Q8.4,REC,D,Documentée,,D,même lettre (sujet partiellement différent)
+9.1,Nucléaire,Q9.1,LO,C,Déduite,,A,côté opposé
+9.1,Nucléaire,Q9.1,LFI,A,Documentée,,A,même lettre
+9.1,Nucléaire,Q9.1,PCF,C,Documentée,P166,D,même côté
+9.1,Nucléaire,Q9.1,ECO,A,Documentée,,A,même lettre
+9.1,Nucléaire,Q9.1,PP,C,Documentée,,B,côté opposé
+9.1,Nucléaire,Q9.1,LFH,C,Documentée,,B,côté opposé
+9.1,Nucléaire,Q9.1,REN,C,Documentée,,C,même lettre
+9.1,Nucléaire,Q9.1,HOR,C,Documentée,P1146,C,même lettre
+9.1,Nucléaire,Q9.1,LR,C,Documentée,,C,même lettre
+9.1,Nucléaire,Q9.1,NE,C,Documentée,,C,même lettre
+9.1,Nucléaire,Q9.1,DLF,C,Documentée,P1149,D,même côté
+9.1,Nucléaire,Q9.1,RN,D,Documentée,,D,même lettre
+9.1,Nucléaire,Q9.1,REC,C,Documentée,P1150,C,même lettre
+9.2,Énergies renouvelables,Q9.2,LO,B,Déduite,,A,même côté
+9.2,Énergies renouvelables,Q9.2,LFI,A,Documentée,,A,même lettre
+9.2,Énergies renouvelables,Q9.2,PCF,B,Documentée,,B,même lettre
+9.2,Énergies renouvelables,Q9.2,ECO,A,Documentée,,A,même lettre
+9.2,Énergies renouvelables,Q9.2,PP,B,Documentée,,B,même lettre
+9.2,Énergies renouvelables,Q9.2,LFH,B,Documentée,,B,même lettre
+9.2,Énergies renouvelables,Q9.2,REN,B,Documentée,,B,même lettre
+9.2,Énergies renouvelables,Q9.2,HOR,C,Documentée,,C,même lettre
+9.2,Énergies renouvelables,Q9.2,LR,D,Documentée,https://programmes-2027.fr/candidats/retailleau/,C,même côté
+9.2,Énergies renouvelables,Q9.2,NE,D,Documentée,P1143 ; https://aucrible2027.com/candidat/david-lisnard/idees/,C,même côté
+9.2,Énergies renouvelables,Q9.2,DLF,D,Documentée,P1149,D,même lettre
+9.2,Énergies renouvelables,Q9.2,RN,D,Documentée,P1417,D,même lettre
+9.2,Énergies renouvelables,Q9.2,REC,D,Documentée,,D,même lettre
+9.3,Sobriété énergétique,Q9.3,LO,B,Déduite,,A,même côté
+9.3,Sobriété énergétique,Q9.3,LFI,A,Documentée,,A,même lettre
+9.3,Sobriété énergétique,Q9.3,PCF,C,Documentée,,C,même lettre
+9.3,Sobriété énergétique,Q9.3,ECO,A,Documentée,,A,même lettre
+9.3,Sobriété énergétique,Q9.3,PP,B,Documentée,,B,même lettre
+9.3,Sobriété énergétique,Q9.3,LFH,B,Documentée,,B,même lettre
+9.3,Sobriété énergétique,Q9.3,REN,C,Documentée,,B,côté opposé
+9.3,Sobriété énergétique,Q9.3,HOR,C,Documentée,,C,même lettre
+9.3,Sobriété énergétique,Q9.3,LR,C,Documentée,,C,même lettre
+9.3,Sobriété énergétique,Q9.3,NE,C,Documentée,,D,même côté
+9.3,Sobriété énergétique,Q9.3,DLF,C,Documentée,,D,même côté
+9.3,Sobriété énergétique,Q9.3,RN,D,Documentée,,C,même côté
+9.3,Sobriété énergétique,Q9.3,REC,D,Documentée,,D,même lettre
+9.4,Énergies fossiles,Q9.4,LO,B,Déduite,,A,même côté
+9.4,Énergies fossiles,Q9.4,LFI,A,Documentée,,A,même lettre
+9.4,Énergies fossiles,Q9.4,PCF,B,Documentée,,B,même lettre
+9.4,Énergies fossiles,Q9.4,ECO,A,Documentée,,A,même lettre
+9.4,Énergies fossiles,Q9.4,PP,B,Documentée,,B,même lettre
+9.4,Énergies fossiles,Q9.4,LFH,B,Documentée,,B,même lettre
+9.4,Énergies fossiles,Q9.4,REN,B,Documentée,,B,même lettre
+9.4,Énergies fossiles,Q9.4,HOR,B,Documentée,,C,côté opposé
+9.4,Énergies fossiles,Q9.4,LR,C,Documentée,,C,même lettre
+9.4,Énergies fossiles,Q9.4,NE,C,Documentée,,C,même lettre
+9.4,Énergies fossiles,Q9.4,DLF,D,Documentée,,D,même lettre
+9.4,Énergies fossiles,Q9.4,RN,D,Documentée,,D,même lettre
+9.4,Énergies fossiles,Q9.4,REC,D,Documentée,,D,même lettre
+10.1,Planification écologique,Q10.1,LO,A,Déduite,,A,même lettre
+10.1,Planification écologique,Q10.1,LFI,A,Documentée,,A,même lettre
+10.1,Planification écologique,Q10.1,PCF,B,Documentée,,B,même lettre
+10.1,Planification écologique,Q10.1,ECO,A,Documentée,,A,même lettre
+10.1,Planification écologique,Q10.1,PP,B,Documentée,,B,même lettre
+10.1,Planification écologique,Q10.1,LFH,B,Documentée,,B,même lettre
+10.1,Planification écologique,Q10.1,REN,C,Documentée,,B,côté opposé
+10.1,Planification écologique,Q10.1,HOR,C,Documentée,,C,même lettre
+10.1,Planification écologique,Q10.1,LR,C,Documentée,,D,même côté
+10.1,Planification écologique,Q10.1,NE,D,Documentée,,C,même côté
+10.1,Planification écologique,Q10.1,DLF,C,Documentée,,C,même lettre
+10.1,Planification écologique,Q10.1,RN,D,Documentée,,D,même lettre
+10.1,Planification écologique,Q10.1,REC,D,Documentée,,D,même lettre
+10.2,Normes environnementales,Q10.2,LO,B,Déduite,,A,même côté (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,LFI,A,Documentée,,A,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,PCF,B,Documentée,,B,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,ECO,A,Documentée,,A,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,PP,B,Documentée,,B,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,LFH,B,Documentée,,B,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,REN,C,Documentée,,C,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,HOR,C,Documentée,,C,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,LR,D,Documentée,,D,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,NE,D,Documentée,,D,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,DLF,D,Documentée,,C,même côté (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,RN,D,Documentée,,D,même lettre (sujet partiellement différent)
+10.2,Normes environnementales,Q10.2,REC,D,Documentée,,D,même lettre (sujet partiellement différent)
+10.3,Modes de vie & Mobilité,Q10.3,LO,B,Déduite,,A,même côté
+10.3,Modes de vie & Mobilité,Q10.3,LFI,A,Documentée,,A,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,PCF,B,Documentée,,C,côté opposé
+10.3,Modes de vie & Mobilité,Q10.3,ECO,A,Documentée,,A,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,PP,B,Documentée,,A,même côté
+10.3,Modes de vie & Mobilité,Q10.3,LFH,B,Documentée,P1764,B,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,REN,B,Documentée,,B,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,HOR,C,Documentée,,C,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,LR,D,Documentée,,D,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,NE,D,Documentée,,C,même côté
+10.3,Modes de vie & Mobilité,Q10.3,DLF,D,Documentée,,D,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,RN,D,Documentée,,D,même lettre
+10.3,Modes de vie & Mobilité,Q10.3,REC,D,Documentée,,D,même lettre
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,LO,A,Documentée,,A,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,LFI,A,Documentée,,A,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,PCF,A,Documentée,,A,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,ECO,A,Documentée,,A,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,PP,B,Documentée,,B,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,LFH,B,Documentée,,B,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,REN,C,Documentée,,C,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,HOR,C,Documentée,,C,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,LR,C,Documentée,,D,même côté (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,NE,C,Documentée,,D,même côté (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,DLF,D,Documentée,,C,même côté (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,RN,D,Documentée,,D,même lettre (sujet partiellement différent)
+10.4,Arbitrage Climat / Pouvoir d'achat & Financement,Q10.5,REC,D,Documentée,,D,même lettre (sujet partiellement différent)
+11.1,Réponse pénale,Q11.1,LO,A,Déduite,,A,même lettre
+11.1,Réponse pénale,Q11.1,LFI,A,Documentée,,A,même lettre
+11.1,Réponse pénale,Q11.1,PCF,B,Documentée,,B,même lettre
+11.1,Réponse pénale,Q11.1,ECO,A,Documentée,,A,même lettre
+11.1,Réponse pénale,Q11.1,PP,B,Documentée,,B,même lettre
+11.1,Réponse pénale,Q11.1,LFH,B,Documentée,,C,côté opposé
+11.1,Réponse pénale,Q11.1,REN,C,Documentée,,C,même lettre
+11.1,Réponse pénale,Q11.1,HOR,C,Documentée,,D,même côté
+11.1,Réponse pénale,Q11.1,LR,D,Documentée,,D,même lettre
+11.1,Réponse pénale,Q11.1,NE,C,Documentée,,D,même côté
+11.1,Réponse pénale,Q11.1,DLF,D,Documentée,,D,même lettre
+11.1,Réponse pénale,Q11.1,RN,D,Documentée,,D,même lettre
+11.1,Réponse pénale,Q11.1,REC,D,Déduite,,D,même lettre
+11.2,Sévérité des peines,Q11.2,LO,A,Déduite,,A,même lettre
+11.2,Sévérité des peines,Q11.2,LFI,A,Documentée,,A,même lettre
+11.2,Sévérité des peines,Q11.2,PCF,B,Documentée,,B,même lettre
+11.2,Sévérité des peines,Q11.2,ECO,B,Documentée,,B,même lettre
+11.2,Sévérité des peines,Q11.2,PP,B,Documentée,,B,même lettre
+11.2,Sévérité des peines,Q11.2,LFH,B,Documentée,,B,même lettre
+11.2,Sévérité des peines,Q11.2,REN,C,Documentée,,C,même lettre
+11.2,Sévérité des peines,Q11.2,HOR,D,Documentée,P920,C,même côté
+11.2,Sévérité des peines,Q11.2,LR,D,Documentée,,D,même lettre
+11.2,Sévérité des peines,Q11.2,NE,D,Documentée,,D,même lettre
+11.2,Sévérité des peines,Q11.2,DLF,D,Documentée,,D,même lettre
+11.2,Sévérité des peines,Q11.2,RN,D,Documentée,,D,même lettre
+11.2,Sévérité des peines,Q11.2,REC,D,Documentée,,D,même lettre
+11.3,Exécution des peines,Q11.3,LO,A,Déduite,,A,même lettre
+11.3,Exécution des peines,Q11.3,LFI,A,Documentée,,A,même lettre
+11.3,Exécution des peines,Q11.3,PCF,B,Documentée,,B,même lettre
+11.3,Exécution des peines,Q11.3,ECO,A,Documentée,,A,même lettre
+11.3,Exécution des peines,Q11.3,PP,B,Déduite,,B,même lettre
+11.3,Exécution des peines,Q11.3,LFH,C,Documentée,P864,C,même lettre
+11.3,Exécution des peines,Q11.3,REN,C,Documentée,,D,même côté
+11.3,Exécution des peines,Q11.3,HOR,C,Documentée,P920 ; P928,D,même côté
+11.3,Exécution des peines,Q11.3,LR,C,Documentée,P972,D,même côté
+11.3,Exécution des peines,Q11.3,NE,D,Documentée,P857,C,même côté
+11.3,Exécution des peines,Q11.3,DLF,C,Documentée,https://votons-2027.fr/candidats/dupont-aignan/programme/securite,C,même lettre
+11.3,Exécution des peines,Q11.3,RN,C,Documentée,P1011 ; P1010,D,même côté
+11.3,Exécution des peines,Q11.3,REC,D,Documentée,P938,D,même lettre
+11.4,Politique carcérale & Mineurs,Q11.4,LO,A,Déduite,,A,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,LFI,A,Documentée,,A,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,PCF,B,Documentée,,B,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,ECO,A,Documentée,,A,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,PP,B,Documentée,,B,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,LFH,C,Documentée,,B,côté opposé (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,REN,C,Documentée,,C,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,HOR,C,Documentée,,C,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,LR,D,Documentée,,D,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,NE,D,Documentée,,C,même côté (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,DLF,D,Documentée,,D,même lettre (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,RN,D,Documentée,,C,même côté (sujet partiellement différent)
+11.4,Politique carcérale & Mineurs,Q11.4,REC,D,Documentée,,D,même lettre (sujet partiellement différent)
+12.1,Doctrine & Moyens,Q12.1,LO,A,Documentée,,A,même lettre
+12.1,Doctrine & Moyens,Q12.1,LFI,A,Documentée,,A,même lettre
+12.1,Doctrine & Moyens,Q12.1,PCF,B,Documentée,,B,même lettre
+12.1,Doctrine & Moyens,Q12.1,ECO,A,Documentée,,A,même lettre
+12.1,Doctrine & Moyens,Q12.1,PP,B,Documentée,,B,même lettre
+12.1,Doctrine & Moyens,Q12.1,LFH,B,Documentée,,B,même lettre
+12.1,Doctrine & Moyens,Q12.1,REN,C,Documentée,,C,même lettre
+12.1,Doctrine & Moyens,Q12.1,HOR,C,Documentée,,C,même lettre
+12.1,Doctrine & Moyens,Q12.1,LR,D,Documentée,,D,même lettre
+12.1,Doctrine & Moyens,Q12.1,NE,C,Documentée,,D,même côté
+12.1,Doctrine & Moyens,Q12.1,DLF,D,Documentée,,D,même lettre
+12.1,Doctrine & Moyens,Q12.1,RN,D,Documentée,,D,même lettre
+12.1,Doctrine & Moyens,Q12.1,REC,D,Documentée,,D,même lettre
+12.2,Force & Armement,Q12.2,LO,A,Déduite,,A,même lettre
+12.2,Force & Armement,Q12.2,LFI,A,Documentée,,A,même lettre
+12.2,Force & Armement,Q12.2,PCF,B,Documentée,,B,même lettre
+12.2,Force & Armement,Q12.2,ECO,A,Documentée,,A,même lettre
+12.2,Force & Armement,Q12.2,PP,B,Documentée,,B,même lettre
+12.2,Force & Armement,Q12.2,LFH,B,Documentée,,B,même lettre
+12.2,Force & Armement,Q12.2,REN,C,Documentée,P725 ; P591,C,même lettre
+12.2,Force & Armement,Q12.2,HOR,C,Documentée,P686 ; P612,C,même lettre
+12.2,Force & Armement,Q12.2,LR,D,Documentée,,D,même lettre
+12.2,Force & Armement,Q12.2,NE,C,Documentée,P605,C,même lettre
+12.2,Force & Armement,Q12.2,DLF,D,Documentée,,D,même lettre
+12.2,Force & Armement,Q12.2,RN,D,Documentée,,D,même lettre
+12.2,Force & Armement,Q12.2,REC,D,Documentée,,D,même lettre
+12.3,Surveillance & Libertés,Q12.3,LO,A,Déduite,,A,même lettre
+12.3,Surveillance & Libertés,Q12.3,LFI,A,Documentée,,A,même lettre
+12.3,Surveillance & Libertés,Q12.3,PCF,B,Documentée,,A,même côté
+12.3,Surveillance & Libertés,Q12.3,ECO,A,Documentée,,A,même lettre
+12.3,Surveillance & Libertés,Q12.3,PP,B,Documentée,,A,même côté
+12.3,Surveillance & Libertés,Q12.3,LFH,B,Documentée,,B,même lettre
+12.3,Surveillance & Libertés,Q12.3,REN,C,Documentée,,C,même lettre
+12.3,Surveillance & Libertés,Q12.3,HOR,C,Documentée,,D,même côté
+12.3,Surveillance & Libertés,Q12.3,LR,C,Documentée,,D,même côté
+12.3,Surveillance & Libertés,Q12.3,NE,C,Documentée,,D,même côté
+12.3,Surveillance & Libertés,Q12.3,DLF,B,Documentée,P567 ; P569,B,même lettre
+12.3,Surveillance & Libertés,Q12.3,RN,C,Documentée,,D,même côté
+12.3,Surveillance & Libertés,Q12.3,REC,C,Documentée,,C,même lettre
+13.1,Indépendance du parquet,Q13.1,LO,A,Déduite,,A,même lettre
+13.1,Indépendance du parquet,Q13.1,LFI,A,Documentée,,A,même lettre
+13.1,Indépendance du parquet,Q13.1,PCF,B,Documentée,,B,même lettre
+13.1,Indépendance du parquet,Q13.1,ECO,A,Documentée,,A,même lettre
+13.1,Indépendance du parquet,Q13.1,PP,B,Déduite,,B,même lettre
+13.1,Indépendance du parquet,Q13.1,LFH,A,Documentée,P1121,A,même lettre
+13.1,Indépendance du parquet,Q13.1,REN,C,Déduite,,C,même lettre
+13.1,Indépendance du parquet,Q13.1,HOR,D,Documentée,https://programmes-2027.fr/candidats/philippe/,D,même lettre
+13.1,Indépendance du parquet,Q13.1,LR,D,Déduite,,D,même lettre
+13.1,Indépendance du parquet,Q13.1,NE,C,Déduite,,C,même lettre
+13.1,Indépendance du parquet,Q13.1,DLF,C,Déduite,,C,même lettre
+13.1,Indépendance du parquet,Q13.1,RN,C,Déduite,,C,même lettre
+13.1,Indépendance du parquet,Q13.1,REC,D,Déduite,,D,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,LO,A,Déduite,,A,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,LFI,A,Documentée,,B,même côté
+13.2,Juges constitutionnels & européens,Q13.2,PCF,B,Documentée,,B,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,ECO,B,Documentée,,A,même côté
+13.2,Juges constitutionnels & européens,Q13.2,PP,B,Documentée,,B,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,LFH,B,Documentée,,A,même côté
+13.2,Juges constitutionnels & européens,Q13.2,REN,C,Documentée,,C,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,HOR,C,Documentée,,C,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,LR,D,Documentée,,D,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,NE,D,Documentée,,D,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,DLF,D,Documentée,,D,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,RN,D,Documentée,,D,même lettre
+13.2,Juges constitutionnels & européens,Q13.2,REC,D,Documentée,,D,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,LO,A,Déduite,,A,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,LFI,A,Documentée,,A,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,PCF,B,Documentée,,B,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,ECO,B,Documentée,,A,même côté
+13.3,Statut & Contrôle des juges,Q13.3,PP,B,Documentée,,B,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,LFH,B,Documentée,,B,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,REN,C,Documentée,,C,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,HOR,C,Documentée,,D,même côté
+13.3,Statut & Contrôle des juges,Q13.3,LR,C,Documentée,P1097,D,même côté
+13.3,Statut & Contrôle des juges,Q13.3,NE,C,Documentée,,C,même lettre
+13.3,Statut & Contrôle des juges,Q13.3,DLF,C,Documentée,,D,même côté
+13.3,Statut & Contrôle des juges,Q13.3,RN,C,Documentée,,D,même côté
+13.3,Statut & Contrôle des juges,Q13.3,REC,D,Déduite,,D,même lettre
+13.4,Pouvoirs d'exception & Institutions,Q13.4,LO,A,Déduite,,A,même lettre (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,LFI,A,Documentée,,A,même lettre (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,PCF,A,Documentée,,B,même côté (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,ECO,A,Documentée,,A,même lettre (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,PP,A,Documentée,,B,même côté (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,LFH,B,Documentée,,B,même lettre (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,REN,C,Documentée,,C,même lettre (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,HOR,C,Documentée,,D,même côté (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,LR,D,Documentée,,D,même lettre (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,NE,D,Documentée,,C,même côté (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,DLF,D,Documentée,,C,même côté (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,RN,D,Documentée,,C,même côté (sujet partiellement différent)
+13.4,Pouvoirs d'exception & Institutions,Q13.4,REC,D,Documentée,,D,même lettre (sujet partiellement différent)
+16.1,Autorité & Discipline,Q16.1,LO,A,Déduite,,A,même lettre
+16.1,Autorité & Discipline,Q16.1,LFI,A,Documentée,,A,même lettre
+16.1,Autorité & Discipline,Q16.1,PCF,B,Déduite,,B,même lettre
+16.1,Autorité & Discipline,Q16.1,ECO,A,Documentée,,A,même lettre
+16.1,Autorité & Discipline,Q16.1,PP,B,Documentée,,B,même lettre
+16.1,Autorité & Discipline,Q16.1,LFH,B,Documentée,,B,même lettre
+16.1,Autorité & Discipline,Q16.1,REN,C,Documentée,,C,même lettre
+16.1,Autorité & Discipline,Q16.1,HOR,C,Documentée,,C,même lettre
+16.1,Autorité & Discipline,Q16.1,LR,D,Documentée,,D,même lettre
+16.1,Autorité & Discipline,Q16.1,NE,C,Documentée,,C,même lettre
+16.1,Autorité & Discipline,Q16.1,DLF,D,Documentée,,D,même lettre
+16.1,Autorité & Discipline,Q16.1,RN,D,Documentée,,D,même lettre
+16.1,Autorité & Discipline,Q16.1,REC,D,Documentée,,D,même lettre
+16.2,Sélection & Orientation,Q16.2,LO,A,Documentée,,A,même lettre
+16.2,Sélection & Orientation,Q16.2,LFI,A,Documentée,,A,même lettre
+16.2,Sélection & Orientation,Q16.2,PCF,A,Documentée,,A,même lettre
+16.2,Sélection & Orientation,Q16.2,ECO,B,Documentée,,A,même côté
+16.2,Sélection & Orientation,Q16.2,PP,B,Documentée,P400,B,même lettre
+16.2,Sélection & Orientation,Q16.2,LFH,B,Documentée,,B,même lettre
+16.2,Sélection & Orientation,Q16.2,REN,C,Documentée,,C,même lettre
+16.2,Sélection & Orientation,Q16.2,HOR,C,Documentée,,C,même lettre
+16.2,Sélection & Orientation,Q16.2,LR,D,Documentée,P296,D,même lettre
+16.2,Sélection & Orientation,Q16.2,NE,D,Documentée,,D,même lettre
+16.2,Sélection & Orientation,Q16.2,DLF,D,Documentée,,D,même lettre
+16.2,Sélection & Orientation,Q16.2,RN,D,Documentée,,D,même lettre
+16.2,Sélection & Orientation,Q16.2,REC,D,Documentée,,D,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,LO,A,Déduite,,A,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,LFI,B,Documentée,,A,même côté
+16.3,Mixité & Enseignement privé,Q16.3,PCF,A,Documentée,,B,même côté
+16.3,Mixité & Enseignement privé,Q16.3,ECO,B,Documentée,P457,A,même côté
+16.3,Mixité & Enseignement privé,Q16.3,PP,B,Documentée,,B,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,LFH,B,Documentée,P446,B,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,REN,C,Documentée,,C,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,HOR,C,Documentée,,C,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,LR,C,Documentée,,D,même côté
+16.3,Mixité & Enseignement privé,Q16.3,NE,D,Documentée,https://programmes-2027.fr/candidats/lisnard/,D,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,DLF,C,Documentée,,C,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,RN,C,Documentée,,C,même lettre
+16.3,Mixité & Enseignement privé,Q16.3,REC,D,Documentée,https://programmes-2027.fr/candidats/zemmour/,D,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,LO,A,Déduite,,A,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,LFI,A,Documentée,,A,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,PCF,B,Documentée,,B,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,ECO,A,Documentée,,A,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,PP,B,Documentée,,B,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,LFH,B,Documentée,,B,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,REN,C,Documentée,,C,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,HOR,C,Documentée,,C,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,LR,D,Documentée,,D,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,NE,C,Documentée,,D,même côté
+16.4,Contenus & Fondamentaux,Q16.4,DLF,D,Documentée,,D,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,RN,D,Documentée,,D,même lettre
+16.4,Contenus & Fondamentaux,Q16.4,REC,D,Documentée,,D,même lettre
+14.1,Rapport à l'OTAN,Q14.1,LO,A,Déduite,,A,même lettre
+14.1,Rapport à l'OTAN,Q14.1,LFI,A,Documentée,P323 ; P1277,A,même lettre
+14.1,Rapport à l'OTAN,Q14.1,PCF,A,Documentée,P166,A,même lettre
+14.1,Rapport à l'OTAN,Q14.1,ECO,B,Documentée,P457 ; P1277,C,côté opposé
+14.1,Rapport à l'OTAN,Q14.1,PP,C,Documentée,,C,même lettre
+14.1,Rapport à l'OTAN,Q14.1,LFH,B,Documentée,P1236,C,côté opposé
+14.1,Rapport à l'OTAN,Q14.1,REN,C,Documentée,,D,même côté
+14.1,Rapport à l'OTAN,Q14.1,HOR,D,Documentée,P1232,D,même lettre
+14.1,Rapport à l'OTAN,Q14.1,LR,C,Documentée,,C,même lettre
+14.1,Rapport à l'OTAN,Q14.1,NE,C,Déduite,,D,même côté
+14.1,Rapport à l'OTAN,Q14.1,DLF,A,Documentée,,B,même côté
+14.1,Rapport à l'OTAN,Q14.1,RN,B,Documentée,P1381,B,même lettre
+14.1,Rapport à l'OTAN,Q14.1,REC,A,Documentée,,B,même côté
+14.2,Défense européenne,Q14.2,LO,A,Déduite,,A,même lettre
+14.2,Défense européenne,Q14.2,LFI,A,Documentée,,A,même lettre
+14.2,Défense européenne,Q14.2,PCF,A,Documentée,,A,même lettre
+14.2,Défense européenne,Q14.2,ECO,D,Documentée,,C,même côté
+14.2,Défense européenne,Q14.2,PP,D,Documentée,P1359,D,même lettre
+14.2,Défense européenne,Q14.2,LFH,C,Documentée,,C,même lettre
+14.2,Défense européenne,Q14.2,REN,D,Documentée,,D,même lettre
+14.2,Défense européenne,Q14.2,HOR,C,Documentée,,C,même lettre
+14.2,Défense européenne,Q14.2,LR,B,Documentée,P1385,B,même lettre
+14.2,Défense européenne,Q14.2,NE,B,Documentée,P1378,B,même lettre
+14.2,Défense européenne,Q14.2,DLF,A,Documentée,,A,même lettre
+14.2,Défense européenne,Q14.2,RN,B,Documentée,P1800 ; P1309,A,même côté
+14.2,Défense européenne,Q14.2,REC,A,Documentée,,A,même lettre
+14.3,Budget de l'armée,Q14.3,LO,A,Documentée,P1359,A,même lettre
+14.3,Budget de l'armée,Q14.3,LFI,A,Documentée,,B,même côté
+14.3,Budget de l'armée,Q14.3,PCF,A,Documentée,,A,même lettre
+14.3,Budget de l'armée,Q14.3,ECO,C,Documentée,,B,côté opposé
+14.3,Budget de l'armée,Q14.3,PP,D,Documentée,,C,même côté
+14.3,Budget de l'armée,Q14.3,LFH,C,Documentée,,C,même lettre
+14.3,Budget de l'armée,Q14.3,REN,D,Documentée,,D,même lettre
+14.3,Budget de l'armée,Q14.3,HOR,D,Documentée,https://programmes-2027.fr/candidats/philippe/,D,même lettre
+14.3,Budget de l'armée,Q14.3,LR,D,Documentée,P1387,D,même lettre
+14.3,Budget de l'armée,Q14.3,NE,D,Documentée,P291,D,même lettre
+14.3,Budget de l'armée,Q14.3,DLF,D,Documentée,P573,C,même côté
+14.3,Budget de l'armée,Q14.3,RN,C,Documentée,P1252,C,même lettre
+14.3,Budget de l'armée,Q14.3,REC,D,Documentée,,D,même lettre
+14.4,Guerre en Ukraine,Q14.4,LO,A,Documentée,,A,même lettre
+14.4,Guerre en Ukraine,Q14.4,LFI,B,Documentée,P323 ; P1344,B,même lettre
+14.4,Guerre en Ukraine,Q14.4,PCF,A,Documentée,P166,A,même lettre
+14.4,Guerre en Ukraine,Q14.4,ECO,D,Documentée,,D,même lettre
+14.4,Guerre en Ukraine,Q14.4,PP,D,Documentée,,D,même lettre
+14.4,Guerre en Ukraine,Q14.4,LFH,C,Documentée,,C,même lettre
+14.4,Guerre en Ukraine,Q14.4,REN,C,Documentée,,D,même côté
+14.4,Guerre en Ukraine,Q14.4,HOR,D,Documentée,,D,même lettre
+14.4,Guerre en Ukraine,Q14.4,LR,C,Documentée,,C,même lettre
+14.4,Guerre en Ukraine,Q14.4,NE,C,Documentée,,C,même lettre
+14.4,Guerre en Ukraine,Q14.4,DLF,A,Documentée,,A,même lettre
+14.4,Guerre en Ukraine,Q14.4,RN,B,Documentée,P1800 ; P1310,B,même lettre
+14.4,Guerre en Ukraine,Q14.4,REC,A,Documentée,,B,même côté
+15.1,Traités européens,Q15.1,LO,A,Déduite,P1743,B,même côté
+15.1,Traités européens,Q15.1,LFI,B,Documentée,,B,même lettre
+15.1,Traités européens,Q15.1,PCF,B,Documentée,,B,même lettre
+15.1,Traités européens,Q15.1,ECO,D,Documentée,,D,même lettre
+15.1,Traités européens,Q15.1,PP,D,Documentée,,D,même lettre
+15.1,Traités européens,Q15.1,LFH,C,Documentée,,C,même lettre
+15.1,Traités européens,Q15.1,REN,D,Documentée,,D,même lettre
+15.1,Traités européens,Q15.1,HOR,C,Documentée,,C,même lettre
+15.1,Traités européens,Q15.1,LR,C,Documentée,,B,côté opposé
+15.1,Traités européens,Q15.1,NE,B,Documentée,,B,même lettre
+15.1,Traités européens,Q15.1,DLF,A,Documentée,P1251,A,même lettre
+15.1,Traités européens,Q15.1,RN,B,Documentée,,A,même côté
+15.1,Traités européens,Q15.1,REC,B,Documentée,,A,même côté
+15.2,Primauté du droit,Q15.2,LO,B,Déduite,,B,même lettre
+15.2,Primauté du droit,Q15.2,LFI,B,Documentée,,B,même lettre
+15.2,Primauté du droit,Q15.2,PCF,B,Déduite,,B,même lettre
+15.2,Primauté du droit,Q15.2,ECO,C,Documentée,,C,même lettre
+15.2,Primauté du droit,Q15.2,PP,C,Documentée,,D,même côté
+15.2,Primauté du droit,Q15.2,LFH,C,Documentée,,C,même lettre
+15.2,Primauté du droit,Q15.2,REN,C,Documentée,,D,même côté
+15.2,Primauté du droit,Q15.2,HOR,C,Déduite,,C,même lettre
+15.2,Primauté du droit,Q15.2,LR,A,Documentée,,A,même lettre
+15.2,Primauté du droit,Q15.2,NE,A,Documentée,,B,même côté
+15.2,Primauté du droit,Q15.2,DLF,A,Documentée,,A,même lettre
+15.2,Primauté du droit,Q15.2,RN,A,Documentée,,A,même lettre
+15.2,Primauté du droit,Q15.2,REC,A,Documentée,,A,même lettre
+15.3,Mode de décision,Q15.3,LO,B,Déduite,,B,même lettre
+15.3,Mode de décision,Q15.3,LFI,C,Documentée,P1277 ; P1238,B,côté opposé
+15.3,Mode de décision,Q15.3,PCF,B,Déduite,,B,même lettre
+15.3,Mode de décision,Q15.3,ECO,D,Documentée,,D,même lettre
+15.3,Mode de décision,Q15.3,PP,D,Documentée,,D,même lettre
+15.3,Mode de décision,Q15.3,LFH,C,Déduite,,C,même lettre
+15.3,Mode de décision,Q15.3,REN,D,Documentée,,D,même lettre
+15.3,Mode de décision,Q15.3,HOR,C,Documentée,P1238 ; P1239,C,même lettre
+15.3,Mode de décision,Q15.3,LR,B,Documentée,,A,même côté
+15.3,Mode de décision,Q15.3,NE,B,Déduite,,B,même lettre
+15.3,Mode de décision,Q15.3,DLF,A,Documentée,,A,même lettre
+15.3,Mode de décision,Q15.3,RN,A,Documentée,,A,même lettre
+15.3,Mode de décision,Q15.3,REC,A,Documentée,,A,même lettre
+15.4,Budget européen,Q15.4,LO,B,Déduite,,B,même lettre
+15.4,Budget européen,Q15.4,LFI,B,Documentée,,B,même lettre
+15.4,Budget européen,Q15.4,PCF,B,Documentée,,B,même lettre
+15.4,Budget européen,Q15.4,ECO,D,Documentée,,D,même lettre
+15.4,Budget européen,Q15.4,PP,D,Documentée,,D,même lettre
+15.4,Budget européen,Q15.4,LFH,D,Documentée,,C,même côté
+15.4,Budget européen,Q15.4,REN,D,Documentée,,D,même lettre
+15.4,Budget européen,Q15.4,HOR,C,Déduite,,C,même lettre
+15.4,Budget européen,Q15.4,LR,A,Documentée,P1235,B,même côté
+15.4,Budget européen,Q15.4,NE,C,Déduite,,C,même lettre
+15.4,Budget européen,Q15.4,DLF,A,Documentée,,A,même lettre
+15.4,Budget européen,Q15.4,RN,A,Documentée,,A,même lettre
+15.4,Budget européen,Q15.4,REC,A,Documentée,P2024,B,même côté
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,LO,B,Déduite,,A,même côté
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,LFI,A,Documentée,,A,même lettre
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,PCF,A,Documentée,,A,même lettre
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,ECO,A,Documentée,,B,même côté
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,PP,B,Documentée,,B,même lettre
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,LFH,B,Documentée,,B,même lettre
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,REN,C,Documentée,,D,même côté
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,HOR,C,Documentée,,D,même côté
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,LR,B,Documentée,P1685,C,côté opposé
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,NE,C,Documentée,,C,même lettre
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,DLF,A,Documentée,P1434,A,même lettre
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,RN,B,Documentée,,B,même lettre
+17.1,"Accords en vigueur (CETA, etc.)",Q17.1,REC,B,Documentée,P1655,A,même côté
+17.2,Nouveaux accords (Mercosur),Q17.2,LO,B,Déduite,,A,même côté
+17.2,Nouveaux accords (Mercosur),Q17.2,LFI,A,Documentée,,A,même lettre
+17.2,Nouveaux accords (Mercosur),Q17.2,PCF,A,Documentée,,A,même lettre
+17.2,Nouveaux accords (Mercosur),Q17.2,ECO,B,Documentée,,B,même lettre
+17.2,Nouveaux accords (Mercosur),Q17.2,PP,B,Documentée,,B,même lettre
+17.2,Nouveaux accords (Mercosur),Q17.2,LFH,B,Documentée,,B,même lettre
+17.2,Nouveaux accords (Mercosur),Q17.2,REN,B,Documentée,,D,côté opposé
+17.2,Nouveaux accords (Mercosur),Q17.2,HOR,B,Documentée,,D,côté opposé
+17.2,Nouveaux accords (Mercosur),Q17.2,LR,B,Documentée,,C,côté opposé
+17.2,Nouveaux accords (Mercosur),Q17.2,NE,B,Documentée,,C,côté opposé
+17.2,Nouveaux accords (Mercosur),Q17.2,DLF,A,Documentée,,A,même lettre
+17.2,Nouveaux accords (Mercosur),Q17.2,RN,A,Documentée,P1657,A,même lettre
+17.2,Nouveaux accords (Mercosur),Q17.2,REC,A,Documentée,P1451,A,même lettre
+17.3,Barrières douanières,Q17.3,LO,D,Déduite,P1434 ; P1392,A,côté opposé
+17.3,Barrières douanières,Q17.3,LFI,A,Documentée,,A,même lettre
+17.3,Barrières douanières,Q17.3,PCF,A,Documentée,,B,même côté
+17.3,Barrières douanières,Q17.3,ECO,B,Documentée,,B,même lettre
+17.3,Barrières douanières,Q17.3,PP,B,Documentée,,B,même lettre
+17.3,Barrières douanières,Q17.3,LFH,B,Documentée,P1690 ; P1686,B,même lettre
+17.3,Barrières douanières,Q17.3,REN,B,Documentée,,D,côté opposé
+17.3,Barrières douanières,Q17.3,HOR,B,Documentée,,D,côté opposé
+17.3,Barrières douanières,Q17.3,LR,B,Documentée,,C,côté opposé
+17.3,Barrières douanières,Q17.3,NE,B,Documentée,,C,côté opposé
+17.3,Barrières douanières,Q17.3,DLF,A,Documentée,,A,même lettre
+17.3,Barrières douanières,Q17.3,RN,A,Documentée,,A,même lettre
+17.3,Barrières douanières,Q17.3,REC,A,Documentée,,A,même lettre
+17.4,Principe économique,Q17.4,LO,A,Déduite,P1392,A,même lettre
+17.4,Principe économique,Q17.4,LFI,A,Documentée,,A,même lettre
+17.4,Principe économique,Q17.4,PCF,A,Documentée,,A,même lettre
+17.4,Principe économique,Q17.4,ECO,A,Documentée,,B,même côté
+17.4,Principe économique,Q17.4,PP,B,Documentée,,B,même lettre
+17.4,Principe économique,Q17.4,LFH,B,Documentée,,C,côté opposé
+17.4,Principe économique,Q17.4,REN,B,Documentée,,D,côté opposé
+17.4,Principe économique,Q17.4,HOR,B,Documentée,,D,côté opposé
+17.4,Principe économique,Q17.4,LR,B,Documentée,,C,côté opposé
+17.4,Principe économique,Q17.4,NE,C,Documentée,P1454,D,même côté
+17.4,Principe économique,Q17.4,DLF,A,Documentée,,A,même lettre
+17.4,Principe économique,Q17.4,RN,A,Documentée,,A,même lettre
+17.4,Principe économique,Q17.4,REC,A,Documentée,,A,même lettre
