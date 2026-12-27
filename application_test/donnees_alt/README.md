@@ -9,7 +9,7 @@ un sous-thème ; le répondant reçoit 2 questions tirées au hasard par sous-th
   alerte. Généré par `scripts_alt/coder_echelle.py` à partir de `questions_v4.yaml` (Q1 à Q4) et de `questions_alt.txt`
   (Q5 à Q17) ; `--odt` écrit `../notice/classification_echelle.odt`. Les moyens sont convertis de l'ancienne note M,
   à relire, sauf ceux de `moyens_revus.csv`. Ne pas éditer à la main.
-- `moyens_revus.csv` : notes de moyens relues, avec leur motif ; elles remplacent la conversion (Q5 pour l'instant).
+- `moyens_revus.csv` : notes de moyens relues, avec leur motif ; elles remplacent la conversion (Q1 et Q5 pour l'instant).
 - `notes_indicateurs.csv` : anciennes notes M/O par question, indicateur et parti, avec poids, imputation
   (`imputee` = 1), ajustement d'arbitrage, clause R (`rev`), S de la question, modalité selon les
   seuils et modalité actuelle de `positions.csv`. Généré par `scripts_alt/extraire_notes.py`

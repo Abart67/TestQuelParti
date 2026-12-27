@@ -16,7 +16,7 @@ Q1:
     cadre: ["Impôt sur la fortune immobilière au-dessus de 1,3 million d'euros, avec des taux de 0,5 à 1,5 %. Il a remplacé en 2018 l'impôt sur toute la fortune. Toujours prévu dans le budget 2027.", "C", P2080;P2095]
     dimension: "Part de la fortune soumise à l'impôt : de toute la fortune à aucune."
     A: "Taxer toutes les grandes fortunes, y compris la valeur des entreprises possédées"
-    B: "Taxer davantage les grandes fortunes, mais pas la valeur des entreprises possédées"
+    B: "Demander plus aux grandes fortunes, mais en épargnant les entreprises possédées ou pour une durée limitée"
     C: "Garder un impôt sur une partie de la fortune seulement : l'immobilier ou les placements"
     D: "Supprimer tout impôt sur la fortune"
     partis:
@@ -24,14 +24,14 @@ Q1:
       LFI: [A, '', "Impôt sur la fortune renforcé et taxe Zucman (2 % au-delà de 100 millions d'euros)", P1185;P1184;P2057]
       PCF: [A, '', "Impôt sur la fortune « intégrant l'ensemble des biens professionnels »", P2060;P1395;P767]
       ECO: [A, '', "Impôt sur la fortune climatique et taxe Zucman", P457;P984;P1999]
-      PP: [B, '', "Contribution exceptionnelle des plus hauts patrimoines ; pas de retour à l'ancien impôt sur la fortune", P1396;P1400;P1761]
+      PP: [B, '', "Contribution levée une seule année au-delà de 100 millions d'euros ; soutient la taxe Zucman, assiette et taux ouverts ; pas de retour à l'ancien impôt sur la fortune", P1145;P402;P477;P1400]
       LFH: [B, '', "Rétablir l'impôt sur la fortune, sans les biens professionnels ; contre la taxe Zucman", P1699;P1700;P1405]
       REN: [C, '', "Contre le retour de l'ancien impôt et contre la suppression de l'impôt actuel sur l'immobilier", P2019;P1769;P2063]
       HOR: [C, '', "Défend la transformation de 2018 : « nous avons bien fait de le faire »", P2064;P1775]
-      LR: [D, '', "Supprimer tout impôt spécifique aux grandes fortunes, d'après un comparateur ; vote contre la taxe Zucman", P297;P1405;P1999]
+      LR: [C, imputée, "Aucune mesure publiée sur l'impôt actuel sur l'immobilier (24 novembre 2026) ; refuse toute extension de l'impôt sur la fortune", P2135;P2190;P2148;P1999]
       NE: [D, '', "Supprimer l'impôt sur la fortune immobilière", P617;P2013;P1825]
-      DLF: [C, à vérifier, "Garde l'impôt sur l'immobilier, sans la résidence principale ; l'impôt sur les très grandes fortunes a disparu du programme en décembre 2026", P1723;P271;P1390;P2026]
-      RN: [C, '', "Remplacer l'impôt sur l'immobilier par un impôt sur les placements financiers", P1800;P2065;P1999]
+      DLF: [C, '', "Garde l'impôt sur l'immobilier, sans la résidence principale ; l'impôt sur les très grandes fortunes a disparu du programme en décembre 2026", P1723;P271;P1390;P2026]
+      RN: [B, '', "Impôt sur tout le patrimoine, sauf la résidence principale et les biens professionnels, aux taux et seuils de l'ancien impôt sur la fortune", P2133;P2134;P2180]
       REC: [D, '', "Fin de l'impôt sur la fortune (tract du 24 novembre 2026)", P2032;R02]
     remarques:
     - "Les héritages formaient le même indicateur que la fortune. Une question ne peut porter que sur un sujet : ils sont laissés de côté. Une question « héritages » donnerait presque le même ordre (LFH B, REN et HOR C, LR, NE, DLF, RN et REC D)."
@@ -42,8 +42,8 @@ Q1:
     cadre: ["Impôt sur les bénéfices à 25 % (15 % sur une partie des bénéfices des petites entreprises). Impôt de production sur la valeur ajoutée (CVAE) de 0 à 0,28 %. Contribution exceptionnelle des grandes entreprises encore prévue en 2027.", "aucune : pas de réponse « ne rien changer »", P2081;P2082;P2095]
     dimension: "Niveau des impôts des entreprises : de la hausse à la forte baisse."
     A: "Les augmenter pour les grandes entreprises"
-    B: "Garder le même total, mais le répartir autrement entre les entreprises"
-    C: "Les baisser peu à peu, ou en échange d'une baisse des aides publiques"
+    B: "Faire payer plus certains grands groupes, sans hausse générale des impôts des entreprises"
+    C: "Les baisser peu à peu, ou en compensant la baisse par des économies ou d'autres recettes"
     D: "Les baisser fortement et rapidement pour toutes les entreprises"
     partis:
       LO: [A, '', "Augmenter les impôts des grandes entreprises, « prendre sur les profits »", P2030;P1743]
@@ -82,7 +82,7 @@ Q1:
       REN: [C, '', "Aucune hausse d'impôt pendant le mandat", P1769;P2063;P68]
       HOR: [C, '', "Aucun nouvel impôt pendant cinq ans ; exonération de trois ans après un premier enfant", P1777;P1405;P2064]
       LR: [C, '', "« Il n'y aura pas d'impôt nouveau » ; votes contre les hausses", R02;P2010;P2001]
-      NE: [D, à vérifier, "Baisser fortement les impôts des plus aisés, d'après un comparateur ; baisse de tous les prélèvements, sans barème publié", P1825;P2013;P234]
+      NE: [D, '', "Tranche à 30 % allégée, CSG entièrement déductible et quotient familial sans plafond ; pas de barème publié", P2159;P2013;P1825]
       DLF: [C, à vérifier, "« Le niveau actuel est correct » pour les plus aisés, baisse pour la classe moyenne, d'après un comparateur", P271;P1390]
       RN: [C, '', "Exonérer les actifs de moins de 30 ans, part fiscale complète dès le deuxième enfant ; aucune hausse", P1722;P2013;R02]
       REC: [D, à vérifier, "Baisser fortement les impôts des plus aisés, d'après un comparateur ; « baisser massivement les impôts »", P2032;P265;P1405]

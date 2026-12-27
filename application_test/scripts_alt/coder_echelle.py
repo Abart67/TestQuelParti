@@ -4,7 +4,7 @@ Position : la réponse A, B, C ou D du parti à la question de l'indicateur (que
 questions_alt.txt et positions_alt.csv pour Q5 à Q17). Moyens : convertis de l'ancienne note M (0 à 3), côté de la position :
 2 si rupture (M = 3) ou si M est le plus élevé de ce côté sur l'indicateur (M ≥ 1), 1 sinon. Conversion à relire.
 Les questions rangées sous « retirees » dans questions_v4.yaml (Q1.4 TVA) ne sont ni codées ni comptées.
-Les notes de moyens relues (moyens_revus.csv, Q5 pour l'instant) remplacent la conversion.
+Les notes de moyens relues (moyens_revus.csv, Q1 et Q5 pour l'instant) remplacent la conversion.
 Écrit donnees_alt/notes_echelle.csv et, avec --odt, notice/classification_echelle.odt. Ne touche pas à donnees/.
 Usage, depuis application_test/ : python3 scripts_alt/coder_echelle.py [--odt]
 """
@@ -111,7 +111,7 @@ Chaque indicateur est une question à quatre réponses. La réponse d'un parti e
 - **1** : statu quo conservateur, ou changement modéré s'il existe une position plus à droite.
 - **2** : rupture à droite avec le cadre actuel, ou position la plus à droite.
 
-Après chaque parti, entre parenthèses : sa **note de moyens**, sur la même échelle. Elle est relue pour l'immigration (Q5) ;
+Après chaque parti, entre parenthèses : sa **note de moyens**, sur la même échelle. Elle est relue pour la fiscalité (Q1) et l'immigration (Q5) ;
 ailleurs, elle est convertie automatiquement de l'ancienne note M et reste à relire. Pour la défense, l'Europe et le commerce, « à gauche » se lit « vers A » et « à droite » « vers D ».
 
 **?** : position à vérifier. **\\*** : position imputée. **R** : clause révolutionnaire. **≠** : côté opposé à l'ancienne note, à arbitrer.
