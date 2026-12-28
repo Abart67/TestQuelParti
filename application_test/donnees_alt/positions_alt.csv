@@ -439,7 +439,7 @@ Q9.3,Sobriété,HOR,C,1,0,0,0
 Q9.3,Sobriété,LR,C,1,0,0,0
 Q9.3,Sobriété,NE,D,2,0,0,0
 Q9.3,Sobriété,DLF,D,2,0,0,1
-Q9.3,Sobriété,RN,C,1,0,0,1
+Q9.3,Sobriété,RN,D,2,0,0,0
 Q9.3,Sobriété,REC,D,2,0,0,0
 Q9.4,Fossiles,LO,A,-2,1,1,0
 Q9.4,Fossiles,LFI,A,-2,0,0,0
@@ -618,7 +618,7 @@ Q12.3,Surveillance,PP,A,-2,0,0,0
 Q12.3,Surveillance,LFH,B,-1,0,0,0
 Q12.3,Surveillance,REN,C,1,0,0,0
 Q12.3,Surveillance,HOR,D,2,0,0,0
-Q12.3,Surveillance,LR,D,2,0,0,0
+Q12.3,Surveillance,LR,C,1,0,0,0
 Q12.3,Surveillance,NE,D,2,0,0,0
 Q12.3,Surveillance,DLF,B,-1,0,0,0
 Q12.3,Surveillance,RN,D,2,0,0,0
@@ -739,7 +739,7 @@ Q15.1,Traités,LR,B,-1,0,0,0
 Q15.1,Traités,NE,B,-1,0,0,0
 Q15.1,Traités,DLF,A,-2,0,0,0
 Q15.1,Traités,RN,A,-2,0,0,1
-Q15.1,Traités,REC,A,-2,0,0,1
+Q15.1,Traités,REC,B,-1,0,0,1
 Q15.2,Primauté,LO,B,-1,0,1,1
 Q15.2,Primauté,LFI,B,-1,0,0,0
 Q15.2,Primauté,PCF,B,-1,0,1,1
@@ -807,7 +807,7 @@ Q16.2,Sélection,RN,D,2,0,0,0
 Q16.2,Sélection,REC,D,2,0,0,0
 Q16.3,Mixité et privé,LO,A,-2,0,1,0
 Q16.3,Mixité et privé,LFI,A,-2,0,0,0
-Q16.3,Mixité et privé,PCF,B,-1,0,1,1
+Q16.3,Mixité et privé,PCF,A,-2,0,0,0
 Q16.3,Mixité et privé,ECO,A,-2,0,0,0
 Q16.3,Mixité et privé,PP,B,-1,0,0,0
 Q16.3,Mixité et privé,LFH,B,-1,0,0,0

@@ -108,7 +108,7 @@ Q3,3,Entreprises publiques,1.0,LFI,A,-2,-1,-1.5,,2,3,,convertie
 Q3,3,Entreprises publiques,1.0,PCF,A,-2,-2,-2,,3,3,,convertie
 Q3,3,Entreprises publiques,1.0,ECO,B,-1,-1,-1,,2,2,,convertie
 Q3,3,Entreprises publiques,1.0,PP,C,1,1,1,,0,1,côté opposé à l'ancienne note,convertie
-Q3,3,Entreprises publiques,1.0,LFH,C,1,1,1,à vérifier,1,1,côté opposé à l'ancienne note,convertie
+Q3,3,Entreprises publiques,1.0,LFH,B,-1,-1,-1,à vérifier,1,1,,convertie
 Q3,3,Entreprises publiques,1.0,REN,C,1,2,1.5,,2,-1,,convertie
 Q3,3,Entreprises publiques,1.0,HOR,C,1,2,1.5,à vérifier,2,-1,,convertie
 Q3,3,Entreprises publiques,1.0,LR,D,2,2,2,à vérifier,2,-1,,convertie
@@ -426,7 +426,7 @@ Q9,3,Sobriété,0.75,HOR,C,1,2,1.5,,1,0,,convertie
 Q9,3,Sobriété,0.75,LR,C,1,2,1.5,,1,-1,,convertie
 Q9,3,Sobriété,0.75,NE,D,2,2,2,,1,-1,,convertie
 Q9,3,Sobriété,0.75,DLF,D,2,2,2,à vérifier,1,0,,convertie
-Q9,3,Sobriété,0.75,RN,C,1,2,1.5,à vérifier,1,-1,,convertie
+Q9,3,Sobriété,0.75,RN,D,2,2,2,,1,-1,,convertie
 Q9,3,Sobriété,0.75,REC,D,2,2,2,,1,-2,,convertie
 Q9,4,Fossiles,0.75,LO,A,-2,-1,-1.5,"clause révolutionnaire, imputée",0,1,,convertie
 Q9,4,Fossiles,0.75,LFI,A,-2,-1,-1.5,,2,3,,convertie
@@ -605,7 +605,7 @@ Q12,3,Surveillance,0.75,PP,A,-2,-1,-1.5,,1,1,,convertie
 Q12,3,Surveillance,0.75,LFH,B,-1,-1,-1,,0,1,,convertie
 Q12,3,Surveillance,0.75,REN,C,1,1,1,,2,-1,,convertie
 Q12,3,Surveillance,0.75,HOR,D,2,1,1.5,,2,-2,,convertie
-Q12,3,Surveillance,0.75,LR,D,2,1,1.5,,2,-1,,convertie
+Q12,3,Surveillance,0.75,LR,C,1,1,1,,2,-1,,convertie
 Q12,3,Surveillance,0.75,NE,D,2,2,2,,3,-2,,convertie
 Q12,3,Surveillance,0.75,DLF,B,-1,-1,-1,,2,0,,convertie
 Q12,3,Surveillance,0.75,RN,D,2,1,1.5,,2,-2,,convertie
@@ -726,7 +726,7 @@ Q15,1,Traités,1,LR,B,-1,-1,-1,,2,1,,convertie
 Q15,1,Traités,1,NE,B,-1,-1,-1,,2,1,,convertie
 Q15,1,Traités,1,DLF,A,-2,-2,-2,,3,3,,convertie
 Q15,1,Traités,1,RN,A,-2,-1,-1.5,à vérifier,2,1,,convertie
-Q15,1,Traités,1,REC,A,-2,-2,-2,à vérifier,3,2,,convertie
+Q15,1,Traités,1,REC,B,-1,-2,-1.5,à vérifier,3,2,,convertie
 Q15,2,Primauté,0.75,LO,B,-1,-1,-1,"imputée, à vérifier",2,2,,convertie
 Q15,2,Primauté,0.75,LFI,B,-1,-1,-1,,2,2,,convertie
 Q15,2,Primauté,0.75,PCF,B,-1,-1,-1,"imputée, à vérifier",1,1,,convertie
@@ -794,7 +794,7 @@ Q16,2,Sélection,1,RN,D,2,2,2,,3,-2,,convertie
 Q16,2,Sélection,1,REC,D,2,2,2,,3,-3,,convertie
 Q16,3,Mixité et privé,1,LO,A,-2,-2,-2,imputée,3,3,,convertie
 Q16,3,Mixité et privé,1,LFI,A,-2,-1,-1.5,,2,3,,convertie
-Q16,3,Mixité et privé,1,PCF,B,-1,-1,-1,"imputée, à vérifier",1,2,,convertie
+Q16,3,Mixité et privé,1,PCF,A,-2,-1,-1.5,,1,2,,convertie
 Q16,3,Mixité et privé,1,ECO,A,-2,-2,-2,,3,3,,convertie
 Q16,3,Mixité et privé,1,PP,B,-1,-1,-1,,2,2,,convertie
 Q16,3,Mixité et privé,1,LFH,B,-1,-1,-1,,2,2,,convertie
