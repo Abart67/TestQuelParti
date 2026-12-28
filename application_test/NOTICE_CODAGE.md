@@ -525,7 +525,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Aucune position trouvée sur les conditions de subvention | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : dénonce une censure et une coupe de subvention (2015, 2016) | P2678, P2679 |
 | LFI | A | -2 | ●● | Parité imposée | P1841 |
 | PCF | B | -1 | ●● | Financements pérennes | P532 |
 | ECO | A | -2 | ●● | Décolonisation des arts, restitutions | P302 |
@@ -650,7 +650,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Juge la loi sans effet et demande une hausse de tous les salaires : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : juge la loi sans effet et demande une hausse de tous les salaires : hors échelle | — |
 | LFI | A | -2 | ●● | Parité imposée, marchés publics fermés | P1841, P1942, P1937 |
 | PCF | A | -1 | ●○ | Sanctions en l'absence de données. Position de 2021 | P1941 |
 | ECO | A | -2 | ●● | Sanctions financières dissuasives | P1937 |
@@ -675,7 +675,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Soutient les grévistes mais refuse de financer davantage un média jugé au service du pouvoir : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : soutient les grévistes mais refuse de financer davantage un média jugé au service du pouvoir : hors échelle | — |
 | LFI | A | -2 | ●● | Contribution universelle et progressive | P1981, P2116 |
 | PCF | A | -1 | ●● | Financement garanti dans la durée | P1981, P2116 |
 | ECO | A | -2 | ●● | Contribution dédiée | P1975, P2116 |
@@ -725,7 +725,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Aucune position trouvée | — |
+| LO | A | — | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique l'argent public versé aux journaux des milliardaires (2016) | P2676 |
 | LFI | A | — | ●○ | Déduite de la ligne générale | P1976 |
 | PCF | A | — | ●○ | Déduite de la ligne générale | — |
 | ECO | A | -1 | ●● | Refonte et hausse | P1971 |
@@ -750,7 +750,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Aucune mesure trouvée sur les pouvoirs de l'Arcom | — |
+| LO | A | -1 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : aucune mesure trouvée sur les pouvoirs de l'Arcom | P1990 |
 | LFI | A | -1 | ●○ | Sanctions renforcées. Position de 2024 | P1988 |
 | PCF | A | -1 | ●○ | Vote pour garder les sanctions renforcées. Position de 2024 | P1967 |
 | ECO | A | -2 | ●● | Suspension temporaire de programmes | P1982, P1967 |
@@ -1054,7 +1054,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Critique la prison, sans mesure sur les aménagements | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique la prison, sans mesure sur les aménagements | P899 |
 | LFI | A | -2 | ●● | Aménagement rétabli pour tous, régulation | P910, P906 |
 | PCF | A | -1 | ●● | Peines aménagées | P1003 |
 | ECO | A | -2 | ●● | Libération de plein droit en cas de surpopulation | P987, P988 |
@@ -1204,7 +1204,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Aucune mesure trouvée sur le lien entre procureurs et ministre | — |
+| LO | A | -1 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : juge les procureurs soumis au gouvernement et au patronat (2009) | P2675 |
 | LFI | A | -1 | ●● | Indépendance, sans procédure détaillée | P1045 |
 | PCF | B | — | ●○ | Déduite de la ligne générale | P1111 |
 | ECO | A | -2 | ●● | Statut unique des juges et procureurs | P1083, P306, P1045, P1111 |
@@ -1213,8 +1213,8 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | REN | C | — | ●○ | Déduite de la ligne générale | — |
 | HOR | D | 2 | ●● | Instructions individuelles du ministre rétablies | P920 |
 | LR | D | 1 | ●● | Instruction générale de poursuite aux parquets | P1111 |
-| NE | non classé | — | — | Aucune mesure trouvée sur le lien entre procureurs et ministre | — |
-| DLF | non classé | — | — | Aucune mesure trouvée sur le lien entre procureurs et ministre | — |
+| NE | C | 1 | ●○ | Déduite : double le nombre de procureurs sans changer leur lien avec le ministre ; veut un pouvoir judiciaire « limité et équilibré » (28 décembre 2026) | P77, P2682 |
+| DLF | D | 1 | ●○ | Déduite : contestation forte des juges (syndicats remplacés, contrôle de performance des tribunaux, procédure pénale réécrite sous l'autorité du gouvernement), sans mesure propre aux procureurs | P2036, P566 |
 | RN | C | — | ●○ | Déduite de la ligne générale ; vote de deux élus en 2016 contre l'avis conforme | — |
 | REC | D | 2 | ●○ | Retour des instructions du ministre (déduit). Déduite : dénonce la loi de 2013 qui interdit les instructions individuelles (23/06/2026) | — |
 
@@ -1229,7 +1229,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Aucune mesure trouvée : critique l'ensemble des institutions | — |
+| LO | A | — | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : critique l'ensemble des institutions, sans mesure trouvée | — |
 | LFI | A | — | ●○ | Déduite de la ligne générale | — |
 | PCF | B | -1 | ●● | Vote contre la prééminence nationale | P1109 |
 | ECO | A | -2 | ●● | Cour constitutionnelle | P306, P1109 |
@@ -1254,7 +1254,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Aucune mesure trouvée | — |
+| LO | A | -1 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : critique l'interdiction des syndicats de magistrats (15 décembre 2026) | P2674 |
 | LFI | A | -1 | ●○ | Accès élargi à la magistrature. Position de 2024 | P1043 |
 | PCF | B | — | ●○ | Déduite de la ligne générale | — |
 | ECO | B | -1 | ●● | Statut unifié | P1083 |
@@ -1406,7 +1406,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Critique l'OTAN mais juge qu'en sortir ne changerait rien : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique l'OTAN mais juge qu'en sortir ne changerait rien : hors échelle | — |
 | LFI | A | -2 | ●● | Sortie du commandement intégré, puis de l'Alliance | P1230 |
 | PCF | A | -2 | ●● | Fin de toute participation | P163, P1003 |
 | ECO | C | 1 | ●● | Pilier européen de l'OTAN | P457 |
@@ -1506,7 +1506,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
+| LO | B | -1 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
 | LFI | B | -1 | ●● | Droit d'objection, révision par référendum | P1229 |
 | PCF | B | — | ●● | Position générale du parti, sans outil précisé | P2060 |
 | ECO | D | 2 | ●● | Europe fédérale | P1295 |
@@ -1531,7 +1531,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
+| LO | B | -2 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
 | LFI | B | -2 | ●● | Désobéissance aux règles bloquantes | P1276 |
 | PCF | C | 1 | ●○ | Vote contre la prééminence nationale. Déduite de la ligne générale | P1109 |
 | ECO | D | 1 | ●● | Vote contre la prééminence nationale | P1109 |
@@ -1556,7 +1556,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
+| LO | B | -1 | ●○ | Clause révolutionnaire : alignée sur PCF. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
 | LFI | C | 1 | ●● | Fin du veto des paradis fiscaux | P1238, P1239, P1277 |
 | PCF | B | -1 | ●○ | Unanimité gardée en défense et politique étrangère (2023). Position de 2023 | P1284 |
 | ECO | D | 2 | ●● | Vetos supprimés | P1238, P1239, P1277, P1295 |
@@ -1581,7 +1581,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
+| LO | B | -1 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle | — |
 | LFI | B | -1 | ●● | Contribution réduite d'environ 9 Md€ | P1240 |
 | PCF | C | 1 | ●○ | Fonds structurels augmentés (2024). Position de 2024 | — |
 | ECO | D | 1 | ●● | Vote pour le cadre 2028-2034 | P1240 |
@@ -1606,7 +1606,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
 | LFI | A | -2 | ●● | Accords suspendus | P1434, P1432, P1684 |
 | PCF | A | -2 | ●● | Accords dénoncés (2022) | P1434, P1445, P1684, P1685 |
 | ECO | A | -1 | ●● | Refus de ratifier le CETA | P1434, P306, P1432, P1685 |
@@ -1631,7 +1631,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
 | LFI | A | -2 | ●● | Refus de ratifier | P1429, P1430, P1434, P1451 |
 | PCF | A | -2 | ●● | Fin des traités de libre-échange | P1434, P1451 |
 | ECO | B | -1 | ●● | Clauses miroirs exigées | P1429, P1430, P1434, P306 |
@@ -1656,7 +1656,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
 | LFI | A | -2 | ●● | Bouclier douanier | P1434, P1433 |
 | PCF | B | -1 | ●○ | Importations alimentaires moins-disantes taxées (2022). Position de 2022 | P1434 |
 | ECO | B | -1 | ●● | Clauses miroirs | P1434, P1433 |
@@ -1681,7 +1681,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle | — |
 | LFI | A | -2 | ●● | Protectionnisme écologique | P1486, P1434 |
 | PCF | A | -2 | ●● | Remplacement de l'OMC (2022) | P1458, P1434 |
 | ECO | B | -1 | ●● | Commerce soumis aux normes | P1434 |
@@ -1971,6 +1971,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P1982** — Culture 2027, « Médias : jusqu'où donner des pouvoirs au régulateur ? (ECO : suspension temporaire des contenus racistes par l'Arcom ; REC : suppression de l'Arcom) » (2026-12). <https://www.culture2027.fr/comprendre-les-controverses/medias-jusqu-ou-donner-des-pouvoirs-au-regulateur>
 - **P1986** — Polradar, « Lisnard : refuser de placer les influenceurs sous le contrôle de l'Arcom (15/07/2026) » (2026-07-15). <https://polradar.fr/mesures/lisnard-refuser-regulation-influenceurs-arcom-seuil-audience/>
 - **P1988** — Assemblée nationale, « Rapport n° 2610 de la commission d'enquête sur les fréquences de la TNT (rapporteur A. Saintoul, LFI ; propositions 5 et 35 sur les sanctions de l'Arcom, 25 sur la concentration) » (2024-05-14). <https://www.assemblee-nationale.fr/dyn/16/rapports/cetnt/l16b2610_rapport-enquete.pdf>
+- **P1990** — Lutte ouvrière, « Propagande réactionnaire : CNews toujours en pointe » (2024-02-28). <https://www.lutte-ouvriere.org/journal/article/2024-02-28-propagande-reactionnaire-cnews-toujours-en-pointe_729582.html>
 - **P1994** — Contrepoints, « À Lyon, David Lisnard fait campagne (fin des aides publiques aux entreprises) » (2026). <https://contrepoints.org/a-lyon-david-lisnard-fait-campagne-avec-des-propositions-qui-sont-aussi-les-notres/>
 - **P1997** — Debout la France, « « Gardons C8 et NRJ12 et supprimons l'Arcom ! » (remplacer l'Arcom par une fondation présidée par 24 téléspectateurs tirés au sort ; remplacer le financement direct des chaînes publiques par un « chèque média » donné par chaque foyer) » (2025-02-20). <https://www.debout-la-france.fr/actualite/gardons-c8-et-nrj12-et-supprimons-larcom/>
 - **P1999** — NosParlementaires, « Taxe Zucman : qui a voté contre dans le budget 2027, groupe par groupe (rejet le 16/10/2026, 70 voix contre 35 ; taxe sur les holdings de 2026) » (2026-10-07). <https://nosparlementaires.fr/actualites/impot-plancher-2-ultrariches-taxe-zucman-parlement>
@@ -2063,6 +2064,12 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P265** — Quizz du Berger, « Programme Reconquête 2027 : toutes ses positions » (2026). <https://www.quizz-du-berger.com/parti/reconquete>
 - **P2670** — Carriva, « Retraite par capitalisation : ce que proposent les candidats (Zemmour, 26/11/2026 : sortie de la répartition en 20 à 30 ans, comptes individuels) » (2026-12-13). <https://carriva.fr/blog/retraite-par-capitalisation-candidats-2027>
 - **P2672** — Debout la France, « Vœux à la presse de Nicolas Dupont-Aignan (fin du droit de veto sur les accords commerciaux, traité de Lisbonne, Mercosur) » (2026-01-14). <https://www.debout-la-france.fr/actualite/voeux-a-la-presse-de-nicolas-dupont-aignan-%C2%B7-mercredi-14-janvier-2026/>
+- **P2674** — Lutte ouvrière, « Juges : la laisse pourrait se raccourcir (contre l’interdiction des syndicats de magistrats) » (2026-12-15). <https://lutte-ouvriere.org/portail/breves/juges-laisse-pourrait-raccourcir-210707.html>
+- **P2675** — Lutte ouvrière, « Amiante : les procureurs sont soumis au gouvernement » (2009-10-15). <https://www.lutte-ouvriere.org/journal/article/2009-10-15-manifestation-nationale-des-victimes-de-lamiante-chaque-annee-autant-de-morts-quau-world-trade_20867.html>
+- **P2676** — Lutte ouvrière, « Pluralité de l’information : mensonges subventionnés » (2016-10-19). <https://www.lutte-ouvriere.org/journal/article/2016-10-19-pluralite-de-linformation-mensonges-subventionnes_71617.html>
+- **P2678** — Lutte ouvrière, « Vienne : les grenouilles de bénitier coassent encore (spectacle interdit par le maire) » (2016-06-22). <https://lutte-ouvriere.org/portail/breves/en-regions-aquitaine-limousin-et-poitou-charentes-breves-les-grenouilles-de-benitier-coassent-encore-68890.html>
+- **P2679** — Lutte ouvrière, « Le Pont de Claix : la culture victime de l’austérité » (2015-03-24). <https://lutte-ouvriere.org/portail/breves/en-regions-rhone-alpes-breves-article-la-culture-victime-de-l-austerite.html>
+- **P2682** — Le Grand Continent, « Comment David Lisnard veut présider la France (entretien : pouvoir judiciaire limité et équilibré, interdiction du Syndicat de la magistrature mais droit syndical des magistrats maintenu, manque de procureurs) » (2026-12-28). <https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/>
 - **P271** — Quizz du Berger, « Programme Debout la France 2027 : toutes ses positions (pass Culture gardé mais ciblé) » (2026). <https://www.quizz-du-berger.com/parti/debout-la-france>
 - **P277** — La France humaniste (D. de Villepin), « La République culturelle : Vivants, toujours ! (seuil de 507 h, budget en euros constants, 1 % artistique étendu) » (2026-07-23). <https://lafrancehumaniste.fr/articles/la-republique-culturelle.html>
 - **P278** — MonVote2027, « Dominique de Villepin : programme et positions » (2026). <https://monvote2027.fr/candidat/devillepin>
@@ -2120,6 +2127,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P540** — Horizons, « Manifeste d'Horizons (PDF fondateur) : rejet de « l'esprit de défaite, de repentance et de honte qui méprise la grandeur du récit national » (point 17) et du multiculturalisme ; laïcité » (2021-10). <https://horizonsleparti.fr/wp-content/uploads/2021/10/manifeste-horizons-le-parti.pdf>
 - **P541** — Culture Link, « « L'extrême droite n'aurait pas fait mieux » : des acteurs culturels interpellent Édouard Philippe (lettre ouverte de plus de 300 professionnels contre les coupes culturelles de la région Pays de la Loire, présidée par C. Morançais, vice-présidente d'Horizons ; d'après Presse Océan et Ouest-France) » (2024-12-15). <https://www.culturelink.fr/actualites/lextreme-droite-naurait-pas-fait-mieux-des-acteurs-culturels-interpellent-edouard>
 - **P550** — Culture 2027, « Dominique de Villepin : 39 propositions culturelles (budget en euros constants, intermittence consolidée à 507 h, statut de l'artiste à trois étages, taxe sur les grandes jauges, restitutions ; déprogrammations de Castres et de Grenoble citées sur le délit d'entrave) » (2026). <https://www.culture2027.fr/tags/dominique-de-villepin>
+- **P566** — Debout la France, « Projet : justice (peines plancher élargies pour les agressions contre policiers et gendarmes ; outrages punis d'une condamnation avec écrou, d'une forte amende et d'une inscription au casier ; 10 ans minimum pour la détention d'armes de guerre liée au trafic de stupéfiants) » (2026-06). <https://www.debout-la-france.fr/projet/justice/>
 - **P568** — Assemblée nationale, « Amendement n° 692 de N. Dupont-Aignan visant à supprimer l'article 7 (vidéosurveillance algorithmique) du projet de loi JOP 2024 : « système de reconnaissance biométrique à la chinoise » (rejeté) » (2023-03-16). <https://www.assemblee-nationale.fr/dyn/16/amendements/0939/AN/692.pdf>
 - **P570** — Debout la France (AFP), « Dupont-Aignan veut une loi d'exception contre le trafic de stupéfiants (dépêche AFP ; appui de l'armée ; légalisation du cannabis : « Totalement hostile ») » (2012-04-15). <https://www.debout-la-france.fr/actualite/dupont-aignan-veut-une-loi-dexception-contre-le-trafic-de-stupefiants/>
 - **P572** — Votons 2027, « Dupont-Aignan : programme sécurité (mesure 2 présomption de légitime défense, mesure 8 polices municipales, mesures 14 et 79 BAC et CRS, mesure 23 narcotrafiquants « par tous moyens ») » (2026). <https://votons-2027.fr/candidats/dupont-aignan/programme/securite>
@@ -2185,6 +2193,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P872** — IFRAP, « Politique carcérale : le coût des propositions des candidats à la présidentielle (Dupont-Aignan : ouvrir 40 000 places de prison supplémentaires, 5,76 Md€ ; campagne 2022) » (2022-01-12). <https://www.ifrap.org/etat-et-collectivites/politique-carcerale-le-cout-des-propositions-des-candidats-la-presidentielle>
 - **P886** — Lutte ouvrière (journal, organe de parti), « Bayrou-Darmanin : Bas de plancher (peines planchers « n'ont pas fait baisser la délinquance », inapplicables car prisons pleines) » (2025-06-05). <https://lutte-ouvriere.org/portail/breves/bas-plancher-184928.html>
 - **P888** — Lutte ouvrière (journal, organe de parti), « Justice des mineurs : Attal et Darmanin récidivent (censure du 19/06/2025, excuse de minorité, majorité pénale à 16 ans) (LO n° 2969) » (2025-06-25). <https://www.lutte-ouvriere.org/journal/article/justice-mineurs-attal-darmanin-recidivent-185323.html>
+- **P899** — Lutte ouvrière (journal, organe de parti), « La prison : un rouage de l'ordre social (Lutte de classe n° 216 ; encellulement individuel, CEF « antichambre » de la prison ; aucune réforme proposée) » (2021-05-09). <https://www.lutte-ouvriere.org/mensuel/article/2021-05-09-la-prison-un-rouage-de-lordre-social_158768.html>
 - **P90** — Institut Montaigne, « Marine Le Pen : emploi et formation professionnelle (abrogation de la loi Travail, hiérarchie des normes) » (2017). <https://www.institutmontaigne.org/presidentielle-2017/candidats/marine-le-pen-emploi-et-formation-professionnelle>
 - **P902** — melenchon2027.fr (organe de parti), « Plan thématique Enfance (2027), §1.3 « Une justice qui protège tous les enfants en danger » : abroger les mesures qui alignent la justice des mineurs sur celle des adultes, rétablir l'ordonnance de 1945, interrompre la construction de CEF, justice restaurative dans chaque département, 4 000 + 6 000 postes PJJ » (2026-11-19). <https://melenchon2027.fr/plans-thematiques/enfance/>
 - **P906** — Votons 2027, « Mélenchon, programme Sécurité : régulation carcérale contraignante (4), principes de l'ordonnance de 1945 de primauté de l'éducatif (45), prévention (20), abroger les amendes forfaitaires délictuelles (51) » (2026). <https://votons-2027.fr/candidats/melenchon/programme/securite>
