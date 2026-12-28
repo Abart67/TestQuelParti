@@ -32,7 +32,7 @@ consulté avant toute recherche.
   l'éducation à la sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17).
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12),
   règles de preuve associées, relèvements de confiance du PCF.
-- **À reprendre** : positions « Solide » sans source liée, 41 liens morts, 30 adresses en double.
+- **À reprendre** : 41 liens morts, 30 adresses en double.
 - En cas de contradiction avec une règle plus bas (échelle, classification, M et O), cette section
   prime.
 

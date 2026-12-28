@@ -1,5 +1,5 @@
 indicateur,parti,modalite,orientation,moyens,confiance,justification,sources
-Q1.1,LO,A,-2,-2,solide,Expropriation des grandes fortunes,
+Q1.1,LO,A,-2,-2,solide,Expropriation des grandes fortunes,P288;P653
 Q1.1,LFI,A,-2,-2,solide,Héritages taxés à 100 % au-delà de 12 M€,P1999;P2000
 Q1.1,PCF,A,-2,-2,solide,"Impôt plancher, biens professionnels compris",P1999;P2000
 Q1.1,ECO,A,-2,-2,solide,Impôt plancher de 2 % au-delà de 100 M€,P1999;P2000;P1398
@@ -12,7 +12,7 @@ Q1.1,NE,D,2,2,solide,IFI et droits de succession supprimés,P2149
 Q1.1,DLF,C,1,1,solide,Résidence principale sortie de l'IFI,P78
 Q1.1,RN,C,1,-1,solide,Impôt sur la fortune financière à la place de l'IFI,P1999;P2000;P2135;P2133
 Q1.1,REC,D,2,2,solide,IFI et successions en ligne directe supprimés,P2152
-Q1.2,LO,A,-2,-2,solide,Confiscation des bénéfices,
+Q1.2,LO,A,-2,-2,solide,Confiscation des bénéfices,P655;P648
 Q1.2,LFI,A,-2,-2,solide,"Impôt progressif, surtaxe maintenue, niches supprimées",P1181
 Q1.2,PCF,A,-2,-1,solide,Impôt sur les sociétés progressif,P1181;P2060
 Q1.2,ECO,A,-2,-1,solide,Impôt sur les sociétés progressif,P1181;P2154
@@ -38,33 +38,33 @@ Q1.3,NE,D,2,2,solide,"Prélèvement sur le capital à 25 %, quotient déplafonn�
 Q1.3,DLF,C,1,1,solide,Quotient familial relevé,P2168
 Q1.3,RN,C,1,1,solide,Exonération des moins de 30 ans,P2011;P2008;P2169
 Q1.3,REC,D,2,2,solide,CSG supprimée sur les revenus d'activité,P2032
-Q2.1,LO,A,-2,-2,solide,60 ans,
-Q2.1,LFI,A,-2,-2,solide,60 ans et 40 annuités,
-Q2.1,PCF,A,-2,-2,solide,60 ans à taux plein,
+Q2.1,LO,A,-2,-2,solide,60 ans,P2030;P1743
+Q2.1,LFI,A,-2,-2,solide,60 ans et 40 annuités,P1478;P1185
+Q2.1,PCF,A,-2,-2,solide,60 ans à taux plein,P163;P2048
 Q2.1,ECO,B,-1,-1,solide,"62 ans, 60 ans pour les métiers pénibles",P306
-Q2.1,PP,B,-1,-1,solide,Retour à 62 ans,
-Q2.1,LFH,C,1,1,solide,"Retraite à points, départ au choix",
+Q2.1,PP,B,-1,-1,solide,Retour à 62 ans,P2137;P2297
+Q2.1,LFH,C,1,1,solide,"Retraite à points, départ au choix",P60;P61
 Q2.1,REN,C,1,1,solide,"Réforme de 2023 reprise, puis âge légal supprimé",P2056
 Q2.1,HOR,D,2,2,solide,65 ans et 45 annuités,P2040
 Q2.1,LR,C,1,1,solide,"63 ans avec décote, taux plein à 65 ans",P1536
-Q2.1,NE,D,2,2,solide,65 ans avant toute autre réforme,
+Q2.1,NE,D,2,2,solide,65 ans avant toute autre réforme,P1825;P357
 Q2.1,DLF,B,-1,1,solide,Maintien à 62 ans et 9 mois,P2026
 Q2.1,RN,B,-1,-1,solide,60 à 62 ans selon l'âge du premier emploi,P2041
 Q2.1,REC,D,2,2,solide,"64 ans, puis 65 ans à partir de 2032",P39
-Q2.2,LO,A,-2,,solide,"Position générale du parti, sans outil précisé",
-Q2.2,LFI,A,-2,-2,solide,Avantages fiscaux de la capitalisation supprimés,
+Q2.2,LO,A,-2,,solide,"Position générale du parti, sans outil précisé",P2058
+Q2.2,LFI,A,-2,-2,solide,Avantages fiscaux de la capitalisation supprimés,P1478;P2057
 Q2.2,PCF,A,-2,-2,solide,Cotisations sur les revenus financiers,P2048
 Q2.2,ECO,A,-2,-1,solide,"Cotisations en hausse de 1 point, puis 0,2 par an",P306
 Q2.2,PP,B,-1,-1,solide,Contribution des retraités aisés,P122
-Q2.2,LFH,C,1,1,solide,Capitalisation publique de 15 Md€ par an,
-Q2.2,REN,C,1,1,solide,Épargne retraite de 1 000 € à la naissance,
+Q2.2,LFH,C,1,1,solide,Capitalisation publique de 15 Md€ par an,P60;P2031
+Q2.2,REN,C,1,1,solide,Épargne retraite de 1 000 € à la naissance,P1769;P2217
 Q2.2,HOR,C,1,1,solide,Fonds collectif obligatoire,P2040
 Q2.2,LR,C,1,2,solide,25 à 30 % de la pension des nouveaux entrants,P1539
 Q2.2,NE,D,2,2,solide,Étage obligatoire et individuel,P40
-Q2.2,DLF,C,1,1,solide,Livret public de 10 000 € à la naissance,
+Q2.2,DLF,C,1,1,solide,Livret public de 10 000 € à la naissance,P2487;P2026
 Q2.2,RN,C,1,1,solide,Second pilier obligatoire sur fonds existants,P35
 Q2.2,REC,D,2,2,solide,Sortie de la répartition en 20 à 30 ans,P37
-Q2.3,LO,A,-2,-1,solide,Pensions indexées sur l'inflation,
+Q2.3,LO,A,-2,-1,solide,Pensions indexées sur l'inflation,P1681;P656
 Q2.3,LFI,A,-2,-2,solide,"Pension au SMIC, décote supprimée",P2044
 Q2.3,PCF,A,-2,-2,solide,Aucune pension sous le SMIC,P2046
 Q2.3,ECO,B,-1,-1,solide,Minimum relevé vers le seuil de pauvreté,P2044;P2046
@@ -73,15 +73,15 @@ Q2.3,LFH,B,-1,-1,solide,Pension minimale garantie par l'État,P2053
 Q2.3,REN,C,1,1,solide,"Année blanche en 2028, petites pensions protégées",P2044;P2054
 Q2.3,HOR,C,1,1,solide,Vote pour le gel de 2026,P2044
 Q2.3,LR,B,-1,-1,solide,Vote contre le gel au Sénat,P2044;P2046;P2047
-Q2.3,NE,D,2,1,solide,Désindexation partielle au-delà de 2 200 €,
+Q2.3,NE,D,2,1,solide,Désindexation partielle au-delà de 2 200 €,P357;P2159
 Q2.3,DLF,B,-1,-1,solide,Toutes les pensions indexées sur l'inflation,P271;P573
 Q2.3,RN,B,-1,-1,solide,Indexation garantie pendant cinq ans,P2041
-Q2.3,REC,D,2,2,solide,"Comptes individuels, régimes alignés",
+Q2.3,REC,D,2,2,solide,"Comptes individuels, régimes alignés",P2670;P2393
 Q3.1,LO,A,-2,-2,solide,Expropriation sans indemnité,P1719
 Q3.1,LFI,A,-2,-2,solide,SNCF et autoroutes renationalisées,P322;P1717
 Q3.1,PCF,A,-2,-2,faible,SNCF réappropriée. Position de 2022,P1718
 Q3.1,ECO,A,-2,-2,solide,"Lignes rendues à la SNCF, autoroutes renationalisées",P322;P457
-Q3.1,PP,B,-1,-1,solide,"Plan rail, moratoire sur les grands projets routiers",
+Q3.1,PP,B,-1,-1,solide,"Plan rail, moratoire sur les grands projets routiers",P535;P2062
 Q3.1,LFH,B,-1,-1,solide,Régie publique à la fin des concessions,P1721
 Q3.1,REN,C,1,,faible,Déduite de la ligne générale,
 Q3.1,HOR,C,1,,faible,Déduite de la ligne générale,
@@ -94,7 +94,7 @@ Q3.2,LO,A,-2,-2,solide,Expropriation des banques,P1719
 Q3.2,LFI,A,-2,-1,solide,Pôle public bancaire,P322
 Q3.2,PCF,A,-2,-2,solide,BNP Paribas et Société générale nationalisées,P1394
 Q3.2,ECO,B,-1,-1,solide,Obligation de réinvestir l'épargne localement,P322;P1716
-Q3.2,PP,B,-1,-1,solide,Label pour orienter l'épargne vers l'Europe,
+Q3.2,PP,B,-1,-1,solide,Label pour orienter l'épargne vers l'Europe,P535;P1301
 Q3.2,LFH,B,-1,-1,solide,"Banque publique du logement, Fonds France",P1721
 Q3.2,REN,C,1,,faible,Déduite de la ligne générale,
 Q3.2,HOR,C,1,1,solide,Union européenne des marchés de capitaux,P1248
@@ -118,11 +118,11 @@ Q3.3,RN,B,-1,-1,solide,"Action préférentielle de l'État, abstention au vote",
 Q3.3,REC,C,1,1,faible,Fonds souverain pour les participations (2022). Position de 2022,P1733
 Q3.4,LO,A,-2,-2,solide,"Embauches massives, aucune gestion privée",P1743
 Q3.4,LFI,A,-2,,faible,Déduite de la ligne générale,
-Q3.4,PCF,A,-2,-1,solide,Recrutements massifs,
+Q3.4,PCF,A,-2,-1,solide,Recrutements massifs,P1395
 Q3.4,ECO,A,-2,-2,solide,Régies publiques de l'eau obligatoires,P1715
 Q3.4,PP,B,-1,-1,solide,Externalisation limitée,P536
 Q3.4,LFH,B,-1,-1,solide,"Refus de privatiser santé, école et retraites",P278
-Q3.4,REN,C,1,1,solide,100 000 postes supprimés sans licenciement,
+Q3.4,REN,C,1,1,solide,100 000 postes supprimés sans licenciement,P1772
 Q3.4,HOR,C,1,1,solide,250 000 postes supprimés,P17
 Q3.4,LR,C,1,2,solide,300 000 à 400 000 postes supprimés,P971
 Q3.4,NE,D,2,2,solide,Sécurité sociale mise en concurrence,P1735;P139
@@ -130,7 +130,7 @@ Q3.4,DLF,C,1,1,faible,Agences d'État supprimées. Déduite de la ligne généra
 Q3.4,RN,C,1,1,solide,Économies sur les agences,P1156
 Q3.4,REC,D,2,2,solide,800 000 postes supprimés,P1734
 Q4.1,LO,A,-2,-2,solide,Travail partagé sans perte de salaire,P1743
-Q4.1,LFI,A,-2,-1,solide,"35 heures rétablies, 32 heures pour les métiers pénibles",
+Q4.1,LFI,A,-2,-1,solide,"35 heures rétablies, 32 heures pour les métiers pénibles",P1478;P2057
 Q4.1,PCF,A,-2,-2,solide,32 heures,P48
 Q4.1,ECO,A,-2,-1,solide,32 heures pour les métiers pénibles ou de nuit,P2061
 Q4.1,PP,B,-1,-1,solide,35 heures maintenues,P2062
@@ -145,7 +145,7 @@ Q4.1,REC,C,1,1,faible,Heures supplémentaires exonérées (2022). Position de 20
 Q4.2,LO,A,-2,-2,solide,Licenciements interdits,P84
 Q4.2,LFI,A,-2,-2,solide,Ordonnances et loi El Khomri abrogées,P98;P2066
 Q4.2,PCF,A,-2,-2,solide,Sécurité de l'emploi et de la formation,P64;P2066
-Q4.2,ECO,B,-1,-2,solide,Loi El Khomri et ordonnances abrogées,
+Q4.2,ECO,B,-1,-2,solide,Loi El Khomri et ordonnances abrogées,P457;P984
 Q4.2,PP,B,-1,-1,faible,Former plutôt que licencier (2024). Position de 2024,P400
 Q4.2,LFH,B,-1,-1,solide,"Syndicats renforcés, règles maintenues",P278
 Q4.2,REN,C,1,1,faible,Ordonnances de 2017 maintenues. Position de 2017,P2066
@@ -160,14 +160,14 @@ Q4.3,LFI,A,-2,-2,solide,"Principe de faveur rétabli, ordonnances abrogées",P98
 Q4.3,PCF,A,-2,-2,faible,"Ordonnances abrogées, comités rétablis (2022). Position de 2022",
 Q4.3,ECO,A,-2,-1,solide,"Abrogation partielle, principe de faveur",P306
 Q4.3,PP,B,-1,-1,solide,Priorité à la branche,P94
-Q4.3,LFH,C,1,1,solide,Domaine réservé aux partenaires sociaux,
-Q4.3,REN,D,2,2,solide,Code remplacé par quelques pages,
+Q4.3,LFH,C,1,1,solide,Domaine réservé aux partenaires sociaux,P60;P1453
+Q4.3,REN,D,2,2,solide,Code remplacé par quelques pages,P518;P2019
 Q4.3,HOR,C,1,1,solide,Accord d'entreprise sur le temps de travail,P2074;P2064
 Q4.3,LR,D,2,2,solide,Code ramené à 50 principes,P1625
 Q4.3,NE,D,2,2,solide,Code du travail fortement allégé,P2074;P2076
 Q4.3,DLF,B,-1,-1,faible,Primauté de la loi et de la branche (2017). Position de 2017,P2078
 Q4.3,RN,B,-1,-1,faible,Loi Travail abrogée (2017). Position de 2017,P90;P2076
-Q4.3,REC,D,2,2,solide,Code réduit à une centaine de pages,
+Q4.3,REC,D,2,2,solide,Code réduit à une centaine de pages,P2539
 Q4.4,LO,A,-2,,faible,Déduite de la ligne générale,
 Q4.4,LFI,A,-2,-2,solide,Toutes les réformes de l'assurance chômage abrogées,P2070;P2068
 Q4.4,PCF,A,-2,-2,faible,Durée et niveau rétablis (2022). Position de 2022,P2060;P2070;P2068
@@ -183,16 +183,16 @@ Q4.4,RN,B,-1,1,solide,"Réforme de 2024 annulée, mais vote de 2026 pour réduir
 Q4.4,REC,D,2,2,solide,"Un an au plus, trois mois travaillés pour un indemnisé",P86;P87
 Q5.1,LO,A,-2,-2,solide,Liberté de circulation et d'installation,P1743
 Q5.1,LFI,A,-2,-2,solide,"Carte de dix ans, visas facilités",P322
-Q5.1,PCF,A,-2,-2,solide,Tous les travailleurs régularisés,
+Q5.1,PCF,A,-2,-2,solide,Tous les travailleurs régularisés,P163
 Q5.1,ECO,A,-2,-2,solide,"Lois récentes abrogées, régularisation sur critères",P322;P457
 Q5.1,PP,B,-1,-1,solide,300 000 régularisations,P149
-Q5.1,LFH,B,-1,1,solide,Objectifs annuels par catégorie,
+Q5.1,LFH,B,-1,1,solide,Objectifs annuels par catégorie,P450
 Q5.1,REN,C,1,1,solide,Quotas votés et système à points,P160
 Q5.1,HOR,C,1,2,solide,"Immigration divisée par deux, regroupement suspendu",P1875
 Q5.1,LR,C,1,2,solide,"Quotas légaux, immigration familiale exceptionnelle",P1553;P1628;P1571
-Q5.1,NE,D,2,2,solide,Titres de séjour divisés par huit,
+Q5.1,NE,D,2,2,solide,Titres de séjour divisés par huit,P291;P1095
 Q5.1,DLF,D,2,2,solide,"Sortie de Schengen, aucune régularisation",P161
-Q5.1,RN,D,2,2,solide,Asile demandé à l'étranger seulement,
+Q5.1,RN,D,2,2,solide,Asile demandé à l'étranger seulement,P1800;P1804
 Q5.1,REC,D,2,2,solide,"Immigration négative, départs organisés",P262
 Q5.2,LO,A,-2,,solide,"Position générale du parti, sans outil précisé",P2127
 Q5.2,LFI,A,-2,-2,solide,Droit du sol garanti par la Constitution,P2126;P2127
@@ -216,7 +216,7 @@ Q5.3,LFH,B,-1,-1,faible,Préférence nationale refusée. Position de 2011,P1897;
 Q5.3,REN,B,-1,-1,solide,Vote contre un délai d'un an,P1860;P1859;P2118
 Q5.3,HOR,C,1,1,solide,Vote pour un délai d'un an,P1860;P1859;P2118
 Q5.3,LR,C,1,2,solide,"Cinq ans de séjour et de travail, dans la Constitution",P1860;P1859;P2118;P1524
-Q5.3,NE,C,1,2,solide,"Dix ans de résidence, aide médicale supprimée",
+Q5.3,NE,C,1,2,solide,"Dix ans de résidence, aide médicale supprimée",P1663;P1095
 Q5.3,DLF,D,2,2,solide,Aides non contributives supprimées,P161
 Q5.3,RN,D,2,2,solide,"Priorité nationale, RSA après cinq ans de travail",P1860;P2118;P1800
 Q5.3,REC,D,2,2,solide,Aides supprimées pour les extra-européens,P262
@@ -286,9 +286,9 @@ Q6.4,DLF,D,2,2,solide,Interdiction et loi Toubon renforcée,P327
 Q6.4,RN,D,2,2,solide,Proposition de loi d'interdiction,P337
 Q6.4,REC,D,2,,faible,Déduite de la ligne générale,
 Q7.1,LO,B,-1,-1,faible,"Fin de vie avancée, avec garde-fous. Position de 2021",P1903
-Q7.1,LFI,A,-2,-2,solide,Droit de mourir dans la dignité inscrit dans la Constitution,
+Q7.1,LFI,A,-2,-2,solide,Droit de mourir dans la dignité inscrit dans la Constitution,P2057;P1751
 Q7.1,PCF,B,-1,-1,solide,Droit reconnu comme exception,P1905
-Q7.1,ECO,A,-2,-1,solide,Légalisation et soins palliatifs universels,
+Q7.1,ECO,A,-2,-1,solide,Légalisation et soins palliatifs universels,P457;P984
 Q7.1,PP,B,-1,-1,faible,Vote pour la légalisation. Position de 2024,P400
 Q7.1,LFH,B,-1,-1,solide,"Droit de choisir sa mort, avec garde-fous",P1919
 Q7.1,REN,B,-1,-1,solide,Loi de 2026 soutenue,P1902
@@ -299,7 +299,7 @@ Q7.1,DLF,D,2,2,solide,Abrogation par le Parlement ou par référendum,P1912
 Q7.1,RN,C,1,1,solide,"Vote contre, sans abrogation annoncée",P1910
 Q7.1,REC,D,2,2,solide,Abrogation de la loi de 2021 sur la PMA,P262
 Q7.2,LO,A,-2,,faible,"Comparateur, sans citation",P2030
-Q7.2,LFI,A,-2,-1,solide,Soins de transition remboursés à 100 %,
+Q7.2,LFI,A,-2,-1,solide,Soins de transition remboursés à 100 %,P1479
 Q7.2,PCF,A,-2,-2,faible,Changement libre et gratuit (2022). Position de 2022,P1920
 Q7.2,ECO,A,-2,-2,solide,Changement d'état civil sans juge,P1920
 Q7.2,PP,B,-1,-1,solide,Troisième mention envisagée,P400
@@ -329,11 +329,11 @@ Q7.4,LFI,A,-2,-2,solide,"Parité imposée, marchés publics fermés",P1841;P1942
 Q7.4,PCF,A,-2,-1,faible,Sanctions en l'absence de données. Position de 2021,P1941
 Q7.4,ECO,A,-2,-2,solide,Sanctions financières dissuasives,P1937
 Q7.4,PP,B,-1,-1,solide,"Écarts de salaire rendus transparents, sanctions renforcées",P1937
-Q7.4,LFH,B,-1,-1,solide,40 % de chaque sexe chez les cadres dirigeants,
+Q7.4,LFH,B,-1,-1,solide,40 % de chaque sexe chez les cadres dirigeants,P447;P1721
 Q7.4,REN,B,-1,-1,solide,Transparence dès 50 salariés,P1937;P1948;P176
 Q7.4,HOR,B,-1,-1,faible,Obligation de résultats (2018). Position de 2018,P1937;P1940
 Q7.4,LR,C,1,1,solide,"Règles européennes au minimum, 240 € par enfant",P1937;P1939;P1652
-Q7.4,NE,C,1,1,solide,"Quotient familial déplafonné, prime de naissance",
+Q7.4,NE,C,1,1,solide,"Quotient familial déplafonné, prime de naissance",P77;P2215
 Q7.4,DLF,B,-1,-1,solide,Score d'égalité et label,P2035
 Q7.4,RN,C,1,1,solide,Refus d'aller au-delà des règles européennes,P1937;P1939;P1938
 Q7.4,REC,D,2,1,solide,Universalité des allocations familiales rétablie,P1937
@@ -362,7 +362,7 @@ Q8.2,LR,C,1,1,solide,Vote contre les plafonds,P1964;P1966;P1967
 Q8.2,NE,D,2,2,solide,Refus de toute limite,P291
 Q8.2,DLF,B,-1,-1,faible,Marchés publics interdits aux propriétaires de médias. Position de 2022,P573
 Q8.2,RN,D,2,2,solide,Groupes plus gros souhaités,P1964;P1966;P1977
-Q8.2,REC,D,2,2,solide,Suppression de l'Arcom,
+Q8.2,REC,D,2,2,solide,Suppression de l'Arcom,P2555;P2556
 Q8.3,LO,,,,non classé,Aucune position trouvée,
 Q8.3,LFI,A,-2,,faible,Déduite de la ligne générale,P1976
 Q8.3,PCF,A,-2,,faible,Déduite de la ligne générale,
@@ -373,9 +373,9 @@ Q8.3,REN,C,1,,faible,Déduite de la ligne générale,P1976
 Q8.3,HOR,C,1,,faible,Déduite de la ligne générale,P1971;P1976
 Q8.3,LR,C,1,1,solide,Budget reconduit,P1971;P1976
 Q8.3,NE,D,2,,faible,Déduite de la ligne générale,P1994
-Q8.3,DLF,D,2,1,solide,"Aides directes supprimées, chèque citoyen à la place",
+Q8.3,DLF,D,2,1,solide,"Aides directes supprimées, chèque citoyen à la place",P1314
 Q8.3,RN,D,2,2,solide,Amendements de baisse ou de suppression,P1971;P1976;P1817
-Q8.3,REC,D,2,2,solide,Subventions à la presse supprimées,
+Q8.3,REC,D,2,2,solide,Subventions à la presse supprimées,P2221;P117
 Q8.4,LO,,,,non classé,Aucune mesure trouvée sur les pouvoirs de l'Arcom,
 Q8.4,LFI,A,-2,-1,faible,Sanctions renforcées. Position de 2024,P1988
 Q8.4,PCF,A,-2,-1,faible,Vote pour garder les sanctions renforcées. Position de 2024,P1967
@@ -387,7 +387,7 @@ Q8.4,HOR,C,1,,faible,Déduite de la ligne générale,P1967
 Q8.4,LR,C,1,1,faible,Vote contre de nouvelles sanctions. Position de 2024,P1967
 Q8.4,NE,C,1,1,solide,Refus d'inclure les influenceurs,P1986
 Q8.4,DLF,D,2,2,solide,Remplacement par une fondation de téléspectateurs,P1997
-Q8.4,RN,D,2,2,solide,Dissolution de l'Arcom,
+Q8.4,RN,D,2,2,solide,Dissolution de l'Arcom,P2531
 Q8.4,REC,D,2,2,solide,Suppression de l'Arcom,P1982
 Q9.1,LO,,,,non classé,Refuse de trancher tant que l'économie reste capitaliste : hors échelle,
 Q9.1,LFI,A,-2,-2,solide,"EPR2 arrêtés, fermeture à 60 ans",P322;P1141;P1140
@@ -404,10 +404,10 @@ Q9.1,RN,D,2,2,solide,Fessenheim rouverte,P1140;P1800
 Q9.1,REC,D,2,2,solide,14 EPR d'ici 2045,P1140;P1150
 Q9.2,LO,,,,non classé,Refuse de trancher tant que l'économie reste capitaliste : hors échelle,
 Q9.2,LFI,A,-2,-2,solide,100 % en 2060,P322
-Q9.2,PCF,B,-1,,solide,"Position générale du parti, sans outil précisé",
+Q9.2,PCF,B,-1,,solide,"Position générale du parti, sans outil précisé",P2060;P1753
 Q9.2,ECO,A,-2,-2,solide,"100 % visé, 44 % dès 2030",P322;P457
 Q9.2,PP,B,-1,-1,solide,Production doublée d'ici 2035,P1144
-Q9.2,LFH,B,-1,-1,solide,Déploiement massif,
+Q9.2,LFH,B,-1,-1,solide,Déploiement massif,P2031
 Q9.2,REN,C,1,,solide,"Position générale du parti, sans outil précisé",P1147;P1151
 Q9.2,HOR,C,1,1,solide,Là où elles sont efficaces,P1146
 Q9.2,LR,D,2,1,solide,Fin des aides à l'éolien,P1151;P1519
@@ -510,7 +510,7 @@ Q11.1,LO,A,-2,-1,solide,Favorable aux alternatives,P1743
 Q11.1,LFI,A,-2,-2,solide,Peines de moins de trois mois interdites,P908
 Q11.1,PCF,A,-2,-1,solide,Alternatives à la prison,P1003;P933
 Q11.1,ECO,A,-2,-1,solide,Peines d'un mois au plus exclues,P986
-Q11.1,PP,B,-1,-1,solide,"Travaux d'intérêt général, justice restaurative",
+Q11.1,PP,B,-1,-1,solide,"Travaux d'intérêt général, justice restaurative",P2062;P2137
 Q11.1,LFH,B,-1,1,solide,Courtes peines en centres à sécurité réduite,P864
 Q11.1,REN,C,1,1,solide,Réparation et travail d'intérêt général sous trois mois,P956
 Q11.1,HOR,C,1,1,solide,Courtes peines dès la première infraction,P920;P922
@@ -641,24 +641,24 @@ Q13.3,LFI,A,-2,-1,faible,Accès élargi à la magistrature. Position de 2024,P10
 Q13.3,PCF,B,-1,,faible,Déduite de la ligne générale,
 Q13.3,ECO,B,-1,-1,solide,Statut unifié,P1083
 Q13.3,PP,B,-1,,faible,Déduite de la ligne générale,
-Q13.3,LFH,B,-1,-1,solide,Recrutement de magistrats,
+Q13.3,LFH,B,-1,-1,solide,Recrutement de magistrats,P2031;P1923
 Q13.3,REN,C,1,1,solide,Victimes au Conseil de la magistrature,P1027
 Q13.3,HOR,D,2,2,solide,Syndicats de magistrats interdits,P927
 Q13.3,LR,D,2,2,solide,"Cour disciplinaire, syndicats interdits",P979;P1097;P1099
 Q13.3,NE,D,2,1,solide,Conseil supérieur de la justice,P1099
 Q13.3,DLF,D,2,2,solide,Syndicats remplacés par des associations,P2036
 Q13.3,RN,D,2,2,solide,Syndicalisation interdite,P1079
-Q13.3,REC,D,2,,solide,"Position générale du parti, sans outil précisé",
+Q13.3,REC,D,2,,solide,"Position générale du parti, sans outil précisé",P937
 Q13.4,LO,A,-2,,faible,Déduite de la ligne générale,
 Q13.4,LFI,A,-2,-2,solide,Dispositions d'exception abrogées,P1065
 Q13.4,PCF,B,-1,,faible,Déduite de la ligne générale,
-Q13.4,ECO,A,-2,-2,solide,État d'urgence permanent abrogé,
+Q13.4,ECO,A,-2,-2,solide,État d'urgence permanent abrogé,P457
 Q13.4,PP,B,-1,,faible,Déduite de la ligne générale,
 Q13.4,LFH,B,-1,-1,solide,Refus de gouverner par l'exception,P598;P1085
 Q13.4,REN,C,1,,faible,Déduite de la ligne générale,
 Q13.4,HOR,C,1,1,solide,État d'urgence court et localisé,P690
 Q13.4,LR,D,2,2,solide,"État d'urgence antitrafic, Constitution révisée",P669;P1075
-Q13.4,NE,C,1,1,solide,État d'urgence pour des perquisitions administratives,
+Q13.4,NE,C,1,1,solide,État d'urgence pour des perquisitions administratives,P2532
 Q13.4,DLF,D,2,2,faible,Loi d'exception avec l'armée (2012). Position de 2012,P570
 Q13.4,RN,D,2,,faible,Déduite de la ligne générale,
 Q13.4,REC,C,1,1,faible,État d'urgence demandé pendant les émeutes (2023). Position de 2023,
@@ -699,8 +699,8 @@ Q16.3,HOR,C,1,1,solide,Écoles publiques autonomes,P1129;P485
 Q16.3,LR,D,2,1,solide,"Libre choix, mille écoles autonomes",P1129;P1570
 Q16.3,NE,D,2,2,solide,"Carte scolaire supprimée, crédit scolarité",P1129;P291
 Q16.3,DLF,D,2,1,faible,Ouvertures de classes acceptées. Déduite de la ligne générale,P1129;P2037
-Q16.3,RN,C,1,1,solide,Proposition de loi sur la parité de financement,
-Q16.3,REC,D,2,2,solide,Accords de 1992 sur l'enseignement privé rompus,
+Q16.3,RN,C,1,1,solide,Proposition de loi sur la parité de financement,P2630
+Q16.3,REC,D,2,2,solide,Accords de 1992 sur l'enseignement privé rompus,P2580;P2581
 Q16.4,LO,A,-2,-1,solide,Favorable à l'éducation sexuelle,P1129;P1743
 Q16.4,LFI,A,-2,-1,solide,Trois séances par an appliquées,P1129;P363
 Q16.4,PCF,B,-1,-1,faible,Plan contre les stéréotypes. Position de 2022,P1129;P467
@@ -716,20 +716,20 @@ Q16.4,RN,D,2,1,faible,"École recentrée sur les savoirs fondamentaux. D arbitr�
 Q16.4,REC,D,2,2,solide,"Programme refusé, propagande interdite (2022)",P262
 Q14.1,LO,,,,non classé,Critique l'OTAN mais juge qu'en sortir ne changerait rien : hors échelle,
 Q14.1,LFI,A,-2,-2,solide,"Sortie du commandement intégré, puis de l'Alliance",P1230
-Q14.1,PCF,A,-2,-2,solide,Fin de toute participation,
+Q14.1,PCF,A,-2,-2,solide,Fin de toute participation,P163;P1003
 Q14.1,ECO,C,1,1,solide,Pilier européen de l'OTAN,P457
-Q14.1,PP,C,1,,solide,"Position générale du parti, sans outil précisé",
+Q14.1,PP,C,1,,solide,"Position générale du parti, sans outil précisé",P2062;P476
 Q14.1,LFH,C,1,1,solide,État-major européen dans l'Alliance,P1236
 Q14.1,REN,C,1,,faible,Déduite de la ligne générale,
 Q14.1,HOR,C,1,1,solide,Pilier européen,P1677
 Q14.1,LR,C,1,1,solide,Alliances bilatérales européennes,P1385
-Q14.1,NE,D,2,2,solide,Plein poids dans le commandement intégré,
+Q14.1,NE,D,2,2,solide,Plein poids dans le commandement intégré,P617;P1825
 Q14.1,DLF,B,-1,-1,solide,Sortie du commandement intégré,P1358
 Q14.1,RN,B,-1,1,solide,Sortie reportée après la guerre,P1381
 Q14.1,REC,B,-1,-1,faible,Sortie du commandement intégré. Position de 2024,P1381
-Q14.2,LO,A,-2,-1,solide,Refus d'une armée européenne,
+Q14.2,LO,A,-2,-1,solide,Refus d'une armée européenne,P1837;P168
 Q14.2,LFI,A,-2,-2,solide,Moratoire sur l'Europe de la défense,P1309
-Q14.2,PCF,A,-2,-1,solide,Fin du surarmement européen,
+Q14.2,PCF,A,-2,-1,solide,Fin du surarmement européen,P163;P1003
 Q14.2,ECO,D,2,2,solide,Commandement européen intégré,P1309;P306
 Q14.2,PP,D,2,2,solide,Fonds européen de 500 Md€,P1309;P1245
 Q14.2,LFH,C,1,1,solide,Conseil de sécurité à cinq,P1236
@@ -741,21 +741,21 @@ Q14.2,DLF,A,-2,-1,solide,Défense strictement française,P1358
 Q14.2,RN,A,-2,1,solide,Vote pour les incitations industrielles,P1309
 Q14.2,REC,A,-2,-2,faible,Fin de l'intégration militaire. Position de 2022,P1309;P1380
 Q14.3,LO,A,-2,-2,solide,Refus de tout effort militaire,P1375
-Q14.3,LFI,B,-1,-1,solide,Objectif de 5 % du PIB refusé,
-Q14.3,PCF,A,-2,-1,solide,Gel des budgets,
+Q14.3,LFI,B,-1,-1,solide,Objectif de 5 % du PIB refusé,P1230
+Q14.3,PCF,A,-2,-1,solide,Gel des budgets,P1244
 Q14.3,ECO,B,-1,-1,faible,"Vote contre la hausse de 2026. Vote de 2026, sans objectif chiffré",
 Q14.3,PP,C,1,1,faible,"Vote socialiste pour la hausse de 2026. Vote du groupe socialiste, sans objectif chiffré",
-Q14.3,LFH,D,2,1,solide,"3,5 %, sous condition de croissance",
+Q14.3,LFH,D,2,1,solide,"3,5 %, sous condition de croissance",P450;P600
 Q14.3,REN,D,2,2,solide,"3 % en 2032, 3,5 % en 2035",P1233
 Q14.3,HOR,C,1,1,faible,"Loi de massification, sans chiffre. Déduite de la ligne générale",P1232
 Q14.3,LR,C,1,1,solide,100 Md€ en fin de mandat,P1387
-Q14.3,NE,C,1,1,solide,3 % en trois ans,
-Q14.3,DLF,B,-1,1,solide,"2,5 % et 20 frégates",
+Q14.3,NE,C,1,1,solide,3 % en trois ans,P2529
+Q14.3,DLF,B,-1,1,solide,"2,5 % et 20 frégates",P2026;P572
 Q14.3,RN,C,1,1,faible,"Vote pour la hausse de 2026. Vote de 2026, sans objectif chiffré",
 Q14.3,REC,C,1,1,faible,70 Md€ en 2030 (2022). Position de 2022,P2039
 Q14.4,LO,A,-2,-2,solide,Aucune aide militaire,P1743
 Q14.4,LFI,B,-1,-1,faible,"Refus des missiles à longue portée. Déduite de la ligne générale ; priorité au cessez-le-feu, rien sur le volume de l'aide",P1310
-Q14.4,PCF,B,-1,-1,solide,"Médiation, aucune troupe",
+Q14.4,PCF,B,-1,-1,solide,"Médiation, aucune troupe",P1885;P1003
 Q14.4,ECO,D,2,2,solide,Armes à longue portée,P1310;P306
 Q14.4,PP,D,2,2,solide,Avoirs russes saisis,P1310;P400
 Q14.4,LFH,C,1,2,solide,"Aide pérennisée, adhésion graduelle",P1237
@@ -768,7 +768,7 @@ Q14.4,RN,B,-1,-1,solide,"Aide financière coupée, matériel maintenu",P1310
 Q14.4,REC,A,-2,-2,faible,"Cessez-le-feu immédiat, aucune arme (2022). Position de 2022",P262;P1310
 Q15.1,LO,,,,non classé,Refuse à la fois l'Union actuelle et la sortie : hors échelle,
 Q15.1,LFI,B,-1,-1,solide,"Droit d'objection, révision par référendum",P1229
-Q15.1,PCF,B,-1,,solide,"Position générale du parti, sans outil précisé",
+Q15.1,PCF,B,-1,,solide,"Position générale du parti, sans outil précisé",P2060
 Q15.1,ECO,D,2,2,solide,Europe fédérale,P1295
 Q15.1,PP,D,2,2,solide,Traité de refondation d'ici 2030,P1300
 Q15.1,LFH,C,1,1,solide,Conseil de sécurité européen à cinq,P1236
@@ -797,12 +797,12 @@ Q15.3,LFI,C,1,1,solide,Fin du veto des paradis fiscaux,P1238;P1239;P1277
 Q15.3,PCF,B,-1,-1,faible,Unanimité gardée en défense et politique étrangère (2023). Position de 2023,P1284
 Q15.3,ECO,D,2,2,solide,Vetos supprimés,P1238;P1239;P1277;P1295
 Q15.3,PP,D,2,2,solide,Droit de veto supprimé,P1238;P1239;P1245
-Q15.3,LFH,C,1,1,solide,Majorité qualifiée étendue,
+Q15.3,LFH,C,1,1,solide,Majorité qualifiée étendue,P2541
 Q15.3,REN,C,1,1,solide,Vote pour l'extension,P1238;P1239
 Q15.3,HOR,B,-1,1,faible,"Vote pour en 2023, abstention en 2025. Déduite de la ligne générale",P1238;P1239
 Q15.3,LR,B,-1,-1,solide,Vote contre l'extension,P1238;P1239
-Q15.3,NE,B,-1,1,solide,Règle actuelle de majorité conservée,
-Q15.3,DLF,A,-2,,solide,"Position générale du parti, sans outil précisé",
+Q15.3,NE,B,-1,1,solide,Règle actuelle de majorité conservée,P1289
+Q15.3,DLF,A,-2,,solide,"Position générale du parti, sans outil précisé",P1251;P2672
 Q15.3,RN,A,-2,-1,faible,Vote contre l'extension. Déduite de la ligne générale,P1238;P1239
 Q15.3,REC,A,-2,-1,faible,Vote contre l'extension. Déduite de la ligne générale,P1238
 Q15.4,LO,,,,non classé,Refuse à la fois l'Union actuelle et la sortie : hors échelle,
@@ -815,7 +815,7 @@ Q15.4,REN,C,1,1,solide,Vote pour le cadre 2028-2034,P1240
 Q15.4,HOR,C,1,1,solide,Vote pour le cadre 2028-2034,P1240
 Q15.4,LR,B,-1,-1,solide,Baisse négociée,P1240
 Q15.4,NE,C,1,-1,faible,Aucun transfert budgétaire nouveau. Déduite de la ligne générale,
-Q15.4,DLF,A,-2,-2,solide,Contribution nette supprimée,
+Q15.4,DLF,A,-2,-2,solide,Contribution nette supprimée,P1234;P78
 Q15.4,RN,B,-1,-2,solide,"11,1 Md€ de moins par an",P1228;P1240
 Q15.4,REC,B,-1,-1,solide,Vote contre le cadre 2028-2034,P1240
 Q17.1,LO,,,,non classé,Rejette à la fois le protectionnisme et le libre-échange : hors échelle,
