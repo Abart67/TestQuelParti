@@ -487,7 +487,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | NE | C | 1 | ●● | Refus de la repentance | P291 |
 | DLF | C | 1 | ●○ | Refus des excuses. Position de 2022 | P1850 |
 | RN | D | 1 | ●● | Service national du patrimoine | P1838, P442 |
-| REC | D | 2 | ●● | Passé colonial défendu, aucune repentance | P1846 |
+| REC | D | 2 | ●● | Passé colonial défendu, aucune repentance | P2548, P2549, P2550, P2547, P1846 |
 
 ### Q6.2. Culture · Budget
 
@@ -561,7 +561,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LR | D | 2 | ●● | Proposition de loi d'interdiction | P470, P345 |
 | NE | C | 1 | ●○ | Opposition de principe. Position de 2021 | P1827 |
 | DLF | D | 2 | ●● | Interdiction et loi Toubon renforcée | P327 |
-| RN | D | 2 | ●● | Proposition de loi d'interdiction | P337 |
+| RN | D | 2 | ●● | Proposition de loi d'interdiction dans le supérieur et la recherche (décembre 2025) | P2626, P337 |
 | REC | D | — | ●○ | Déduite de la ligne générale | — |
 
 ### Q7.1. Famille et bioéthique · Bioéthique
@@ -603,7 +603,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LO | A | — | ●○ | Comparateur, sans citation | P2030 |
 | LFI | A | -1 | ●● | Soins de transition remboursés à 100 % | P1479 |
 | PCF | A | -2 | ●○ | Changement libre et gratuit (2022). Position de 2022 | P1920 |
-| ECO | A | -2 | ●● | Changement d'état civil sans juge | P1920 |
+| ECO | A | -2 | ●● | Changement d'état civil sans juge | P457, P1920 |
 | PP | B | -1 | ●● | Troisième mention envisagée | P400 |
 | LFH | C | — | ●○ | Déduite de la ligne générale | — |
 | REN | B | -1 | ●● | Procédure sans juge | P1944, P1920 |
@@ -626,9 +626,9 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
 | LO | A | -1 | ●● | Soutien à la suppression de la clause | P1931 |
-| LFI | A | -2 | ●● | Double clause supprimée, arrêt pour règles | P1947 |
+| LFI | A | -2 | ●● | Double clause supprimée, arrêt pour règles | P1942, P1480, P1947 |
 | PCF | A | -2 | ●○ | Amendement supprimant la clause. Position de 2022 | P1947, P1935 |
-| ECO | A | -2 | ●● | Double clause supprimée, congé menstruel | P1947, P173 |
+| ECO | A | -2 | ●○ | Congé menstruel (2026) ; suppression de la double clause demandée en 2024, non reprise depuis | P66, P2698, P1947, P173 |
 | PP | A | -1 | ●● | Congé menstruel, accès élargi | P400 |
 | LFH | B | -1 | ●● | Parquet dédié aux violences | P867 |
 | REN | B | 1 | ●○ | Clause maintenue, congé menstruel refusé. Position de 2024 | P1961, P1928 |
@@ -653,8 +653,8 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI et PCF. Position propre : juge la loi sans effet et demande une hausse de tous les salaires : hors échelle | — |
 | LFI | A | -2 | ●● | Parité imposée, marchés publics fermés | P1841, P1942, P1937 |
 | PCF | A | -1 | ●○ | Sanctions en l'absence de données. Position de 2021 | P1941 |
-| ECO | A | -2 | ●● | Sanctions financières dissuasives | P1937 |
-| PP | B | -1 | ●● | Écarts de salaire rendus transparents, sanctions renforcées | P1937 |
+| ECO | A | -2 | ●● | Sanctions financières dissuasives | P457, P66, P1937 |
+| PP | B | -1 | ●● | Écarts de salaire rendus transparents, sanctions renforcées | P535, P1937 |
 | LFH | B | -1 | ●● | 40 % de chaque sexe chez les cadres dirigeants | P447, P1721 |
 | REN | B | -1 | ●● | Transparence dès 50 salariés | P1937, P1948, P176 |
 | HOR | B | -1 | ●○ | Obligation de résultats (2018). Position de 2018 | P1937, P1940 |
@@ -662,7 +662,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | NE | C | 1 | ●● | Quotient familial déplafonné, prime de naissance | P77, P2215 |
 | DLF | B | -1 | ●● | Score d'égalité et label | P2035 |
 | RN | C | 1 | ●● | Refus d'aller au-delà des règles européennes | P1937, P1939, P1938 |
-| REC | D | 1 | ●● | Universalité des allocations familiales rétablie | P1937 |
+| REC | D | 1 | ●● | Universalité des allocations familiales rétablie | P2553, P1937 |
 
 ### Q8.1. Médias et information · Audiovisuel public
 
@@ -1041,7 +1041,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | NE | C | 1 | ●● | Planchers pour les agresseurs de policiers | P846 |
 | DLF | D | 2 | ●● | Référendum sur la peine de mort | P870 |
 | RN | D | 2 | ●● | Planchers et perpétuité réelle | P778 |
-| REC | D | 2 | ●● | Planchers pour tout crime et délit, cumul des peines | P945 |
+| REC | D | 2 | ●● | Planchers dès la première condamnation (violence, effraction, trafic), cumul des peines | P2576, P2685, P2609, P945 |
 
 ### Q11.3. Prisons et sanctions · Exécution des peines
 
@@ -1089,7 +1089,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | 30 000 places | P920 |
 | LR | D | 2 | ●● | 40 000 places | P971 |
 | NE | C | 1 | ●● | 20 000 places | P858 |
-| DLF | D | 2 | ●● | 40 000 places | P872 |
+| DLF | D | 2 | ●● | 40 000 places en un quinquennat | P78, P565, P872 |
 | RN | C | 1 | ●● | 30 000 places | P1800 |
 | REC | D | 2 | ●● | 100 000 à 200 000 places | P937 |
 
@@ -1115,8 +1115,8 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LR | D | 2 | ●● | Majorité pénale à 15 ans | P972 |
 | NE | D | 2 | ●● | 16 ans, comparution dès 13 ans | P291 |
 | DLF | D | 2 | ●● | Majorité pénale à 16 ans | P870 |
-| RN | D | 2 | ●● | Majorité pénale à 16 ans | P1008 |
-| REC | D | 2 | ●● | Majorité pénale à 16 ans (2022) | P945 |
+| RN | D | 2 | ●● | Majorité pénale à 16 ans | P2612, P1009, P1008 |
+| REC | D | 2 | ●● | Excuse de minorité et code de la justice pénale des mineurs supprimés (2026) | P2578, P2686, P2609, P945 |
 
 ### Q12.1. Sécurité · Doctrine et moyens
 
@@ -1141,7 +1141,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | NE | C | 1 | ●● | Moitié des effectifs sur le terrain | P604 |
 | DLF | D | 1 | ●● | Brigades anticriminalité et CRS renforcées | P842 |
 | RN | D | 1 | ●○ | Police municipale obligatoire dès 10 000 habitants. Déduite de la ligne générale | P821 |
-| REC | D | 2 | ●● | Force antidrogue avec des militaires | P704 |
+| REC | D | 1 | ●● | Police : ordre d'aller au contact des émeutiers, « l'heure n'est plus à l'apaisement » (octobre 2026) | P2684, P2564, P2571, P704 |
 
 ### Q12.2. Sécurité · Force et armement
 
@@ -1212,7 +1212,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LFH | B | -2 | ●● | Procureur général de la Nation élu | P1120 |
 | REN | C | — | ●○ | Déduite de la ligne générale | — |
 | HOR | D | 2 | ●● | Instructions individuelles du ministre rétablies | P920 |
-| LR | D | 1 | ●● | Instruction générale de poursuite aux parquets | P1111 |
+| LR | D | 1 | ●○ | Parquet tenu d'appliquer les circulaires du ministre ; aucune demande d'instructions individuelles trouvée | P2693, P2694, P1624, P1111 |
 | NE | C | 1 | ●○ | Déduite : double le nombre de procureurs sans changer leur lien avec le ministre ; veut un pouvoir judiciaire « limité et équilibré » (28 décembre 2026) | P77, P2682 |
 | DLF | D | 1 | ●○ | Déduite : contestation forte des juges (syndicats remplacés, contrôle de performance des tribunaux, procédure pénale réécrite sous l'autorité du gouvernement), sans mesure propre aux procureurs | P2036, P566 |
 | RN | C | — | ●○ | Déduite de la ligne générale ; vote de deux élus en 2016 contre l'avis conforme | — |
@@ -1240,7 +1240,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LR | D | 2 | ●● | Référendum pour lever une censure | P1109, P1586, P1573 |
 | NE | D | 2 | ●● | Sortie de la Convention en dernier recours | P1072 |
 | DLF | D | 2 | ●● | Primauté du droit national | P1234 |
-| RN | D | 2 | ●● | Référendum et révision constitutionnelle | P1031 |
+| RN | D | 2 | ●● | Référendum et révision constitutionnelle ; le peuple tranche après une censure | P2610, P1031 |
 | REC | D | 2 | ●● | Vote aux deux tiers ou référendum | P1087, P1034 |
 
 ### Q13.3. Exécutif et justice · Statut des juges
@@ -1340,7 +1340,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LR | D | 2 | ●● | Collège unique supprimé | P1129, P1588 |
 | NE | D | 2 | ●● | Affectation selon les résultats | P1129 |
 | DLF | D | 2 | ●● | Examen d'entrée au collège, brevet exigé | P1129 |
-| RN | D | 2 | ●● | Collège unique supprimé, examen après la 3e | P1422 |
+| RN | D | 2 | ●● | Fin du collège unique, brevet exigé pour entrer au lycée | P2692, P1131, P1422 |
 | REC | D | 2 | ●● | Collège unique supprimé, classes de niveau | P1136 |
 
 ### Q16.3. Éducation · Mixité et privé
@@ -1413,11 +1413,11 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | PP | C | — | ●● | Position générale du parti, sans outil précisé | P2062, P476 |
 | LFH | C | 1 | ●● | État-major européen dans l'Alliance | P1236 |
 | REN | C | — | ●○ | Déduite de la ligne générale | — |
-| HOR | C | 1 | ●● | Pilier européen | P1677 |
+| HOR | C | 1 | ●● | Pilier européen de l'Otan | P2691, P1677 |
 | LR | C | 1 | ●● | Alliances bilatérales européennes | P1385 |
 | NE | D | 2 | ●● | Plein poids dans le commandement intégré | P617, P1825 |
-| DLF | B | -1 | ●● | Sortie du commandement intégré | P1358 |
-| RN | B | 1 | ●● | Sortie reportée après la guerre | P1381 |
+| DLF | B | -1 | ●● | Sortie du commandement intégré | P2540, P1358 |
+| RN | B | 1 | ●● | Sortie reportée après la guerre | P2690, P2689, P1381 |
 | REC | B | -1 | ●○ | Sortie du commandement intégré. Position de 2024 | P1381 |
 
 ### Q14.2. Défense et OTAN · Défense européenne
@@ -1441,7 +1441,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | 1 % de la richesse européenne en équipements européens | P1309, P1232 |
 | LR | B | 1 | ●● | Alliances entre États | P1309, P1385 |
 | NE | B | 1 | ●● | Mutualisation de capacités | P1378 |
-| DLF | A | -1 | ●● | Défense strictement française | P1358 |
+| DLF | A | -1 | ●● | Défense strictement française, dissuasion non partagée | P2376, P2540, P1358 |
 | RN | A | 1 | ●● | Vote pour les incitations industrielles | P1309 |
 | REC | A | -2 | ●○ | Fin de l'intégration militaire. Position de 2022 | P1309, P1380 |
 
@@ -1518,7 +1518,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | NE | B | -1 | ●● | Nouveau traité, référendum d'arbitrage | P1288 |
 | DLF | A | -2 | ●● | Référendum de sortie | P2034 |
 | RN | B | -1 | ●● | Primauté constitutionnelle, traités modifiés | P1800 |
-| REC | B | -1 | ●● | Europe des nations | P1655 |
+| REC | B | -1 | ●● | Europe des nations, les États ayant le dernier mot | P2596, P2688, P2687, P2598, P1655 |
 
 ### Q15.2. Union européenne · Primauté du droit
 
@@ -1542,7 +1542,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | LR | B | -1 | ●● | Règles contraires à la Constitution écartées | P1573, P1109 |
 | NE | B | -1 | ●● | Article 55 révisé pour l'immigration | P1072 |
 | DLF | A | -2 | ●● | Droit national supérieur | P1234 |
-| RN | A | -1 | ●● | Droit européen écarté sans dénonciation | P1031 |
+| RN | B | -1 | ●● | Droit européen appliqué sauf s'il est contraire à la Constitution, à réviser d'abord sur l'immigration | P2610, P1071, P1031 |
 | REC | A | -2 | ●● | Article 55 modifié | P1034 |
 
 ### Q15.3. Union européenne · Décisions
@@ -1701,6 +1701,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P1000** — Sénat (compte rendu analytique), « Sénat, séance du 25/03/2025, PPL justice des mineurs : I. Brossat (CRCE-K) : « Nous défendrons toujours la primauté de l'éducatif sur le répressif » ; opposition à la comparution immédiate ; « Nous voterons contre le texte » » (2025-03-25). <https://www.senat.fr/cra/s20250325/s20250325_6.html>
 - **P1003** — programmes-2027.fr, « Fabien Roussel, programme 2027 (alternatives à la prison, fin de la surpopulation, peines aménagées, reprises de la base commune) » (2026). <https://programmes-2027.fr/candidats/roussel/>
 - **P1008** — Assemblée nationale (groupe RN), « Proposition de loi n° 364 visant à abaisser la majorité pénale à 16 ans (L. Tivoli, S. Chenu, J. Guitton, T. Ménagé et des députés RN) » (2024-10-15). <https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0364_proposition-loi.pdf>
+- **P1009** — Rassemblement national (organe de parti), « Discours de Jordan Bardella à Perpignan (« l'arsenal judiciaire le plus sévère d'Europe : peines planchers, majorité pénale à 16 ans ») » (2026-02-28). <https://rassemblementnational.fr/discours/discours-de-jordan-bardella-a-perpignan>
 - **P1010** — Rassemblement national (organe de parti), « Discours de Jordan Bardella à Nîmes (« nous supprimerons l'aménagement de peines pour les atteintes à l'intégrité physique » ; peines planchers ; suppression des aides sociales aux parents de mineurs récidivistes) » (2026-03-04). <https://rassemblementnational.fr/discours/discours-de-jordan-bardella-a-nimes>
 - **P1011** — Rassemblement national (organe de parti), « Discours de Jordan Bardella à Menton (« Nous rétablirons des peines planchers. Nous supprimerons les remises automatiques de peines. Nous créerons de nouvelles places de prisons. ») » (2026-03-07). <https://rassemblementnational.fr/discours/discours-de-jordan-bardella-a-menton>
 - **P1027** — Gabriel Attal 2027 (site de campagne), « Programme : « Réformer le Conseil supérieur de la magistrature » (y faire siéger des associations de victimes, audition annuelle de son président par le Parlement) » (2026). <https://attalpresident.fr/programme/mesures/reformer-conseil-superieur-magistrature>
@@ -1711,6 +1712,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P1045** — Polradar, « Sécurité et justice : La France insoumise et Les Écologistes (projet de coalition : renforcer l'indépendance du parquet vis-à-vis de l'exécutif, sans nouvelle procédure de nomination détaillée) » (2026-12). <https://polradar.fr/engagements/melenchon-projet-coalition-lfi-ecologistes-securite/>
 - **P1047** — Polradar, « Sécurité et justice : Nouvelle Énergie (transformer le Conseil supérieur de la magistrature en Conseil supérieur de la justice ; doubler procureurs et juges d'application des peines ; recrutement des magistrats diversifié) » (2026). <https://polradar.fr/engagements/lisnard-parti-2027-securite/>
 - **P1065** — lavenirencommun.org (organe de parti), « Sortir de l'état d'urgence permanent (L'Avenir en commun : abroger les dispositions liberticides qui ont instauré un état d'urgence permanent) » (2026). <https://www.lavenirencommun.org/programme/fonder-la-6e-republique/sortir-de-l-etat-d-urgence-permanent/>
+- **P1071** — Rassemblement national (organe de parti), « Le double langage de la macronie sur le règlement retour (« réaffirmation de la primauté du droit national » en matière migratoire) » (2026). <https://rassemblementnational.fr/tribunes-libres/le-double-langage-de-la-macronie-sur-le-reglement-retour>
 - **P1072** — Poliscope, « Faire primer le droit national sur la CJUE et la CEDH en matière migratoire : David Lisnard (article 55 révisé ; sortir de la CEDH en dernier recours ; article 11 élargi ; ne réviser la Constitution que par référendum ; fin des « nominations de complaisance » au Conseil constitutionnel) » (2026). <https://www.poliscope.info/propositions/david-lisnard-primaute-droit-national-cedh>
 - **P1075** — BFMTV, « « Une menace pour notre État » : Bruno Retailleau présente son « plan d'urgence anti-trafics » (état d'urgence anti-trafics, révision constitutionnelle, détention provisoire allongée) » (2026-04-23). <https://www.bfmtv.com/politique/les-republicains/une-menace-pour-notre-etat-bruno-retailleau-presente-son-plan-d-urgence-anti-trafics-pour-la-presidentielle-2027_AD-202604230520.html>
 - **P1079** — Les Surligneurs, « Peut-on interdire aux juges de se syndiquer, comme le propose Jean-Philippe Tanguy ? (RN, BFMTV ; droit syndical des magistrats garanti par l'ordonnance statutaire, le préambule de 1946 et l'article 11 de la CEDH) » (2025-07-21). <https://lessurligneurs.eu/peut-on-interdire-aux-juges-de-se-syndiquer-comme-le-propose-jean-philippe-tanguy/>
@@ -1787,7 +1789,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P1310** — HowTheyVote.eu, « Parlement européen, 11/02/2026 : coopération renforcée pour le prêt de soutien à l'Ukraine 2026-2027, adopté : Écologistes, PS, PP, Renaissance, Horizons pour ; RN 25 contre ; LR 5 et LFI 8 abstentions ; Knafo (REC) n'a pas voté » (2026-02-11). <https://howtheyvote.eu/votes/184699>
 - **P1314** — Swipe ton vote, « Programme Debout la France 2027 » (2026). <https://swipetonvote.fr/partis/debout-la-france>
 - **P132** — La France humaniste, « Réussir à nouveau, chapitre 3, proposition 33 : affecter 4 % de l'impôt sur le revenu à l'audiovisuel public » (2026-11). <https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html#proposition-33>
-- **P1358** — Debout la France, « Debout la France, projet « Défense » (défense « française », dissuasion renforcée, sortie du commandement intégré) » (2022-09-15). <https://www.debout-la-france.fr/projet/defense/>
+- **P1358** — Debout la France, « Debout la France, projet « Défense » (défense « française », dissuasion renforcée, sortie du commandement intégré) (page modifiée le 15/12/2026) » (2026-12-15). <https://www.debout-la-france.fr/projet/defense/>
 - **P1363** — Renaissance (attalpresident.fr), « Gabriel Attal, programme : défense (nouveau Livre blanc, avoirs russes gelés mobilisés) » (2026-12-12). <https://attalpresident.fr/programme/thematiques/defense>
 - **P1375** — Polradar, « Arthaud : s'opposer à l'augmentation du budget militaire (congrès de décembre 2025) » (2025-12). <https://polradar.fr/mesures/arthaud-opposition-augmentation-budget-militaire/>
 - **P1376** — Parlons Politique, « Aider l'Ukraine sans envoyer de soldats au combat : le choix défendu par David Lisnard » (2026-12). <https://www.parlons-politique.fr/international/aider-lukraine-sans-envoyer-de-soldats-au-combat-le-choix-defendu-par-david-lisnard-et-ses-enjeux-pour-la-france_32968/>
@@ -1821,6 +1823,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P1458** — Parti communiste français (site du parti), « Vœux 2026 de Fabien Roussel (« une France qui renonce à la concurrence déloyale des traités de libre-échange comme le Mercosur ») » (2026-01). <https://www.pcf.fr/voeux_2026_fabien_roussel>
 - **P1478** — La France insoumise (melenchon2027.fr), « « L'Avenir en commun » 2027, « Mettre en sécurité sociale », Chapitre 1 : À chacun selon ses besoins » (2026-11). <https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/>
 - **P1479** — La France insoumise (melenchon2027.fr), « « L'Avenir en commun » 2027, « Mettre en sécurité sociale », Chapitre 2 : Une République de l’égalité réelle et des droits nouveaux » (2026-11). <https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2/>
+- **P1480** — La France insoumise (melenchon2027.fr), « « L'Avenir en commun » 2027, « Mettre en sécurité sociale », Chapitre 3 : Entrer pleinement dans l’ère de l’émancipation des femmes » (2026-11). <https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3/>
 - **P1486** — La France insoumise (melenchon2027.fr), « « L'Avenir en commun » 2027, « Un monde ordonné », Chapitre 3 : Les nouvelles coopérations de la diplomatie altermondialiste — « Refuser le libre-échange, instaurer un protectionnisme écologique » » (2026-11). <https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/>
 - **P1488** — Le Figaro Vox — Bruno Retailleau, « Bruno Retailleau : « Le traité Mercosur-UE est d'un autre temps » (tribune du président du groupe LR au Sénat : favorable à la liberté d'entreprendre, dénonce un accord désastreux pour l'agriculture et la santé ; 74 % des produits phytosanitaires utilisés au Brésil prohibés en Europe ; début du texte lisible, article payant) » (2019-07-10). <https://www.lefigaro.fr/vox/economie/bruno-retailleau-le-traite-mercosur-ue-est-d-un-autre-temps-20190710>
 - **P149** — RTL, « Présidentielle 2027 : Raphaël Glucksmann promet de régulariser 300 000 sans-papiers s'il est élu » (2026). <>
@@ -1846,6 +1849,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P1616** — Bruno Retailleau (site de campagne avecretailleau.fr), « Projet Retailleau 2027, mesure : Réduire de 60 % le handicap fiscal de nos entreprises (thème industrie-entreprises) » (2026-12). <https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par>
 - **P1620** — Bruno Retailleau (site de campagne avecretailleau.fr), « Projet Retailleau 2027, mesure : Réduire les charges sur l’électricité et revoir le DPE (thème electricite) » (2026-12). <https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe>
 - **P1621** — Bruno Retailleau (site de campagne avecretailleau.fr), « Projet Retailleau 2027, mesure : Réduire les durées et plafonner les allocations chômage (thème travail) » (2026-12). <https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage>
+- **P1624** — Bruno Retailleau (site de campagne avecretailleau.fr), « Projet Retailleau 2027, mesure : Protéger les professeurs et faire respecter la laïcité, sans rien céder (thème education) » (2026-12). <https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion>
 - **P1625** — Bruno Retailleau (site de campagne avecretailleau.fr), « Projet Retailleau 2027, mesure : Refonder le code du travail sur 50 principes, rendre le reste à la négociation collective · Retailleau 2027 (thème industrie-entreprises) » (2026-12). <https://www.avecretailleau.fr/projet/mesure/refonder-le-code-du-travail-sur-50-principes-rendre-le>
 - **P1628** — Bruno Retailleau (site de campagne avecretailleau.fr), « Projet Retailleau 2027, mesure : Rendre l'immigration familiale exceptionnelle (thème immigration) » (2026-12). <https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle>
 - **P163** — Parti communiste français, « CommunisteS n° 1095, 40e Congrès (Lille) : base commune, § 2.2.1 laïcité, diversités culturelles et linguistiques, mémoire du colonialisme (p. 33-34) ; § 2.2.3 égalité des droits, identité de genre (p. 37-38) ; § 2.3.1 émancipation culturelle (p. 44) ; § 3 école et revenus des artistes (p. 50) » (2026-07-15). <https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf>
@@ -2047,19 +2051,36 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P2217** — programmes-2027.fr, « Gabriel Attal 2027 : programme et mesures sourcées (reprise de la réforme de l'assurance chômage de 2024, opposition à l'accord UE-Mercosur et clauses miroirs) » (2026-12). <https://programmes-2027.fr/candidats/attal/>
 - **P2221** — programmes-2027.fr, « Éric Zemmour 2027 : programme et mesures sourcées (rupture des accords Lang-Cloupet, qui limitent selon lui l'enseignement privé à 20 %) » (2026-12). <https://programmes-2027.fr/candidats/zemmour/>
 - **P2297** — LCP, « Glucksmann face à Royal, divisions sur LFI, lycées… Ce qu’il faut retenir du dernier débat de la primaire socialiste » (2026-10-05). <https://lcp.fr/actualites/glucksmann-face-a-royal-divisions-sur-lfi-lycees-ce-qu-il-faut-retenir-du-dernier-debat>
+- **P2376** — Sud Radio, « L'invité politique, 4 mars 2025 » (2025-03-04). <https://www.sudradio.fr/linvite-politique/ukraine-nous-avons-la-chance-davoir-donald-trump-qui-veut-la-paix-affirme-nicolas-dupont-aignan>
 - **P2393** — BFMTV, « Présidentielle : ce qu'il faut retenir de l'interview d'Éric Zemmour sur BFMTV » (2026-09-17). <https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html>
 - **P2487** — Site de Nicolas Dupont-Aignan (dupontaignan.fr), « « Libérons la France » · discours de rentrée de Nicolas Dupont-Aignan » (2026-09-19). <https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/>
 - **P2529** — Qui dit quoi, « David Lisnard : programme et positions (commandement intégré de l'OTAN « pertinent », L'Express 07/12/2026 ; budget de la défense à 3,5 % du PIB, Le Diplomate 22/03/2025) » (2026-12-28). <https://quiditquoi.fr/candidat/david-lisnard>
 - **P2531** — Rassemblement national, « Pétition « C8 : la censure avance, la liberté d'expression recule ! » (dissolution de l'Arcom, privatisation de l'audiovisuel public, instance indépendante pour le pluralisme) » (2025-02). <https://rassemblementnational.fr/petition/c8-la-censure-avance-la-liberte-dexpression-recule>
 - **P2532** — Nouvelle Énergie, « « Nous ne nous résignons pas » (Lisnard sur TF1 : état d'urgence « utile » pour les perquisitions administratives, revoir le droit pénal des mineurs) » (2026-10-22). <https://www.unenouvelleenergie.fr/nous-ne-nous-resignons-pas/>
 - **P2539** — Polradar, « Comment réécrire et simplifier le Code du travail ? (Retailleau : cinquante principes ; Zemmour : cent pages, 16/11/2026 ; Lisnard : réécriture en gardant les protections, France 2, 25/11/2026 ; Glucksmann : la branche négocie d'abord) » (2026-12-27). <https://polradar.fr/questions/travail-refonte-code-travail/>
+- **P2540** — Debout la France, « « Je suis candidat pour rendre le pouvoir aux Français » (sortie du commandement intégré de l'OTAN, fin du financement de l'Union, renégociation des traités de libre-échange) » (2025-09-25). <https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/>
 - **P2541** — Le Grand Continent, « Pour un sursaut euro-gaulliste, texte de Dominique de Villepin (élargir la majorité qualifiée ; ressources propres et emprunt mutualisé ; pilier européen de l'OTAN) » (2026-03-06). <https://legrandcontinent.eu/fr/2026/03/06/villepin-eurogaullisme/>
+- **P2547** — Éric Zemmour, « Zemmour (Telegram) : remercie la France d'avoir colonisé l'Algérie » (2025-03-20). <https://t.me/EricZemmourOfficiel/6768>
+- **P2548** — Éric Zemmour, « Zemmour (Telegram) : bilan de la colonisation (hôpitaux, écoles, routes) » (2026-04-19). <https://t.me/EricZemmourOfficiel/7527>
+- **P2549** — Éric Zemmour, « Zemmour (Telegram) : réponse à Dominique de Villepin sur la culpabilité et la reconnaissance » (2026-04-21). <https://t.me/EricZemmourOfficiel/7529>
+- **P2550** — Sarah Knafo, « Knafo (Telegram) : refus de la repentance » (2025-04-16). <https://t.me/Sarah_Knafo/907>
+- **P2553** — Éric Zemmour, « Zemmour (Telegram) : universalité des allocations familiales et natalité » (2026-11-12). <https://t.me/EricZemmourOfficiel/7998>
 - **P2555** — Éric Zemmour, « Zemmour (Telegram) : supprimer l'Arcom, le téléspectateur seul régulateur » (2026-11-21). <https://t.me/EricZemmourOfficiel/8088>
 - **P2556** — Éric Zemmour, « Zemmour (Telegram) : supprimer l'Arcom pour la liberté d'expression et de création » (2026-11-20). <https://t.me/EricZemmourOfficiel/8075>
+- **P2564** — Éric Zemmour, « Zemmour (Telegram) : « L'heure n'est plus à l'apaisement » » (2026-10-17). <https://t.me/EricZemmourOfficiel/7873>
+- **P2571** — Sarah Knafo, « Knafo (Telegram) : reconquête des zones de non-droit (municipales) » (2026-03-06). <https://t.me/Sarah_Knafo/1919>
+- **P2576** — Éric Zemmour, « Zemmour (Telegram) : narcotrafic, cinq mesures » (2026-12-02). <https://t.me/EricZemmourOfficiel/8175>
+- **P2578** — Éric Zemmour, « Zemmour (Telegram) : fermeté face aux émeutiers, exclusion définitive du lycée » (2026-10-06). <https://t.me/EricZemmourOfficiel/7810>
 - **P2580** — Éric Zemmour, « Zemmour (Telegram) : rompre les accords Lang-Cloupet » (2026-10-14). <https://t.me/EricZemmourOfficiel/7856>
 - **P2581** — Polradar, « Polradar : financement de l'école privée (Zemmour, selon le choix des élèves, 26/11/2026) » (2026-11-26). <https://polradar.fr/questions/education-financement-prive/>
+- **P2596** — Sarah Knafo, « Knafo (Telegram) : la Commission, secrétariat des nations souveraines » (2025-12-05). <https://t.me/Sarah_Knafo/1394>
+- **P2598** — Polradar, « Polradar : traités et souveraineté (Zemmour, article 55, 20/11/2026) » (2026-11-20). <https://polradar.fr/questions/europe-traite-souverainete/>
 - **P260** — Trouve ton candidat, « Éric Zemmour : programme 2027 (patrimoine 2 Md€, baisse des dépenses d'intervention de la Culture ; reprise de 2022) » (2026). <https://trouvetoncandidat.fr/programme/eric-zemmour/>
+- **P2609** — Reconquête, « Tract Éric Zemmour 2027, novembre 2026 » (2026-11-24). <https://assets.ericzemmour.fr/ressources/tracts/tract-ez-2027-novembre-2026-web.pdf>
+- **P2610** — Le Grand Continent, « Comment Marine Le Pen veut présider la France : entretien exclusif » (2026-12-09). <https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/>
+- **P2612** — marinelepen.com, « Discours de Jordan Bardella à Orléans » (2026-10-25). <https://www.marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans>
 - **P262** — MonVote2027, « Éric Zemmour : programme et positions (pas de programme 2027 publié) » (2026). <https://monvote2027.fr/candidat/zemmour>
+- **P2626** — Assemblée nationale, « Proposition de loi n° 2299 visant à interdire l'écriture inclusive dans l'enseignement supérieur et la recherche (J. Dessigny, M. Le Pen et groupe RN) » (2025-12-23). <https://www.assemblee-nationale.fr/dyn/17/textes/l17b2299_proposition-loi.pdf>
 - **P2630** — Assemblée nationale, « Proposition de loi n° 2712 : parité de financement public / privé sous contrat (R. Chudeau et groupe RN) » (2026-04-28). <https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B2712.html>
 - **P265** — Quizz du Berger, « Programme Reconquête 2027 : toutes ses positions » (2026). <https://www.quizz-du-berger.com/parti/reconquete>
 - **P2670** — Carriva, « Retraite par capitalisation : ce que proposent les candidats (Zemmour, 26/11/2026 : sortie de la répartition en 20 à 30 ans, comptes individuels) » (2026-12-13). <https://carriva.fr/blog/retraite-par-capitalisation-candidats-2027>
@@ -2070,6 +2091,18 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P2678** — Lutte ouvrière, « Vienne : les grenouilles de bénitier coassent encore (spectacle interdit par le maire) » (2016-06-22). <https://lutte-ouvriere.org/portail/breves/en-regions-aquitaine-limousin-et-poitou-charentes-breves-les-grenouilles-de-benitier-coassent-encore-68890.html>
 - **P2679** — Lutte ouvrière, « Le Pont de Claix : la culture victime de l’austérité » (2015-03-24). <https://lutte-ouvriere.org/portail/breves/en-regions-rhone-alpes-breves-article-la-culture-victime-de-l-austerite.html>
 - **P2682** — Le Grand Continent, « Comment David Lisnard veut présider la France (entretien : pouvoir judiciaire limité et équilibré, interdiction du Syndicat de la magistrature mais droit syndical des magistrats maintenu, manque de procureurs) » (2026-12-28). <https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/>
+- **P2684** — Éric Zemmour, « Zemmour (Telegram) : « la police aura l'ordre d'aller au contact et le droit de réprimer sévèrement » les émeutiers » (2026-10-18). <https://t.me/EricZemmourOfficiel/7893>
+- **P2685** — Éric Zemmour, « Zemmour (Telegram) : peines planchers, cumul des peines, suppression du juge d'application des peines (« Condamné à 15 ans ? Avec moi, on fera 15 ans ») » (2026-11-24). <https://t.me/EricZemmourOfficiel/8102>
+- **P2686** — Éric Zemmour, « Zemmour (Telegram) : supprimer l'excuse de minorité, comparution immédiate et peines planchers pour les mineurs » (2026-12-12). <https://t.me/EricZemmourOfficiel/8222>
+- **P2687** — Éric Zemmour, « Zemmour (Telegram) : à Strasbourg avec ses alliés « pour une Europe des nations souveraines » » (2025-06-14). <https://t.me/EricZemmourOfficiel/6864>
+- **P2688** — Sarah Knafo, « Knafo (Telegram) : la Commission européenne empiète « sur les compétences des nations » » (2025-07-09). <https://t.me/Sarah_Knafo/1094>
+- **P2689** — Reuters via The Star, « Le Pen says France should quit NATO command structure (rester dans l'Alliance, sortir du commandement intégré ; BFMTV, 22/05/2026) » (2026-05-23). <https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure>
+- **P2690** — CNews, « Guerre en Ukraine : « la dissuasion nucléaire n'appartient qu'à la France », juge Marine Le Pen (sortie du commandement intégré de l'OTAN maintenue, mais pas « tant qu'il existera une guerre aux portes de l'Europe » ; groupe Bolloré, faits seulement) » (2026-09-24). <https://www.cnews.fr/france/2026-09-24/guerre-en-ukraine-la-dissuasion-nucleaire-nappartient-qua-la-france-juge-marine>
+- **P2691** — Le Parisien, « Édouard Philippe veut « massifier notre armement conventionnel » (« prendre toute notre place dans l'Otan » et contribuer à « un pilier européen de l'Otan ») » (2026-11-05). <https://www.leparisien.fr/politique/presidentielle-2027-edouard-philippe-veut-massifier-notre-armement-conventionnel-leffort-de-defense-ne-doit-pas-etre-relache-05-11-2026-HHHH2VXS2FG3JAZJCUVR3ZRHC4.php>
+- **P2692** — Assemblée nationale, « Proposition de loi n° 1714 visant à réformer le collège (R. Chudeau et députés RN : fin du modèle du collège unique, brevet conditionnant l'entrée au lycée, orientation préparée dès la 5e) » (2025-07-11). <https://www.assemblee-nationale.fr/dyn/17/textes/l17b1714_proposition-loi.pdf>
+- **P2693** — Les Républicains, « Retailleau, « Il faut créer une cour disciplinaire de la magistrature » (« ce n'est pas d'indépendance du parquet dont nous avons besoin mais d'un parquet qui respecte les circulaires du ministre ») » (2026-06-06). <https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/>
+- **P2694** — Public Sénat, « Affaire Lyhanna : Bruno Retailleau veut que « les circulaires du ministre soient strictement appliquées dans la discipline » par le parquet » (2026-06-08). <https://www.publicsenat.fr/actualites/politique/affaire-lyhanna-bruno-retailleau-juge-que-gerald-darmanin-a-fait-son-travail-et-met-en-cause-une-forme-de-laxisme-dans-linstitution-judiciaire>
+- **P2698** — franceinfo, « IVG : Mathilde Panot et Mélanie Vogel veulent « l'abrogation de la double clause de conscience » » (2024-03-04). <https://www.franceinfo.fr/societe/ivg/ivg-apres-la-constitutionnalisation-mathilde-panot-et-melanie-vogel-veulent-l-abrogation-de-la-double-clause-de-conscience_6403486.html>
 - **P271** — Quizz du Berger, « Programme Debout la France 2027 : toutes ses positions (pass Culture gardé mais ciblé) » (2026). <https://www.quizz-du-berger.com/parti/debout-la-france>
 - **P277** — La France humaniste (D. de Villepin), « La République culturelle : Vivants, toujours ! (seuil de 507 h, budget en euros constants, 1 % artistique étendu) » (2026-07-23). <https://lafrancehumaniste.fr/articles/la-republique-culturelle.html>
 - **P278** — MonVote2027, « Dominique de Villepin : programme et positions » (2026). <https://monvote2027.fr/candidat/devillepin>
@@ -2127,6 +2160,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P540** — Horizons, « Manifeste d'Horizons (PDF fondateur) : rejet de « l'esprit de défaite, de repentance et de honte qui méprise la grandeur du récit national » (point 17) et du multiculturalisme ; laïcité » (2021-10). <https://horizonsleparti.fr/wp-content/uploads/2021/10/manifeste-horizons-le-parti.pdf>
 - **P541** — Culture Link, « « L'extrême droite n'aurait pas fait mieux » : des acteurs culturels interpellent Édouard Philippe (lettre ouverte de plus de 300 professionnels contre les coupes culturelles de la région Pays de la Loire, présidée par C. Morançais, vice-présidente d'Horizons ; d'après Presse Océan et Ouest-France) » (2024-12-15). <https://www.culturelink.fr/actualites/lextreme-droite-naurait-pas-fait-mieux-des-acteurs-culturels-interpellent-edouard>
 - **P550** — Culture 2027, « Dominique de Villepin : 39 propositions culturelles (budget en euros constants, intermittence consolidée à 507 h, statut de l'artiste à trois étages, taxe sur les grandes jauges, restitutions ; déprogrammations de Castres et de Grenoble citées sur le délit d'entrave) » (2026). <https://www.culture2027.fr/tags/dominique-de-villepin>
+- **P565** — Debout la France, « Projet : sécurité (+10 000 policiers et gendarmes et +10 000 douaniers et PAF en 5 ans ; présomption de légitime défense pour le policier qui fait usage de son arme ; PV des OPJ faisant foi jusqu'à preuve du contraire ; BAC, unités départementales et CRS renforcées en zones sensibles ; polices municipales élargies ; reconquête des « territoires perdus » ; fermeture administrative des commerces de blanchiment) » (2026-02). <https://www.debout-la-france.fr/projet/securite/>
 - **P566** — Debout la France, « Projet : justice (peines plancher élargies pour les agressions contre policiers et gendarmes ; outrages punis d'une condamnation avec écrou, d'une forte amende et d'une inscription au casier ; 10 ans minimum pour la détention d'armes de guerre liée au trafic de stupéfiants) » (2026-06). <https://www.debout-la-france.fr/projet/justice/>
 - **P568** — Assemblée nationale, « Amendement n° 692 de N. Dupont-Aignan visant à supprimer l'article 7 (vidéosurveillance algorithmique) du projet de loi JOP 2024 : « système de reconnaissance biométrique à la chinoise » (rejeté) » (2023-03-16). <https://www.assemblee-nationale.fr/dyn/16/amendements/0939/AN/692.pdf>
 - **P570** — Debout la France (AFP), « Dupont-Aignan veut une loi d'exception contre le trafic de stupéfiants (dépêche AFP ; appui de l'armée ; légalisation du cannabis : « Totalement hostile ») » (2012-04-15). <https://www.debout-la-france.fr/actualite/dupont-aignan-veut-une-loi-dexception-contre-le-trafic-de-stupefiants/>
@@ -2151,6 +2185,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P653** — Lutte ouvrière (journal), « Marseille en grand : Macron en petit (caméras, « volonté répressive ») (LO n° 2994) » (2025-12-19). <https://www.lutte-ouvriere.org/medias/journalnumero/fichiers/2025/12/2994-web.pdf>
 - **P655** — Lutte ouvrière (journal), « Travailleurs sans papiers : à l'heure des rafles racistes (contrôles au faciès) (LO n° 3014) » (2026-05-08). <https://www.lutte-ouvriere.org/medias/journalnumero/fichiers/2026/05/3014-web.pdf>
 - **P656** — Lutte ouvrière (journal), « Violences policières et présomption de légitime défense ; contrôles au faciès (LO n° 3026) » (2026-07-31). <https://www.lutte-ouvriere.org/medias/journalnumero/fichiers/2026/07/3026-web.pdf>
+- **P66** — Les Écologistes, « Livret Travailler mieux » (2026). <https://lesecologistes.fr/document/17eu3XNpFUHgWjSZ82G4Dp/livret-travail.pdf>
 - **P663** — Assemblée nationale, « Proposition de loi n° 691 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre (Éric Pauget, Laurent Wauquiez et 46 députés Droite républicaine ; crée un art. 122-6-1 du code pénal) » (2024-12-03). <https://www.assemblee-nationale.fr/17/pdf/propositions/pion0691.pdf>
 - **P665** — Les Républicains, « L'IA au service des Français (livret LR) : vision par ordinateur pour la sécurité intérieure, interdiction de la reconnaissance faciale en temps réel « à des fins de surveillance de masse » (p. 37), « vidéo intelligente » (p. 41) » (2026-07-07). <https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf>
 - **P666** — Bruno Retailleau 2027 (avecretailleau.fr, site lié au candidat), « Répondre à la guerre informationnelle : vision par ordinateur pour la sécurité intérieure, « interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public » » (2026-10-15). <https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle>
