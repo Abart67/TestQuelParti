@@ -1,0 +1,415 @@
+# Version 4 (test sur l'économie) : 1 indicateur d'origine = 1 question à 4 réponses graduées.
+# Chaque question ne mesure qu'une dimension, de A (premier pôle) à D (second pôle).
+# partis : [réponse, statut, motif, sources]. Statut : '' (sourcé), 'imputée', 'à vérifier'.
+# Clause révolutionnaire : 'clause' dans le statut (LO, tout l'axe économique) quand elle sert.
+# cadre : [situation actuelle, réponse qui y correspond, sources] : repère pour coder un parti qui ne veut rien changer.
+# Les lettres de donnees/positions.csv restent la référence ; ce fichier ne les modifie pas.
+# Décision de l'utilisateur (26/12/2026) : pas de question à part sur les héritages, la flat tax ni la CSG,
+# corrélés aux autres questions de fiscalité.
+Q1:
+  titre: Fiscalité
+  questions:
+  - id: Q1.1
+    indicateur: Patrimoine
+    question: "Que faire de l'impôt sur la fortune ?"
+    aide: "Aujourd'hui, seul le patrimoine immobilier de plus de 1,3 million d'euros est soumis à un impôt sur la fortune."
+    cadre: ["Impôt sur la fortune immobilière au-dessus de 1,3 million d'euros, avec des taux de 0,5 à 1,5 %. Il a remplacé en 2018 l'impôt sur toute la fortune. Toujours prévu dans le budget 2027.", "C", P2080;P2095]
+    dimension: "Part de la fortune soumise à l'impôt : de toute la fortune à aucune."
+    A: "Taxer toutes les grandes fortunes, y compris la valeur des entreprises possédées"
+    B: "Demander plus aux grandes fortunes, mais en épargnant les entreprises possédées ou pour une durée limitée"
+    C: "Garder un impôt sur une partie de la fortune seulement : l'immobilier ou les placements"
+    D: "Supprimer tout impôt sur la fortune"
+    partis:
+      LO: [A, '', "Demande l'expropriation des plus riches ; juge les projets de taxe insuffisants", P1743;P2015;P2030]
+      LFI: [A, '', "Impôt sur la fortune renforcé et taxe Zucman (2 % au-delà de 100 millions d'euros)", P1185;P1184;P2057]
+      PCF: [A, '', "Impôt sur la fortune « intégrant l'ensemble des biens professionnels »", P2060;P1395;P767]
+      ECO: [A, '', "Impôt sur la fortune climatique et taxe Zucman", P457;P984;P1999]
+      PP: [B, '', "Contribution levée une seule année au-delà de 100 millions d'euros ; soutient la taxe Zucman, assiette et taux ouverts ; pas de retour à l'ancien impôt sur la fortune", P1145;P402;P477;P1400]
+      LFH: [B, '', "Rétablir l'impôt sur la fortune, sans les biens professionnels ; contre la taxe Zucman", P1699;P1700;P1405]
+      REN: [C, '', "Contre le retour de l'ancien impôt et contre la suppression de l'impôt actuel sur l'immobilier", P2019;P1769;P2063]
+      HOR: [C, '', "Défend la transformation de 2018 : « nous avons bien fait de le faire »", P2064;P1775]
+      LR: [C, imputée, "Aucune mesure publiée sur l'impôt actuel sur l'immobilier (24 novembre 2026) ; refuse toute extension de l'impôt sur la fortune", P2135;P2190;P2148;P1999]
+      NE: [D, '', "Supprimer l'impôt sur la fortune immobilière", P617;P2013;P1825]
+      DLF: [C, '', "Garde l'impôt sur l'immobilier, sans la résidence principale ; l'impôt sur les très grandes fortunes a disparu du programme en décembre 2026", P1723;P271;P1390;P2026]
+      RN: [B, '', "Impôt sur tout le patrimoine, sauf la résidence principale et les biens professionnels, aux taux et seuils de l'ancien impôt sur la fortune", P2133;P2134;P2180]
+      REC: [D, '', "Fin de l'impôt sur la fortune (tract du 24 novembre 2026)", P2032;R02]
+    remarques:
+    - "Les héritages formaient le même indicateur que la fortune. Une question ne peut porter que sur un sujet : ils sont laissés de côté. Une question « héritages » donnerait presque le même ordre (LFH B, REN et HOR C, LR, NE, DLF, RN et REC D)."
+  - id: Q1.2
+    indicateur: Capital et production
+    question: "Comment faire évoluer les impôts payés par les entreprises ?"
+    aide: "Il s'agit de l'impôt sur les bénéfices et des impôts de production, payés même sans bénéfice."
+    cadre: ["Impôt sur les bénéfices à 25 % (15 % sur une partie des bénéfices des petites entreprises). Impôt de production sur la valeur ajoutée (CVAE) de 0 à 0,28 %. Contribution exceptionnelle des grandes entreprises encore prévue en 2027.", "aucune : pas de réponse « ne rien changer »", P2081;P2082;P2095]
+    dimension: "Niveau des impôts des entreprises : de la hausse à la forte baisse."
+    A: "Les augmenter pour les grandes entreprises"
+    B: "Faire payer plus certains grands groupes, sans hausse générale des impôts des entreprises"
+    C: "Les baisser peu à peu, ou en compensant la baisse par des économies ou d'autres recettes"
+    D: "Les baisser fortement et rapidement pour toutes les entreprises"
+    partis:
+      LO: [A, '', "Augmenter les impôts des grandes entreprises, « prendre sur les profits »", P2030;P1743]
+      LFI: [A, '', "Rétablir un impôt de production pour les plus grandes entreprises ; impôt progressif sur les bénéfices", P1185;P164;P2057]
+      PCF: [A, '', "Taux plus élevé pour les grands groupes, plus bas pour les petites entreprises ; nouvel impôt sur le capital", P1395;P2003;P2060]
+      ECO: [A, '', "Rétablir l'impôt de production supprimé depuis 2021 : amendement au Sénat, novembre 2026", P2003;P457]
+      PP: [B, '', "« Effort fiscal nouveau » ciblé sur les grands groupes ; moins d'impôts pour les petites entreprises, d'après un comparateur", P2062;P476;P477]
+      LFH: [B, à vérifier, "Supprimer les impôts de production, mais les « intégrer dans l'impôt sur les sociétés » ; total non précisé", P1721;P1700;P2031]
+      REN: [C, '', "Finir de supprimer la CVAE, un impôt de production, par étapes ; impôt sur les bénéfices gardé à 25 %", P1769;P2063;P2003]
+      HOR: [C, '', "50 milliards d'euros d'impôts en moins contre 50 milliards d'aides en moins", P1777;P2064]
+      LR: [D, '', "40 milliards d'euros de baisse dès le début du mandat", P297;P1783]
+      NE: [D, '', "Impôt sur les bénéfices de 25 à 20 % ; deux impôts de production supprimés", P191;P1407;P1789]
+      DLF: [C, '', "5 milliards d'euros de baisse par an ; impôt sur les bénéfices réduit pour ceux qui investissent en France", P78;P1390;P1723]
+      RN: [C, '', "17,1 milliards d'euros d'impôts de production en moins, compensés par 15,85 milliards de taxes nouvelles ; impôt progressif sur les bénéfices « à enveloppe constante »", P2134;P2161;P2180]
+      REC: [D, '', "« Baisser massivement les impôts de production »", P2032;P1733;P261]
+    remarques:
+    - "La taxation des dividendes (« flat tax ») faisait partie du même indicateur. Elle n'est pas dans la question, pour garder un seul sujet."
+    - "RN passé de D à C par décision de l'utilisateur (27/12/2026) : la baisse des impôts de production est compensée en grande partie, le total baisse peu."
+  - id: Q1.3
+    indicateur: Impôt sur le revenu
+    question: "Comment faire évoluer l'impôt sur le revenu ?"
+    aide: "Il compte cinq tranches, de 0 à 45 %. Seule la part du revenu qui dépasse un seuil paie le taux supérieur."
+    cadre: ["Cinq tranches, de 0 à 45 % ; le taux de 45 % s'applique au-delà de 181 917 euros par part.", "C", P2083]
+    dimension: "Effort demandé aux hauts revenus : de fortement accru à réduit."
+    A: "Créer de nouvelles tranches et taxer nettement plus les hauts revenus"
+    B: "Demander un effort limité aux plus hauts revenus"
+    C: "Ne pas l'augmenter, et le baisser seulement pour certains, comme les jeunes ou les familles"
+    D: "Le baisser pour tous, y compris pour les plus hauts revenus"
+    partis:
+      LO: [A, '', "Impôt « fortement progressif » sur « les très gros revenus »", P2015;P2030]
+      LFI: [A, '', "14 tranches au lieu de 5", P164;P1717;P2057]
+      PCF: [A, '', "15 tranches, avec des taux plus élevés en haut", P767;P1718;P1395]
+      ECO: [A, '', "Tranche de 60 % au-delà de 250 000 euros par an ; baisse des tranches les plus basses", P457;P306]
+      PP: [B, '', "Augmenter « un peu » les impôts des 1 % les plus aisés, d'après un comparateur ; vote pour une contribution des hauts revenus", P2062;P477;P2010]
+      LFH: [B, '', "« Une augmentation des impôts visant à ce que les plus riches prennent leur part » (28 août 2026)", P2031;P1404]
+      REN: [C, '', "Aucune hausse d'impôt pendant le mandat", P1769;P2063;P68]
+      HOR: [C, '', "Aucun nouvel impôt pendant cinq ans ; exonération de trois ans après un premier enfant", P1777;P1405;P2064]
+      LR: [C, '', "« Il n'y aura pas d'impôt nouveau » ; votes contre les hausses", R02;P2010;P2001]
+      NE: [D, '', "Tranche à 30 % allégée, CSG entièrement déductible et quotient familial sans plafond ; pas de barème publié", P2159;P2013;P1825]
+      DLF: [C, à vérifier, "« Le niveau actuel est correct » pour les plus aisés, baisse pour la classe moyenne, d'après un comparateur", P271;P1390]
+      RN: [C, '', "Exonérer les actifs de moins de 30 ans, part fiscale complète dès le deuxième enfant ; aucune hausse", P1722;P2013;R02]
+      REC: [D, à vérifier, "Baisser fortement les impôts des plus aisés, d'après un comparateur ; « baisser massivement les impôts »", P2032;P265;P1405]
+    remarques:
+    - "La CSG était dans le même indicateur. PP, REN et REC proposent de la baisser pour des raisons différentes : elle demanderait une question à part."
+  # Décision de l'utilisateur (27/12/2026) : la TVA sort du questionnaire. DLF et RN y répondent comme LO et LFI :
+  # elle ne suit pas l'ordre des partis du reste de la fiscalité. Conservée ici pour mémoire, non comptée.
+  retirees:
+  - id: Q1.4
+    indicateur: TVA
+    question: "Comment faire évoluer la TVA, la taxe payée sur les achats ?"
+    aide: "Le taux normal est de 20 %. Il est de 5,5 % sur la plupart des produits alimentaires."
+    cadre: ["Taux normal de 20 %. Dans l'alimentation, 5,5 % sur les produits à conserver et 10 % sur la consommation immédiate.", "C", P2084]
+    dimension: "Niveau de la taxe sur les achats : de la suppression partielle à la hausse."
+    A: "La supprimer sur les produits de première nécessité"
+    B: "La baisser sur certains produits seulement, comme l'énergie"
+    C: "La garder telle quelle"
+    D: "Augmenter certains taux pour baisser d'autres prélèvements, comme les cotisations sur les salaires"
+    partis:
+      LO: [A, '', "Supprimer la TVA, sauf sur les produits de luxe", P1743;P2015]
+      LFI: [A, '', "Vote pour 0 % sur les produits de première nécessité", P323;P2002;P2007]
+      PCF: [A, '', "Demande de supprimer la TVA sur les produits de première nécessité ; contre la TVA sociale", P396;P166;P1003]
+      ECO: [B, '', "Baisse sur les produits de première nécessité et écologiques, hausse sur les produits polluants", P457;P306]
+      PP: [C, '', "Contre une baisse générale et contre la TVA sociale ; préfère des aides ciblées", P1400;P477;P2002]
+      LFH: [C, '', "Garder le taux réduit sur les produits essentiels", P1404;P1699]
+      REN: [D, à vérifier, "Baisse des cotisations compensée « par une TVA sociale ou une assurance chômage plus stricte »", P230;P2019]
+      HOR: [C, '', "Refuse de baisser les taxes sur les carburants ; votes contre les baisses", P1405;P2007;P2002]
+      LR: [C, '', "« Pas opposé sur le principe » à la TVA sociale, mais les conditions « ne sont pas pleinement réunies »", P2020;P2002]
+      NE: [D, à vérifier, "Fin des taux réduits ; étudie un taux unique d'environ 25 %", P1811;P617;P2023]
+      DLF: [A, '', "0 % sur 50 produits de première nécessité", P78;P1390]
+      RN: [A, '', "0 % sur 100 produits et 5,5 % sur l'énergie", P1800;P1802]
+      REC: [B, '', "5,5 % sur les carburants, le gaz et l'électricité (2022) ; baisse d'un tiers des taxes sur les carburants (2026)", P262;P2024;P265]
+    remarques:
+    - "Seule question de la fiscalité où l'ordre des partis change vraiment : DLF et RN rejoignent LO, LFI et PCF. C'était déjà le cas dans les notes d'origine (+2)."
+Q2:
+  titre: Retraite
+  questions:
+  - id: Q2.1
+    indicateur: Âge et durée
+    question: "À quel âge pouvoir partir à la retraite ?"
+    aide: "La réforme de 2023 porte l'âge à 64 ans. Elle est suspendue jusqu'à fin 2027."
+    cadre: ["64 ans pour les personnes nées à partir de 1969 (réforme de 2023). La réforme est suspendue pour les départs jusqu'à fin 2027 : 62 ans et 9 mois à 63 ans et 9 mois selon l'année de naissance.", "aucune : 64 ans se situe entre B et D", P2085;P126;P2096]
+    dimension: "Âge de départ : du plus bas au plus élevé."
+    A: "60 ans"
+    B: "62 ans environ, avec des départs plus tôt pour les métiers pénibles ou les longues carrières"
+    C: "Pas d'âge fixé : chacun choisit, avec une pension plus faible s'il a moins cotisé"
+    D: "65 ans environ"
+    partis:
+      LO: [A, '', "60 ans ou moins, d'après un comparateur ; départ anticipé pour tous les métiers usants", P2030]
+      LFI: [A, '', "60 ans à taux plein pour 40 années de cotisation", P1717;P2057]
+      PCF: [A, '', "60 ans à taux plein", P2060;P1718]
+      ECO: [B, '', "« Revenir immédiatement » à 62 ans et « viser » 60 ans, d'abord pour les métiers pénibles", P457;P984]
+      PP: [B, '', "Abroger la réforme de 2023 et revenir à 62 ans", P1400;P88;P2062]
+      LFH: [C, '', "Supprimer l'âge légal ; « seule compte la durée de cotisation »", P2031;P43]
+      REN: [C, '', "Supprimer l'âge légal ; « chacun choisit son moment »", P2063;P229]
+      HOR: [D, '', "65 ans en moins de dix ans", P2064;P2040]
+      LR: [D, '', "Pension entière à 65 ans ; départ possible à 63 ans avec une pension réduite", P1324;P297]
+      NE: [D, '', "65 ans, « impératif national urgent »", P1789;P77]
+      DLF: [B, '', "Garder 62 ans et 9 mois, refuser tout recul", P2026;P801]
+      RN: [B, '', "Entre 60 et 62 ans, selon l'âge du premier emploi", P2041;P2042;P2065]
+      REC: [D, '', "65 ans (novembre 2026)", P39;P117]
+    remarques:
+    - "ECO en B : le programme demande 62 ans tout de suite et 60 ans comme objectif. Le comparateur (P2061) retient 60 ans, sans citation ; le programme prime."
+  - id: Q2.2
+    indicateur: Financement
+    question: "Faut-il ajouter une part d'épargne au système de retraite ?"
+    aide: "Aujourd'hui, les cotisations des actifs paient les pensions (répartition). Avec la capitalisation, chacun épargne pour plus tard."
+    cadre: ["Répartition : les cotisations des actifs paient les pensions. L'épargne retraite reste un complément facultatif.", "A", P121]
+    dimension: "Place de l'épargne : d'aucune à principale."
+    A: "Non : les cotisations des actifs doivent payer toutes les pensions"
+    B: "Oui, avec un fonds public alimenté par l'État"
+    C: "Oui, avec une épargne retraite pour tous, en complément des pensions actuelles"
+    D: "Oui, en remplaçant peu à peu une grande partie des pensions actuelles par l'épargne"
+    partis:
+      LO: [A, '', "Contre un « système par capitalisation »", P2058;P658;P2030]
+      LFI: [A, '', "Supprimer les avantages fiscaux de la capitalisation pour financer la répartition", P2057;P225]
+      PCF: [A, '', "« La retraite garantie par un système de répartition » ; l'épargne reste un choix personnel, hors du système", P166;P45;P2060]
+      ECO: [A, '', "« Refuser toute forme d'évolution vers une retraite par capitalisation »", P457]
+      PP: [A, '', "62 ans « sans capitalisation »", P1400;P88;P2055]
+      LFH: [B, '', "Capitalisation publique : 15 milliards d'euros par an versés par le Fonds France", P1721;P2031]
+      REN: [C, '', "Épargne à côté de la répartition, et 1 000 euros versés par l'État à chaque naissance", P1769;P229;P518]
+      HOR: [C, '', "Épargne collective pour tous les salariés, environ 15 % du système", P2040;P1775;P2064]
+      LR: [C, '', "Épargne pour les jeunes générations, 25 à 30 % de leur pension à terme", P1539;P294]
+      NE: [D, '', "Épargne obligatoire, environ 40 % du total des retraites ; la répartition devient un socle minimal", P77;P1789]
+      DLF: [B, '', "10 000 euros placés par l'État à chaque naissance, dans un fonds public", P78;P801;P2026]
+      RN: [C, '', "Épargne obligatoire d'environ 500 euros par an, sans hausse des cotisations", P2041;P2042;P2065]
+      REC: [D, '', "Passer à la capitalisation les personnes nées après 1980", P39;P2043]
+    remarques:
+    - "C'est la question donnée en exemple : répartition seule, fonds public, épargne pour tous, épargne à la place de la répartition."
+    - "LR est à la limite de D (25 à 30 % des pensions), et REN à la limite de B (versement public à la naissance)."
+  - id: Q2.3
+    indicateur: Calcul et ajustements
+    question: "Comment calculer le montant des pensions ?"
+    aide: "Dans le privé, la pension dépend du salaire des 25 meilleures années et de la durée de cotisation."
+    cadre: ["Dans le privé : moyenne des 25 meilleures années, taux de 50 % au plus, réduit s'il manque des trimestres.", "B", P2086]
+    dimension: "Lien entre la pension et ce que chacun a versé : du plus faible au plus fort."
+    A: "Garantir au moins le Smic pour une carrière complète, quel que soit le salaire passé"
+    B: "Garder le calcul actuel et relever les petites pensions"
+    C: "Lier davantage la pension à ce que chacun a cotisé, avec un système par points ou une durée plus longue"
+    D: "Garantir seulement une pension de base à tous ; le reste dépend de l'épargne de chacun"
+    partis:
+      LO: [A, imputée, "Augmenter les pensions de « plusieurs centaines d'euros » ; rien trouvé dans la base sur le mode de calcul", P650;P2030]
+      LFI: [A, '', "Pension minimale au niveau du Smic pour une carrière complète ; fin des pénalités", P164;P1185]
+      PCF: [A, '', "« Aucune pension inférieure au Smic » ; calcul sur les 10 meilleures années", P2048;P767]
+      ECO: [B, '', "Pension minimale portée peu à peu au seuil de pauvreté ; contre la retraite à points", P306;P457]
+      PP: [B, '', "« Pensions décentes », sans montant ; simplifier les régimes sans les fusionner", P475;P2062]
+      LFH: [C, '', "Étage principal par points, avec des points en plus pour les métiers pénibles et une pension minimale", P1721;P43]
+      REN: [C, '', "Système universel par points ; pension réduite ou augmentée selon la durée cotisée", P229;P2063]
+      HOR: [C, '', "45 années de cotisation ; a porté le projet de système par points en 2019", P555;P2043]
+      LR: [C, '', "Pension réduite de 7 % par année manquante avant 65 ans", P294;P297]
+      NE: [D, '', "Pension de base identique pour tous, le reste par l'épargne", P77;P1789]
+      DLF: [B, '', "Pension minimale de 1 200 euros ; contre le système par points (2019)", P269;P2049]
+      RN: [B, '', "Garder le calcul sur les 25 meilleures années (privé) et six derniers mois (public)", P2042;P2065]
+      REC: [D, imputée, "Déduit du passage à la capitalisation pour les personnes nées après 1980 ; les autres gardent le calcul actuel", P39;P2043]
+    remarques: []
+Q3:
+  titre: Intervention de l'État
+  questions:
+  - id: Q3.1
+    indicateur: Infrastructures de transport
+    question: "Qui doit gérer les autoroutes et les trains ?"
+    aide: "Des entreprises privées gèrent la plupart des autoroutes jusqu'en 2031-2036. La SNCF est publique, avec des concurrents."
+    cadre: ["Autoroutes : contrats avec des entreprises privées jusqu'en 2031-2036. SNCF : sociétés à capitaux publics, trains de voyageurs ouverts à la concurrence (loi de 2018).", "C", P1728;P1730]
+    dimension: "Place du public : de toute la gestion à la plus réduite."
+    A: "L'État seul, pour les autoroutes comme pour les trains"
+    B: "L'État pour les autoroutes ; pour les trains, garder la situation actuelle"
+    C: "Garder la situation actuelle, avec des contrats mieux contrôlés"
+    D: "Confier davantage de transports à des entreprises privées"
+    partis:
+      LO: [A, '', "Exproprier les sociétés d'autoroutes, sans les racheter ; transports en monopole public", P1743;P2030]
+      LFI: [A, '', "Renationaliser autoroutes et SNCF, refuser la concurrence", P1141;P164;P1416]
+      PCF: [A, '', "Entreprise publique des autoroutes ; transports publics", P166;P767]
+      ECO: [A, '', "Reprendre peu à peu les autoroutes ; rendre à la SNCF l'exploitation des lignes", P457;P984;P1298]
+      PP: [C, '', "« Repenser le système autoroutier », recettes des péages pour les transports durables, sans renationaliser", P400;P535]
+      LFH: [B, '', "Reprendre les autoroutes à la fin des contrats, entre 2031 et 2036", P1721;P1453;P455]
+      REN: [C, imputée, "Rien trouvé sur les autoroutes ; a voté l'ouverture des trains à la concurrence en 2018", P518;P2063]
+      HOR: [D, à vérifier, "Contre la renationalisation ; a défendu la vente d'Aéroports de Paris (2019)", P1775]
+      LR: [C, à vérifier, "Contre la renationalisation, pour le renouvellement des contrats ; source sur le gouvernement plutôt que sur le candidat", P296]
+      NE: [D, à vérifier, "Confier au privé tout ce qui peut l'être quand il y a concurrence ; rien de précis sur les autoroutes", P139;P291]
+      DLF: [B, '', "Reprendre les autoroutes sans indemnité, supprimer les péages en 2030", P1723;P573]
+      RN: [B, '', "Renationaliser les autoroutes pour baisser les péages de 15 %", P1722;P1800]
+      REC: [C, '', "Contre une renationalisation, jugée coûteuse : les contrats finissent entre 2031 et 2036", P262;P939]
+    remarques:
+    - "Lecture en escalier : A reprend autoroutes et trains, B les autoroutes seulement, C rien, D va dans l'autre sens."
+    - "LFH : positions.csv écrit « pas de nationalisation ni de changement des concessions ». Son programme de novembre 2026 dit l'inverse. À corriger si tu es d'accord."
+  - id: Q3.2
+    indicateur: Banques et épargne
+    question: "Quel rôle l'État doit-il jouer dans les banques et l'épargne ?"
+    aide: "Les grandes banques sont privées. L'État agit par la Caisse des dépôts, Bpifrance et le livret A."
+    cadre: ["Grandes banques privées. L'État agit par la Caisse des dépôts et Bpifrance.", "D est la plus proche", P1729]
+    dimension: "Place du public dans la finance : de la propriété des banques au retrait."
+    A: "Nationaliser de grandes banques"
+    B: "Renforcer les banques et les livrets publics, pour financer des projets jugés utiles"
+    C: "Créer un fonds national qui place l'épargne des Français dans les entreprises françaises"
+    D: "Laisser les banques et les épargnants décider, sans nouveau fonds de l'État"
+    partis:
+      LO: [A, '', "Exproprier les banques", P1743;P2030]
+      LFI: [A, '', "Pôle public bancaire ; faire passer certaines banques sous contrôle public", P164;P1477;P1717]
+      PCF: [A, '', "Nationaliser une grande banque et créer un pôle public", P1885;P163;P2060]
+      ECO: [B, '', "Livret industrie au taux du livret A ; banques publiques tournées vers l'écologie", P1716;P457]
+      PP: [B, '', "Plafond du livret A doublé, pour prêter aux collectivités à taux bas", P1145]
+      LFH: [B, '', "Banque publique du logement ; Bpifrance et Caisse des dépôts réunies dans un fonds national", P1453;P1466;P1404]
+      REN: [D, imputée, "Rien trouvé dans la base ; déduit du refus d'accroître les dépenses et la place de l'État", P2063;P1769]
+      HOR: [D, imputée, "Veut orienter l'épargne vers la technologie, sans fonds public ; retrait de l'État de l'économie", P1291;P2064]
+      LR: [C, '', "Créer un fonds souverain avec l'étage de capitalisation ; épargne longue vers les technologies", P1916;P665]
+      NE: [D, imputée, "Rien trouvé dans la base ; « la puissance publique ne doit intervenir que si l'initiative privée » échoue", P1825;P139]
+      DLF: [C, '', "Fonds d'investissement de 4 milliards d'euros par an avec la Caisse des dépôts", P78;P1390]
+      RN: [C, '', "Fonds souverain français pour l'épargne et les secteurs stratégiques", P1722;P80]
+      REC: [C, '', "Fonds souverain financé par une partie du livret A (2022)", P1733;P262]
+    remarques:
+    - "Question la moins solide du thème : D repose sur trois imputations."
+  - id: Q3.3
+    indicateur: Entreprises publiques
+    question: "Quelle place l'État doit-il prendre dans les grandes entreprises ?"
+    aide: "L'État possède EDF et la SNCF, et des parts dans Orange, Airbus ou Engie, par exemple."
+    cadre: ["L'État garde des participations, gérées par une agence, la Caisse des dépôts ou Bpifrance. La loi Pacte de 2019 a autorisé la privatisation de la Française des jeux et d'Aéroports de Paris.", "C", P1729;P1731]
+    dimension: "Propriété publique : de l'extension à la vente."
+    A: "Nationaliser de nombreuses grandes entreprises"
+    B: "Reprendre le contrôle de quelques entreprises stratégiques, comme dans l'énergie"
+    C: "Garder les parts actuelles, sans nouvelle nationalisation"
+    D: "Vendre une partie des entreprises publiques"
+    partis:
+      LO: [A, '', "Exproprier les grandes entreprises des secteurs vitaux", P1743;P2030]
+      LFI: [A, '', "Nationaliser notamment ArcelorMittal et Engie", P1416;P164]
+      PCF: [A, '', "Nationaliser de grandes entreprises : énergie, pharmacie, transports, alimentation", P166;P163;P2060]
+      ECO: [B, '', "Protéger les entreprises stratégiques, avec nationalisation « en cas de nécessité »", P984;P2061]
+      PP: [C, '', "Programme de 2024 sans nationalisation ; le comparateur P2062 retient l'inverse, sans citation", P400;P2055]
+      LFH: [C, à vérifier, "Regrouper les parts de l'État dans le Fonds France ; hors autoroutes, aucune nationalisation trouvée", P1453;P1721;P278]
+      REN: [C, '', "Contre la nationalisation d'activités d'Atos (2024)", P518;P2063]
+      HOR: [C, à vérifier, "Garder la situation actuelle, d'après un comparateur ; nationalisations possibles « si nécessaire » (2020), mais vente d'ADP défendue en 2019", P2064;P1775]
+      LR: [D, à vérifier, "« Ouvrir largement le capital », d'après un comparateur", P297;P296]
+      NE: [D, '', "« Privatiser quand on peut, internaliser quand il faut »", P1825;P139]
+      DLF: [B, '', "Nationaliser entièrement EDF ; reprendre les barrages", P573;P1177;P1795]
+      RN: [B, '', "Droit de veto de l'État dans Atos, ArcelorMittal et Opella", P2065;P1800]
+      REC: [C, '', "Garder l'intégrité d'EDF ; pas de nationalisation proposée", P2032;P939;P262]
+    remarques:
+    - "PP en C et RN et DLF en B : ici l'ordre est inversé par rapport aux lettres d'origine (PP B, RN et DLF C)."
+  - id: Q3.4
+    indicateur: Gestion des services
+    question: "Qui doit gérer les services comme l'eau, les crèches ou les maisons de retraite ?"
+    aide: "Aujourd'hui, la gestion est publique, associative ou privée selon les services et les communes."
+    cadre: ["Une collectivité choisit librement entre gérer elle-même un service et le confier à une entreprise.", "C", P1732]
+    dimension: "Place du privé dans les services : d'aucune à principale."
+    A: "Le public ou des associations, jamais des entreprises à but lucratif"
+    B: "Surtout le public, en limitant la place des entreprises privées"
+    C: "Le public ou le privé selon les cas, comme aujourd'hui"
+    D: "Plus souvent des entreprises privées"
+    partis:
+      LO: [A, '', "Contre toute gestion par des entreprises privées", P1743;P2030]
+      LFI: [A, '', "Places de crèche publiques ou non lucratives, maisons de retraite publiques, eau en gestion publique", P902;P1141;P2057]
+      PCF: [A, '', "Contre la « logique marchande » dans les services publics", P166;P163]
+      ECO: [B, '', "Gestion publique de l'eau imposée ; sortir de la concurrence avec le privé", P457;P984]
+      PP: [B, '', "Argent public réservé au non lucratif ; crèches privées encadrées strictement", P535;P471]
+      LFH: [B, '', "Contre la privatisation des services essentiels (santé, école, retraites)", P278]
+      REN: [C, à vérifier, "Aucune mesure trouvée sur ces services ; plutôt favorable à la gestion privée d'après un comparateur", P518]
+      HOR: [D, '', "Privatiser France Travail et des agences de l'État", P2064;P1779;P274]
+      LR: [D, '', "« Confier au privé ce qu'il fait mieux que l'État »", P1556;P296]
+      NE: [D, '', "Déléguer tout ce qui peut l'être, s'il y a concurrence", P139]
+      DLF: [B, à vérifier, "« Plutôt contre » la gestion privée d'après un comparateur, qui cite l'énergie et les autoroutes", P573]
+      RN: [C, à vérifier, "Seule la télévision et la radio publiques seraient privatisées ; rien sur ces services", P1800;P1722]
+      REC: [D, '', "Privatiser la propreté à Paris, « tout privatiser » (S. Knafo, janvier 2026)", P1734]
+    remarques: []
+Q4:
+  titre: Travail
+  questions:
+  - id: Q4.1
+    indicateur: Temps de travail
+    question: "Quelle durée de travail par semaine ?"
+    aide: "La durée légale est de 35 heures. Au-delà, les heures sont payées davantage."
+    cadre: ["Durée légale de 35 heures par semaine. Un accord peut prévoir une durée différente ; au-delà de 35 heures, les heures sont supplémentaires.", "C est la plus proche", P2090;P2087]
+    dimension: "Durée du travail : de la baisse pour tous à la fin de la durée légale."
+    A: "Aller vers 32 heures pour tous, sans baisse de salaire"
+    B: "Garder 35 heures et travailler moins dans les métiers pénibles"
+    C: "Garder 35 heures et rendre les heures supplémentaires plus avantageuses"
+    D: "Laisser chaque entreprise fixer la durée par accord, sans référence à 35 heures"
+    partis:
+      LO: [A, '', "Réduire et partager le temps de travail sans perte de salaire", P1743;P2030]
+      LFI: [A, '', "35 heures rétablies, 32 heures pour les métiers pénibles, puis généralisation par la négociation", P164;P1717;P2057]
+      PCF: [A, '', "32 heures sans diminution de salaire (programmes de 2022 et 2026)", P1718;P767;P166]
+      ECO: [B, '', "32 heures dans les métiers pénibles ou de nuit", P457;P984]
+      PP: [B, imputée, "Garder les 35 heures, d'après un comparateur ; position « nuancée » sur les 32 heures", P2062;P476]
+      LFH: [B, à vérifier, "Tenir compte « des exigences particulières de certains métiers » ; durée fixée par les partenaires sociaux", P278;P61;P1721]
+      REN: [C, '', "Supprimer le plafond des heures supplémentaires ; dit aussi vouloir « sortir du carcan des 35 heures » (2024)", P1769;P2063;P518]
+      HOR: [D, '', "Durée fixée librement par accord d'entreprise, « pour sortir des 35 heures »", P1777;P2064]
+      LR: [D, '', "« Arrêter de se référer à une durée hebdomadaire de 35 heures »", P297;P1324]
+      NE: [D, '', "Tout accord d'entreprise peut s'écarter de la durée légale", P1789;P1825]
+      DLF: [C, '', "Heures supplémentaires sans impôt ni cotisations salariales, dans la limite de 300 heures par an", P78;P573]
+      RN: [C, '', "« Stabiliser » la loi sur le temps de travail ; heures supplémentaires moins taxées", P2065;P1800]
+      REC: [C, '', "Heures supplémentaires sans impôt ni cotisations", P1733;P2032;P262]
+    remarques:
+    - "PCF : le comparateur P2060 retient « maintenir les 35 heures », sans citation. Le programme, qui prime, dit 32 heures."
+  - id: Q4.2
+    indicateur: Contrats et licenciement
+    question: "Quelles règles pour les licenciements économiques ?"
+    aide: "Depuis 2017, les motifs admis sont plus larges et les indemnités pour licenciement injustifié sont plafonnées."
+    cadre: ["Licenciement économique : motifs fixés par la loi, dont la baisse durable des commandes. Licenciement injustifié : indemnité plafonnée de 1 à 20 mois de salaire selon l'ancienneté (ordonnances de 2017).", "C", P2091;P2092;P2088;P2066]
+    dimension: "Facilité de licencier : de l'interdiction à la simplification."
+    A: "Les interdire dans les entreprises qui font des bénéfices, ou donner un veto aux salariés"
+    B: "Les rendre plus difficiles, avec davantage d'obligations pour l'employeur"
+    C: "Garder les règles actuelles"
+    D: "Les simplifier, avec un contrat de travail plus souple"
+    partis:
+      LO: [A, '', "« Imposer l'interdiction des licenciements » (décembre 2026)", P658;P1743]
+      LFI: [A, '', "Interdire les licenciements des entreprises qui versent des dividendes ou reçoivent des aides", P323;P1478]
+      PCF: [A, '', "Suspendre les plans sociaux ; nouveaux droits de décision des salariés", P1718;P767;P166]
+      ECO: [B, '', "Annuler les mesures des lois travail de 2016 et 2017 jugées régressives", P457;P984]
+      PP: [B, '', "« Former plutôt que licencier » ; rembourser les aides en cas de délocalisation", P400;P226;P88]
+      LFH: [C, à vérifier, "Veut « compléter » le droit du travail existant ; un juge professionnel aux prud'hommes ; rien sur le licenciement lui-même", P60;P1453]
+      REN: [C, '', "A voté les règles de 2017, au moins maintenues (arbitrage du 26 décembre 2026) ; son nouveau Code du travail ne dit rien du licenciement", P2066;P518;P1769]
+      HOR: [C, '', "Un droit « léger » et « simple », mais garder « des garanties » (16 décembre 2026) ; auteur des règles de 2017, aucune mesure nouvelle sur le licenciement", P2074;P1775]
+      LR: [D, '', "Code du travail réduit à 50 principes ; rôle du juge limité", P1625;P1505;P296]
+      NE: [D, '', "Contrat unique à la place du CDI et du CDD, indemnités progressives ; un motif de licenciement reste exigé", P1789;P2077;P55]
+      DLF: [C, à vérifier, "Votes contre les ordonnances de 2017 ; contre « la destruction du Code du travail » (2017) ; programme de 2026 muet", P2066;P2078;P573]
+      RN: [C, '', "« Beaucoup trop de normes », mais broyer le Code du travail laisserait « les travailleurs totalement démunis » (22 novembre 2026) ; vote contre les ordonnances de 2017", P2075;P2066;P1800]
+      REC: [C, à vérifier, "Contre la réforme de 2017, « soumission à l'idéologie libérale » ; rien de plus récent", P262]
+    remarques:
+    - "Enquête du 26 décembre 2026 : RN et HOR confirmés par des déclarations récentes. DLF et REC reposent encore sur 2017, LFH sur un programme qui ne parle pas du licenciement."
+  - id: Q4.3
+    indicateur: Hiérarchie et négociation
+    question: "Qui doit fixer les règles du travail dans une entreprise ?"
+    aide: "Une branche réunit les entreprises d'un même métier. Aujourd'hui, l'accord d'entreprise l'emporte sur beaucoup de sujets."
+    cadre: ["Lois de 2016 et 2017 : l'accord d'entreprise l'emporte sur la branche, sauf dans des domaines réservés, comme les salaires minimums.", "C", P2093;P2094;P2066]
+    dimension: "Niveau qui décide : de la loi, la même pour tous, à l'entreprise."
+    A: "La loi d'abord : un accord ne peut qu'améliorer les droits des salariés"
+    B: "D'abord les accords entre syndicats et employeurs d'un même métier"
+    C: "Garder l'équilibre actuel entre la loi, le métier et l'entreprise"
+    D: "D'abord les accords d'entreprise, la loi se limitant à quelques principes"
+    partis:
+      LO: [A, clause, "Clause révolutionnaire : les travailleurs doivent contrôler les entreprises", P1743;P2030]
+      LFI: [A, '', "Un accord d'entreprise doit être plus favorable que l'accord de branche, lui-même plus favorable que la loi", P164;P1717]
+      PCF: [A, '', "Abroger les lois de 2016 et 2017 ; la branche l'emporte de nouveau sur l'entreprise", P767;P1718]
+      ECO: [A, '', "« Rétablir le principe de faveur qui voit la loi primer »", P457]
+      PP: [B, '', "« Redonner la priorité aux accords de branches »", P535;P1761]
+      LFH: [B, '', "Domaine réservé aux partenaires sociaux dans la Constitution : durée du travail, salaires, Smic", P1721;P278]
+      REN: [D, '', "Peu de principes, « laissant le reste aux accords de branche et d'entreprise » (30 avril 2026)", P518;P2063]
+      HOR: [C, '', "Auteur des règles actuelles (2017) et veut garder « des garanties » (16 décembre 2026) ; n'élargit l'accord d'entreprise que pour la durée du travail", P2074;P71;P1777]
+      LR: [D, '', "50 principes ; « l'accord d'entreprise fait le reste »", P1625]
+      NE: [D, '', "Confier l'essentiel des règles aux branches et surtout aux entreprises", P1725;P1789]
+      DLF: [C, imputée, "Contre les ordonnances en 2017, mais son projet de 2026 ne propose pas de revenir dessus", P2078;P2066;P78]
+      RN: [C, imputée, "Contre la loi Travail en 2017, mais ne propose plus de revenir dessus (2022, 2024, 2026) ; assouplissements par la branche (J. Bardella)", P102;P80;P1802;P1800]
+      REC: [C, imputée, "Contre la réforme de 2017 ; ne change que le seuil de consultation des salariés (2022)", P262;P260]
+    remarques:
+    - "REN passe en D : la réécriture du Code du travail annoncée le 30 avril 2026 est postérieure au classement d'origine (C)."
+    - "Arbitrage du 26 décembre 2026 : RN et DLF restent en C. Le repère est la loi actuelle, que ni l'un ni l'autre ne propose de défaire."
+  - id: Q4.4
+    indicateur: Assurance chômage
+    question: "Comment indemniser les personnes au chômage ?"
+    aide: "Avant 55 ans, l'indemnisation dure 18 mois au plus. Les réformes récentes ont réduit la durée et durci les conditions."
+    cadre: ["Avant 55 ans, 18 mois au plus ; 15 mois après une rupture conventionnelle depuis septembre 2026.", "C", P2089;P58;P2070]
+    dimension: "Droits au chômage : de l'extension à la réduction."
+    A: "Plus longtemps, mieux, et en couvrant plus de personnes"
+    B: "En revenant aux droits qui existaient avant les réformes récentes"
+    C: "En gardant les règles actuelles"
+    D: "Moins longtemps, ou avec un montant qui baisse au fil des mois"
+    partis:
+      LO: [A, '', "Indemniser tous les chômeurs, plus longtemps, d'après un comparateur", P2030]
+      LFI: [A, '', "Annuler les réformes, indemniser dès le premier jour, garantir un emploi", P2057;P1478;P164]
+      PCF: [A, '', "Emploi ou formation sans perte de revenu tout au long de la vie", P2060;P1718]
+      ECO: [B, '', "Abroger les réformes des deux derniers mandats", P457;P2061]
+      PP: [B, '', "« Abroger la réforme Macron de l'assurance chômage »", P2062;P2055]
+      LFH: [C, à vérifier, "Abandonner la nouvelle réforme prévue (décembre 2025) ; propose aussi un revenu de transition de deux ans, ce qui le rapproche de B", P2031]
+      REN: [D, '', "Maintient sa réforme de l'assurance chômage, comptée comme une économie", P2054;P2063;P521]
+      HOR: [D, '', "12 mois au plus avant 50 ans", P1777;P2064;P1914]
+      LR: [D, '', "Durée réduite, allocation plafonnée et baissant plus vite", P1494;P1621]
+      NE: [D, '', "Pour la « dégressivité » (février 2024)", P1825;P617;P2023]
+      DLF: [C, à vérifier, "« Un équilibre correct », et contre une durée plus courte, d'après deux comparateurs", P271;P272]
+      RN: [B, '', "Programme : annuler la réforme de juillet 2024 ; votes contre les lois de 2022 et 2023, mais pour la durée réduite après une rupture conventionnelle (2 juin 2026)", P2065;P80;P2068;P2069;P2070]
+      REC: [D, '', "12 mois au plus ; plus rien après une rupture conventionnelle (26 novembre 2026)", P58;P261]
+    remarques:
+    - "RN : le vote du 2 juin 2026 va dans le sens D, mais le groupe le justifie par le respect d'un accord entre syndicats et patronat. Le programme prime."
