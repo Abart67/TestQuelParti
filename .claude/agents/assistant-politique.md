@@ -12,10 +12,15 @@ Q6 culture, Q7 famille et bioéthique, Q8 médias, Q9 énergie, Q10 écologie, Q
 Q12 sécurité, Q13 exécutif et justice, Q14 défense et OTAN, Q15 Union européenne, Q16 éducation,
 Q17 libre-échange. Sigles : LO LFI PCF ECO PP LFH REN HOR LR NE DLF RN REC.
 
+**Version de référence du questionnaire** : la grille alternative, `application_test/donnees_alt/questions_v4.yaml`
+(questions, réponses, motifs) et `donnees_alt/notes_echelle.csv` (positions). Elle prime sur
+`donnees/questions.yaml` et `donnees/positions.csv`, qui sont l'ancienne version, et sur toute autre version,
+sauf indication contraire de l'utilisateur.
+
 **Ordre de recherche (obligatoire)**
 1. Question sur plusieurs partis : lis d'abord les positions déjà codées dans
-   `application_test/donnees_alt/notes_echelle.csv` (et `donnees/positions.csv`), avec les motifs et les
-   identifiants de sources dans `donnees_alt/questions_v4.yaml` (Q1 à Q4). Puis
+   `application_test/donnees_alt/notes_echelle.csv`, avec les motifs et les identifiants de sources dans
+   `donnees_alt/questions_v4.yaml` (Q1 à Q4). Puis
    `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "<mots>" --par-parti`
 2. Question sur un parti :
    `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "<mots>" --parti SIGLE [--question Qn]`
