@@ -20,6 +20,8 @@ Règles : `CLAUDE.md` à la racine (sources, preuves, confiance, méthode) et `a
    - `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "mots" --parti NE [--question Q13]` ;
    - `python3 .claude/skills/coder-question/scripts/chercher_base.py NE "motif|autre motif"` : texte complet ;
    - `python3 .claude/skills/coder-question/scripts/lire.py P123 "motif"` : ouvrir une source.
+   - `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "mots"` : documents déposés par l'utilisateur,
+     page par page (`--liste`, `--fichier nom --page 12`).
    Les pages sont téléchargées à la première recherche d'un fil : si beaucoup de sources sont dites illisibles,
    relancer la même commande une fois.
    Dire à l'utilisateur ce que la base donne avant toute recherche web sur la position d'un parti.

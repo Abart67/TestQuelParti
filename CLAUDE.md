@@ -60,6 +60,10 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **Garder une décision** : toute règle ou tout arbitrage de l'utilisateur est inscrit ici, dans « État du projet »,
   dans le même tour. Les autres fils ne voient pas la conversation.
 - **Dépôt public** : ne pas y mettre d'extraits de presse, de livrets ou de fichiers personnels sans accord.
+- **Documents de l'utilisateur** (PDF, Word, notes) : dans le dépôt privé `Abart67/biblioth-que` ou dans l'onglet
+  Contexte du projet (`/mnt/project-files`). `chercher_bibliotheque.py` y cherche page par page. Un document qui fonde
+  une position est inscrit dans `sources.csv` par sa **référence seulement** (titre, auteur, date, page, lien public s'il
+  existe) ; son texte n'est jamais copié dans ce dépôt.
 
 ## Règles permanentes
 
@@ -173,7 +177,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
    l'utilisateur, demandé à chaque fois. Les 13 agents `.claude/agents/sources-<sigle>.md`
    cherchent et proposent sans modifier de fichier ; Claude inscrit leurs sources et arbitre.
 
-Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec cinq scripts :
+Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec six scripts :
 `couverture.py` (sources par parti pour une question), `chercher_bm25.py` (recherche par pertinence),
-`chercher_base.py` (mots dans le texte complet des sources d'un parti), `lire.py` (ouvrir une source) et
+`chercher_base.py` (mots dans le texte complet des sources d'un parti), `lire.py` (ouvrir une source),
+`chercher_bibliotheque.py` (documents déposés par l'utilisateur) et
 `ajouter_sources.py` (ajout sans doublon dans `sources.csv`).

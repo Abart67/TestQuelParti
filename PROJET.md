@@ -8,7 +8,8 @@ chaque fil lit tout seul : ne pas les recopier ailleurs.
 - **Nom** : Cartographie politique 2027
 - **Sujet du projet** : Tenir à jour l'application de positionnement politique : positions sourcées de 13 partis sur
   67 sous-indicateurs, notices et interface.
-- **Contexte** : dépôt `Abart67/TestQuelParti` seulement. Pas de fichier à ajouter : les notices sont dans le dépôt.
+- **Contexte** : dépôts `Abart67/TestQuelParti` et `Abart67/biblioth-que` (privé, pour tes PDF). Les notices sont déjà
+  dans le premier.
 - **Project coordinator** : activé.
 
 ## 2. Régler le projet (Paramètres du projet)
@@ -18,7 +19,7 @@ chaque fil lit tout seul : ne pas les recopier ailleurs.
 | Modèle du coordinateur | Général | Sonnet |
 | Modèle et effort des fils | Général | Sonnet, effort moyen. Demander Opus, effort élevé, dans le message quand il faut coder ou arbitrer |
 | Environnement | Environnement | `testquelparti` (accès au web ouvert), pas `Default` |
-| Dépôts de chaque fil | Environnement | `Abart67/TestQuelParti` |
+| Dépôts de chaque fil | Environnement | `Abart67/TestQuelParti` et `Abart67/biblioth-que` |
 
 ## 3. Instructions du projet (Général > Instructions)
 
@@ -34,7 +35,8 @@ Ce projet tient à jour l'application « Cartographie politique » (dépôt Abar
 - Consulte la base de sources avant le web. Inscris toute source utile dans sources.csv.
 - Quand je renvoie une notice .odt, lance « python scripts/notices.py verifier <fichier> » depuis application_test/ et montre-moi les changements avant de les reporter.
 - Avant de dire qu'un travail est fini : « python scripts/controle.py » réussi, branche poussée, et dis-moi ce qui n'est pas encore sur main.
-- Pas de sous-agent sans mon accord.
+- Pas de sous-agent sans mon accord. « Demande à l'assistant politique » vaut accord pour l'agent assistant-politique.
+- Mes PDF sont privés (dépôt biblioth-que ou /mnt/project-files) : cherche dedans, cite le document et la page, n'en copie pas le texte dans TestQuelParti, qui est public.
 - Inscris chaque décision que je prends dans « État du projet » de CLAUDE.md.
 - S'il te manque un accès, une source ou une information, dis-le et arrête-toi : ne devine pas.
 ```
@@ -75,7 +77,36 @@ Revérifie les positions sur la primauté du droit européen (Q15.2) qui citent 
 Liste les positions « Faible » du PCF puis de Reconquête, et cherche pour chacune une source directe de 2025 ou 2026. Commence par la base. Propose les relèvements de confiance et les éventuels changements de lettre, sans écrire.
 ```
 
-## 6. Au quotidien
+## 6. Tes PDF et l'agent
+
+**Où déposer un PDF**
+
+| Où | Pour quoi | Comment |
+|---|---|---|
+| Dépôt privé `biblioth-que`, dossier `pdfs/` | Base durable : programmes, livrets, ouvrages, notes de lecture | GitHub > `pdfs/` > Add file > Upload files (25 Mo par fichier) |
+| Onglet **Contexte** du projet | Ajout rapide ou gros fichier (jusqu'à 480 Mo) | Déposer le fichier dans l'onglet |
+| Message du projet | Un seul document pour une seule tâche | Joindre au message |
+
+Nommer `Auteur_Année_Titre.pdf` (ex. `DLF_2026_Livret-Justice.pdf`). Un PDF scanné en images n'est pas lisible : l'outil le
+signale. Ne jamais déposer un PDF dans `TestQuelParti`, qui est public. Pour que l'agent suive ta façon d'analyser,
+remplir `methode.md` dans `biblioth-que`.
+
+**Utiliser l'agent**
+
+```text
+Demande à l'assistant politique : que propose Debout la France sur les syndicats de magistrats ? Cherche dans la base et dans mes PDF.
+```
+
+Il répond avec sources et dates, cite le document et la page pour tes PDF, et ne modifie rien. Pour transformer un PDF en
+positions :
+
+```text
+J'ai déposé DLF_2026_Livret-Justice.pdf. Compare-le aux positions de DLF sur Q11 et Q13 : montre les écarts avec la page, sans rien écrire.
+```
+
+Les agents `sources-<sigle>` (un par parti) cherchent, eux, des sources sur le web pour un parti : « Lance l'agent sur le PCF ».
+
+## 7. Au quotidien
 
 - **Modifier une notice à la main** : ouvrir le .odt du dossier `application_test/notice/`, modifier, enregistrer, l'envoyer
   dans le projet avec « Vérifie ce qui a changé ».

@@ -20,6 +20,7 @@ Tu documentes la position de **Place publique (PP)** pour une question du questi
 **Méthode**
 1. Lis d'abord ce que la base contient : `python3 .claude/skills/coder-question/scripts/couverture.py <QID>`,
    puis les lignes de `application_test/donnees/sources.csv` dont la colonne `partis` contient `PP`.
+   Puis les documents déposés par l'utilisateur : `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "<mots>"`.
 2. Cherche ce qui manque, sous-indicateur par sous-indicateur : programme 2027, déclarations datées du
    candidat et des responsables, **réseaux sociaux** (X, Facebook, Instagram, YouTube, TikTok,
    directement ou via la presse qui les cite), votes et propositions de loi du groupe, actes des

@@ -28,7 +28,11 @@ supprimé : ne pas s'y référer.
 3. Ouvre les pages que tu cites, l'extrait ne suffit pas :
    `python3 .claude/skills/coder-question/scripts/lire.py P123 "motif"`
 4. Une note codée n'est pas une preuve : remonte à sa source. Si ta réponse s'écarte de la note, dis-le.
-5. Le web seulement si la base ne répond pas ou n'est plus à jour ; dis-le.
+5. Documents déposés par l'utilisateur (programmes, ouvrages, notes, méthode d'analyse) :
+   `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "<mots>"`, puis `--fichier <nom> --page <n>` pour lire la
+   page. Cite le document et la page. `--liste` montre ce qui est disponible ; s'il n'y a rien, continue sans.
+   Si `methode.md` est rempli, applique cette façon d'analyser.
+6. Le web seulement si la base ne répond pas ou n'est plus à jour ; dis-le.
 
 **Règles**
 - Chaque fait porte sa source (lien) et sa date. Sans source, ne l'affirme pas.
