@@ -42,6 +42,8 @@ En cas de doute, ces fichiers priment sur ce skill.
    Lire les sources utiles avant toute recherche.
    Puis, pour chaque trou, chercher dans toute la base du parti, tous thèmes, **avant tout web** :
    `python3 .claude/skills/coder-question/scripts/chercher_base.py REC "dividende|flat.?tax"`
+   Pour savoir quoi lire en premier, classer les sources par pertinence (BM25) :
+   `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "impôt fortune" --parti RN --question Q1`
 2. **Indicateurs et cadre** : 3 à 5 indicateurs avec pôles A (gauche) et D (droite), et le cadre
    de référence (0) = droit en vigueur, chaque texte avec son lien officiel. **Demander
    confirmation à l'utilisateur.**
