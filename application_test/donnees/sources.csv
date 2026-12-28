@@ -2610,11 +2610,11 @@ P2608,programme,Tract « L'avenir est à nous »,Reconquête,2026-10-06,https://
 P2609,programme,"Tract Éric Zemmour 2027, novembre 2026",Reconquête,2026-11-24,https://assets.ericzemmour.fr/ressources/tracts/tract-ez-2027-novembre-2026-web.pdf,Q7 ; Q16,REC
 P2610,presse,Comment Marine Le Pen veut présider la France : entretien exclusif,Le Grand Continent,2026-12-09,https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/,Q6 ; Q7 ; Q13 ; Q15,RN
 P2611,programme,Discours de Marine Le Pen à Orléans,marinelepen.com,2026-10-25,https://www.marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans,Q6 ; Q12 ; Q13 ; Q14,RN
-P2612,programme,Discours de Jordan Bardella à Orléans,marinelepen.com,2026-10-25,https://www.marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans,Q11 ; Q16,RN
+P2612,programme,Discours de Jordan Bardella à Orléans,marinelepen.com,2026-10-25,https://www.marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans,Q11 ; Q12 ; Q16,RN
 P2613,programme,Déplacement à Bruxelles : pour une renaissance européenne,marinelepen.com,2026-10-14,https://www.marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne,Q15 ; Q17,RN
 P2614,programme,La France au grand large : une vision pour l'outre-mer,marinelepen.com,2026-11-27,https://www.marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer,Q17,RN
-P2615,presse,Demandes d'état d'urgence après les violences (version imprimable du 20/10/2026),Maire-info,2026-10-20,https://www.maire-info.com/_print2.php?date=20261020,Q13,RN
-P2616,presse,Le RN réclame un état d'urgence sécuritaire (Mayotte),L'info Kwezi,2026-10-29,https://www.linfokwezi.fr/le-rn-reclame-un-etat-durgence-securitaire/,Q13,RN
+P2615,presse,Demandes d'état d'urgence après les violences (version imprimable du 20/10/2026),Maire-info,2026-10-20,https://www.maire-info.com/_print2.php?date=20261020,Q12 ; Q13,REN ; LR ; RN
+P2616,presse,Le RN réclame un état d'urgence sécuritaire (Mayotte),L'info Kwezi,2026-10-29,https://www.linfokwezi.fr/le-rn-reclame-un-etat-durgence-securitaire/,Q12 ; Q13,RN
 P2617,presse,"« Nous sommes confrontés à un État qui s'effondre », estime Marine Le Pen",franceinfo,2026-10-21,https://www.franceinfo.fr/politique/marine-le-pen/nous-sommes-confrontes-a-un-etat-qui-s-effondre-estime-marine-le-pen_8246899.html,Q11 ; Q12 ; Q13,RN
 P2618,presse,La colonisation n'était pas un drame pour les Algériens : Marine Le Pen relance la controverse,Algerie360,2025-02-03,https://www.algerie360.com/la-colonisation-netait-pas-un-drame-pour-les-algeriens-marine-le-pen-relance-la-controverse/,Q6,RN
 P2619,presse,France : Marine Le Pen veut normaliser les relations avec l'Algérie,Algérie Eco,2026-12-04,https://algerie-eco.com/2026/12/04/france-marine-le-pen-veut-normaliser-les-relations-avec-lalgerie/,Q6,RN
@@ -2667,3 +2667,4 @@ P2665,presse,Présidentielle : la moitié des députés communistes choisit Jean
 P2666,document,Proposition de loi n° 3247 (double clause de conscience IVG),Assemblée nationale,2026-10-06,https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3247.html,Q7,PS
 P2667,presse,"Transparence salariale : directive en retard, amendement rejeté",Nos parlementaires,2026,https://nosparlementaires.fr/actualites/transparence-salariale-directive-retard-amendement-rejete,Q7,PCF
 P2668,document,Proposition de loi constitutionnelle n° 317 (2024-2025) visant à garantir la prééminence des lois de la République : article unique sur l'origine et la religion face aux règles applicables (sans disposition sur le droit européen),Sénat,2025,https://www.senat.fr/leg/ppl24-317.html,Q5 ; Q13,LR
+P2669,comparateur,"Marine Le Pen : sécurité, programme 2027 (page non lue : contrôle anti-robot, erreur 429)",Civiqo,2026,https://www.civiqo.fr/presidentielle-2027/programmes/securite/marine-le-pen,Q12,RN
