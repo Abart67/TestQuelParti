@@ -14,8 +14,8 @@ Q17 libre-échange. Sigles : LO LFI PCF ECO PP LFH REN HOR LR NE DLF RN REC.
 
 **Version de référence du questionnaire** : la grille alternative, `application_test/donnees_alt/questions_v4.yaml`
 (questions, réponses, motifs) et `donnees_alt/notes_echelle.csv` (positions). Elle prime sur
-`donnees/questions.yaml` et `donnees/positions.csv`, qui sont l'ancienne version, et sur toute autre version,
-sauf indication contraire de l'utilisateur.
+toute autre version, sauf indication contraire de l'utilisateur. L'ancien questionnaire de l'application a été
+supprimé : ne pas s'y référer.
 
 **Ordre de recherche (obligatoire)**
 1. Question sur plusieurs partis : lis d'abord les positions déjà codées dans

@@ -100,7 +100,7 @@ def signe(x):
 
 
 def markdown(L, T):
-    Y = yaml.safe_load((RACINE / "donnees/questions.yaml").read_text(encoding="utf-8"))
+    Y = yaml.safe_load((RACINE / "donnees_alt/themes.yaml").read_text(encoding="utf-8"))
     S = ["---", "title: Classification sur l'échelle −2, −1, 1, 2", "---", """
 # Lire ce document
 
@@ -153,13 +153,11 @@ def main():
     for r in L:
         if r["alerte"]:
             print(f"   {r['question']}.{r['n_indicateur']} {r['indicateur']} | {r['parti']} {r['reponse']} ({r['position']}) | ancien M/O {r['ancien_M']}/{r['ancien_O']} {r['statut']}")
-    ref = {(r["question"], r["parti"]): r["modalite"] for r in lire(RACINE / "donnees/positions.csv")}
-    print("score moyen par question (− vers A, + vers D), lettre d'origine entre crochets, inversions :")
+    print("score moyen par question (− vers A, + vers D) :")
     for q in sorted({k[0] for k in cles}, key=lambda x: int(x[1:])):
         s = {p: sum(float(r["poids"]) * float(r["score"]) for r in L if (r["question"], r["parti"]) == (q, p))
              / sum(float(r["poids"]) for r in L if (r["question"], r["parti"]) == (q, p)) for p in ORDRE}
-        inv = [f"{a}/{b}" for a in ORDRE for b in ORDRE if ref[q, a] < ref[q, b] and s[a] > s[b] + 1e-9]
-        print("  ", q, " ".join(f"{p}[{ref[q, p]}]{s[p]:+.1f}" for p in sorted(ORDRE, key=s.get)), "| inversions", inv or 0)
+        print("  ", q, " ".join(f"{p}{s[p]:+.1f}" for p in sorted(ORDRE, key=s.get)))
     if "--odt" in sys.argv:
         cible = RACINE / "notice" / "classification_echelle.odt"
         with tempfile.TemporaryDirectory() as tmp:

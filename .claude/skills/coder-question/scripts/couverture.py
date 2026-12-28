@@ -3,7 +3,8 @@
 
 Usage : python3 couverture.py Q6 [--toutes]
   --toutes : liste aussi les sources de la question sans parti identifié.
-Lit application_test/donnees/{partis,positions,sources}.csv (chemins relatifs à la racine du dépôt).
+La position actuelle donne les lettres par indicateur de la grille (donnees_alt/notes_echelle.csv).
+Lit application_test/donnees/{partis,sources}.csv (chemins relatifs à la racine du dépôt).
 """
 import csv
 import sys
@@ -24,7 +25,11 @@ def main():
         sys.exit(__doc__)
     q = args[0].upper()
     partis = sorted(lire("partis.csv"), key=lambda r: int(r["ordre"]))
-    pos = {r["parti"]: r for r in lire("positions.csv") if r["question"] == q}
+    with open(DONNEES.parent / "donnees_alt" / "notes_echelle.csv", encoding="utf-8-sig", newline="") as f:
+        pos = {}
+        for r in csv.DictReader(f):
+            if r["question"] == q:
+                pos.setdefault(r["parti"], []).append(r["reponse"])
     src = [r for r in lire("sources.csv")
            if q in [x.strip() for x in r.get("questions", "").split(";")]]
     print(f"{q} : {len(src)} sources inscrites\n")
@@ -33,8 +38,7 @@ def main():
     for p in partis:
         s = p["sigle"]
         ids = [r["id"] for r in src if s in [x.strip() for x in r.get("partis", "").split(";")]]
-        cur = pos.get(s)
-        etat = f"{cur['modalite']} ({cur['confiance']})" if cur else "—"
+        etat = " ".join(pos.get(s, [])) or "—"
         print(f"| {s} | {etat} | {', '.join(ids) if ids else '**aucune**'} |")
     sans = [r["id"] for r in src if not r.get("partis", "").strip()]
     print(f"\nSources générales (sans parti) : {len(sans)}")
