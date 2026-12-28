@@ -8,7 +8,7 @@ chaque fil lit tout seul : ne pas les recopier ailleurs.
 - **Nom** : Cartographie politique 2027
 - **Sujet du projet** : Tenir à jour l'application de positionnement politique : positions sourcées de 13 partis sur
   67 sous-indicateurs, notices et interface.
-- **Contexte** : dépôts `Abart67/TestQuelParti` et `Abart67/biblioth-que` (privé, pour tes PDF). Les notices sont déjà
+- **Contexte** : dépôts `Abart67/TestQuelParti` et `Abart67/biblioth-que` (privé, pour tes documents). Les notices sont déjà
   dans le premier.
 - **Project coordinator** : activé.
 
@@ -36,7 +36,7 @@ Ce projet tient à jour l'application « Cartographie politique » (dépôt Abar
 - Quand je renvoie une notice .odt, lance « python scripts/notices.py verifier <fichier> » depuis application_test/ et montre-moi les changements avant de les reporter.
 - Avant de dire qu'un travail est fini : « python scripts/controle.py » réussi, branche poussée, et dis-moi ce qui n'est pas encore sur main.
 - Pas de sous-agent sans mon accord. « Demande à l'assistant politique » vaut accord pour l'agent assistant-politique.
-- Mes PDF sont privés (dépôt biblioth-que ou /mnt/project-files) : cherche dedans, cite le document et la page, n'en copie pas le texte dans TestQuelParti, qui est public.
+- Mes documents (PDF, Word, images, tableurs…) sont privés (dépôt biblioth-que ou /mnt/project-files) : cherche dedans, cite le document et la page, n'en copie pas le texte dans TestQuelParti, qui est public.
 - Inscris chaque décision que je prends dans « État du projet » de CLAUDE.md.
 - S'il te manque un accès, une source ou une information, dis-le et arrête-toi : ne devine pas.
 ```
@@ -77,9 +77,9 @@ Revérifie les positions sur la primauté du droit européen (Q15.2) qui citent 
 Liste les positions « Faible » du PCF puis de Reconquête, et cherche pour chacune une source directe de 2025 ou 2026. Commence par la base. Propose les relèvements de confiance et les éventuels changements de lettre, sans écrire.
 ```
 
-## 6. Tes PDF et l'agent
+## 6. Tes documents et l'agent
 
-**Où déposer un PDF**
+**Où déposer un document**
 
 | Où | Pour quoi | Comment |
 |---|---|---|
@@ -87,17 +87,22 @@ Liste les positions « Faible » du PCF puis de Reconquête, et cherche pour cha
 | Onglet **Contexte** du projet | Ajout rapide ou gros fichier (jusqu'à 480 Mo) | Déposer le fichier dans l'onglet |
 | Message du projet | Un seul document pour une seule tâche | Joindre au message |
 
-Nommer `Auteur_Année_Titre.pdf` (ex. `DLF_2026_Livret-Justice.pdf`). Un PDF scanné en images n'est pas lisible : l'outil le
-signale. Ne jamais déposer un PDF dans `TestQuelParti`, qui est public. Pour que l'agent suive ta façon d'analyser,
+Nommer `Auteur_Année_Titre.pdf` (ex. `DLF_2026_Livret-Justice.pdf`). Ne jamais déposer un document
+personnel dans `TestQuelParti`, qui est public. Pour que l'agent suive ta façon d'analyser,
 remplir `methode.md` dans `biblioth-que`.
+
+**Formats lus** : PDF, Word (.docx, .doc), .odt, .rtf, présentations (.pptx, .ppt, .odp), tableurs (.xlsx, .xls, .ods, .csv),
+.epub, pages .html, .md, .txt, .json, images (.png, .jpg, .tif, .webp). Le texte des images et des PDF scannés est reconnu
+automatiquement (60 pages au plus par PDF scanné) ; l'agent ouvre lui-même les graphiques et les affiches. **Non lus** :
+audio, vidéo, .zip (déposer la transcription ou les fichiers extraits), .heic (enregistrer en .jpg).
 
 **Utiliser l'agent**
 
 ```text
-Demande à l'assistant politique : que propose Debout la France sur les syndicats de magistrats ? Cherche dans la base et dans mes PDF.
+Demande à l'assistant politique : que propose Debout la France sur les syndicats de magistrats ? Cherche dans la base et dans mes documents.
 ```
 
-Il répond avec sources et dates, cite le document et la page pour tes PDF, et ne modifie rien. Pour transformer un PDF en
+Il répond avec sources et dates, cite le document et la page pour tes documents, et ne modifie rien. Pour transformer un PDF en
 positions :
 
 ```text

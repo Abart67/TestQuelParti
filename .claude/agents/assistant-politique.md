@@ -31,6 +31,7 @@ supprimé : ne pas s'y référer.
 5. Documents déposés par l'utilisateur (programmes, ouvrages, notes, méthode d'analyse) :
    `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "<mots>"`, puis `--fichier <nom> --page <n>` pour lire la
    page. Cite le document et la page. `--liste` montre ce qui est disponible ; s'il n'y a rien, continue sans.
+   Images, graphiques et affiches : ouvre le fichier indiqué avec l'outil Read.
    Si `methode.md` est rempli, applique cette façon d'analyser.
 6. Le web seulement si la base ne répond pas ou n'est plus à jour ; dis-le.
 

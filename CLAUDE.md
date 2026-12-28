@@ -60,7 +60,7 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **Garder une décision** : toute règle ou tout arbitrage de l'utilisateur est inscrit ici, dans « État du projet »,
   dans le même tour. Les autres fils ne voient pas la conversation.
 - **Dépôt public** : ne pas y mettre d'extraits de presse, de livrets ou de fichiers personnels sans accord.
-- **Documents de l'utilisateur** (PDF, Word, notes) : dans le dépôt privé `Abart67/biblioth-que` ou dans l'onglet
+- **Documents de l'utilisateur** (PDF, Word, tableurs, images, notes) : dans le dépôt privé `Abart67/biblioth-que` ou dans l'onglet
   Contexte du projet (`/mnt/project-files`). `chercher_bibliotheque.py` y cherche page par page. Un document qui fonde
   une position est inscrit dans `sources.csv` par sa **référence seulement** (titre, auteur, date, page, lien public s'il
   existe) ; son texte n'est jamais copié dans ce dépôt.
