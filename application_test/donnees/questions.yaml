@@ -1,0 +1,863 @@
+# Questionnaire : thèmes, questions et sous-indicateurs.
+# Textes repris sans reformulation du questionnaire validé « Idéaux-types politiques 2027 » (28/12/2026).
+# Le répondant prend UNE position (A à D) par sous-indicateur ; la question ne sert qu'à les regrouper.
+#   precisions = partie « Détail » (idéal-type de chaque réponse, commun aux sous-indicateurs de la question) ;
+#   enjeu = déterminant commun de la question ; mesure = mesure test ; A à D = positions idéal-typiques.
+# Les identifiants (Q1.1, Q1.2…) sont ceux de positions.csv : ne pas les renuméroter.
+# Valeurs de A, B, C, D : parametres.yaml, echelle_reponses. Après modification : python scripts/valider.py
+
+themes:
+  - id: eco
+    nom: Économie et social
+  - id: soc
+    nom: Sociétal et culturel
+  - id: ecol
+    nom: Écologie
+  - id: reg
+    nom: Régalien
+  - id: int
+    nom: International
+
+questions:
+  - id: Q1
+    theme: eco
+    titre: "Fiscalité"
+    enjeu: "Qui porte l'effort : le capital et les plus aisés, ou personne de plus grâce à la baisse de la dépense ?"
+    precisions:
+      A:
+        titre: "Taxer le capital pour redistribuer"
+        texte: "Chaque année, les patrimoines les plus élevés paieraient un impôt minimum, même si leur valeur est surtout constituée d’entreprises. L’impôt sur le revenu compterait plus de tranches, avec un taux plus haut au sommet. L’idée : la richesse accumulée doit financer les services publics et réduire les inégalités."
+      B:
+        titre: "Faire contribuer davantage les plus aisés"
+        texte: "L’effort serait limité aux très grandes fortunes, aux grosses successions et aux bénéfices exceptionnels des multinationales. Les autres ménages et les petites entreprises ne paieraient pas plus. L’idée : rendre l’impôt plus juste sans bouleverser le système."
+      C:
+        titre: "Stabiliser l’impôt"
+        texte: "Les règles actuelles resteraient : un impôt sur la seule fortune immobilière (IFI) et un prélèvement unique d’environ 31 % sur les revenus du capital. Les baisses viseraient surtout le travail et la production. L’idée : une fiscalité stable rassure, et c’est la dépense publique qu’il faut réduire."
+      D:
+        titre: "Baisser fortement l’impôt"
+        texte: "L’impôt sur la fortune et l’impôt sur l’héritage entre parents et enfants disparaîtraient. Les entreprises paieraient nettement moins et l’impôt sur le revenu augmenterait moins vite avec les revenus. L’idée : laisser plus d’argent à ceux qui travaillent, investissent et transmettent."
+    indicateurs:
+      - id: Q1.1
+        nom: "Fortune"
+        mesure: "Impôt annuel sur les grandes fortunes (ISF, impôt plancher de 2 %)."
+        positions:
+          A: "Créer un impôt plancher ou un ISF renforcé, biens professionnels compris, et taxer très fortement les très gros héritages."
+          B: "Demander une contribution supplémentaire aux très hauts patrimoines et aux grosses successions, en ménageant l'outil de travail."
+          C: "Garder un impôt limité (IFI ou équivalent), refuser l'ISF général, l'impôt plancher et toute hausse sur les successions."
+          D: "Supprimer tout impôt sur la fortune et l'impôt sur les successions en ligne directe."
+      - id: Q1.2
+        nom: "Entreprises"
+        mesure: "Niveau des impôts de production et de l'impôt sur les sociétés."
+        positions:
+          A: "Augmenter l'impôt des grandes entreprises (barème progressif, surtaxe sur les profits) et conditionner les aides."
+          B: "Stabiliser l'impôt des entreprises et ne taxer davantage que les superprofits ou les multinationales."
+          C: "Baisser les impôts de production en compensant par moins d'aides ou par une autre taxe."
+          D: "Baisser massivement et sans compensation l'impôt sur les sociétés et les impôts de production."
+      - id: Q1.3
+        nom: "Impôt sur le revenu"
+        mesure: "Progressivité du barème."
+        positions:
+          A: "Multiplier les tranches, relever fortement le taux du sommet et taxer le capital comme le travail."
+          B: "Garder le barème, taxer davantage les revenus du capital et supprimer des niches pour alléger les salaires."
+          C: "Garder barème et prélèvement forfaitaire, n'accorder que des allègements ciblés (familles, jeunes, heures supplémentaires)."
+          D: "Réduire la progressivité : tranches allégées, quotient familial déplafonné, prélèvement sur le capital abaissé."
+  - id: Q2
+    theme: eco
+    titre: "Retraite"
+    enjeu: "La retraite est-elle un droit garanti par la solidarité, ou un revenu à équilibrer par le travail et l'épargne ?"
+    precisions:
+      A:
+        titre: "Étendre le droit au repos"
+        texte: "On pourrait partir à 60 ans avec une pension complète, à condition d’avoir cotisé assez longtemps. Les actifs paieraient les pensions des retraités, comme aujourd’hui (répartition), et les revenus financiers cotiseraient aussi. L’idée : la retraite est un droit, pas un placement."
+      B:
+        titre: "Consolider la répartition"
+        texte: "L’âge de départ reviendrait vers 62 ans, plus tôt pour les métiers pénibles ou les carrières longues. Le système resterait fondé sur la seule répartition, et les pensions suivraient les prix. L’idée : le modèle actuel est tenable si l’effort est mieux réparti."
+      C:
+        titre: "Équilibrer par l’effort partagé"
+        texte: "On partirait vers 64 ans, ou plus tôt avec une pension réduite. Une épargne obligatoire ou encouragée (capitalisation) compléterait la pension, dont la hausse pourrait être freinée certaines années. L’idée : on vit plus longtemps, chacun doit donc contribuer à l’équilibre."
+      D:
+        titre: "Basculer vers l’épargne"
+        texte: "On travaillerait jusqu’à 65 ans ou plus. La pension viendrait en grande partie d’un compte d’épargne à son nom, placé sur les marchés, et la solidarité garantirait un minimum. L’idée : avec moins d’actifs par retraité, l’épargne est plus sûre que les cotisations."
+    indicateurs:
+      - id: Q2.1
+        nom: "Âge"
+        mesure: "Âge légal de départ."
+        positions:
+          A: "Abaisser l'âge à 60 ans à taux plein, avec 40 annuités au plus."
+          B: "Abroger la réforme de 2023 et revenir autour de 62 ans, plus tôt pour les carrières longues ou pénibles."
+          C: "Garder l'équilibre de 2023 : départ vers 64 ans, ou âge libre réglé par la durée, la décote et la surcote."
+          D: "Relever l'âge à 65 ans ou plus et allonger la durée de cotisation."
+      - id: Q2.2
+        nom: "Financement"
+        mesure: "Place de la capitalisation dans la retraite obligatoire."
+        positions:
+          A: "Refuser toute capitalisation et augmenter les cotisations, y compris sur les revenus financiers."
+          B: "Garder la répartition seule et demander un effort aux plus aisés."
+          C: "Ajouter un étage de capitalisation publique ou collective, sans toucher au rôle principal de la répartition."
+          D: "Faire de la capitalisation le pilier central et réduire la répartition à un socle ou l'éteindre peu à peu."
+      - id: Q2.3
+        nom: "Calcul des pensions"
+        mesure: "Indexation des pensions sur l'inflation."
+        positions:
+          A: "Garantir toute carrière complète au niveau du SMIC, supprimer la décote et revaloriser toutes les pensions."
+          B: "Indexer toutes les pensions sur l'inflation et relever les plus petites."
+          C: "Geler ou moduler l'indexation pour équilibrer les comptes, en protégeant les petites pensions."
+          D: "Garantir un socle minimal ; au-delà, la pension dépend du compte individuel et n'est plus toujours indexée."
+  - id: Q3
+    theme: eco
+    titre: "Intervention de l'État"
+    enjeu: "Qui possède et gère les biens essentiels : la collectivité ou le marché ?"
+    precisions:
+      A:
+        titre: "Mettre en commun"
+        texte: "L’État ou les salariés prendraient le contrôle de grandes entreprises, de banques, des autoroutes et du rail. Les services publics seraient gérés sans entreprise privée. L’idée : ce qui est indispensable à tous ne doit pas dépendre du profit."
+      B:
+        titre: "Un État stratège et actionnaire"
+        texte: "Le privé garderait sa place, mais l’État conserverait ou reprendrait les réseaux essentiels, comme l’électricité ou les autoroutes. Il orienterait aussi une partie de l’épargne vers l’industrie. L’idée : le marché fonctionne mieux avec un État fort qui fixe le cap."
+      C:
+        titre: "Un État garant"
+        texte: "L’État fixerait les règles et contrôlerait, mais des entreprises concurrentes assureraient une partie des services. Les effectifs et les agences publiques diminueraient. L’idée : ce qui compte est la qualité du service et son coût, pas le statut de celui qui le rend."
+      D:
+        titre: "Un État recentré"
+        texte: "L’État se concentrerait sur ses missions de base : sécurité, justice, défense, diplomatie. Le reste serait confié au privé dès que c’est possible, y compris une part de l’assurance maladie. L’idée : la concurrence offre plus de choix et coûte moins cher."
+    indicateurs:
+      - id: Q3.1
+        nom: "Transports"
+        mesure: "Statut des autoroutes."
+        positions:
+          A: "Nationaliser sans attendre les autoroutes et rétablir le monopole public ferroviaire."
+          B: "Reprendre les autoroutes en gestion publique, au plus tard à la fin des concessions, et investir dans un rail public."
+          C: "Remettre les concessions en concurrence à leur échéance et garder une SNCF publique face à des concurrents."
+          D: "Confier les transports à des opérateurs privés dès que la concurrence est possible."
+      - id: Q3.2
+        nom: "Banques et épargne"
+        mesure: "Contrôle public du crédit."
+        positions:
+          A: "Nationaliser les grandes banques ou créer un pôle public bancaire qui dirige le crédit."
+          B: "Laisser les banques privées, mais orienter l'épargne par un fonds public ou des obligations de réinvestissement."
+          C: "Laisser l'épargne privée et l'inciter, par la fiscalité, à financer les entreprises."
+          D: "Laisser l'épargne entièrement libre, l'État renonçant à l'orienter ou à la garantir."
+      - id: Q3.3
+        nom: "Entreprises publiques"
+        mesure: "Nationaliser une entreprise stratégique en difficulté (votes sur ArcelorMittal, 2025 et 2026)."
+        positions:
+          A: "Nationaliser les entreprises des secteurs clés, avec un pouvoir des salariés."
+          B: "Garder les monopoles naturels publics et prendre des participations ciblées, sans nationaliser largement."
+          C: "Limiter l'État actionnaire aux entreprises de souveraineté et refuser les nationalisations."
+          D: "Céder les participations publiques et privatiser ce qui n'est pas régalien."
+      - id: Q3.4
+        nom: "Gestion des services"
+        mesure: "Régie publique ou délégation au privé."
+        positions:
+          A: "Gérer les services en régie, sans but lucratif, et embaucher massivement."
+          B: "Garder la gestion publique des services essentiels et limiter l'externalisation."
+          C: "Rationaliser : supprimer des postes et des agences, déléguer au cas par cas."
+          D: "Faire de la concurrence la règle, protection sociale comprise, et recentrer l'État sur le régalien."
+  - id: Q4
+    theme: eco
+    titre: "Travail"
+    enjeu: "Le salarié est-il d'abord protégé par la loi, ou l'emploi d'abord libéré par le contrat ?"
+    precisions:
+      A:
+        titre: "Partager et sécuriser le travail"
+        texte: "La semaine passerait de 35 à 32 heures sans baisse de salaire. Une entreprise qui gagne de l’argent ne pourrait plus licencier pour raison économique, et tous les chômeurs seraient indemnisés. L’idée : partager le travail et protéger ceux qui en vivent."
+      B:
+        titre: "Protéger par la loi et la branche"
+        texte: "La semaine de 35 heures et le CDI resteraient la règle. Les accords signés pour tout un métier (la branche) l’emporteraient sur ceux d’une entreprise, et l’indemnisation du chômage resterait de 18 mois. L’idée : une règle commune évite la concurrence entre salariés."
+      C:
+        titre: "Assouplir par la négociation"
+        texte: "Les grandes règles resteraient dans la loi, mais chaque entreprise pourrait les adapter par accord. Les heures supplémentaires rapporteraient plus et les conditions du chômage seraient plus strictes. L’idée : la négociation de terrain est plus efficace qu’une règle unique."
+      D:
+        titre: "Libérer le contrat"
+        texte: "Il n’y aurait plus de durée du travail identique pour tous. Le Code du travail serait réduit à quelques principes et l’indemnisation du chômage durerait environ un an. L’idée : si embaucher et se séparer est plus simple, les entreprises recrutent davantage."
+    indicateurs:
+      - id: Q4.1
+        nom: "Temps de travail"
+        mesure: "Durée légale hebdomadaire."
+        positions:
+          A: "Passer à 32 heures sans perte de salaire."
+          B: "Maintenir les 35 heures comme norme légale effective."
+          C: "Garder 35 heures comme référence, avec plus de latitude par accord et des heures supplémentaires détaxées."
+          D: "Mettre fin aux 35 heures : la durée se fixe dans l'entreprise."
+      - id: Q4.2
+        nom: "Contrats et licenciement"
+        mesure: "Règles du licenciement économique."
+        positions:
+          A: "Interdire les licenciements des entreprises rentables et faire du CDI la seule norme."
+          B: "Garder les protections du CDI et refuser toute simplification du licenciement."
+          C: "Garder le cadre de 2017 : indemnités plafonnées et rupture conventionnelle."
+          D: "Créer un contrat unique à droits progressifs, plus simple à rompre."
+      - id: Q4.3
+        nom: "Négociation"
+        mesure: "Rang de l'accord d'entreprise face à la branche et à la loi."
+        positions:
+          A: "Rétablir le principe de faveur : un accord ne peut qu'améliorer la branche et la loi."
+          B: "Donner priorité à l'accord de branche sur l'accord d'entreprise."
+          C: "Garder la primauté de l'accord d'entreprise dans un code simplifié mais complet."
+          D: "Réduire le code à quelques principes et renvoyer tout le reste à la négociation."
+      - id: Q4.4
+        nom: "Assurance chômage"
+        mesure: "Durée maximale d'indemnisation."
+        positions:
+          A: "Abroger les réformes et indemniser tous les privés d'emploi, sans limite courte."
+          B: "Annuler les derniers durcissements et garder la durée actuelle (18 mois)."
+          C: "Garder l'essentiel de la durée mais durcir les conditions d'accès."
+          D: "Limiter l'indemnisation à 12 mois environ, avec plafond ou dégressivité."
+  - id: Q5
+    theme: soc
+    titre: "Immigration"
+    enjeu: "D'où viennent les droits : de la résidence ou de la nationalité ?"
+    precisions:
+      A:
+        titre: "Des droits liés à la résidence"
+        texte: "Les personnes installées en France obtiendraient plus facilement des papiers et auraient les mêmes droits sociaux que les Français. Naître en France donnerait la nationalité, et aucun nouveau lieu ne serait interdit au voile. L’idée : vivre ici suffit pour avoir des droits."
+      B:
+        titre: "Un accueil organisé"
+        texte: "L’immigration resterait possible et organisée, avec des papiers pour ceux qui travaillent. Un enfant né en France de parents étrangers deviendrait français à sa majorité, comme aujourd’hui. L’idée : des règles claires permettent à la fois d’accueillir et d’intégrer."
+      C:
+        titre: "Une immigration choisie et réduite"
+        texte: "Le Parlement fixerait un nombre maximum d’arrivées, surtout selon les besoins de l’économie. Il faudrait plusieurs années de résidence pour certaines aides, et le voile serait interdit dans de nouveaux lieux, par exemple à l’université. L’idée : accueillir moins pour mieux intégrer."
+      D:
+        titre: "La priorité nationale"
+        texte: "Les arrivées seraient réduites au minimum. La nationalité se transmettrait par les parents ou s’obtiendrait par l’assimilation, et certaines aides seraient réservées aux Français. L’idée : la solidarité nationale doit d’abord aller aux nationaux."
+    indicateurs:
+      - id: Q5.1
+        nom: "Entrée et séjour"
+        mesure: "Volume de l'immigration légale visé."
+        positions:
+          A: "Ouvrir les voies légales, donner un titre long et régulariser largement les sans-papiers."
+          B: "Maintenir une immigration encadrée par des objectifs et régulariser par le travail."
+          C: "Réduire fortement par des quotas votés, une sélection par le travail et un regroupement familial restreint."
+          D: "Viser un quasi-arrêt : regroupement familial supprimé ou marginal, aucune régularisation, retours organisés."
+      - id: Q5.2
+        nom: "Nationalité"
+        mesure: "Droit du sol pour les enfants nés en France."
+        positions:
+          A: "Donner la nationalité à tout enfant né en France, sans autre condition."
+          B: "Garder le droit du sol actuel, à la majorité et sur tout le territoire."
+          C: "Garder le droit du sol mais exiger une démarche et des conditions."
+          D: "Supprimer le droit du sol : nationalité par filiation ou par assimilation."
+      - id: Q5.3
+        nom: "Égalité des droits"
+        mesure: "Délai de résidence exigé pour les prestations sociales."
+        positions:
+          A: "Donner les mêmes prestations sans délai et le droit de vote aux élections locales."
+          B: "Maintenir l'égalité sociale mais réserver le droit de vote aux nationaux."
+          C: "Exiger plusieurs années de résidence ou de travail avant les aides non contributives."
+          D: "Réserver aux Français les aides non contributives et leur donner priorité au logement social."
+      - id: Q5.4
+        nom: "Intégration et laïcité"
+        mesure: "Lieux où le port du voile est interdit."
+        positions:
+          A: "Limiter la neutralité à l'État et refuser toute nouvelle interdiction pour les usagers."
+          B: "Garder le cadre actuel (école, agents publics, visage découvert), sans l'étendre ni le réduire."
+          C: "Étendre l'interdiction à certains publics ou lieux : mineures, université, sport, services publics."
+          D: "Interdire le voile dans tout l'espace public."
+  - id: Q6
+    theme: soc
+    titre: "Culture"
+    enjeu: "La culture sert-elle d'abord à émanciper et diversifier, ou à transmettre un héritage national ?"
+    precisions:
+      A:
+        titre: "Émanciper et décentrer"
+        texte: "La culture recevrait bien plus d’argent public. Des œuvres et des récits peu représentés seraient soutenus en priorité, et l’État reconnaîtrait des crimes commis pendant la colonisation. L’idée : la culture doit aider chacun à trouver sa place et à remettre en cause les évidences."
+      B:
+        titre: "Un service public de la création"
+        texte: "L’État garantirait l’argent de la culture sans choisir quelles idées les œuvres défendent. Le passé, y compris colonial, serait étudié avec ses torts. L’idée : la création a besoin de moyens et de liberté, pas de consignes."
+      C:
+        titre: "Transmettre et sélectionner"
+        texte: "L’argent public irait d’abord aux monuments, aux musées et aux grandes œuvres, avec l’appui de donateurs privés. L’histoire de France serait enseignée avec fierté, sans excuses officielles. L’idée : transmettre un héritage commun passe avant l’expérimentation."
+      D:
+        titre: "Défendre une identité"
+        texte: "Les aides seraient concentrées sur le patrimoine et la culture française, et supprimées ailleurs. Une loi interdirait l’écriture inclusive, qui marque les deux genres dans un mot. L’idée : une nation se protège en défendant sa langue et ses racines."
+    indicateurs:
+      - id: Q6.1
+        nom: "Héritage et identité"
+        mesure: "Reconnaissance officielle du passé colonial."
+        positions:
+          A: "Reconnaître la colonisation comme un crime, ouvrir des réparations et assumer une nation en mélange."
+          B: "Reconnaître les torts, restituer des œuvres et contextualiser, sans logique de réparation."
+          C: "Assumer une fierté nationale et refuser la repentance, sans nier les zones d'ombre."
+          D: "Inscrire les racines et l'identité dans le droit et défendre le bilan du passé national."
+      - id: Q6.2
+        nom: "Budget"
+        mesure: "Part des moyens publics consacrée à la culture."
+        positions:
+          A: "Porter le budget culturel à 1 % du PIB."
+          B: "Garantir 1 % du budget de l'État ou des crédits protégés de l'inflation, création comprise."
+          C: "Stabiliser la dépense, donner priorité au patrimoine et développer le mécénat."
+          D: "Réduire la dépense culturelle et ses opérateurs, patrimoine excepté."
+      - id: Q6.3
+        nom: "Œuvres à thèmes critiques"
+        mesure: "Condition mise à la subvention d'une œuvre contestée (féministe, queer, décoloniale)."
+        positions:
+          A: "Soutenir activement ces œuvres, par la parité et des aides dédiées."
+          B: "Garantir la liberté de création et sanctionner les entraves, sans orienter les contenus."
+          C: "Laisser créer librement, mais laisser l'élu choisir ce qu'il subventionne."
+          D: "Écarter ces œuvres des financements publics au profit du patrimoine et du répertoire national."
+      - id: Q6.4
+        nom: "Langue"
+        mesure: "Statut de l'écriture inclusive."
+        positions:
+          A: "Permettre et encourager l'écriture inclusive, et promouvoir les langues régionales."
+          B: "Laisser l'usage libre, sans obligation ni interdiction."
+          C: "L'écarter des textes officiels et de l'école par simple consigne, en féminisant les titres."
+          D: "L'interdire par la loi dans tous les documents publics et l'enseignement."
+  - id: Q7
+    theme: soc
+    titre: "Famille et bioéthique"
+    enjeu: "L'individu choisit-il seul, ou la loi protège-t-elle une norme commune ?"
+    precisions:
+      A:
+        titre: "L’autodétermination"
+        texte: "Changer de sexe à l’état civil se ferait sur simple déclaration. Tout médecin devrait respecter les mêmes règles pour l’IVG que pour les autres actes, et un congé pour règles douloureuses serait créé. L’idée : chacun décide pour son corps et son identité."
+      B:
+        titre: "Des droits consolidés"
+        texte: "Les droits votés, comme la PMA pour toutes ou l’aide à mourir, seraient appliqués avec leurs conditions. Changer de sexe à l’état civil serait plus simple, sans passer devant un juge. L’idée : l’essentiel est que les droits existants soient réels partout."
+      C:
+        titre: "Les acquis sans extension"
+        texte: "Le mariage pour tous, l’IVG et la PMA pour toutes resteraient en place, mais aucun droit nouveau ne serait ouvert. L’effort porterait sur les allocations et la garde des enfants. L’idée : la société a besoin d’une pause sur ces sujets."
+      D:
+        titre: "La norme familiale restaurée"
+        texte: "La loi sur l’aide à mourir serait abrogée et les traitements de transition interdits avant 18 ans. L’État encouragerait les naissances. L’IVG ne serait pas supprimée. L’idée : la loi doit protéger la vie, l’enfance et la famille."
+    indicateurs:
+      - id: Q7.1
+        nom: "Bioéthique"
+        mesure: "Avenir de la loi de 2026 sur l'aide à mourir."
+        positions:
+          A: "Élargir l'aide à mourir et la PMA au-delà des conditions actuelles."
+          B: "Appliquer la loi votée, avec ses garde-fous, et garder la PMA pour toutes."
+          C: "Ne rien abroger mais geler toute extension et miser sur les soins palliatifs."
+          D: "Abroger l'aide à mourir et revenir à la loi antérieure sur la fin de vie."
+      - id: Q7.2
+        nom: "LGBTQI+ et état civil"
+        mesure: "Procédure de changement de sexe à l'état civil."
+        positions:
+          A: "Permettre le changement sur simple déclaration, gratuite, et rembourser les soins de transition."
+          B: "Remplacer le juge par une démarche administrative encadrée."
+          C: "Garder la procédure devant le juge et n'ajouter aucune catégorie nouvelle."
+          D: "Interdire la transition des mineurs et refuser toute nouvelle reconnaissance."
+      - id: Q7.3
+        nom: "Femmes, IVG et violences"
+        mesure: "Clause de conscience propre à l'IVG."
+        positions:
+          A: "Supprimer la clause propre à l'IVG et créer de nouveaux droits, comme le congé menstruel."
+          B: "Garder la clause, garantir un accès réel à l'IVG et donner plus de moyens contre les violences."
+          C: "Ne rien retirer ni ajouter, et répondre aux violences surtout par la sanction pénale."
+          D: "Refuser la constitutionnalisation de l'IVG et promouvoir d'abord la natalité."
+      - id: Q7.4
+        nom: "Égalité et famille"
+        mesure: "Obligation de transparence et de sanction sur les écarts de salaire."
+        positions:
+          A: "Imposer la parité et l'égalité salariale, sous peine de sanctions et d'exclusion des marchés publics."
+          B: "Appliquer la transparence salariale, partager le congé parental et aider les familles modestes ou seules."
+          C: "Refuser d'aller au-delà des règles européennes et soutenir toutes les familles par des allocations."
+          D: "Faire de la natalité nationale et de la famille traditionnelle le but de la politique familiale."
+  - id: Q8
+    theme: soc
+    titre: "Médias et information"
+    enjeu: "L'information est-elle un bien commun à protéger, ou un marché à libérer ?"
+    precisions:
+      A:
+        titre: "Un bien commun"
+        texte: "Une contribution payée par tous, selon les revenus, financerait la télévision et la radio publiques. Un même groupe ne pourrait plus posséder plusieurs grands médias. L’idée : une information libre ne doit dépendre ni du pouvoir ni de quelques fortunes."
+      B:
+        titre: "Un service public régulé"
+        texte: "Le budget des médias publics serait fixé pour plusieurs années. Les limites à la concentration des médias seraient renforcées, et l’Arcom, qui surveille la télévision et la radio, contrôlerait aussi les plateformes. L’idée : garder les règles actuelles, mais les adapter au numérique."
+      C:
+        titre: "Un paysage rationalisé"
+        texte: "Les télévisions et radios publiques resteraient à l’État, avec moins de chaînes ou une direction commune. Les règles sur les groupes privés et sur l’Arcom, l’autorité de contrôle, ne changeraient pas. L’idée : dépenser mieux sans toucher au principe du service public."
+      D:
+        titre: "Un marché libre"
+        texte: "Les principales chaînes et radios publiques seraient vendues. L’État verserait moins d’aides à la presse, voire aucune, et l’Arcom, l’autorité de contrôle, disparaîtrait. L’idée : le public choisit lui-même, et la concurrence garantit la diversité des opinions."
+    indicateurs:
+      - id: Q8.1
+        nom: "Audiovisuel public"
+        mesure: "Statut de France Télévisions et de Radio France."
+        positions:
+          A: "Le renforcer par une contribution universelle et progressive."
+          B: "Le maintenir à son périmètre actuel avec un financement garanti sur plusieurs années."
+          C: "Le garder public mais le regrouper, le réduire ou céder une chaîne."
+          D: "Le privatiser en tout ou pour l'essentiel."
+      - id: Q8.2
+        nom: "Concentration"
+        mesure: "Plafond de détention par un même groupe (vote du 12/02/2026)."
+        positions:
+          A: "Interdire à un groupe de cumuler plusieurs grands médias et donner un droit d'agrément aux rédactions."
+          B: "Abaisser les seuils de la loi de 1986 et protéger l'indépendance des rédactions."
+          C: "Garder les règles actuelles et refuser de nouvelles limites."
+          D: "Laisser grandir les groupes : la concurrence suffit au pluralisme."
+      - id: Q8.3
+        nom: "Aides à la presse"
+        mesure: "Montant des aides publiques."
+        positions:
+          A: "Augmenter les aides et les réserver à la presse indépendante des grands groupes."
+          B: "Garder l'enveloppe et la réformer en faveur du pluralisme."
+          C: "Reconduire les aides actuelles, sans hausse ni refonte."
+          D: "Réduire fortement ou supprimer les aides."
+      - id: Q8.4
+        nom: "Régulation"
+        mesure: "Pouvoirs de l'Arcom."
+        positions:
+          A: "Donner à l'Arcom des sanctions plus fortes, jusqu'à la suspension de programmes ou de fréquences."
+          B: "Étendre ses missions aux plateformes numériques."
+          C: "Garder ses pouvoirs actuels, sans les étendre."
+          D: "Supprimer l'Arcom."
+  - id: Q9
+    theme: ecol
+    titre: "Mix énergétique"
+    enjeu: "Vise-t-on la sobriété et le tout-renouvelable, ou l'abondance nucléaire ?"
+    precisions:
+      A:
+        titre: "Sobriété et 100 % renouvelable"
+        texte: "Aucun nouveau réacteur ne serait construit et les centrales fermeraient peu à peu. L’électricité viendrait du soleil, du vent et de l’eau, et des normes feraient baisser la consommation. L’idée : éviter les risques et les déchets nucléaires tout en luttant contre le réchauffement."
+      B:
+        titre: "Un mix en transition"
+        texte: "Les centrales actuelles seraient prolongées et quelques réacteurs pourraient être construits. Les renouvelables grandiraient vite, avec des aides pour rénover les logements et changer de voiture. L’idée : sortir du pétrole et du gaz demande toutes les solutions disponibles."
+      C:
+        titre: "Le nucléaire comme moteur"
+        texte: "Un grand programme de réacteurs serait lancé, avec du solaire et de l’éolien là où ils sont rentables. On remplacerait le pétrole par l’électricité, sans demander de consommer moins. L’idée : une énergie abondante et peu polluante soutient l’économie."
+      D:
+        titre: "Le tout-nucléaire sans contrainte"
+        texte: "Presque toute l’électricité viendrait du nucléaire. Les aides à l’éolien s’arrêteraient et les voitures à essence neuves resteraient autorisées après 2035. L’idée : le nucléaire suffit à produire une électricité propre, sans imposer de contraintes aux ménages."
+    indicateurs:
+      - id: Q9.1
+        nom: "Nucléaire"
+        mesure: "Construction de nouveaux réacteurs EPR2."
+        positions:
+          A: "Renoncer aux nouveaux réacteurs et fermer progressivement les centrales."
+          B: "Prolonger le parc et ne construire qu'un nombre limité de réacteurs, après évaluation des coûts."
+          C: "Lancer un vaste programme de réacteurs, en complément des renouvelables."
+          D: "Faire du nucléaire l'essentiel de l'électricité, prolonger au maximum et écarter l'intermittence."
+      - id: Q9.2
+        nom: "Renouvelables"
+        mesure: "Soutien public à l'éolien et au solaire."
+        positions:
+          A: "Viser 100 % de renouvelables avec un soutien public massif."
+          B: "Accélérer nettement, jusqu'à doubler la production, à côté du nucléaire."
+          C: "Développer les renouvelables là où ils sont rentables, avec des aides limitées."
+          D: "Arrêter les aides et suspendre les nouveaux projets éoliens."
+      - id: Q9.3
+        nom: "Sobriété"
+        mesure: "Rénovation des logements : obligation, aide ou retrait."
+        positions:
+          A: "Planifier la baisse de la consommation par des normes et des rénovations en masse."
+          B: "Aider les ménages à consommer moins : rénovation, pompes à chaleur, voiture électrique en location sociale."
+          C: "Miser sur l'électrification et l'innovation plutôt que sur la baisse de la consommation."
+          D: "Lever les obligations et réduire les aides : chacun consomme selon ses moyens."
+      - id: Q9.4
+        nom: "Énergies fossiles"
+        mesure: "Fin de vente des voitures thermiques neuves en 2035."
+        positions:
+          A: "Programmer la sortie complète par des interdictions et la fin des financements."
+          B: "Tenir l'échéance de 2035 et accompagner les ménages."
+          C: "Garder l'objectif de sortie, mais par l'électrification et avec des échéances assouplies."
+          D: "Refuser toute date limite et baisser les taxes sur les carburants."
+  - id: Q10
+    theme: ecol
+    titre: "Rôle de l'État (écologie)"
+    enjeu: "L'État doit-il contraindre, accompagner, inciter ou se retirer ?"
+    precisions:
+      A:
+        titre: "Planifier et contraindre"
+        texte: "Un plan obligatoire fixerait la baisse de la pollution, secteur par secteur. Des règles limiteraient certaines habitudes, par exemple la vitesse ou l’avion, et les plus riches paieraient l’essentiel. L’idée : face à l’urgence, le volontariat ne suffit pas."
+      B:
+        titre: "Organiser et accompagner"
+        texte: "L’État investirait massivement dans le rail, les logements et l’industrie, sur plusieurs années. Les normes actuelles seraient gardées, avec des aides pour les ménages modestes. L’idée : on change plus facilement quand une solution abordable existe."
+      C:
+        titre: "Inciter sans contraindre"
+        texte: "Les objectifs climatiques resteraient, mais chacun choisirait comment les atteindre. L’État simplifierait les règles et encouragerait l’innovation. L’idée : le progrès technique et l’investissement privé réussissent mieux que les interdictions."
+      D:
+        titre: "Déréguler"
+        texte: "Des normes et des agences environnementales seraient supprimées, tout comme les zones interdites aux voitures anciennes. Les taxes sur l’énergie baisseraient. L’idée : l’écologie ne doit ni appauvrir les ménages ni pénaliser les agriculteurs et les entreprises français."
+    indicateurs:
+      - id: Q10.1
+        nom: "Planification"
+        mesure: "Existence d'un plan écologique contraignant."
+        positions:
+          A: "Inscrire une règle verte dans la Constitution et imposer un plan aux entreprises."
+          B: "Voter une programmation pluriannuelle financée par l'investissement public."
+          C: "Garder des objectifs nationaux et laisser le choix des moyens aux acteurs."
+          D: "Renoncer à planifier et supprimer ou réduire les agences environnementales."
+      - id: Q10.2
+        nom: "Normes"
+        mesure: "Pesticides : vote sur la loi Duplomb (08/07/2025) et la loi d'urgence agricole (20/07/2026)."
+        positions:
+          A: "Durcir les normes et interdire rapidement les pesticides dangereux."
+          B: "Refuser tout recul et réduire les pesticides par étapes."
+          C: "Simplifier et s'en tenir au niveau européen."
+          D: "Supprimer des normes et retirer le principe de précaution de la Constitution."
+      - id: Q10.3
+        nom: "Modes de vie"
+        mesure: "Restrictions de circulation (zones à faibles émissions, vote du 14/04/2026)."
+        positions:
+          A: "Changer les habitudes par la règle : vitesse, avion, alimentation."
+          B: "Offrir d'abord des alternatives accessibles, avec quelques taxes ciblées."
+          C: "S'en remettre au choix de chacun, avec des incitations."
+          D: "Supprimer les restrictions existantes au nom de la liberté."
+      - id: Q10.4
+        nom: "Climat ou pouvoir d'achat"
+        mesure: "Taxes sur l'énergie et les carburants."
+        positions:
+          A: "Refuser l'arbitrage : bloquer les prix et taxer les profits de l'énergie."
+          B: "Garder un prix du carbone et compenser les ménages modestes."
+          C: "Protéger la facture sans renoncer aux objectifs climatiques."
+          D: "Baisser les taxes sur l'énergie, même si le climat passe après."
+      - id: Q10.5
+        nom: "Qui paie"
+        mesure: "Source principale du financement de la transition."
+        positions:
+          A: "Faire payer les plus riches et les plus gros pollueurs."
+          B: "Mobiliser l'emprunt et le budget publics, avec un prix du carbone redistribué."
+          C: "S'appuyer sur l'investissement privé et des fonds publics limités."
+          D: "Réduire la dépense verte pour ne faire payer personne."
+  - id: Q11
+    theme: reg
+    titre: "Prisons et sanctions"
+    enjeu: "La peine sert-elle d'abord à réinsérer ou à neutraliser et punir ?"
+    precisions:
+      A:
+        titre: "Réinsérer d’abord"
+        texte: "La prison serait réservée aux cas les plus graves. Quand elle est pleine, des détenus en fin de peine sortiraient sous contrôle. Pour les mineurs, l’éducation passerait avant la sanction. L’idée : une peine utile évite la récidive, et la prison surpeuplée l’aggrave."
+      B:
+        titre: "Punir avec discernement"
+        texte: "Le juge choisirait librement la peine selon les faits et la personne. Chaque peine serait exécutée, en prison, sous bracelet ou en travail d’intérêt général. L’idée : une peine juste est une peine adaptée, dans des conditions dignes."
+      C:
+        titre: "Punir à coup sûr"
+        texte: "Toute infraction recevrait une sanction rapide, y compris quelques semaines de prison dès la première fois. Les réductions de peine seraient plus rares et des places seraient construites. L’idée : la certitude d’être puni dissuade plus que la durée de la peine."
+      D:
+        titre: "Punir sévèrement"
+        texte: "La loi fixerait une peine minimale que le juge devrait en principe prononcer (peine plancher). Les peines seraient exécutées en entier, et les 16-17 ans jugés comme des adultes. L’idée : des peines lourdes protègent mieux la société et les victimes."
+    indicateurs:
+      - id: Q11.1
+        nom: "Réponse pénale"
+        mesure: "Recours aux courtes peines de prison."
+        positions:
+          A: "Interdire les très courtes peines et faire des alternatives la règle."
+          B: "Combiner alternatives et courtes peines dans des lieux adaptés."
+          C: "Sanctionner vite et systématiquement, courtes peines comprises, dès la première infraction."
+          D: "Faire de la prison la réponse normale et écarter les alternatives."
+      - id: Q11.2
+        nom: "Sévérité"
+        mesure: "Peines planchers."
+        positions:
+          A: "Refuser toute peine automatique et réduire l'échelle des peines."
+          B: "Garder l'individualisation et l'échelle actuelle."
+          C: "Réserver les peines minimales aux récidivistes ou aux crimes les plus graves."
+          D: "Généraliser les peines minimales et instaurer la perpétuité réelle."
+      - id: Q11.3
+        nom: "Exécution des peines"
+        mesure: "Rôle du juge de l'application des peines."
+        positions:
+          A: "Aménager par principe et libérer sous contrainte quand la prison déborde."
+          B: "Garder ce juge et des aménagements décidés au cas par cas."
+          C: "Garder ce juge mais supprimer les réductions et aménagements automatiques."
+          D: "Supprimer ce juge : la peine prononcée est la peine exécutée."
+      - id: Q11.4
+        nom: "Prison"
+        mesure: "Nombre de places à construire."
+        positions:
+          A: "Arrêter de construire et plafonner le nombre de détenus."
+          B: "Rénover, garantir des conditions dignes et créer surtout des structures éducatives."
+          C: "Construire de 15 000 à 30 000 places environ."
+          D: "Construire 40 000 places ou davantage."
+      - id: Q11.5
+        nom: "Mineurs"
+        mesure: "Excuse de minorité."
+        positions:
+          A: "Rétablir la primauté de l'éducatif et supprimer la logique d'enfermement des mineurs."
+          B: "Garder l'excuse de minorité et renforcer la protection judiciaire de la jeunesse."
+          C: "Rendre l'excuse de minorité non automatique et juger plus vite les mineurs."
+          D: "Fixer la majorité pénale à 16 ans ou moins."
+  - id: Q12
+    theme: reg
+    titre: "Sécurité"
+    enjeu: "Faut-il d'abord encadrer la force publique ou l'armer davantage ?"
+    precisions:
+      A:
+        titre: "Une police sous contrôle"
+        texte: "Les unités les plus contestées en manifestation et en banlieue seraient dissoutes. Les tirs de balles de défense (LBD) et la reconnaissance faciale seraient interdits, et un organe extérieur à la police enquêterait sur elle. L’idée : la confiance exige un vrai contrôle."
+      B:
+        titre: "Une police de proximité"
+        texte: "Des policiers connus des habitants seraient présents chaque jour dans les quartiers. Les armes pouvant mutiler seraient retirées des manifestations et la reconnaissance faciale resterait interdite. L’idée : la proximité et la prévention rendent la police plus efficace."
+      C:
+        titre: "Une police équipée et encadrée"
+        texte: "Les polices municipales seraient armées et renforcées, avec davantage de caméras et de logiciels d’analyse d’images. L’usage des armes et des images resterait limité par la loi. L’idée : la police doit disposer des outils de son époque, avec des garde-fous."
+      D:
+        titre: "Une police offensive et protégée"
+        texte: "Un policier qui tire serait présumé avoir agi légalement, sauf preuve du contraire. Des moyens exceptionnels permettraient de reprendre certains quartiers, et la reconnaissance faciale serait autorisée au moins contre les menaces graves. L’idée : ceux qui protègent doivent être soutenus."
+    indicateurs:
+      - id: Q12.1
+        nom: "Doctrine et moyens"
+        mesure: "Mission prioritaire de la police (apaiser, être présente, reprendre le terrain)."
+        positions:
+          A: "Donner priorité à la désescalade et dissoudre les unités d'intervention contestées."
+          B: "Recréer une police de proximité nombreuse, appuyée sur la prévention."
+          C: "Accroître la présence visible et étendre les polices municipales armées."
+          D: "Reprendre les quartiers par des moyens d'exception, avec des unités de choc renforcées."
+      - id: Q12.2
+        nom: "Force et armement"
+        mesure: "Présomption d'usage légitime de l'arme (scrutin n° 7987 du 07/07/2026)."
+        positions:
+          A: "Abroger les règles de tir de 2017 et interdire LBD et grenades."
+          B: "Refuser la présomption et retirer les armes mutilantes des manifestations."
+          C: "S'en tenir à la présomption encadrée votée en 2026."
+          D: "Étendre à une présomption générale de légitime défense."
+      - id: Q12.3
+        nom: "Surveillance"
+        mesure: "Reconnaissance faciale dans l'espace public."
+        positions:
+          A: "Interdire la reconnaissance faciale et la vidéosurveillance algorithmique, réduire les caméras."
+          B: "Interdire la reconnaissance faciale et encadrer strictement les caméras."
+          C: "Pérenniser la vidéosurveillance algorithmique, sans reconnaissance faciale en temps réel."
+          D: "Autoriser la reconnaissance faciale, au moins pour les menaces graves."
+  - id: Q13
+    theme: reg
+    titre: "Exécutif et justice"
+    enjeu: "En cas de conflit, qui a le dernier mot : le juge ou le pouvoir élu ?"
+    precisions:
+      A:
+        titre: "Une justice pleinement indépendante"
+        texte: "Les procureurs, qui dirigent les enquêtes, ne dépendraient plus du ministre de la Justice. Une véritable cour jugerait si les lois respectent la Constitution, et les lois d’exception seraient abrogées. L’idée : seul un juge totalement indépendant protège les libertés."
+      B:
+        titre: "Un État de droit conforté"
+        texte: "Les institutions actuelles resteraient, avec plus de moyens et de garanties pour les juges. La France appliquerait les décisions de la Cour européenne des droits de l’homme. L’idée : en démocratie, la majorité élue doit aussi respecter le droit."
+      C:
+        titre: "Un équilibre corrigé"
+        texte: "Les juges garderaient leur rôle, mais rendraient davantage de comptes. Si le Conseil constitutionnel bloque une réforme, on modifierait la Constitution selon les règles prévues. L’idée : corriger les blocages sans affaiblir la justice."
+      D:
+        titre: "Le dernier mot au peuple et aux élus"
+        texte: "Quand le Conseil constitutionnel annule une loi, un référendum ou le Parlement pourrait la rétablir. La loi française l’emporterait sur les décisions des juges européens, et les magistrats ne pourraient plus se syndiquer. L’idée : le dernier mot revient au peuple et à ses élus."
+    indicateurs:
+      - id: Q13.1
+        nom: "Parquet"
+        mesure: "Nomination et statut des procureurs."
+        positions:
+          A: "Donner aux procureurs le même statut que les juges et rompre tout lien avec le ministre."
+          B: "Confier la politique pénale à une autorité indépendante de l'exécutif, ou exiger un avis conforme pour nommer."
+          C: "Garder un parquet hiérarchisé sous un ministre qui ne donne pas d'instruction individuelle."
+          D: "Rendre au ministre l'autorité directe sur les procureurs, instructions comprises."
+      - id: Q13.2
+        nom: "Juges constitutionnels et européens"
+        mesure: "Possibilité de passer outre une censure du Conseil constitutionnel."
+        positions:
+          A: "Créer une cour constitutionnelle indépendante, dans une nouvelle République."
+          B: "Garder ces contrôles, les rendre plus impartiaux et refuser toute dérogation."
+          C: "Accepter la censure mais réviser la Constitution quand elle bloque."
+          D: "Permettre au peuple ou au Parlement de l'emporter et faire primer la loi nationale."
+      - id: Q13.3
+        nom: "Statut des juges"
+        mesure: "Syndicats de magistrats."
+        positions:
+          A: "Étendre les libertés syndicales et ouvrir la magistrature à d'autres profils."
+          B: "Conforter le statut, les moyens et l'indépendance du Conseil supérieur de la magistrature."
+          C: "Ouvrir ce Conseil aux victimes et au Parlement pour mieux contrôler les juges."
+          D: "Interdire les syndicats de magistrats et créer une responsabilité renforcée."
+      - id: Q13.4
+        nom: "Pouvoirs d'exception"
+        mesure: "Régime d'état d'urgence."
+        positions:
+          A: "Abroger les dispositions d'exception entrées dans le droit commun."
+          B: "Limiter l'exception aux crises graves, sous contrôle du juge."
+          C: "Créer une exception ciblée, courte et localisée contre le narcotrafic."
+          D: "Installer des pouvoirs d'exception étendus dans la Constitution ou la loi."
+  - id: Q16
+    theme: reg
+    titre: "Éducation"
+    enjeu: "L'école doit-elle d'abord réunir les élèves ou les distinguer ?"
+    precisions:
+      A:
+        titre: "Une école commune"
+        texte: "Tous les élèves suivraient le même parcours, sans classes de niveau, et l’entrée à l’université se ferait sans sélection. Les écoles privées recevraient moins d’argent public. L’idée : trier les élèves tôt renforce les inégalités sociales."
+      B:
+        titre: "Une école mixte et soutenue"
+        texte: "Tous les élèves iraient dans le même collège, avec plus d’aide pour ceux en difficulté. Les écoles privées garderaient leur financement à condition d’accueillir des milieux sociaux variés. L’idée : réunir les élèves et donner plus à ceux qui ont moins."
+      C:
+        titre: "Une école de l’exigence"
+        texte: "Les élèves seraient répartis en groupes selon leur niveau dans certaines matières. Il faudrait le brevet pour entrer au lycée, et la priorité irait au français et aux mathématiques. L’idée : des exigences claires font progresser tout le monde."
+      D:
+        titre: "Une école de l’autorité et du choix"
+        texte: "Tous les élèves porteraient la même tenue et seraient orientés plus tôt vers des filières différentes. Les plus violents iraient dans des établissements spécialisés. Les parents choisiraient librement l’école, publique ou privée, et l’histoire de France serait au centre des cours. L’idée : l’ordre et le choix des familles font réussir l’école."
+    indicateurs:
+      - id: Q16.1
+        nom: "Autorité"
+        mesure: "Réponse à l’indiscipline (prévenir, sanctionner, exclure)."
+        positions:
+          A: "Prévenir d’abord : plus d'adultes dans l’école, le dialogue avant la sanction, pas d’uniforme."
+          B: "Garder les règles actuelles, où chaque établissement décide des sanctions et de la tenue, et mieux soutenir les enseignants."
+          C: "Appliquer les mêmes sanctions dans tous les établissements et encourager l'uniforme sans l’imposer."
+          D: "Placer les élèves violents dans des établissements spécialisés et rendre l'uniforme obligatoire partout."
+      - id: Q16.2
+        nom: "Sélection"
+        mesure: "Maintien du collège unique."
+        positions:
+          A: "Supprimer toute sélection, du collège à l'université."
+          B: "Garder le collège unique et corriger Parcoursup."
+          C: "Garder un collège commun mais avec groupes de niveau, examens et brevet exigé."
+          D: "Mettre fin au collège unique et orienter plus tôt selon les résultats."
+      - id: Q16.3
+        nom: "Mixité et privé"
+        mesure: "Financement public de l'école privée sous contrat."
+        positions:
+          A: "Réduire le financement du privé et renforcer la carte scolaire."
+          B: "Maintenir le financement en échange d'obligations de mixité."
+          C: "Garder l'équilibre actuel et donner plus d'autonomie aux écoles publiques."
+          D: "Laisser les familles choisir : carte scolaire supprimée ou financement qui suit l'élève."
+      - id: Q16.4
+        nom: "Contenus"
+        mesure: "Éducation à la vie affective et à la sexualité."
+        positions:
+          A: "Appliquer pleinement cette éducation et enseigner l'égalité et l'esprit critique."
+          B: "Appliquer le programme de 2025 et élargir la place des arts et de la culture."
+          C: "Recentrer l'école sur les savoirs fondamentaux."
+          D: "Supprimer ce programme et recentrer l'histoire sur le récit national."
+  - id: Q14
+    theme: int
+    titre: "Défense et OTAN"
+    enjeu: "Jusqu'où la France s'engage-t-elle dans une défense collective ?"
+    precisions:
+      A:
+        titre: "Le retrait"
+        texte: "La France quitterait l’OTAN, l’alliance militaire qui la lie notamment aux États-Unis, et n’entrerait dans aucune armée européenne. Elle n’enverrait plus d’armes à l’Ukraine et ne dépenserait pas plus pour ses armées. L’idée : la paix passe par la diplomatie et la neutralité."
+      B:
+        titre: "L’indépendance nationale"
+        texte: "La France resterait alliée, mais ses forces ne dépendraient plus de l’état-major commun de l’OTAN. Elle coopérerait avec d’autres pays au cas par cas et aiderait moins l’Ukraine. L’idée : décider seule de l’usage de ses armées."
+      C:
+        titre: "Le pilier européen"
+        texte: "La France resterait dans l’OTAN et chercherait à y donner plus de poids aux Européens. Le budget militaire monterait vers 3 % de la richesse produite chaque année, et l’aide à l’Ukraine continuerait. L’idée : l’Europe doit pouvoir se défendre sans tout attendre des États-Unis."
+      D:
+        titre: "L’engagement maximal"
+        texte: "La France participerait pleinement à l’OTAN et à une défense européenne commune, payée ensemble. Le budget militaire atteindrait 3,5 % de la richesse produite, et l’aide à l’Ukraine augmenterait. L’idée : face aux menaces, seule une défense commune et forte dissuade."
+    indicateurs:
+      - id: Q14.1
+        nom: "OTAN"
+        mesure: "Degré de participation à l'OTAN."
+        positions:
+          A: "Quitter l'Alliance."
+          B: "Rester dans l'Alliance mais sortir du commandement intégré."
+          C: "Rester pleinement membre et y bâtir un pilier européen."
+          D: "Peser pleinement dans l'Alliance, commandement intégré compris."
+      - id: Q14.2
+        nom: "Défense européenne"
+        mesure: "Niveau de mise en commun (rien, coopération, industrie, armée ou fonds commun)."
+        positions:
+          A: "Refuser toute défense européenne et toute mise en commun de la dissuasion."
+          B: "Coopérer entre États volontaires, sans armée européenne."
+          C: "Mutualiser l'industrie, les achats et une partie du commandement."
+          D: "Créer une défense commune avec un financement européen massif."
+      - id: Q14.3
+        nom: "Budget de l'armée"
+        mesure: "Part du PIB visée."
+        positions:
+          A: "Geler ou baisser le budget militaire."
+          B: "Plafonner autour de 2 à 2,5 % et refuser les objectifs de l'OTAN."
+          C: "Atteindre environ 3 % en quelques années."
+          D: "Viser 3,5 %, conformément aux engagements de l'OTAN."
+      - id: Q14.4
+        nom: "Ukraine"
+        mesure: "Aide militaire."
+        positions:
+          A: "Cesser l'aide militaire et pousser à une négociation immédiate."
+          B: "Réduire l'aide et donner priorité à la diplomatie."
+          C: "Maintenir l'aide tant que dure la guerre, sans engagement nouveau."
+          D: "Augmenter l'aide, saisir les avoirs russes et ouvrir l'adhésion."
+  - id: Q15
+    theme: int
+    titre: "Union européenne"
+    enjeu: "Où se trouve le dernier niveau de décision : la nation ou l'Union ?"
+    precisions:
+      A:
+        titre: "Reprendre sa souveraineté"
+        texte: "La France quitterait l’Union européenne ou n’appliquerait plus ses règles quand elles contredisent la loi française. Elle pourrait bloquer toute décision et ne verserait plus de contribution nette. L’idée : un peuple n’est libre que s’il décide seul de ses lois."
+      B:
+        titre: "L’Europe des nations"
+        texte: "La France resterait dans l’Union, mais négocierait pour reprendre certains pouvoirs. Elle refuserait des règles européennes dans des domaines précis et paierait moins. L’idée : coopérer entre nations, sans céder l’essentiel des décisions."
+      C:
+        titre: "L’Europe des projets"
+        texte: "Les traités ne changeraient pas. Les pays volontaires avanceraient ensemble sur des projets comme l’industrie ou la finance, et certains votes ne demanderaient plus l’accord de tous. L’idée : une Europe utile avance par des réalisations concrètes."
+      D:
+        titre: "L’Europe fédérale"
+        texte: "Un nouveau traité donnerait plus de pouvoir à l’Union. Un pays seul ne pourrait plus bloquer une décision, et l’Union aurait ses propres impôts et emprunts. L’idée : face aux grandes puissances, les Européens pèsent davantage unis."
+    indicateurs:
+      - id: Q15.1
+        nom: "Traités"
+        mesure: "Avenir des traités européens."
+        positions:
+          A: "Sortir de l'Union."
+          B: "Renégocier pour rendre des compétences aux États, sans sortir."
+          C: "Garder les traités et avancer par des coopérations entre États volontaires."
+          D: "Adopter un traité de refondation vers une Europe fédérale."
+      - id: Q15.2
+        nom: "Primauté du droit"
+        mesure: "Rang du droit européen face à la loi française."
+        positions:
+          A: "Faire primer la loi nationale en toute matière."
+          B: "Écarter le droit européen dans des domaines définis."
+          C: "Accepter la primauté, la Constitution restant la limite."
+          D: "Défendre une primauté pleine, garantie par la Cour de justice."
+      - id: Q15.3
+        nom: "Décisions"
+        mesure: "Champ du vote à la majorité qualifiée."
+        positions:
+          A: "Rendre à chaque État un droit de veto général."
+          B: "Garder l'unanimité là où elle existe."
+          C: "Étendre la majorité qualifiée à certains domaines, comme la fiscalité."
+          D: "Généraliser la majorité qualifiée et renforcer le Parlement européen."
+      - id: Q15.4
+        nom: "Budget"
+        mesure: "Contribution de la France au budget européen."
+        positions:
+          A: "Supprimer la contribution nette."
+          B: "Réduire nettement la contribution."
+          C: "Maintenir l'effort en le réorientant."
+          D: "Augmenter le budget commun par des ressources propres et l'emprunt."
+  - id: Q17
+    theme: int
+    titre: "Libre-échange"
+    enjeu: "Le commerce doit-il être freiné ou facilité ?"
+    precisions:
+      A:
+        titre: "Le protectionnisme"
+        texte: "La France cesserait d’appliquer les accords qui facilitent le commerce avec d’autres pays et n’en signerait plus. Des taxes et des limites freineraient les importations. L’idée : protéger l’emploi, l’agriculture et l’environnement de la concurrence mondiale."
+      B:
+        titre: "Le juste échange"
+        texte: "Les produits étrangers n’entreraient que s’ils respectent des règles sociales et écologiques proches des nôtres. Une taxe s’ajouterait à ceux dont la fabrication émet beaucoup de CO2. L’idée : le commerce est utile s’il est équitable."
+      C:
+        titre: "L’ouverture réciproque"
+        texte: "Les accords existants resteraient, avec plus de contrôles aux frontières. Chaque nouvel accord serait étudié séparément, et les secteurs sensibles seraient protégés. L’idée : ouvrir nos marchés seulement si les autres ouvrent les leurs."
+      D:
+        titre: "L’ouverture assumée"
+        texte: "La France signerait davantage d’accords commerciaux et taxerait peu les importations, sauf en cas de fraude ou de vente à perte. L’idée : le commerce fait baisser les prix, ouvre des marchés aux entreprises et crée de l’emploi."
+    indicateurs:
+      - id: Q17.1
+        nom: "Accords en vigueur"
+        mesure: "Ratification de l'accord avec le Canada (CETA, votes de 2019 et 2024)."
+        positions:
+          A: "Suspendre ou dénoncer les accords appliqués."
+          B: "Les renégocier pour y inscrire des normes et des protections."
+          C: "Les garder sans les étendre et contrôler strictement leur application."
+          D: "Les ratifier et les appliquer pleinement."
+      - id: Q17.2
+        nom: "Nouveaux accords"
+        mesure: "Votes européens de 2026 sur les accords avec le Mexique et l'Indonésie."
+        positions:
+          A: "Refuser tout nouvel accord."
+          B: "N'accepter que des accords imposant nos normes, sans exception."
+          C: "Décider au cas par cas, en excluant les secteurs sensibles comme l'élevage."
+          D: "Multiplier les accords pour ouvrir des marchés et réduire les dépendances."
+      - id: Q17.3
+        nom: "Barrières"
+        mesure: "Droits de douane et taxe carbone aux frontières."
+        positions:
+          A: "Instaurer des droits de douane et des quotas nationaux."
+          B: "Conditionner l'entrée au respect de nos normes, avec une taxe carbone étendue."
+          C: "Protéger les secteurs stratégiques par la préférence européenne."
+          D: "Limiter les barrières au dumping avéré et à la réciprocité."
+      - id: Q17.4
+        nom: "Principe"
+        mesure: "Valeur accordée au libre-échange."
+        positions:
+          A: "Rompre avec le libre-échange."
+          B: "Le subordonner à la justice sociale, à l'écologie ou à la production nationale."
+          C: "L'accepter à condition d'une stricte réciprocité."
+          D: "Le défendre comme un moteur de prospérité."

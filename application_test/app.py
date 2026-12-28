@@ -58,7 +58,8 @@ if ERREURS:
     st.stop()
 
 QUESTIONS = D.questions
-QCODES = D.qids
+QCODES = D.qids  # sous-indicateurs : une position à prendre sur chacun
+GROUPES = list(dict.fromkeys(q["groupe"] for q in QUESTIONS))
 PARTY_ORDER = D.sigles
 NAMES = D.partis["nom"].to_dict()
 COLORS = D.partis["couleur"].to_dict()
@@ -98,7 +99,8 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
    gris plus léger pour les déroulants, afin de les distinguer des réponses */
 .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #8a94a6;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100% !important;background:#fff;color:#111827;cursor:pointer;transition:border-color .15s,background-color .15s;}
 [data-testid="stExpander"] details{border:1px solid #cfd5de !important;border-radius:12px !important;}
-.q-text{line-height:1.4;margin:0 0 1rem;}
+.q-titre{font-size:.9rem;color:#1f2937;line-height:1.3;}
+.q-text{font-weight:700;line-height:1.35;margin:.1rem 0 0;}
 .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{color:#111827;font-size:.95rem;line-height:1.4;}
 /* Pas de bouton radio : la carte entière se sélectionne, la réponse choisie est en surbrillance */
 .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] > div{gap:0 !important;}
@@ -441,11 +443,40 @@ def kpi_cards(prox, n=3):
     st.markdown(f'<div class="kpi-grid">{cards}</div>', unsafe_allow_html=True)
 
 
-def details_expander(q, titre="Plus de précisions sur les réponses"):
-    with st.expander(titre):
-        html = "".join(f"<p><b>{q['modalites'][l]['libelle']}</b><br>{q['modalites'][l]['detail']}</p>"
-                       for l in ordre_modalites(q["id"]))
-        st.markdown(f'<div class="details-list">{html}</div>', unsafe_allow_html=True)
+def entete_position(q):
+    """Question et sous-indicateur, puis mesure sur laquelle prendre position."""
+    st.markdown(f'<div class="q-titre">{q["titre_court"]}</div><p class="q-text">{q["question"]}</p>',
+                unsafe_allow_html=True)
+
+
+@st.dialog("Plus de précisions")
+def precisions(q):
+    """Fenêtre superposée : l'écran de la question garde sa hauteur."""
+    st.markdown(f"**{q['titre_court']}**")
+    html = "".join(f"<p><b>{q['modalites'][l]['libelle']}</b><br><i>{q['precisions'][l]['titre']}.</i> "
+                   f"{q['precisions'][l]['texte']}</p>" for l in ordre_modalites(q["id"]))
+    st.markdown(f'<div class="details-list">{html}</div>', unsafe_allow_html=True)
+
+
+# Écrans du questionnaire : tout tient dans la hauteur de l'écran, sans défilement.
+CSS_QUIZ = """
+<style>
+.block-container{padding-top:3.6rem;padding-bottom:.5rem;}
+.st-key-quiz [data-testid="stMarkdownContainer"]:has(.q-text){margin-bottom:0 !important;}
+.q-text{margin-bottom:.35rem !important;}
+[data-testid="stMain"] [data-testid="stVerticalBlock"]{gap:.5rem;}
+[data-testid="stElementContainer"]:has(style),[data-testid="stElementContainer"]:has(iframe){position:absolute;height:0;}
+@media (max-height:700px),(max-width:640px){
+  .st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{gap:6px;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:6px 10px;margin-bottom:0;}
+}
+@media (max-height:600px),(max-width:359px){
+  .q-text{font-size:.9rem;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:4px 8px;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{font-size:13px;line-height:1.28;}
+}
+</style>
+"""
 
 
 # ------------------------------------------------------------
@@ -453,9 +484,11 @@ def details_expander(q, titre="Plus de précisions sur les réponses"):
 # ------------------------------------------------------------
 def page_home():
     st.title("Cartographie politique")
-    st.write(f"Répondez à {len(QUESTIONS)} questions (environ 5 minutes) pour situer vos opinions par rapport à "
+    st.write(f"Prenez position sur {len(QUESTIONS)} sujets, regroupés en {len(GROUPES)} questions (environ 15 minutes), pour situer vos opinions par rapport à "
              f"{len(PARTY_ORDER)} partis : votre famille politique, les partis les plus proches de vous et votre "
              "position sur 5 grands thèmes.")
+    st.write("Il n'y a pas de bonne ou de mauvaise réponse : choisissez la proposition la plus proche de votre opinion, "
+             "même si elle ne la résume pas parfaitement.")
     st.info("**Navigation** : touchez l'icône **»** (chevron) en haut à gauche de l'écran pour ouvrir la barre "
             "latérale et passer d'une page à l'autre.")
     st.button("Commencer le questionnaire", type="primary", width="stretch", on_click=goto,
@@ -477,19 +510,16 @@ def page_questionnaire():
         return
 
     i = ss.q_idx
-    if i == 0:
-        st.title("Quel est votre positionnement politique ?")
-        st.info("Il n'y a pas de bonne ou de mauvaise réponse. Choisissez la proposition la plus proche de votre "
-                "opinion, même si elle ne la résume pas parfaitement.")
+    st.markdown(CSS_QUIZ, unsafe_allow_html=True)
 
     if i >= n:  # écran de validation finale
-        st.progress(1.0, text=f"{n} questions sur {n}")
+        st.progress(1.0, text=f"{n} sujets sur {n}")
         st.subheader("Valider vos réponses")
         missing = [c for c in QCODES if c not in ss.answers]
         if missing:
-            st.warning("Il reste des questions sans réponse : " + ", ".join(missing) + ".")
+            st.warning("Il reste des sujets sans réponse : " + ", ".join(D.question(c)["titre_court"] for c in missing) + ".")
         else:
-            st.write(f"Vous avez répondu aux {n} questions. Une fois vos réponses validées, vos résultats s'affichent.")
+            st.write(f"Vous avez pris position sur les {n} sujets. Une fois vos réponses validées, vos résultats s'affichent.")
             st.warning("Souhaitez-vous valider définitivement vos réponses ?")
         with st.container(key="quiz_nav"):
             c1, c2 = st.columns(2)
@@ -500,10 +530,9 @@ def page_questionnaire():
 
     q = QUESTIONS[i]
     code = q["id"]
-    st.progress(i / n, text=f"Question {i + 1} sur {n} · {D.nom_theme(q['theme'])}")
+    st.progress(i / n, text=f"Sujet {i + 1} sur {n} · {D.nom_theme(q['theme'])}")
     with st.container(key="quiz"):
-        st.markdown(f"### {i + 1}. {q['titre']}")
-        st.markdown(f'<p class="q-text">{q["question"]}</p>', unsafe_allow_html=True)
+        entete_position(q)
         if f"w_{code}" not in ss and code in ss.answers:
             ss[f"w_{code}"] = ss.answers[code]
         st.radio(
@@ -511,12 +540,14 @@ def page_questionnaire():
             format_func=lambda l, q=q: option_label(q, l),
             on_change=save_answer, args=(code,), label_visibility="collapsed",
         )
-    details_expander(q)
     if ss.warn:
-        st.warning("Merci de sélectionner une réponse pour passer à la question suivante.")
+        st.toast("Merci de sélectionner une réponse pour passer au sujet suivant.")
+        ss.warn = False
     with st.container(key="quiz_nav"):
-        c1, c2 = st.columns(2)
-        c1.button("← Précédente", width="stretch", disabled=(i == 0), on_click=prev_q, key="btn_prev")
+        c1, c3, c2 = st.columns(3)
+        if c3.button("Précisions", width="stretch", key="btn_precisions"):
+            precisions(q)
+        c1.button("← Retour", width="stretch", disabled=(i == 0), on_click=prev_q, key="btn_prev")
         c2.button("Suivante →" if i < n - 1 else "Terminer", type="primary", width="stretch",
                   on_click=next_q, key="btn_next")
 
@@ -610,13 +641,13 @@ def page_profile():
         st.markdown(f"Proximité avec vous : **{int(ss.results['prox'].loc[sig, 'proximite'])} %**")
     with st.expander("Position du parti sur les 5 axes"):
         show_axes([sig], vous=ss.results["axes_vous"] if has_res else None)
-    with st.expander("Tableau comparatif des positions par question"):
+    with st.expander("Tableau comparatif des positions par sujet"):
         comp = pd.DataFrame({
-            "Question": [D.question(c)["titre_court"] for c in QCODES],
+            "Sujet": [D.question(c)["titre_court"] for c in QCODES],
             NAMES[sig]: [texte_code(D.question(c), m.libelle_code(D.rangs.loc[sig, c])) for c in QCODES],
             "Vous": [texte_code(D.question(c), ss.answers.get(c, "—")) if has_res else "—" for c in QCODES],
         })
-        st.table(comp.set_index("Question"))
+        st.table(comp.set_index("Sujet"))
 
     n = len(QUESTIONS)
     i = ss.profile_q
@@ -624,12 +655,11 @@ def page_profile():
     code = q["id"]
     value = D.rangs.loc[sig, code]
     ligne = D.positions_long[(D.positions_long["parti"] == sig) & (D.positions_long["question"] == code)].iloc[0]
-    st.progress((i + 1) / n, text=f"Question {i + 1} sur {n}")
+    st.progress((i + 1) / n, text=f"Sujet {i + 1} sur {n}")
     with st.container(key="quiz"):
-        st.markdown(f"### {i + 1}. {q['titre']}")
-        st.markdown(f'<p class="q-text">{q["question"]}</p>', unsafe_allow_html=True)
+        entete_position(q)
         if pd.isna(value):
-            st.info("Ce parti n'a pas de position identifiable sur cette question.")
+            st.info("Ce parti n'est pas classé sur ce sujet.")
         else:
             letter = m.LETTRES[int(np.floor(value + 0.5))]
             key = f"p_{sig}_{code}"
@@ -639,8 +669,9 @@ def page_profile():
                      format_func=lambda l, q=q: option_label(q, l), label_visibility="collapsed")
             if abs(value - round(value)) > 1e-9:
                 st.caption(f"Position intermédiaire : {texte_code(q, m.libelle_code(value))}.")
-    st.caption(f"Pourquoi ce codage ? {ligne['justification']} (confiance : {ligne['confiance']})")
-    details_expander(q)
+    st.caption(f"Pourquoi ce codage ? {ligne['justification']}. (position {ligne['confiance']})")
+    if st.button("Plus de précisions sur les réponses", key="pf_precisions"):
+        precisions(q)
     if has_res and ss.answers.get(code):
         st.caption(f"Votre réponse : {texte_code(q, ss.answers[code])}")
     with st.container(key="quiz_nav"):
@@ -665,27 +696,28 @@ def page_methodology():
     st.title("Méthodologie et limites")
 
     st.subheader("Questions et réponses")
-    st.write(f"Le questionnaire compte {len(QUESTIONS)} questions réparties en 5 thèmes. Chaque réponse décrit une "
-             "position type, du pôle le plus à gauche (A) au pôle le plus à droite de l'axe du thème. Les positions des "
+    st.write(f"Le questionnaire compte {len(GROUPES)} questions réparties en 5 thèmes, et {len(QUESTIONS)} sujets sur "
+             "lesquels vous prenez chacun une position. Les quatre réponses vont d'un pôle à l'autre de l'axe du thème, "
+             "sans case neutre. Pour l'international, l'axe va du retrait à l'intégration. Les positions des "
              "partis sont codées à partir de leurs programmes et déclarations (notice de codage sourcée dans le dépôt).")
 
     st.subheader("Indice de proximité")
     st.markdown(
         """
-Chaque réponse est ramenée sur une échelle de 0 à 1 (A = 0, dernière modalité = 1), si bien que les questions à
-4 et à 5 réponses comptent autant. La proximité entre vous ($x$) et un parti ($p$) repose sur une distance de
+Les quatre réponses à un sujet valent −2, −1, 1 et 2. La note d'un parti compte pour trois quarts l'orientation qu'il
+défend et pour un quart la force des moyens qu'il propose. L'échelle est ensuite ramenée entre 0 et 1. La proximité entre vous ($x$) et un parti ($p$) repose sur une distance de
 Manhattan pondérée :
 
 $$d(x,p)=\\frac{\\sum_q w_q\\,|x_q-p_q|}{\\sum_q w_q} \\qquad \\text{proximité} = 100\\times(1-d)$$
 
-Les questions sur lesquelles un parti n'a pas de position sont ignorées pour ce parti.
+Les sujets sur lesquels un parti n'est pas classé sont ignorés pour ce parti.
 """
     )
     pt = pd.DataFrame({"Thème": [D.nom_theme(t) for t in p["poids_themes"]],
                        "Poids": list(p["poids_themes"].values())})
     st.markdown("**Poids des thèmes**")
     st.dataframe(pt, hide_index=True, width="stretch")
-    st.caption("Le poids d'un thème est réparti entre ses questions. Il reflète la hiérarchie des préoccupations des "
+    st.caption("Le poids d'un thème est réparti entre ses questions, puis entre les sujets de chaque question. Il reflète la hiérarchie des préoccupations des "
                "électeurs mesurée par les enquêtes d'opinion de 2026 : le social, l'immigration et la sécurité "
                "devancent l'environnement et l'international.")
 
@@ -739,9 +771,9 @@ Les questions sur lesquelles un parti n'a pas de position sont ignorées pour ce
     st.dataframe(eta, hide_index=True, width="stretch")
     st.caption("η² mesure la part des différences entre partis, sur un thème, qui s'explique par leur famille "
                "(0 : aucune ; 1 : totale).")
-    with st.expander("Détail par question"):
+    with st.expander("Détail par sujet"):
         eq = pd.DataFrame({
-            "Question": [q["titre_court"] for q in QUESTIONS],
+            "Sujet": [q["titre_court"] for q in QUESTIONS],
             "η²": [round(m.eta_carre(D.valeurs[q["id"]], FAMILLES), 3) for q in QUESTIONS],
         }).sort_values("η²", ascending=False)
         st.dataframe(eq, hide_index=True, width="stretch")
@@ -759,8 +791,9 @@ Les questions sur lesquelles un parti n'a pas de position sont ignorées pour ce
     st.subheader("Limites")
     st.markdown(
         """
-- Les réponses sont ordinales : la distance les traite comme des écarts réguliers entre modalités.
-- Le codage des partis interprète des programmes et déclarations qui évoluent ; chaque codage a un niveau de confiance.
+- L'écart entre les deux réponses centrales compte double : ce choix marque la frontière entre les deux côtés de l'axe.
+- Le codage des partis interprète des programmes et déclarations qui évoluent ; chaque position est dite « solide »
+  (source directe de 2025 ou 2026) ou « faible » (déduite, plus ancienne ou indirecte).
 - Avec 13 partis, les positions sont très corrélées d'une question à l'autre : un répondant aux opinions mêlées
   peut se retrouver proche des partis du centre, d'où le signalement « Profil hybride ».
 - Les poids des thèmes et les seuils sont des choix documentés, à réviser avec les réponses des utilisateurs.

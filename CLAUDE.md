@@ -5,6 +5,39 @@ traité. Les consignes propres à l'application sont dans `application_test/CLAU
 `application_test/donnees/sources.csv` tient lieu de mémoire entre les sessions : il est
 consulté avant toute recherche.
 
+## État du projet (à lire en premier, 28 décembre 2026)
+
+- **Un seul questionnaire fait foi** : « Idéaux-types politiques 2027 », validé par l'utilisateur
+  (17 questions, 67 sous-indicateurs). **Le répondant prend une position par sous-indicateur**, parmi
+  quatre (A à D) : les positions idéal-typiques sont les réponses, les « précisions » les expliquent.
+  Il est dans `application_test/donnees/questions.yaml` ; les notes des 13 partis, sous-indicateur par
+  sous-indicateur, sont dans `donnees/positions.csv` (lettre, orientation, moyens, confiance). Ne reformuler ni les questions ni les réponses. L'ancien questionnaire est
+  supprimé ; `donnees_alt/`, `scripts_alt/` et `notice/` sont des travaux antérieurs, sans autorité.
+- **Calcul** : par sous-indicateur, note = 0,75 × orientation + 0,25 × moyens, avec A = −2, B = −1,
+  C = 1, D = 2. L'orientation seule donne la lettre. L'application compare le répondant et les partis sur les
+  67 sous-indicateurs ; chaque question pèse autant dans son thème. Résumé par question, hors
+  application : lettre d'après la moyenne des orientations : A jusqu'à −1,5 ; B jusqu'à 0 ; C
+  jusqu'à 1,5 ; D à partir de 1,5 ; une moyenne nulle s'écrit B/C. L'ancien calcul M, O, S ne
+  s'applique plus.
+- **Moyens** : ±2 pour un outil de rupture (interdire, supprimer, nationaliser, changer la
+  Constitution, seuil très élevé) ; ±1 pour un outil mesuré (seuil, incitation, vote, règle maintenue).
+- **Confiance d'un sous-indicateur** : « Solide » = source directe de 2025 ou 2026 ; « Faible » =
+  déduite, plus ancienne ou indirecte. Par question ou par parti : haute à partir de 70 % de solides,
+  moyenne de 50 à 69 %, faible en dessous.
+- **Affichage** : sur téléphone, chaque écran du questionnaire tient sans défilement ; ni lettre ni
+  ordre A à D visibles.
+- **International** (Q14, Q15, Q17) : de A à D, on va du retrait à l'intégration, pas de la gauche à
+  la droite. Lutte ouvrière n'y est classée que sur une partie de Q14.
+- **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (Q12, Faible) ; RN en D sur
+  l'éducation à la sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17).
+- **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12),
+  règles de preuve associées, relèvements de confiance du PCF.
+- **À reprendre** : positions « Solide » sans source liée, 41 liens morts, 30 adresses en double.
+- En cas de contradiction avec une règle plus bas (échelle, classification, M et O), cette section
+  prime.
+
+## Règles permanentes
+
 - **Base de sources cumulative** : toute source donnée par l'utilisateur est ajoutée à
   `sources.csv`, même si elle ne sert pas tout de suite, pour constituer une base de
   connaissance réutilisable. Si seule l'adresse du site est donnée, l'inscrire avec la mention

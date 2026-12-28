@@ -14,7 +14,7 @@ RACINE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RACINE))
 import moteur as m  # noqa: E402
 
-PICTO = {"haute": "●●●", "moyenne": "●●○", "faible": "●○○"}
+PICTO = {"solide": "●●", "faible": "●○", "non classé": "—"}
 
 
 def main():
@@ -34,17 +34,12 @@ def main():
              "`python scripts/generer_notice.py`.*\n")
     L.append("## Méthode de codage\n")
     L.append(
-        "Chaque parti reçoit, pour chaque question, la modalité qui correspond le mieux à sa position. "
-        "Les sources sont consultées dans cet ordre : (1) programme ou projet 2026-2027 du parti ou de son "
-        "candidat ; (2) déclarations publiques datées du dirigeant (presse, réseaux sociaux), de préférence "
-        "depuis 2022 ; (3) votes du groupe parlementaire ; (4) positions passées ou traditionnelles du parti. "
-        "Une position intermédiaire (par exemple « B/C ») est utilisée quand le parti combine deux "
-        "modalités voisines. Une question est laissée non codée quand le parti n'a aucune position "
-        "identifiable : elle est alors ignorée dans les calculs pour ce parti.\n")
-    L.append("Niveau de confiance : **●●● haute** — position explicite et datée de 2025-2026 ; "
-             "**●●○ moyenne** — position plus ancienne, indirecte ou déduite d'un vote de groupe ; "
-             "**●○○ faible** — position inférée de la ligne du parti, aucune déclaration précise trouvée "
-             "(à vérifier en priorité).\n")
+        "Chaque parti reçoit, pour chaque sous-indicateur, la position dont il est le plus proche. L'orientation "
+        "(A = −2, B = −1, C = 1, D = 2) donne la lettre ; les moyens notent la force de l'outil proposé sur la "
+        "même échelle. Note = 0,75 × orientation + 0,25 × moyens. Un parti non classé sur un sous-indicateur est "
+        "ignoré dans les calculs qui le concernent.\n")
+    L.append("Confiance : **●● solide** — source directe de 2025 ou 2026 ; **●○ faible** — position déduite, "
+             "plus ancienne ou indirecte.\n")
     L.append("Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : ils citent, pour "
              "chaque position, la source primaire datée (programme, entretien, discours), consultable "
              "depuis leurs pages.\n")
@@ -52,20 +47,20 @@ def main():
     for t in d.themes:
         L.append(f"## {t['nom']}\n")
         for q in [q for q in d.questions if q["theme"] == t["id"]]:
-            L.append(f"### {q['id']}. {q['titre']}\n")
+            L.append(f"### {q['id']}. {q['titre_court']}\n")
             L.append(f"*{q['question']}*\n")
             for lettre, mod in q["modalites"].items():
                 L.append(f"- **{lettre}** — {mod['libelle']}")
             L.append("")
-            L.append("| Parti | Modalité | Confiance | Justification | Sources |")
-            L.append("|---|---|---|---|---|")
+            L.append("| Parti | Position | Moyens | Confiance | Justification | Sources |")
+            L.append("|---|---|---|---|---|---|")
             for p in d.sigles:
                 r = pl.loc[(q["id"], p)]
                 src = [s.strip() for s in r["sources"].split(";") if s.strip()]
                 cites.update(src)
-                mod = r["modalite"].strip() or "non codé"
+                mod = r["modalite"].strip() or "non classé"
                 just = r["justification"].replace("|", "/")
-                L.append(f"| {p} | {mod} | {PICTO[r['confiance']]} | {just} | {', '.join(src) or '—'} |")
+                L.append(f"| {p} | {mod} | {r['moyens'] or '—'} | {PICTO[r['confiance']]} | {just} | {', '.join(src) or '—'} |")
             L.append("")
 
     L.append("## Sources citées\n")

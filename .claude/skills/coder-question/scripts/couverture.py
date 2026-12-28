@@ -3,7 +3,7 @@
 
 Usage : python3 couverture.py Q6 [--toutes]
   --toutes : liste aussi les sources de la question sans parti identifié.
-La position actuelle donne les lettres par indicateur de la grille (donnees_alt/notes_echelle.csv).
+La position actuelle donne les lettres par indicateur de la grille (donnees/positions.csv).
 Lit application_test/donnees/{partis,sources}.csv (chemins relatifs à la racine du dépôt).
 """
 import csv
@@ -25,11 +25,10 @@ def main():
         sys.exit(__doc__)
     q = args[0].upper()
     partis = sorted(lire("partis.csv"), key=lambda r: int(r["ordre"]))
-    with open(DONNEES.parent / "donnees_alt" / "notes_echelle.csv", encoding="utf-8-sig", newline="") as f:
-        pos = {}
-        for r in csv.DictReader(f):
-            if r["question"] == q:
-                pos.setdefault(r["parti"], []).append(r["reponse"])
+    pos = {}
+    for r in lire("positions.csv"):
+        if r["indicateur"].split(".")[0] == q:
+            pos.setdefault(r["parti"], []).append(r["modalite"] or "–")
     src = [r for r in lire("sources.csv")
            if q in [x.strip() for x in r.get("questions", "").split(";")]]
     print(f"{q} : {len(src)} sources inscrites\n")

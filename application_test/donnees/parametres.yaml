@@ -2,9 +2,19 @@
 # Après toute modification : `python scripts/valider.py` (contrôles + rapport).
 
 # ------------------------------------------------------------------
+# 0. Valeur des réponses A, B, C, D sur l'axe
+# ------------------------------------------------------------------
+# Échelle du questionnaire validé (28/12/2026) : pas de position neutre, l'écart entre B et C
+# est donc deux fois plus grand qu'entre A et B. La note d'un parti sur un sous-indicateur est sur
+# la même échelle : (1 - poids_moyens) x orientation + poids_moyens x moyens (positions.csv).
+echelle_reponses: [-2, -1, 1, 2]
+poids_moyens: 0.25
+
+# ------------------------------------------------------------------
 # 1. Poids des thèmes dans la distance (proximité et familles)
 # ------------------------------------------------------------------
-# Le poids d'un thème est réparti également entre ses questions, puis multiplié par
+# Le poids d'un thème est réparti également entre ses questions, puis entre les sous-indicateurs
+# de chaque question, et multiplié par
 # l'éventuel multiplicateur de la question (section 2). Les poids sont normalisés : seule
 # leur proportion compte. Justification : hiérarchie des préoccupations des électeurs
 # (sources L11, L12, L13) — le social, l'immigration et la sécurité dominent, l'environnement
@@ -62,19 +72,13 @@ charges_croisees:
 # quand une réponse est exactement la modalité indiquée, un point supplémentaire est ajouté à
 # la moyenne de l'axe `axe`. Il s'ajoute comme une question de plus : numérateur += charge × valeur,
 # dénominateur += charge. Seul l'affichage des axes est concerné (pas la distance ni les familles).
-#   question   : id de la question déclenchante
+#   question   : id du sous-indicateur déclencheur (ex. Q8.1)
 #   modalite   : lettre de la modalité qui déclenche (une position intermédiaire « C/D » ne déclenche pas)
 #   axe        : id du thème dont on modifie la moyenne
 #   valeur     : score ajouté, de 0 (pôle gauche de l'axe) à 1 (pôle droit)
 #   charge     : poids du point (0 = règle neutralisée ; 1 = autant qu'une question entière)
 # Toute valeur non nulle exige une justification documentée.
-charges_modalites:
-  - question: Q8
-    modalite: D
-    axe: eco
-    valeur: 1.0       # pôle droit : libéralisme économique
-    charge: 0         # neutralisée
-    justification: Privatiser l'audiovisuel public et supprimer les aides à la presse a une dimension économique libérale.
+charges_modalites: []
 
 axes:
   eco:
@@ -138,8 +142,8 @@ classification:
 #   - éloignement : même le parti le plus proche est loin (distance normalisée supérieure
 #     à `distance_max`).
 # Valeurs calibrées par simulation (`python scripts/calibrer_seuils.py`, décembre 2026) :
-# 96 % des profils cohérents bien classés, 89 % des profils contradictoires signalés
-# (recalibré après la révision de Q4 Travail : cotisations à la place du SMIC).
+# 99 % des profils cohérents bien classés, 93 % des profils contradictoires signalés
+# (recalibré le 28/12/2026 avec les 67 sous-indicateurs : seuils inchangés).
 # Une distance de 0,20 correspond à une proximité de 80 % avec le parti le plus proche.
 # À recalibrer avec les réponses réelles des premiers utilisateurs.
 profil_hybride:

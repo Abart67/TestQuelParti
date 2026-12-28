@@ -3,6 +3,9 @@ name: coder-question
 description: Réviser ou créer une question du questionnaire « Cartographie politique » selon le protocole de classement (indicateurs M/O, score S, modalités A–D), avec recherche de sources par parti, synthèse au gabarit et écriture après accord. À utiliser pour toute question à coder ou recoder, toute nouvelle source à intégrer à un classement, ou toute fiche externe (Gemini…) à vérifier.
 ---
 
+**Méthode en vigueur** : elle est dans `CLAUDE.md` (racine), « État du projet » : lettre A à D par sous-indicateur,
+orientation et moyens sur −2, −1, 1, 2. Elle remplace toute mention de notes M, O ou S ci-dessous.
+
 # Coder une question du questionnaire
 
 Projet : `application_test/` (données dans `application_test/donnees/`). Règles complètes :

@@ -42,12 +42,15 @@ def simuler(d, n, rng):
             r[j] = np.floor(fr.median() + 0.5) if len(fr) else (k[j] - 1) / 2
         base[p] = np.floor(r + 0.5)
 
+    def valeurs(r):
+        return np.array([float(m.valeur_rang(d, x, kk)) for x, kk in zip(r, k)])
+
     def bruiter(r, prob):
         r = r.copy()
         for j in range(len(r)):
             if rng.random() < prob:
                 r[j] = np.clip(r[j] + rng.choice([-1, 1]), 0, k[j] - 1)
-        return r / (k - 1)
+        return valeurs(r)
 
     coh = [(bruiter(base[p], 0.35), fam[p]) for p in d.sigles for _ in range(n)]
 
@@ -68,7 +71,7 @@ def simuler(d, n, rng):
             for x, y in ((p1, p2), (p2, p1)):
                 r = np.where(eco_like, base[x], base[y])
                 contra.append(bruiter(r, 0.15))
-    alea = [rng.integers(0, k) / (k - 1) for _ in range(n * len(d.sigles))]
+    alea = [valeurs(rng.integers(0, k)) for _ in range(n * len(d.sigles))]
     return fam, coh, contra, alea
 
 

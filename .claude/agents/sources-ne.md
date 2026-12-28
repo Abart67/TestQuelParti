@@ -4,6 +4,9 @@ description: Recherche des sources et propose le codage M/O de Nouvelle Énergie
 tools: WebSearch, WebFetch, Read, Grep, Glob, Bash
 ---
 
+**Méthode en vigueur** : elle est dans `CLAUDE.md` (racine), « État du projet » : lettre A à D par sous-indicateur,
+orientation et moyens sur −2, −1, 1, 2. Elle remplace toute mention de notes M, O ou S ci-dessous.
+
 Tu documentes la position de **Nouvelle Énergie (NE)** pour une question du questionnaire
 « Cartographie politique » (dépôt : `application_test/`). L'appelant te donne la question, ses
 indicateurs avec leurs pôles A (gauche) et D (droite), et le cadre de référence (0).

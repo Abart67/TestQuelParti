@@ -18,9 +18,9 @@ streamlit run app.py
 app.py                      interface Streamlit
 moteur.py                   calculs (distance, axes, familles, profil hybride)
 donnees/
-  questions.yaml            thèmes, questions, modalités
+  questions.yaml            thèmes, 17 questions, 67 sous-indicateurs, réponses et précisions
   partis.csv                partis, couleurs, ordre
-  positions.csv             position de chaque parti sur chaque question (+ justification, sources)
+  positions.csv             note de chaque parti sur chaque sous-indicateur (+ justification, sources)
   sources.csv               références
   parametres.yaml           poids, charges croisées, axes, familles, seuils
   validation/ches2024_france.csv   données CHES 2024 pour la validation externe

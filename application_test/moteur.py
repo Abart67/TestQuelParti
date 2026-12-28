@@ -3,9 +3,10 @@
 Moteur de calcul de la Cartographie politique (sans dépendance à Streamlit).
 
 Toutes les données viennent du dossier `donnees/` :
-  questions.yaml   thèmes, questions, modalités (libellés et détails)
+  questions.yaml   thèmes, questions, sous-indicateurs (mesure et quatre positions)
   partis.csv       partis, couleurs, ordre d'affichage
-  positions.csv    modalité de chaque parti pour chaque question (+ confiance, justification, sources)
+  positions.csv    par sous-indicateur et par parti : modalité, orientation, moyens, confiance,
+                   justification, sources
   sources.csv      références citées dans positions.csv
   parametres.yaml  poids, charges croisées, axes, classification, seuils du profil hybride
 
@@ -25,9 +26,9 @@ from scipy.cluster.hierarchy import fcluster, linkage, cophenet
 from scipy.spatial.distance import squareform
 
 LETTRES = "ABCDEFG"
-CONFIANCES = ("haute", "moyenne", "faible")
+CONFIANCES = ("solide", "faible", "non classé")
 MAX_QUESTION = 120
-MAX_LIBELLE = 130
+MAX_LIBELLE = 150
 
 
 # ------------------------------------------------------------------
@@ -72,8 +73,9 @@ class Donnees:
     qids: list = field(default_factory=list)
     nmod: np.ndarray = None
     theme_de: dict = field(default_factory=dict)
+    groupe_de: dict = field(default_factory=dict)   # sous-indicateur -> question
     rangs: pd.DataFrame = None      # rang (0..k-1, demi-rangs possibles), NaN si non codé
-    valeurs: pd.DataFrame = None    # rang normalisé dans [0, 1]
+    valeurs: pd.DataFrame = None    # position sur l'axe, dans [0, 1]
     poids: pd.Series = None
 
     @property
@@ -94,38 +96,82 @@ def charger(dossier: str | Path) -> Donnees:
     partis = _lire_csv(dossier / "partis.csv")
     partis["ordre"] = partis["ordre"].astype(int)
     partis = partis.sort_values("ordre").set_index("sigle")
-    positions = _lire_csv(dossier / "positions.csv")
+    positions = _lire_csv(dossier / "positions.csv").rename(columns={"indicateur": "question"})
     sources = _lire_csv(dossier / "sources.csv").set_index("id")
 
-    d = Donnees(dossier, qy["themes"], qy["questions"], partis, positions, sources, params)
+    # Le répondant prend une position par sous-indicateur : l'unité de calcul (« question » dans le
+    # reste du module) est donc le sous-indicateur ; la question d'origine est son « groupe ».
+    unites = []
+    for g in qy["questions"]:
+        for i in g["indicateurs"]:
+            unites.append({
+                "id": i["id"], "theme": g["theme"], "groupe": g["id"], "titre": g["titre"], "nom": i["nom"],
+                "titre_court": f"{g['titre']} · {i['nom']}", "enjeu": g["enjeu"], "question": i["mesure"],
+                "precisions": g["precisions"],
+                "modalites": {l: {"libelle": t} for l, t in i["positions"].items()},
+            })
+    d = Donnees(dossier, qy["themes"], unites, partis, positions, sources, params)
     d.qids = [q["id"] for q in d.questions]
     d.nmod = np.array([len(q["modalites"]) for q in d.questions], dtype=float)
     d.theme_de = {q["id"]: q["theme"] for q in d.questions}
+    d.groupe_de = {q["id"]: q["groupe"] for q in d.questions}
 
     rangs = pd.DataFrame(np.nan, index=d.sigles, columns=d.qids)
+    valeurs = rangs.copy()
+    pm = float(params.get("poids_moyens", 0.0))
     for _, r in positions.iterrows():
+        ou = f"positions.csv ({r['parti']}, {r['question']})"
         if r["parti"] not in rangs.index or r["question"] not in rangs.columns:
-            d.erreurs.append(f"positions.csv : parti ou question inconnu ({r['parti']}, {r['question']})")
+            d.erreurs.append(f"{ou} : parti ou sous-indicateur inconnu")
             continue
         k = len(d.question(r["question"])["modalites"])
+        e = echelle(d, k)
         try:
-            rangs.loc[r["parti"], r["question"]] = code_vers_rang(r["modalite"], k)
-        except ValueError as e:
-            d.erreurs.append(f"positions.csv ({r['parti']}, {r['question']}) : {e}")
-    d.rangs = rangs
-    d.valeurs = rangs / (pd.Series(d.nmod, index=d.qids) - 1)
+            rang = code_vers_rang(r["modalite"], k)
+            if np.isnan(rang):
+                continue
+            orientation = float(r["orientation"])
+            moyens = float(r["moyens"]) if r["moyens"].strip() else orientation
+        except ValueError as ex:
+            d.erreurs.append(f"{ou} : {ex}")
+            continue
+        if not np.isclose(orientation, np.interp(rang, np.arange(k), e)):
+            d.erreurs.append(f"{ou} : l'orientation {r['orientation']} ne correspond pas à la lettre {r['modalite']}")
+        if moyens not in e:
+            d.erreurs.append(f"{ou} : moyens hors échelle ({r['moyens']})")
+        rangs.loc[r["parti"], r["question"]] = rang
+        note = (1 - pm) * orientation + pm * moyens
+        valeurs.loc[r["parti"], r["question"]] = (note - e[0]) / (e[-1] - e[0])
+    d.rangs, d.valeurs = rangs, valeurs
     d.poids = poids_questions(d)
     return d
+
+
+def echelle(d: Donnees, k: int) -> np.ndarray:
+    """Valeur de chaque réponse sur l'axe : `echelle_reponses` (parametres.yaml), sinon écarts réguliers."""
+    e = d.params.get("echelle_reponses")
+    return np.array(e, dtype=float) if e and len(e) == k else np.arange(k, dtype=float)
+
+
+def valeur_rang(d: Donnees, rang, k: int):
+    """Rang 0..k-1 (demi-rangs possibles) -> valeur dans [0, 1] ; NaN conservé."""
+    e = echelle(d, k)
+    return (np.interp(rang, np.arange(k), e) - e[0]) / (e[-1] - e[0])
 
 
 def poids_questions(d: Donnees) -> pd.Series:
     pt = d.params.get("poids_themes", {})
     mult = d.params.get("multiplicateurs_questions") or {}
-    n_par_theme = pd.Series(d.theme_de).value_counts()
-    w = {}
+    # Poids d'un thème réparti également entre ses questions, puis entre les sous-indicateurs de chacune.
+    groupes = {}
     for q in d.qids:
-        t = d.theme_de[q]
-        w[q] = float(pt.get(t, 1.0)) / n_par_theme[t] * float(mult.get(q, 1.0))
+        groupes.setdefault(d.theme_de[q], {}).setdefault(d.groupe_de[q], []).append(q)
+    w = {}
+    for t, gs in groupes.items():
+        for g, qs in gs.items():
+            for q in qs:
+                w[q] = float(pt.get(t, 1.0)) / len(gs) * float(mult.get(g, 1.0)) / len(qs)
+    w = {q: w[q] for q in d.qids}
     w = pd.Series(w)
     return w / w.sum()
 
@@ -140,8 +186,6 @@ def valider(d: Donnees) -> tuple[list, list]:
     ids = [q["id"] for q in d.questions]
     if len(ids) != len(set(ids)):
         err.append("questions.yaml : identifiants de questions en double")
-    if len(ids) > 20:
-        err.append(f"questions.yaml : {len(ids)} questions (maximum 20)")
     for q in d.questions:
         if q["theme"] not in theme_ids:
             err.append(f"{q['id']} : thème inconnu {q['theme']}")
@@ -155,8 +199,6 @@ def valider(d: Donnees) -> tuple[list, list]:
         for l, m in q["modalites"].items():
             if len(m.get("libelle", "")) > MAX_LIBELLE:
                 avert.append(f"{q['id']}-{l} : libellé de {len(m['libelle'])} caractères (> {MAX_LIBELLE})")
-            if not m.get("detail"):
-                avert.append(f"{q['id']}-{l} : pas de détail (« Plus de précisions »)")
     # positions complètes et sources connues
     pl = d.positions_long
     for p in d.sigles:
@@ -172,15 +214,18 @@ def valider(d: Donnees) -> tuple[list, list]:
         for sid in [s.strip() for s in r["sources"].split(";") if s.strip()]:
             if sid not in d.sources.index:
                 err.append(f"positions.csv ({r['parti']}, {r['question']}) : source inconnue {sid}")
-        if not r["sources"].strip() and r["confiance"] != "faible":
-            avert.append(f"({r['parti']}, {r['question']}) : confiance « {r['confiance']} » sans source")
+        if bool(r["modalite"].strip()) == (r["confiance"] == "non classé"):
+            err.append(f"positions.csv ({r['parti']}, {r['question']}) : modalité et confiance incohérentes")
+    sans = ((pl["confiance"] == "solide") & (pl["sources"].str.strip() == "")).sum()
+    if sans:
+        avert.append(f"positions.csv : {sans} positions « solide » sans source liée")
     # paramètres
     pt = d.params.get("poids_themes", {})
     for t in theme_ids:
         if t not in pt:
             avert.append(f"parametres.yaml : pas de poids pour le thème {t} (1.0 utilisé)")
     for c in d.params.get("charges_croisees", []) or []:
-        if c["question"] not in d.qids or c["axe"] not in theme_ids:
+        if c["question"] not in d.groupe_de.values() or c["axe"] not in theme_ids:
             err.append(f"parametres.yaml : charge croisée invalide {c}")
     for c in d.params.get("charges_modalites", []) or []:
         try:
@@ -234,7 +279,7 @@ def vecteur_reponses(d: Donnees, reponses: dict) -> np.ndarray:
     v = []
     for q, k in zip(d.qids, d.nmod):
         r = reponses.get(q)
-        v.append(np.nan if r is None else LETTRES.index(r) / (k - 1))
+        v.append(np.nan if r is None else float(valeur_rang(d, LETTRES.index(r), int(k))))
     return np.array(v, dtype=float)
 
 
@@ -314,10 +359,12 @@ def rattacher(d: Donnees, v: np.ndarray, familles: pd.Series | None = None) -> d
 def matrice_charges(d: Donnees) -> pd.DataFrame:
     tids = [t["id"] for t in d.themes]
     L = pd.DataFrame(0.0, index=d.qids, columns=tids)
+    n = pd.Series(d.groupe_de).value_counts()  # chaque question pèse 1, partagé entre ses sous-indicateurs
     for q in d.qids:
-        L.loc[q, d.theme_de[q]] = 1.0
+        L.loc[q, d.theme_de[q]] = 1.0 / n[d.groupe_de[q]]
     for c in d.params.get("charges_croisees", []) or []:
-        L.loc[c["question"], c["axe"]] = float(c["charge"])
+        qs = [q for q in d.qids if d.groupe_de[q] == c["question"]]
+        L.loc[qs, c["axe"]] = float(c["charge"]) / len(qs)
     return L
 
 
@@ -347,7 +394,9 @@ def scores_bruts(d: Donnees, V: pd.DataFrame) -> pd.DataFrame:
     L = matrice_charges(d)
     CM = charges_modalites(d)
     # Rang choisi (0..k-1) retrouvé à partir de la valeur normalisée.
-    R = V[d.qids].to_numpy(float) * (d.nmod - 1)
+    R = np.full(V[d.qids].shape, np.nan)
+    for j, (q, k) in enumerate(zip(d.qids, d.nmod.astype(int))):
+        R[:, j] = np.interp(V[q].to_numpy(float), valeur_rang(d, np.arange(k), k), np.arange(k))
     out = {}
     for a in L.columns:
         l = L[a].to_numpy(float)

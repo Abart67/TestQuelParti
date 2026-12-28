@@ -8,9 +8,9 @@ fait dans `donnees/`, jamais dans `app.py`.
 
 | Fichier | Contenu | Qui le modifie |
 |---|---|---|
-| `donnees/questions.yaml` | Thèmes, questions, modalités (libellé court + détail) | Édition directe |
+| `donnees/questions.yaml` | Thèmes, 17 questions, 67 sous-indicateurs (mesure, quatre positions), précisions : questionnaire validé, à ne pas reformuler | Édition directe |
 | `donnees/partis.csv` | Sigle, nom, couleur, leader de référence, ordre d'affichage | Édition directe |
-| `donnees/positions.csv` | Une ligne par (parti, question) : modalité, confiance, justification, sources | Édition directe |
+| `donnees/positions.csv` | Une ligne par (sous-indicateur, parti) : modalité, orientation, moyens, confiance, justification, sources | Édition directe |
 | `donnees/sources.csv` | Références citées (id, type, titre, auteur ou média, date, url, questions, partis) | Édition directe |
 | `donnees/parametres.yaml` | Poids des thèmes, charges croisées, libellés des axes, familles, seuils du profil hybride | Édition directe |
 | `donnees/validation/ches2024_france.csv` | Données CHES 2024 pour la validation externe | Ne pas modifier |
@@ -38,14 +38,11 @@ fait dans `donnees/`, jamais dans `app.py`.
    (« — » si les sources ne disent rien), M̄, Ō, S, modalité retenue, confiance, cas limites.
 
 **Changer la position d'un parti** (« passe LR en C sur Q8 ») : modifier la ligne
-`(parti, question)` de `positions.csv` ; mettre à jour **en même temps** `justification`
-(fait daté, sans jugement), `sources` (ids séparés par `;`) et `confiance` :
-- `haute` : position explicite et datée de 2025-2026 ;
-- `moyenne` : position plus ancienne, indirecte ou déduite d'un vote de groupe ;
-- `faible` : position inférée de la ligne du parti, sans déclaration précise.
-Modalité vide = parti sans position : la question est ignorée pour lui.
-Pas de position intermédiaire pour un nouveau codage (une seule lettre, voir la règle générale de
-classement) ; les `B/C` existants sont supprimés lors de la revue de leur question.
+`(sous-indicateur, parti)` de `positions.csv` ; mettre à jour **en même temps** `orientation` et `moyens`
+(−2, −1, 1 ou 2), `justification` (fait daté, sans jugement), `sources` (ids séparés par `;`) et
+`confiance` : `solide` (source directe de 2025 ou 2026), `faible` (déduite, plus ancienne ou
+indirecte), `non classé` (modalité vide).
+Modalité vide = parti non classé : le sous-indicateur est ignoré pour lui.
 
 **Ajouter une source** : nouvelle ligne dans `sources.csv` avec un id unique (`P..` presse,
 `R..` comparateur, `L..` littérature, `M..` programme), en remplissant `questions` (ex. « Q6 ; Q7 »)
@@ -55,7 +52,7 @@ Ordre de préférence : programme 2026-2027 > déclaration datée du dirigeant >
 position passée.
 
 **Reformuler une question ou une modalité** : `questions.yaml`. Contraintes : question
-≤ 120 caractères, libellé ≤ 130 caractères, une seule idée par modalité, vocabulaire courant
+≤ 120 caractères, libellé ≤ 150 caractères, une seule idée par modalité, vocabulaire courant
 (détails techniques dans `detail`), formulation neutre et longueurs comparables entre
 modalités. **Ne jamais inverser l'ordre des modalités** : A et la dernière lettre sont les
 pôles gauche et droite de l'axe (voir `parametres.yaml`, section `axes`). Si le sens d'une
@@ -76,7 +73,11 @@ une famille sans ancre ou avec deux ancres, proposer à l'utilisateur un nouveau
 
 **Renommer une famille ou changer une tendance** : `parametres.yaml` (`familles`, `axes`).
 
-## Règle générale de classement des modalités
+## Règle générale de classement des modalités (ancienne méthode)
+
+**Dépassée** depuis le questionnaire validé du 28 décembre 2026 : la méthode en vigueur est dans
+`../CLAUDE.md`, « État du projet ». Le texte ci-dessous est conservé pour l'historique, sauf les
+sections « Sources » et « Règles de neutralité », toujours valables.
 
 Valable pour toutes les questions, avec **4 modalités graduées** (A et D sont les pôles de l'axe
 du thème). Les noms des groupes servent au codage et ne s'affichent pas dans l'application.
