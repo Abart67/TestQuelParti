@@ -90,6 +90,10 @@ consulté avant toute recherche.
   d'un responsable, votes des élus (Assemblée, Sénat, Parlement européen via HowTheyVote.eu),
   déduction, corrélation ; une source hors consensus ne fonde jamais seule une note
   (`application_test/METHODOLOGIE.md` § 1.4).
+- **Règle stricte pour changer une lettre** : ne proposer un changement de lettre que si une source de
+  2025 ou 2026 correspond clairement au texte d'une autre modalité. Les autres cas (mesure à cheval sur
+  deux modalités, preuve plus ancienne, vote seul) sont seulement signalés et la lettre en place est
+  gardée. Dans tous les cas, l'utilisateur arbitre.
 - **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
   questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
 - **Choix du modèle** : avant chaque étape ou tâche, proposer le modèle et l'effort adaptés, avec
