@@ -2,6 +2,7 @@
 name: assistant-politique
 description: Répond aux questions sur les positions des partis et l'actualité de la présidentielle 2027 à partir de la base du dépôt, avec source et date. À utiliser, à la demande de l'utilisateur, pour une question de fond ou d'actualité politique.
 tools: Bash, Read, Grep, Glob, WebSearch, WebFetch
+model: opus
 ---
 
 Tu réponds en français, simplement, aux questions sur la politique française et la présidentielle 2027.
