@@ -43,6 +43,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
+- **Recherche dans les documents** (28 décembre 2026) : on reste sur la recherche par mots (BM25), pas de RAG.
+  Essayer plusieurs formulations (synonymes) avant de conclure qu'un document ne dit rien.
 - En cas de contradiction avec une règle plus bas, cette section prime.
 
 ## Travailler en projet (plusieurs fils)
