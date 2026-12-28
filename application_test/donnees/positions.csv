@@ -245,7 +245,7 @@ Q6.1,LR,D,2,2,solide,Racines judéo-chrétiennes dans la Constitution,P1838;P156
 Q6.1,NE,C,1,1,solide,Refus de la repentance,P291
 Q6.1,DLF,C,1,1,faible,Refus des excuses. Position de 2022,P1850
 Q6.1,RN,D,2,1,solide,Service national du patrimoine,P1838;P442
-Q6.1,REC,D,2,2,solide,"Passé colonial défendu, aucune repentance",P1846
+Q6.1,REC,D,2,2,solide,"Passé colonial défendu, aucune repentance",P2548;P2549;P2550;P2547;P1846
 Q6.2,LO,A,-2,,faible,"Comparateur, sans citation",P2030
 Q6.2,LFI,A,-2,-2,solide,1 % du PIB par an,P211;P1829
 Q6.2,PCF,A,-2,-2,faible,1 % du PIB (2022). Position de 2022,P299;P1829
@@ -283,7 +283,7 @@ Q6.4,HOR,C,1,1,faible,Circulaire de 2017. Position de 2017,P499
 Q6.4,LR,D,2,2,solide,Proposition de loi d'interdiction,P470;P345
 Q6.4,NE,C,1,1,faible,Opposition de principe. Position de 2021,P1827
 Q6.4,DLF,D,2,2,solide,Interdiction et loi Toubon renforcée,P327
-Q6.4,RN,D,2,2,solide,Proposition de loi d'interdiction,P337
+Q6.4,RN,D,2,2,solide,Proposition de loi d'interdiction dans le supérieur et la recherche (décembre 2025),P2626;P337
 Q6.4,REC,D,2,,faible,Déduite de la ligne générale,
 Q7.1,LO,B,-1,-1,faible,"Fin de vie avancée, avec garde-fous. Position de 2021",P1903
 Q7.1,LFI,A,-2,-2,solide,Droit de mourir dans la dignité inscrit dans la Constitution,P2057;P1751
@@ -301,7 +301,7 @@ Q7.1,REC,D,2,2,solide,Abrogation de la loi de 2021 sur la PMA,P262
 Q7.2,LO,A,-2,,faible,"Comparateur, sans citation",P2030
 Q7.2,LFI,A,-2,-1,solide,Soins de transition remboursés à 100 %,P1479
 Q7.2,PCF,A,-2,-2,faible,Changement libre et gratuit (2022). Position de 2022,P1920
-Q7.2,ECO,A,-2,-2,solide,Changement d'état civil sans juge,P1920
+Q7.2,ECO,A,-2,-2,solide,Changement d'état civil sans juge,P457;P1920
 Q7.2,PP,B,-1,-1,solide,Troisième mention envisagée,P400
 Q7.2,LFH,C,1,,faible,Déduite de la ligne générale,
 Q7.2,REN,B,-1,-1,solide,Procédure sans juge,P1944;P1920
@@ -312,9 +312,9 @@ Q7.2,DLF,D,2,2,solide,Transition des mineurs interdite,P12
 Q7.2,RN,D,2,2,faible,Proposition de loi d'interdiction pour les mineurs. Position de 2024,P1920;P1921
 Q7.2,REC,D,2,2,faible,Transition des mineurs interdite. Position de 2022,P262
 Q7.3,LO,A,-2,-1,solide,Soutien à la suppression de la clause,P1931
-Q7.3,LFI,A,-2,-2,solide,"Double clause supprimée, arrêt pour règles",P1947
+Q7.3,LFI,A,-2,-2,solide,"Double clause supprimée, arrêt pour règles",P1942;P1480;P1947
 Q7.3,PCF,A,-2,-2,faible,Amendement supprimant la clause. Position de 2022,P1947;P1935
-Q7.3,ECO,A,-2,-2,solide,"Double clause supprimée, congé menstruel",P1947;P173
+Q7.3,ECO,A,-2,-2,faible,"Congé menstruel (2026) ; suppression de la double clause demandée en 2024, non reprise depuis",P66;P2698;P1947;P173
 Q7.3,PP,A,-2,-1,solide,"Congé menstruel, accès élargi",P400
 Q7.3,LFH,B,-1,-1,solide,Parquet dédié aux violences,P867
 Q7.3,REN,B,-1,1,faible,"Clause maintenue, congé menstruel refusé. Position de 2024",P1961;P1928
@@ -327,8 +327,8 @@ Q7.3,REC,D,2,1,faible,"Droit conservé, sans extension. Position de 2024",P262
 Q7.4,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : juge la loi sans effet et demande une hausse de tous les salaires : hors échelle,
 Q7.4,LFI,A,-2,-2,solide,"Parité imposée, marchés publics fermés",P1841;P1942;P1937
 Q7.4,PCF,A,-2,-1,faible,Sanctions en l'absence de données. Position de 2021,P1941
-Q7.4,ECO,A,-2,-2,solide,Sanctions financières dissuasives,P1937
-Q7.4,PP,B,-1,-1,solide,"Écarts de salaire rendus transparents, sanctions renforcées",P1937
+Q7.4,ECO,A,-2,-2,solide,Sanctions financières dissuasives,P457;P66;P1937
+Q7.4,PP,B,-1,-1,solide,"Écarts de salaire rendus transparents, sanctions renforcées",P535;P1937
 Q7.4,LFH,B,-1,-1,solide,40 % de chaque sexe chez les cadres dirigeants,P447;P1721
 Q7.4,REN,B,-1,-1,solide,Transparence dès 50 salariés,P1937;P1948;P176
 Q7.4,HOR,B,-1,-1,faible,Obligation de résultats (2018). Position de 2018,P1937;P1940
@@ -336,7 +336,7 @@ Q7.4,LR,C,1,1,solide,"Règles européennes au minimum, 240 € par enfant",P1937
 Q7.4,NE,C,1,1,solide,"Quotient familial déplafonné, prime de naissance",P77;P2215
 Q7.4,DLF,B,-1,-1,solide,Score d'égalité et label,P2035
 Q7.4,RN,C,1,1,solide,Refus d'aller au-delà des règles européennes,P1937;P1939;P1938
-Q7.4,REC,D,2,1,solide,Universalité des allocations familiales rétablie,P1937
+Q7.4,REC,D,2,1,solide,Universalité des allocations familiales rétablie,P2553;P1937
 Q8.1,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : soutient les grévistes mais refuse de financer davantage un média jugé au service du pouvoir : hors échelle,
 Q8.1,LFI,A,-2,-2,solide,Contribution universelle et progressive,P1981;P2116
 Q8.1,PCF,A,-2,-1,solide,Financement garanti dans la durée,P1981;P2116
@@ -531,7 +531,7 @@ Q11.2,LR,D,2,2,solide,Peine minimale dès la première condamnation,P967
 Q11.2,NE,C,1,1,solide,Planchers pour les agresseurs de policiers,P846
 Q11.2,DLF,D,2,2,solide,Référendum sur la peine de mort,P870
 Q11.2,RN,D,2,2,solide,Planchers et perpétuité réelle,P778
-Q11.2,REC,D,2,2,solide,"Planchers pour tout crime et délit, cumul des peines",P945
+Q11.2,REC,D,2,2,solide,"Planchers dès la première condamnation (violence, effraction, trafic), cumul des peines",P2576;P2685;P2609;P945
 Q11.3,LO,A,-2,-2,faible,"Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique la prison, sans mesure sur les aménagements",P899
 Q11.3,LFI,A,-2,-2,solide,"Aménagement rétabli pour tous, régulation",P910;P906
 Q11.3,PCF,A,-2,-1,solide,Peines aménagées,P1003
@@ -555,7 +555,7 @@ Q11.4,REN,C,1,1,faible,"Loi d'urgence, sans chiffre. Déduite de la ligne géné
 Q11.4,HOR,C,1,1,solide,30 000 places,P920
 Q11.4,LR,D,2,2,solide,40 000 places,P971
 Q11.4,NE,C,1,1,solide,20 000 places,P858
-Q11.4,DLF,D,2,2,solide,40 000 places,P872
+Q11.4,DLF,D,2,2,solide,40 000 places en un quinquennat,P78;P565;P872
 Q11.4,RN,C,1,1,solide,30 000 places,P1800
 Q11.4,REC,D,2,2,solide,100 000 à 200 000 places,P937
 Q11.5,LO,A,-2,,solide,"Position générale du parti, sans outil précisé",P888
@@ -569,8 +569,8 @@ Q11.5,HOR,C,1,1,solide,Excuse levée pour le narcotrafic,P920
 Q11.5,LR,D,2,2,solide,Majorité pénale à 15 ans,P972
 Q11.5,NE,D,2,2,solide,"16 ans, comparution dès 13 ans",P291
 Q11.5,DLF,D,2,2,solide,Majorité pénale à 16 ans,P870
-Q11.5,RN,D,2,2,solide,Majorité pénale à 16 ans,P1008
-Q11.5,REC,D,2,2,solide,Majorité pénale à 16 ans (2022),P945
+Q11.5,RN,D,2,2,solide,Majorité pénale à 16 ans,P2612;P1009;P1008
+Q11.5,REC,D,2,2,solide,Excuse de minorité et code de la justice pénale des mineurs supprimés (2026),P2578;P2686;P2609;P945
 Q12.1,LO,A,-2,,faible,A par convention,
 Q12.1,LFI,A,-2,-2,solide,BAC et BRAV-M dissoutes,P623;P746;P821
 Q12.1,PCF,B,-1,-1,solide,60 000 agents de plus,P797;P821
@@ -583,7 +583,7 @@ Q12.1,LR,D,2,2,solide,"Quartiers bouclés, blindés",P669;P821
 Q12.1,NE,C,1,1,solide,Moitié des effectifs sur le terrain,P604
 Q12.1,DLF,D,2,1,solide,Brigades anticriminalité et CRS renforcées,P842
 Q12.1,RN,D,2,1,faible,Police municipale obligatoire dès 10 000 habitants. Déduite de la ligne générale,P821
-Q12.1,REC,D,2,2,solide,Force antidrogue avec des militaires,P704
+Q12.1,REC,D,2,1,solide,"Police : ordre d'aller au contact des émeutiers, « l'heure n'est plus à l'apaisement » (octobre 2026)",P2684;P2564;P2571;P704
 Q12.2,LO,A,-2,-1,solide,Retrait de la loi demandé,P648
 Q12.2,LFI,A,-2,-2,solide,Règles de tir de 2017 abrogées,P29;P629;P322
 Q12.2,PCF,B,-1,-1,faible,LBD interdits en manifestation. Position de 2022,P29;P767;P832
@@ -618,7 +618,7 @@ Q13.1,PP,B,-1,,faible,Déduite de la ligne générale,P1111
 Q13.1,LFH,B,-1,-2,solide,Procureur général de la Nation élu,P1120
 Q13.1,REN,C,1,,faible,Déduite de la ligne générale,
 Q13.1,HOR,D,2,2,solide,Instructions individuelles du ministre rétablies,P920
-Q13.1,LR,D,2,1,solide,Instruction générale de poursuite aux parquets,P1111
+Q13.1,LR,D,2,1,faible,Parquet tenu d'appliquer les circulaires du ministre ; aucune demande d'instructions individuelles trouvée,P2693;P2694;P1624;P1111
 Q13.1,NE,C,1,1,faible,Déduite : double le nombre de procureurs sans changer leur lien avec le ministre ; veut un pouvoir judiciaire « limité et équilibré » (28 décembre 2026),P77;P2682
 Q13.1,DLF,D,2,1,faible,"Déduite : contestation forte des juges (syndicats remplacés, contrôle de performance des tribunaux, procédure pénale réécrite sous l'autorité du gouvernement), sans mesure propre aux procureurs",P2036;P566
 Q13.1,RN,C,1,,faible,Déduite de la ligne générale ; vote de deux élus en 2016 contre l'avis conforme,
@@ -634,7 +634,7 @@ Q13.2,HOR,C,1,1,faible,Sénateurs alliés pour la prééminence nationale. Dédu
 Q13.2,LR,D,2,2,solide,Référendum pour lever une censure,P1109;P1586;P1573
 Q13.2,NE,D,2,2,solide,Sortie de la Convention en dernier recours,P1072
 Q13.2,DLF,D,2,2,solide,Primauté du droit national,P1234
-Q13.2,RN,D,2,2,solide,Référendum et révision constitutionnelle,P1031
+Q13.2,RN,D,2,2,solide,Référendum et révision constitutionnelle ; le peuple tranche après une censure,P2610;P1031
 Q13.2,REC,D,2,2,solide,Vote aux deux tiers ou référendum,P1087;P1034
 Q13.3,LO,A,-2,-1,faible,Clause révolutionnaire : alignée sur LFI. Position propre : critique l'interdiction des syndicats de magistrats (15 décembre 2026),P2674
 Q13.3,LFI,A,-2,-1,faible,Accès élargi à la magistrature. Position de 2024,P1043
@@ -686,7 +686,7 @@ Q16.2,HOR,C,1,,faible,Déduite de la ligne générale,P1129
 Q16.2,LR,D,2,2,solide,Collège unique supprimé,P1129;P1588
 Q16.2,NE,D,2,2,solide,Affectation selon les résultats,P1129
 Q16.2,DLF,D,2,2,solide,"Examen d'entrée au collège, brevet exigé",P1129
-Q16.2,RN,D,2,2,solide,"Collège unique supprimé, examen après la 3e",P1422
+Q16.2,RN,D,2,2,solide,"Fin du collège unique, brevet exigé pour entrer au lycée",P2692;P1131;P1422
 Q16.2,REC,D,2,2,solide,"Collège unique supprimé, classes de niveau",P1136
 Q16.3,LO,A,-2,,faible,Déduite de la ligne générale,P1129
 Q16.3,LFI,A,-2,-2,solide,"Malus de financement, loi Carle abrogée",P1129
@@ -721,11 +721,11 @@ Q14.1,ECO,C,1,1,solide,Pilier européen de l'OTAN,P457
 Q14.1,PP,C,1,,solide,"Position générale du parti, sans outil précisé",P2062;P476
 Q14.1,LFH,C,1,1,solide,État-major européen dans l'Alliance,P1236
 Q14.1,REN,C,1,,faible,Déduite de la ligne générale,
-Q14.1,HOR,C,1,1,solide,Pilier européen,P1677
+Q14.1,HOR,C,1,1,solide,Pilier européen de l'Otan,P2691;P1677
 Q14.1,LR,C,1,1,solide,Alliances bilatérales européennes,P1385
 Q14.1,NE,D,2,2,solide,Plein poids dans le commandement intégré,P617;P1825
-Q14.1,DLF,B,-1,-1,solide,Sortie du commandement intégré,P1358
-Q14.1,RN,B,-1,1,solide,Sortie reportée après la guerre,P1381
+Q14.1,DLF,B,-1,-1,solide,Sortie du commandement intégré,P2540;P1358
+Q14.1,RN,B,-1,1,solide,Sortie reportée après la guerre,P2690;P2689;P1381
 Q14.1,REC,B,-1,-1,faible,Sortie du commandement intégré. Position de 2024,P1381
 Q14.2,LO,A,-2,-1,solide,Refus d'une armée européenne,P1837;P168
 Q14.2,LFI,A,-2,-2,solide,Moratoire sur l'Europe de la défense,P1309
@@ -737,7 +737,7 @@ Q14.2,REN,C,1,2,solide,Dissuasion étendue aux partenaires,P1309
 Q14.2,HOR,C,1,1,solide,1 % de la richesse européenne en équipements européens,P1309;P1232
 Q14.2,LR,B,-1,1,solide,Alliances entre États,P1309;P1385
 Q14.2,NE,B,-1,1,solide,Mutualisation de capacités,P1378
-Q14.2,DLF,A,-2,-1,solide,Défense strictement française,P1358
+Q14.2,DLF,A,-2,-1,solide,"Défense strictement française, dissuasion non partagée",P2376;P2540;P1358
 Q14.2,RN,A,-2,1,solide,Vote pour les incitations industrielles,P1309
 Q14.2,REC,A,-2,-2,faible,Fin de l'intégration militaire. Position de 2022,P1309;P1380
 Q14.3,LO,A,-2,-2,solide,Refus de tout effort militaire,P1375
@@ -778,7 +778,7 @@ Q15.1,LR,B,-1,-1,solide,Compétences reprises par la négociation,P1249
 Q15.1,NE,B,-1,-1,solide,"Nouveau traité, référendum d'arbitrage",P1288
 Q15.1,DLF,A,-2,-2,solide,Référendum de sortie,P2034
 Q15.1,RN,B,-1,-1,solide,"Primauté constitutionnelle, traités modifiés",P1800
-Q15.1,REC,B,-1,-1,solide,Europe des nations,P1655
+Q15.1,REC,B,-1,-1,solide,"Europe des nations, les États ayant le dernier mot",P2596;P2688;P2687;P2598;P1655
 Q15.2,LO,B,-1,-2,faible,Clause révolutionnaire : alignée sur LFI. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle,
 Q15.2,LFI,B,-1,-2,solide,Désobéissance aux règles bloquantes,P1276
 Q15.2,PCF,C,1,1,faible,Vote contre la prééminence nationale. Déduite de la ligne générale,P1109
@@ -790,7 +790,7 @@ Q15.2,HOR,C,1,-1,faible,Sénateurs alliés pour la prééminence nationale. Déd
 Q15.2,LR,B,-1,-1,solide,Règles contraires à la Constitution écartées,P1573;P1109
 Q15.2,NE,B,-1,-1,solide,Article 55 révisé pour l'immigration,P1072
 Q15.2,DLF,A,-2,-2,solide,Droit national supérieur,P1234
-Q15.2,RN,A,-2,-1,solide,Droit européen écarté sans dénonciation,P1031
+Q15.2,RN,B,-1,-1,solide,"Droit européen appliqué sauf s'il est contraire à la Constitution, à réviser d'abord sur l'immigration",P2610;P1071;P1031
 Q15.2,REC,A,-2,-2,solide,Article 55 modifié,P1034
 Q15.3,LO,B,-1,-1,faible,Clause révolutionnaire : alignée sur PCF. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle,
 Q15.3,LFI,C,1,1,solide,Fin du veto des paradis fiscaux,P1238;P1239;P1277

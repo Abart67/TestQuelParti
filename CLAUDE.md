@@ -35,14 +35,16 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   plus proche de A entre LFI et le PCF (Faible) ; écologie exclue : LO reste non classée sur Q9.1, Q9.2 et Q9.4.
 - **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (Q12.1, Faible), en D sur l'éducation à la
   sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17.2) ; sur les procureurs (Q13.1, Faible),
-  DLF en D et NE en C ; LO en B sur Q15.
+  DLF en D et NE en C ; LO en B sur Q15 ; RN en B sur la primauté du droit européen (Q15.2, Solide : écarté seulement
+  s'il est contraire à la Constitution, comme LR ; 28 décembre 2026).
+- **Positions « Solide » aux sources anciennes** (28 décembre 2026, validé par l'utilisateur) : les 22 cases ont été
+  revues. Q7.3 ECO et Q13.1 LR passent en « Faible », lettre inchangée (Q13.1 LR est à cheval entre C et D) ;
+  Q12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double ;
-  22 positions notées « Solide » dont les sources liées
-  sont toutes antérieures à 2025 (Q6.1 REC, Q6.4 RN, Q7.2 ECO, Q7.3 LFI et ECO, Q7.4 ECO, PP et REC, Q11.2 REC,
-  Q11.4 DLF, Q11.5 RN et REC, Q12.1 REC, Q13.1 LR, Q13.2 RN, Q14.1 HOR, DLF et RN, Q14.2 DLF, Q15.1 REC,
-  Q15.2 RN, Q16.2 RN) : trouver la source récente ou passer en « Faible ».
+  Q11.4 : le « à noter » présente les 40 000 places de DLF comme un chiffre de 2022 absent de son livret, alors que ses
+  pages de projet de décembre 2026 les reprennent (texte à corriger seulement si l'utilisateur le demande).
 - En cas de contradiction avec une règle plus bas, cette section prime.
 
 ## Travailler en projet (plusieurs fils)
