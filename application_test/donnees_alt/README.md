@@ -80,3 +80,8 @@ restent celles de `positions.csv`.
 
 - `prompt_classement_supervise.md` : prompt pour une nouvelle conversation. Les réponses A à D sont construites à partir de
   mesures anonymes puis figées, et les partis n'y sont classés qu'ensuite. Premier exemple : Q1 Fiscalité.
+
+- `cavote_croisement.csv` : positions du jeu de données « Ça vote ? » (P2258) comparables à nos indicateurs. `reponses_compatibles`
+  dit quelles réponses de notre grille s'accordent avec leur position ; `citation_dans_la_page` dit si la citation du jeu a été
+  retrouvée dans la page d'origine. Positions codées par IA : repère de contrôle, ne fonde jamais seul une note.
+  Contient des données de Ça vote ?, licence ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/) ; ce fichier est sous la même licence.

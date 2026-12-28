@@ -1,0 +1,398 @@
+﻿indicateur,parti,notre_reponse,notre_statut,affirmation,texte_affirmation,valeur_cavote,type_de_source,reponses_compatibles,accord,sources,citation_dans_la_page
+Q1.1,LO,A,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,1 ou 2,programme-2022,AB,oui,P2260,oui
+Q1.1,LFI,A,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,2,programme-2027,AB,oui,P2285,oui
+Q1.1,PCF,A,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,2,programme-2022,AB,oui,P2290,page illisible
+Q1.1,ECO,A,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,1 ou 2,declaration,AB,oui,P2291,oui
+Q1.1,PP,B,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,2,declaration,AB,oui,P2296,oui
+Q1.1,LFH,B,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,2,programme-2027,AB,oui,P1404,oui
+Q1.1,REN,C,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,-1 ou -2,vote,CD,oui,P2314,oui
+Q1.1,HOR,C,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,-2,declaration,CD,oui,P2337,oui
+Q1.1,NE,D,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,-2,declaration,CD,oui,P2366,oui
+Q1.1,DLF,C,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,1,programme-2022,AB,non,P2374,oui
+Q1.1,RN,B,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,0 ou 1,programme-2022,ABCD,oui,P2382,oui
+Q1.1,REC,D,,eco-02,Les plus grands patrimoines devraient être davantage taxés.,-1 ou -2,programme-2022,CD,oui,P2392,oui
+Q1.3,LFI,A,,eco-01,Les personnes aux revenus les plus élevés devraient payer davantage d’impôt sur le revenu.,2,programme-2027,AB,oui,P2285,oui
+Q1.3,PCF,A,,eco-01,Les personnes aux revenus les plus élevés devraient payer davantage d’impôt sur le revenu.,2,programme-2022,AB,oui,P2290,page illisible
+Q1.3,ECO,A,,eco-01,Les personnes aux revenus les plus élevés devraient payer davantage d’impôt sur le revenu.,2,parti,AB,oui,P457,oui
+Q1.3,REN,C,,eco-01,Les personnes aux revenus les plus élevés devraient payer davantage d’impôt sur le revenu.,-1 ou -2,declaration,CD,oui,P2316,oui
+Q1.3,HOR,C,,eco-01,Les personnes aux revenus les plus élevés devraient payer davantage d’impôt sur le revenu.,-1 ou 0,programme-2027,ABCD,oui,P2332,non trouvée
+Q1.3,LR,C,,eco-01,Les personnes aux revenus les plus élevés devraient payer davantage d’impôt sur le revenu.,-2,declaration,CD,oui,P2344,oui
+Q1.3,NE,D,,eco-01,Les personnes aux revenus les plus élevés devraient payer davantage d’impôt sur le revenu.,-1 ou -2,declaration,CD,oui,P2360,oui
+Q2.1,LO,A,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,1 ou 2,programme-2022,AB,oui,P2259,oui
+Q2.1,LO,A,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-2,declaration,ABC,oui,P2261,oui
+Q2.1,LFI,A,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,2,programme-2027,AB,oui,P2284,non trouvée
+Q2.1,LFI,A,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-2,declaration,ABC,oui,P2279,page illisible
+Q2.1,PCF,A,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,2,programme-2022,AB,oui,P2290,page illisible
+Q2.1,PCF,A,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-2,programme-2022,ABC,oui,P2290,page illisible
+Q2.1,ECO,B,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,2,parti,AB,oui,P457,oui
+Q2.1,ECO,B,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-2,parti,ABC,oui,P457,oui
+Q2.1,PP,B,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,1 ou 2,declaration,AB,oui,P2297,oui
+Q2.1,PP,B,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-1,declaration,ABC,oui,P2297,oui
+Q2.1,LFH,C,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-1 ou -2,declaration,ABC,oui,P2307,oui
+Q2.1,REN,C,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,-1 ou 0,declaration,ABCD,oui,P42,oui
+Q2.1,REN,C,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-1 ou 0,declaration,ABCD,oui,P2321,oui
+Q2.1,HOR,D,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,-2,programme-2027,CD,oui,P2040,oui
+Q2.1,HOR,D,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,2,declaration,CD,oui,P2341,oui
+Q2.1,LR,D,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,0 ou 1,declaration,ABCD,oui,P2345,oui
+Q2.1,NE,D,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,-2,declaration,CD,oui,P2365,non trouvée
+Q2.1,NE,D,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,1 ou 2,programme-2027,CD,oui,P77,oui
+Q2.1,DLF,B,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-2,parti,ABC,oui,P2372,oui
+Q2.1,RN,B,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,1 ou 2,declaration,AB,oui,P2381,oui
+Q2.1,RN,B,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,-2,programme-2022,ABC,oui,P2382,oui
+Q2.1,REC,D,,tra-01,L’âge légal de départ à la retraite devrait être abaissé.,-1 ou -2,programme-2022,CD,oui,P2394,oui
+Q2.1,REC,D,,tra-11,L’âge de départ à la retraite devrait être relevé au-delà de 64 ans.,1 ou 2,declaration,CD,oui,P944,non trouvée
+Q2.2,LO,A,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,-2,programme-2027,A,oui,P1681,oui
+Q2.2,LFI,A,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,-2,declaration,A,oui,P2278,page illisible
+Q2.2,ECO,A,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,-2,parti,A,oui,P457,oui
+Q2.2,LFH,B,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,1 ou 2,declaration,BCD,oui,P2306,oui
+Q2.2,REN,C,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,2,declaration,BCD,oui,P2315,oui
+Q2.2,HOR,C,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,2,programme-2027,BCD,oui,P2332,non trouvée
+Q2.2,LR,C,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,1,programme-2027,BCD,oui,P1563,oui
+Q2.2,NE,D,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,2,programme-2027,BCD,oui,P77,oui
+Q2.2,RN,C,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,1,declaration,BCD,oui,P2378,non trouvée
+Q2.2,REC,D,,tra-08,Une partie des retraites devrait être financée par une épargne placée (capitalisation).,2,declaration,BCD,oui,P944,non trouvée
+Q3.3,LO,A,,tra-14,"L’État devrait nationaliser de grandes entreprises dans des secteurs stratégiques (énergie, banques, autoroutes).",1 ou 2,programme-2027,AB,oui,P1681,oui
+Q3.3,LFI,A,,tra-14,"L’État devrait nationaliser de grandes entreprises dans des secteurs stratégiques (énergie, banques, autoroutes).",2,programme-2027,AB,oui,P2285,oui
+Q3.3,PCF,A,,tra-14,"L’État devrait nationaliser de grandes entreprises dans des secteurs stratégiques (énergie, banques, autoroutes).",2,declaration,AB,oui,P1885,oui
+Q3.3,ECO,B,,tra-14,"L’État devrait nationaliser de grandes entreprises dans des secteurs stratégiques (énergie, banques, autoroutes).",1,parti,AB,oui,P457,oui
+Q3.3,LFH,C,à vérifier,tra-14,"L’État devrait nationaliser de grandes entreprises dans des secteurs stratégiques (énergie, banques, autoroutes).",1,programme-2027,AB,non,P1404,oui
+Q3.3,DLF,B,,tra-14,"L’État devrait nationaliser de grandes entreprises dans des secteurs stratégiques (énergie, banques, autoroutes).",2,parti,AB,oui,P78,non trouvée
+Q3.3,RN,B,,tra-14,"L’État devrait nationaliser de grandes entreprises dans des secteurs stratégiques (énergie, banques, autoroutes).",1 ou 2,programme-2022,AB,oui,P2382,oui
+Q4.1,LFI,A,,tra-07,La durée légale du travail devrait passer de 35 à 32 heures par semaine.,1,programme-2027,A,oui,P2285,oui
+Q4.1,PCF,A,,tra-07,La durée légale du travail devrait passer de 35 à 32 heures par semaine.,2,programme-2022,A,oui,P2290,page illisible
+Q4.1,ECO,B,,tra-07,La durée légale du travail devrait passer de 35 à 32 heures par semaine.,1,parti,A,non,P457,oui
+Q4.1,LR,D,,tra-07,La durée légale du travail devrait passer de 35 à 32 heures par semaine.,-2,declaration,BCD,oui,P2352,oui
+Q4.1,RN,C,,tra-07,La durée légale du travail devrait passer de 35 à 32 heures par semaine.,-1 ou -2,parti,BCD,oui,P2389,oui
+Q4.2,LO,A,,tra-12,Les licenciements devraient être interdits dans les entreprises qui font des bénéfices.,1 ou 2,declaration,A,oui,P1155,oui
+Q4.2,LFI,A,,tra-12,Les licenciements devraient être interdits dans les entreprises qui font des bénéfices.,2,programme-2022,A,oui,P2269,oui
+Q4.2,PCF,A,,tra-12,Les licenciements devraient être interdits dans les entreprises qui font des bénéfices.,1 ou 2,programme-2022,A,oui,P2290,page illisible
+Q4.4,LO,A,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,-2,declaration,ABC,oui,P2263,oui
+Q4.4,LFI,A,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,-2,programme-2027,ABC,oui,P2283,non trouvée
+Q4.4,PCF,A,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,-2,parti,ABC,oui,P2287,oui
+Q4.4,ECO,B,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,-2,parti,ABC,oui,P457,oui
+Q4.4,PP,B,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,-2,parti,ABC,oui,P2299,non trouvée
+Q4.4,REN,D,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,1 ou 2,programme-2027,D,oui,P2323,non trouvée
+Q4.4,HOR,D,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,2,declaration,D,oui,P18,oui
+Q4.4,LR,D,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,2,programme-2027,D,oui,P1621,oui
+Q4.4,NE,D,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,1 ou 2,declaration,D,oui,P2363,oui
+Q4.4,RN,B,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,-1 ou -2,parti,ABC,oui,P80,oui
+Q4.4,REC,D,,tra-05,Les règles d’indemnisation du chômage devraient être durcies pour inciter à reprendre un emploi plus vite.,2,declaration,D,oui,P2398,non trouvée
+Q5.1,LO,A,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,2,programme-2027,A,oui,P1681,oui
+Q5.1,LO,A,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,-2,programme-2027,AB,oui,P1681,oui
+Q5.1,LO,A,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,2,programme-2027,ABC,oui,P1681,oui
+Q5.1,LFI,A,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,0 ou 1,programme-2027,ABCD,oui,P2285,oui
+Q5.1,LFI,A,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,-2,declaration,AB,oui,P2276,page illisible
+Q5.1,LFI,A,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,2,programme-2027,ABC,oui,P2285,oui
+Q5.1,PCF,A,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,0 ou 1,programme-2022,ABCD,oui,P2290,page illisible
+Q5.1,PCF,A,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,2,declaration,ABC,oui,P2121,page illisible
+Q5.1,ECO,A,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-1 ou 0,parti,ABCD,oui,P457,oui
+Q5.1,ECO,A,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,-1 ou -2,parti,AB,oui,P457,oui
+Q5.1,ECO,A,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,2,parti,ABC,oui,P2292,oui
+Q5.1,ECO,A,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,-2,parti,AB,oui,P457,oui
+Q5.1,PP,B,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-1 ou 0,parti,ABCD,oui,P2299,non trouvée
+Q5.1,PP,B,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,-1,parti,AB,oui,P2299,non trouvée
+Q5.1,PP,B,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,1 ou 2,parti,ABC,oui,P2299,non trouvée
+Q5.1,LFH,B,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-2,declaration,BCD,oui,P2303,oui
+Q5.1,REN,C,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-1 ou -2,declaration,BCD,oui,P2327,non trouvée
+Q5.1,REN,C,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,2,declaration,CD,oui,P2328,non trouvée
+Q5.1,REN,C,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,1,programme-2027,CD,oui,P2322,non trouvée
+Q5.1,HOR,C,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-2,programme-2027,BCD,oui,P486,oui
+Q5.1,HOR,C,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,2,programme-2027,CD,oui,P486,oui
+Q5.1,HOR,C,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,-1,programme-2027,CD,oui,P486,oui
+Q5.1,HOR,C,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,1,programme-2027,CD,oui,P2330,oui
+Q5.1,LR,D,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-2,declaration,BCD,oui,P2349,oui
+Q5.1,LR,D,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,2,declaration,CD,oui,P2347,oui
+Q5.1,LR,D,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,-2,declaration,CD,oui,P2353,oui
+Q5.1,LR,D,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,1 ou 2,programme-2027,CD,oui,P1627,oui
+Q5.1,NE,D,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-2,programme-2027,BCD,oui,P77,oui
+Q5.1,NE,D,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,2,programme-2027,CD,oui,P1663,oui
+Q5.1,NE,D,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,-2,programme-2027,CD,oui,P77,oui
+Q5.1,NE,D,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,1,programme-2027,CD,oui,P1663,oui
+Q5.1,DLF,D,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-2,parti,BCD,oui,P2369,oui
+Q5.1,DLF,D,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,1 ou 2,parti,CD,oui,P2369,oui
+Q5.1,DLF,D,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,-2,parti,CD,oui,P2369,oui
+Q5.1,DLF,D,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,2,parti,CD,oui,P2369,oui
+Q5.1,RN,D,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-2,programme-2022,BCD,oui,P2383,oui
+Q5.1,RN,D,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,2,programme-2022,CD,oui,P2377,oui
+Q5.1,RN,D,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,-2,programme-2022,CD,oui,P2383,oui
+Q5.1,RN,D,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,2,programme-2022,CD,oui,P2382,oui
+Q5.1,REC,D,,imm-07,Toutes les personnes sans titre de séjour présentes en France devraient être régularisées.,-2,programme-2022,BCD,oui,P2391,oui
+Q5.1,REC,D,,sec-04,Le nombre de personnes étrangères autorisées à s’installer en France chaque année devrait baisser.,2,declaration,CD,oui,P1150,non trouvée
+Q5.1,REC,D,,sec-05,Les personnes sans titre de séjour qui travaillent dans des métiers qui peinent à recruter devraient pouvoir être régularisées plus facilement.,-2,programme-2022,CD,oui,P2392,oui
+Q5.1,REC,D,,imm-06,Le regroupement familial devrait être fortement restreint ou suspendu.,2,programme-2022,CD,oui,P2391,oui
+Q5.2,LFI,A,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,-2,programme-2027,ABC,oui,P2285,oui
+Q5.2,PCF,B,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,-2,parti,ABC,oui,P2287,oui
+Q5.2,ECO,A,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,-2,parti,ABC,oui,P457,oui
+Q5.2,LR,D,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,2,programme-2027,CD,oui,P1520,oui
+Q5.2,NE,C,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,2,programme-2027,CD,oui,P1663,oui
+Q5.2,DLF,D,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,2,parti,CD,oui,P2369,oui
+Q5.2,RN,D,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,2,programme-2022,CD,oui,P2382,oui
+Q5.2,REC,D,,imm-02,Un enfant né en France de parents étrangers ne devrait plus pouvoir devenir français du seul fait de sa naissance et de sa résidence en France.,2,programme-2022,CD,oui,P2392,oui
+Q5.3,LO,A,,imm-03,L’accès au logement social et à certaines aides devrait être réservé en priorité aux personnes de nationalité française.,-2,declaration,ABC,oui,P2264,oui
+Q5.3,LO,A,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,-2,declaration,AB,oui,P2262,oui
+Q5.3,LFI,A,,imm-03,L’accès au logement social et à certaines aides devrait être réservé en priorité aux personnes de nationalité française.,-2,declaration,ABC,oui,P2276,page illisible
+Q5.3,LFI,A,,imm-05,Les étrangers non européens résidant légalement en France depuis plusieurs années devraient pouvoir voter aux élections municipales.,2,programme-2027,A,oui,P2285,oui
+Q5.3,LFI,A,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,-2,declaration,AB,oui,P2280,page illisible
+Q5.3,PCF,A,,imm-03,L’accès au logement social et à certaines aides devrait être réservé en priorité aux personnes de nationalité française.,-2,parti,ABC,oui,P2288,oui
+Q5.3,PCF,A,,imm-05,Les étrangers non européens résidant légalement en France depuis plusieurs années devraient pouvoir voter aux élections municipales.,2,programme-2022,A,oui,P2290,page illisible
+Q5.3,ECO,A,,imm-05,Les étrangers non européens résidant légalement en France depuis plusieurs années devraient pouvoir voter aux élections municipales.,2,parti,A,oui,P457,oui
+Q5.3,ECO,A,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,-1 ou -2,parti,AB,oui,P457,oui
+Q5.3,PP,A,,imm-05,Les étrangers non européens résidant légalement en France depuis plusieurs années devraient pouvoir voter aux élections municipales.,2,parti,A,oui,P2299,non trouvée
+Q5.3,LFH,B,,imm-03,L’accès au logement social et à certaines aides devrait être réservé en priorité aux personnes de nationalité française.,-2,declaration,ABC,oui,P2304,oui
+Q5.3,LR,C,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,2,programme-2027,CD,oui,P1524,oui
+Q5.3,NE,C,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,2,programme-2027,CD,oui,P1663,oui
+Q5.3,DLF,C,,imm-03,L’accès au logement social et à certaines aides devrait être réservé en priorité aux personnes de nationalité française.,2,parti,D,non,P2369,oui
+Q5.3,DLF,C,,imm-05,Les étrangers non européens résidant légalement en France depuis plusieurs années devraient pouvoir voter aux élections municipales.,-2,parti,BCD,oui,P2369,oui
+Q5.3,DLF,C,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,2,programme-2022,CD,oui,P2374,oui
+Q5.3,RN,D,,imm-03,L’accès au logement social et à certaines aides devrait être réservé en priorité aux personnes de nationalité française.,2,programme-2022,D,oui,P2382,oui
+Q5.3,RN,D,,imm-05,Les étrangers non européens résidant légalement en France depuis plusieurs années devraient pouvoir voter aux élections municipales.,-2,programme-2022,BCD,oui,P2383,oui
+Q5.3,RN,D,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,1 ou 2,programme-2022,CD,oui,P2377,oui
+Q5.3,REC,D,,imm-03,L’accès au logement social et à certaines aides devrait être réservé en priorité aux personnes de nationalité française.,2,programme-2022,D,oui,P2392,oui
+Q5.3,REC,D,,sec-06,L’accès des personnes étrangères en situation régulière à certaines aides sociales devrait exiger une durée de résidence plus longue.,1 ou 2,programme-2022,CD,oui,P2392,oui
+Q5.4,LO,B,à vérifier,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,-2,declaration,AB,oui,P1155,oui
+Q5.4,PCF,B,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,-2,declaration,AB,oui,P1885,oui
+Q5.4,ECO,A,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,-2,parti,AB,oui,P457,oui
+Q5.4,LFH,B,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,-1 ou -2,declaration,AB,oui,P409,oui
+Q5.4,REN,C,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,1,parti,CD,oui,P2326,non trouvée
+Q5.4,HOR,B,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,-1 ou 0,declaration,ABCD,oui,P1869,non trouvée
+Q5.4,LR,C,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,1,declaration,CD,oui,P2354,oui
+Q5.4,NE,C,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,1,programme-2027,CD,oui,P604,oui
+Q5.4,DLF,C,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,1 ou 2,parti,CD,oui,P2369,oui
+Q5.4,RN,D,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,1 ou 2,programme-2022,CD,oui,P2388,oui
+Q5.4,REC,D,,lib-06,Le port de signes religieux devrait être davantage restreint dans l’espace public.,2,declaration,CD,oui,P2396,non trouvée
+Q7.1,LFI,A,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,programme-2022,ACD,oui,P2271,oui
+Q7.1,LFI,A,,lib-08,"L’accès à la PMA pour les couples de femmes et les femmes seules, ouvert en 2021, devrait être supprimé.",-2,programme-2022,ABC,oui,P2271,oui
+Q7.1,PCF,A,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,parti,ACD,oui,P2288,oui
+Q7.1,PCF,A,,lib-08,"L’accès à la PMA pour les couples de femmes et les femmes seules, ouvert en 2021, devrait être supprimé.",-2,programme-2022,ABC,oui,P2290,page illisible
+Q7.1,ECO,A,,lib-08,"L’accès à la PMA pour les couples de femmes et les femmes seules, ouvert en 2021, devrait être supprimé.",-2,parti,ABC,oui,P457,oui
+Q7.1,PP,B,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",1 ou 2,declaration,B,oui,P178,oui
+Q7.1,PP,B,,lib-08,"L’accès à la PMA pour les couples de femmes et les femmes seules, ouvert en 2021, devrait être supprimé.",-1 ou -2,parti,ABC,oui,P2298,oui
+Q7.1,HOR,C,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,declaration,ACD,oui,P1914,oui
+Q7.1,HOR,C,,lib-08,"L’accès à la PMA pour les couples de femmes et les femmes seules, ouvert en 2021, devrait être supprimé.",-1 ou -2,declaration,ABC,oui,P2342,non trouvée
+Q7.1,LR,C,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,declaration,ACD,oui,P1916,oui
+Q7.1,NE,C,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,declaration,ACD,oui,P186,oui
+Q7.1,DLF,D,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,parti,ACD,oui,P208,oui
+Q7.1,RN,C,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,programme-2022,ACD,oui,P2386,oui
+Q7.1,REC,D,,lib-07,"La gestation pour autrui (GPA) devrait être autorisée en France, sous conditions.",-2,programme-2022,ACD,oui,P2392,oui
+Q7.1,REC,D,,lib-08,"L’accès à la PMA pour les couples de femmes et les femmes seules, ouvert en 2021, devrait être supprimé.",2,programme-2022,D,oui,P2392,oui
+Q7.2,ECO,A,,lib-09,"Les traitements médicaux de changement de sexe (bloqueurs de puberté, hormones) devraient être interdits avant 18 ans.",-2,parti,ABC,oui,P457,oui
+Q7.2,LR,D,,lib-09,"Les traitements médicaux de changement de sexe (bloqueurs de puberté, hormones) devraient être interdits avant 18 ans.",2,declaration,D,oui,P2355,oui
+Q7.2,DLF,D,,lib-09,"Les traitements médicaux de changement de sexe (bloqueurs de puberté, hormones) devraient être interdits avant 18 ans.",2,parti,D,oui,P208,oui
+Q7.2,REC,D,,lib-09,"Les traitements médicaux de changement de sexe (bloqueurs de puberté, hormones) devraient être interdits avant 18 ans.",2,programme-2022,D,oui,P2392,oui
+Q7.4,LFI,A,,lib-04,Les sanctions contre les entreprises qui ne réduisent pas les écarts de salaire entre femmes et hommes devraient être renforcées.,2,programme-2022,AB,oui,P2281,page illisible
+Q7.4,PCF,A,,lib-04,Les sanctions contre les entreprises qui ne réduisent pas les écarts de salaire entre femmes et hommes devraient être renforcées.,2,programme-2022,AB,oui,P2290,page illisible
+Q7.4,ECO,B,,lib-04,Les sanctions contre les entreprises qui ne réduisent pas les écarts de salaire entre femmes et hommes devraient être renforcées.,2,parti,AB,oui,P457,oui
+Q7.4,PP,B,,lib-04,Les sanctions contre les entreprises qui ne réduisent pas les écarts de salaire entre femmes et hommes devraient être renforcées.,2,parti,AB,oui,P2299,non trouvée
+Q7.4,DLF,C,,lib-04,Les sanctions contre les entreprises qui ne réduisent pas les écarts de salaire entre femmes et hommes devraient être renforcées.,1,parti,AB,non,P78,non trouvée
+Q8.1,ECO,B,,dem-09,"L’audiovisuel public (France Télévisions, Radio France) devrait être privatisé.",-2,parti,ABC,oui,P457,oui
+Q8.1,PP,B,,dem-09,"L’audiovisuel public (France Télévisions, Radio France) devrait être privatisé.",-1 ou -2,parti,ABC,oui,P2300,oui
+Q8.1,LFH,B,,dem-09,"L’audiovisuel public (France Télévisions, Radio France) devrait être privatisé.",-2,programme-2027,ABC,oui,P277,oui
+Q8.1,NE,D,,dem-09,"L’audiovisuel public (France Télévisions, Radio France) devrait être privatisé.",1,declaration,D,oui,P2362,oui
+Q8.1,RN,D,,dem-09,"L’audiovisuel public (France Télévisions, Radio France) devrait être privatisé.",2,programme-2022,D,oui,P2382,oui
+Q8.1,REC,D,,dem-09,"L’audiovisuel public (France Télévisions, Radio France) devrait être privatisé.",1,programme-2022,D,oui,P2392,oui
+Q8.2,LFI,A,,dem-10,La loi devrait limiter davantage le nombre de médias qu’un même propriétaire peut détenir.,2,programme-2022,AB,oui,P2272,oui
+Q8.2,PCF,A,,dem-10,La loi devrait limiter davantage le nombre de médias qu’un même propriétaire peut détenir.,2,programme-2022,AB,oui,P2290,page illisible
+Q8.2,ECO,B,,dem-10,La loi devrait limiter davantage le nombre de médias qu’un même propriétaire peut détenir.,2,parti,AB,oui,P457,oui
+Q8.2,PP,B,,dem-10,La loi devrait limiter davantage le nombre de médias qu’un même propriétaire peut détenir.,2,parti,AB,oui,P2299,non trouvée
+Q8.2,LFH,B,,dem-10,La loi devrait limiter davantage le nombre de médias qu’un même propriétaire peut détenir.,0 ou 1,programme-2027,ABCD,oui,P2307,oui
+Q9.1,LFI,A,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,-2,programme-2022,A,oui,P2281,page illisible
+Q9.1,PCF,D,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,2,programme-2022,BCD,oui,P2290,page illisible
+Q9.1,ECO,A,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,-2,parti,A,oui,P457,oui
+Q9.1,PP,B,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,1 ou 2,parti,BCD,oui,P2299,non trouvée
+Q9.1,LFH,B,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,2,programme-2027,BCD,oui,P2310,oui
+Q9.1,REN,C,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,2,declaration,BCD,oui,P2320,oui
+Q9.1,HOR,C,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,1 ou 2,programme-2027,BCD,oui,P2331,non trouvée
+Q9.1,NE,C,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,2,programme-2027,BCD,oui,P1662,oui
+Q9.1,DLF,D,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,1 ou 2,parti,BCD,oui,P1177,oui
+Q9.1,RN,D,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,2,declaration,BCD,oui,P2380,oui
+Q9.1,REC,C,,cli-01,La France devrait construire de nouveaux réacteurs nucléaires.,2,programme-2022,BCD,oui,P2395,oui
+Q9.2,LFI,A,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,-2,programme-2027,ABC,oui,P2285,oui
+Q9.2,PCF,B,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,-1 ou -2,programme-2022,ABC,oui,P2290,page illisible
+Q9.2,ECO,A,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,-2,parti,ABC,oui,P457,oui
+Q9.2,PP,B,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,-1 ou -2,parti,ABC,oui,P2299,non trouvée
+Q9.2,LFH,B,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,-1 ou -2,declaration,ABC,oui,P2305,oui
+Q9.2,REN,B,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,-1,declaration,ABC,oui,P2325,non trouvée
+Q9.2,LR,C,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,-1 ou 0,programme-2027,ABCD,oui,P1519,oui
+Q9.2,DLF,D,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,2,programme-2022,D,oui,P2374,oui
+Q9.2,RN,D,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,2,programme-2022,D,oui,P2382,oui
+Q9.2,REC,D,,cli-07,La France devrait arrêter de construire de nouvelles éoliennes.,2,programme-2022,D,oui,P2392,oui
+Q9.3,LFI,A,,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,2,programme-2022,AB,oui,P2270,oui
+Q9.3,ECO,A,,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,1 ou 2,parti,AB,oui,P457,oui
+Q9.3,REN,B,,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,1 ou 2,vote,AB,oui,P2312,oui
+Q9.3,HOR,C,,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,-1,declaration,BCD,oui,P2339,oui
+Q9.3,LR,C,,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,-2,programme-2027,BCD,oui,P1579,oui
+Q9.3,NE,D,,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,-2,declaration,BCD,oui,P2361,oui
+Q9.3,DLF,D,à vérifier,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,-2,parti,BCD,oui,P2370,oui
+Q9.3,RN,C,à vérifier,log-03,L’interdiction progressive de louer les logements les plus mal isolés devrait être maintenue.,-2,parti,BCD,oui,P80,oui
+Q9.4,ECO,A,,cli-09,La vente de voitures neuves essence et diesel devrait rester autorisée après 2035.,-2,parti,AB,oui,P457,oui
+Q9.4,LR,C,imputée,cli-09,La vente de voitures neuves essence et diesel devrait rester autorisée après 2035.,1,declaration,CD,oui,P2351,oui
+Q9.4,DLF,D,,cli-09,La vente de voitures neuves essence et diesel devrait rester autorisée après 2035.,2,parti,CD,oui,P1234,oui
+Q9.4,RN,D,imputée,cli-09,La vente de voitures neuves essence et diesel devrait rester autorisée après 2035.,2,parti,CD,oui,P80,oui
+Q9.4,REC,D,,cli-09,La vente de voitures neuves essence et diesel devrait rester autorisée après 2035.,2,parti,CD,oui,P706,oui
+Q10.2,LO,A,"clause révolutionnaire, imputée",cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,-1 ou -2,declaration,ABC,oui,P2265,oui
+Q10.2,LFI,A,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",2,programme-2027,AB,oui,P2285,oui
+Q10.2,LFI,A,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,-2,programme-2022,ABC,oui,P2268,oui
+Q10.2,PCF,B,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",1 ou 2,parti,AB,oui,P2287,oui
+Q10.2,ECO,A,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",2,parti,AB,oui,P457,oui
+Q10.2,ECO,A,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,-1 ou -2,parti,ABC,oui,P457,oui
+Q10.2,PP,B,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",1 ou 2,parti,AB,oui,P2299,non trouvée
+Q10.2,PP,B,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,-1 ou -2,declaration,ABC,oui,P2302,oui
+Q10.2,LFH,B,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",1,declaration,AB,oui,P2308,oui
+Q10.2,LFH,B,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,-1,declaration,ABC,oui,P2309,oui
+Q10.2,REN,C,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",-1,declaration,CD,oui,P2311,oui
+Q10.2,REN,C,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,1 ou 2,vote,BCD,oui,P2313,oui
+Q10.2,HOR,C,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,1,programme-2027,BCD,oui,P2332,non trouvée
+Q10.2,LR,D,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",-1,declaration,CD,oui,P2346,oui
+Q10.2,NE,D,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",-1 ou 0,programme-2027,ABCD,oui,P1660,oui
+Q10.2,NE,D,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,1 ou 2,programme-2027,BCD,oui,P1660,oui
+Q10.2,DLF,C,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,1 ou 2,parti,BCD,oui,P2368,oui
+Q10.2,RN,D,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",-1 ou -2,programme-2022,CD,oui,P2384,oui
+Q10.2,RN,D,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,1,programme-2022,BCD,oui,P2377,oui
+Q10.2,REC,D,,cli-03,"L’usage des pesticides en agriculture devrait être réduit, même si cela augmente certains coûts de production.",0 ou 1,programme-2022,ABCD,oui,P2392,oui
+Q10.2,REC,D,,cli-06,Les normes environnementales imposées aux agriculteurs et aux entreprises devraient être allégées.,2,parti,BCD,oui,P706,oui
+Q10.3,LFI,A,,cli-02,Les vols intérieurs devraient être limités lorsqu’un trajet en train existe.,2,programme-2027,AB,oui,P2285,oui
+Q10.3,ECO,A,,cli-02,Les vols intérieurs devraient être limités lorsqu’un trajet en train existe.,2,parti,AB,oui,P457,oui
+Q10.3,PP,A,,cli-02,Les vols intérieurs devraient être limités lorsqu’un trajet en train existe.,2,parti,AB,oui,P2299,non trouvée
+Q10.5,PCF,A,,cli-04,"Les taxes sur les énergies fossiles devraient augmenter, avec une compensation versée aux ménages modestes.",-2,programme-2022,ACD,oui,P300,oui
+Q10.5,PP,B,,cli-04,"Les taxes sur les énergies fossiles devraient augmenter, avec une compensation versée aux ménages modestes.",1,parti,AB,oui,P2298,oui
+Q10.5,LFH,B,,cli-04,"Les taxes sur les énergies fossiles devraient augmenter, avec une compensation versée aux ménages modestes.",1 ou 2,programme-2027,AB,oui,P1404,oui
+Q10.5,DLF,C,,cli-04,"Les taxes sur les énergies fossiles devraient augmenter, avec une compensation versée aux ménages modestes.",-1 ou -2,parti,ACD,oui,P2373,oui
+Q10.5,RN,D,,cli-04,"Les taxes sur les énergies fossiles devraient augmenter, avec une compensation versée aux ménages modestes.",-2,declaration,ACD,oui,P2379,oui
+Q10.5,REC,D,,cli-04,"Les taxes sur les énergies fossiles devraient augmenter, avec une compensation versée aux ménages modestes.",-1 ou -2,declaration,ACD,oui,P944,non trouvée
+Q11.1,LFI,A,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,1,parti,ABC,oui,P2274,oui
+Q11.1,PCF,B,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,1 ou 2,programme-2022,ABC,oui,P2290,page illisible
+Q11.1,ECO,A,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,1 ou 2,parti,ABC,oui,P457,oui
+Q11.1,HOR,D,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,-2,programme-2027,CD,oui,P2333,non trouvée
+Q11.1,LR,D,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,-2,declaration,CD,oui,P2350,oui
+Q11.1,NE,D,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,-1 ou -2,programme-2027,CD,oui,P604,oui
+Q11.1,DLF,D,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,-2,parti,CD,oui,P566,oui
+Q11.1,RN,D,,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,-2,programme-2022,CD,oui,P2387,oui
+Q11.1,REC,D,imputée,sec-02,Les courtes peines de prison devraient plus souvent être remplacées par d’autres sanctions.,-2,programme-2022,CD,oui,P2392,oui
+Q11.2,LFI,A,,sec-07,Des peines minimales obligatoires (peines planchers) devraient être instaurées pour certains délits et crimes.,-2,declaration,ABC,oui,P2275,page illisible
+Q11.2,HOR,C,,sec-07,Des peines minimales obligatoires (peines planchers) devraient être instaurées pour certains délits et crimes.,2,programme-2027,D,non,P2333,non trouvée
+Q11.2,LR,D,,sec-07,Des peines minimales obligatoires (peines planchers) devraient être instaurées pour certains délits et crimes.,2,programme-2027,D,oui,P667,oui
+Q11.2,NE,D,,sec-07,Des peines minimales obligatoires (peines planchers) devraient être instaurées pour certains délits et crimes.,2,programme-2027,D,oui,P604,oui
+Q11.2,DLF,D,,sec-07,Des peines minimales obligatoires (peines planchers) devraient être instaurées pour certains délits et crimes.,2,parti,D,oui,P566,oui
+Q11.2,RN,D,,sec-07,Des peines minimales obligatoires (peines planchers) devraient être instaurées pour certains délits et crimes.,2,programme-2022,D,oui,P2382,oui
+Q11.2,REC,D,,sec-07,Des peines minimales obligatoires (peines planchers) devraient être instaurées pour certains délits et crimes.,2,programme-2022,D,oui,P2392,oui
+Q11.4,PCF,B,,sec-09,L’État devrait construire davantage de places de prison.,-1 ou -2,programme-2022,AB,oui,P2290,page illisible
+Q11.4,ECO,A,,sec-09,L’État devrait construire davantage de places de prison.,-2,parti,AB,oui,P457,oui
+Q11.4,REN,C,"imputée, à vérifier",sec-09,L’État devrait construire davantage de places de prison.,2,declaration,CD,oui,P963,oui
+Q11.4,HOR,C,,sec-09,L’État devrait construire davantage de places de prison.,2,declaration,CD,oui,P2336,oui
+Q11.4,LR,D,,sec-09,L’État devrait construire davantage de places de prison.,2,declaration,CD,oui,P2348,oui
+Q11.4,NE,C,,sec-09,L’État devrait construire davantage de places de prison.,2,programme-2027,CD,oui,P77,oui
+Q11.4,DLF,D,,sec-09,L’État devrait construire davantage de places de prison.,2,programme-2022,CD,oui,P2374,oui
+Q11.4,RN,C,,sec-09,L’État devrait construire davantage de places de prison.,2,programme-2022,CD,oui,P2387,oui
+Q11.4,REC,D,,sec-09,L’État devrait construire davantage de places de prison.,2,programme-2022,CD,oui,P2392,oui
+Q11.5,PCF,A,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,-1 ou -2,programme-2022,AB,oui,P2290,page illisible
+Q11.5,ECO,A,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,-1 ou -2,parti,AB,oui,P457,oui
+Q11.5,REN,C,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,2,declaration,CD,oui,P2317,oui
+Q11.5,HOR,C,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,1,programme-2027,CD,oui,P2333,non trouvée
+Q11.5,LR,D,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,2,programme-2027,CD,oui,P667,oui
+Q11.5,NE,D,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,2,programme-2027,CD,oui,P604,oui
+Q11.5,DLF,D,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,2,parti,CD,oui,P566,oui
+Q11.5,RN,D,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,2,parti,CD,oui,P80,oui
+Q11.5,REC,D,,sec-08,Les mineurs de 16 ans et plus devraient pouvoir être jugés plus souvent comme des majeurs.,2,programme-2022,CD,oui,P2392,oui
+Q12.3,LFI,A,,sec-03,La reconnaissance faciale par caméra devrait être autorisée dans l’espace public.,-2,programme-2027,ABC,oui,P2285,oui
+Q12.3,PCF,A,,sec-03,La reconnaissance faciale par caméra devrait être autorisée dans l’espace public.,-2,parti,ABC,oui,P2287,oui
+Q12.3,ECO,A,,sec-03,La reconnaissance faciale par caméra devrait être autorisée dans l’espace public.,-2,parti,ABC,oui,P2292,oui
+Q12.3,HOR,D,,sec-03,La reconnaissance faciale par caméra devrait être autorisée dans l’espace public.,1,programme-2027,D,oui,P2333,non trouvée
+Q12.3,LR,D,,sec-03,La reconnaissance faciale par caméra devrait être autorisée dans l’espace public.,-1,programme-2027,ABC,non,P666,oui
+Q13.2,PCF,B,,eur-11,La France devrait pouvoir ne pas appliquer les décisions de la Cour européenne des droits de l’homme sur l’immigration.,-1 ou -2,programme-2022,AB,oui,P2290,page illisible
+Q13.2,HOR,C,imputée,eur-11,La France devrait pouvoir ne pas appliquer les décisions de la Cour européenne des droits de l’homme sur l’immigration.,0 ou 1,declaration,ABCD,oui,P2340,non trouvée
+Q13.2,LR,D,,eur-11,La France devrait pouvoir ne pas appliquer les décisions de la Cour européenne des droits de l’homme sur l’immigration.,2,programme-2027,CD,oui,P1572,oui
+Q13.2,NE,D,,eur-11,La France devrait pouvoir ne pas appliquer les décisions de la Cour européenne des droits de l’homme sur l’immigration.,2,programme-2027,CD,oui,P1663,oui
+Q13.2,DLF,D,,eur-11,La France devrait pouvoir ne pas appliquer les décisions de la Cour européenne des droits de l’homme sur l’immigration.,1 ou 2,parti,CD,oui,P566,oui
+Q13.2,RN,D,,eur-11,La France devrait pouvoir ne pas appliquer les décisions de la Cour européenne des droits de l’homme sur l’immigration.,2,programme-2022,CD,oui,P2383,oui
+Q13.2,REC,D,,eur-11,La France devrait pouvoir ne pas appliquer les décisions de la Cour européenne des droits de l’homme sur l’immigration.,2,parti,CD,oui,P706,oui
+Q14.1,LFI,A,,eur-08,La France devrait quitter le commandement militaire intégré de l’OTAN.,2,programme-2027,AB,oui,P2285,oui
+Q14.1,PCF,A,,eur-08,La France devrait quitter le commandement militaire intégré de l’OTAN.,2,programme-2022,AB,oui,P2290,page illisible
+Q14.1,LFH,C,,eur-08,La France devrait quitter le commandement militaire intégré de l’OTAN.,-1,programme-2027,CD,oui,P1290,oui
+Q14.1,DLF,B,,eur-08,La France devrait quitter le commandement militaire intégré de l’OTAN.,2,parti,AB,oui,P1264,oui
+Q14.1,RN,B,,eur-08,La France devrait quitter le commandement militaire intégré de l’OTAN.,2,programme-2022,AB,oui,P2385,oui
+Q14.1,REC,B,,eur-08,La France devrait quitter le commandement militaire intégré de l’OTAN.,2,programme-2022,AB,oui,P2392,oui
+Q14.3,LO,A,,eur-03,Le budget de la défense devrait continuer à augmenter.,-2,declaration,AB,oui,P2266,oui
+Q14.3,LFI,B,à vérifier,eur-03,Le budget de la défense devrait continuer à augmenter.,-1,declaration,AB,oui,P2277,page illisible
+Q14.3,PCF,A,,eur-03,Le budget de la défense devrait continuer à augmenter.,-1 ou -2,declaration,AB,oui,P2289,oui
+Q14.3,ECO,B,"imputée, à vérifier",eur-03,Le budget de la défense devrait continuer à augmenter.,0 ou 1,parti,ABCD,oui,P2293,oui
+Q14.3,REN,D,,eur-03,Le budget de la défense devrait continuer à augmenter.,2,programme-2027,CD,oui,P2322,non trouvée
+Q14.3,HOR,D,,eur-03,Le budget de la défense devrait continuer à augmenter.,1 ou 2,programme-2027,CD,oui,P2333,non trouvée
+Q14.3,LR,D,,eur-03,Le budget de la défense devrait continuer à augmenter.,2,declaration,CD,oui,P2357,oui
+Q14.3,NE,D,,eur-03,Le budget de la défense devrait continuer à augmenter.,2,declaration,CD,oui,P2358,oui
+Q14.3,DLF,C,,eur-03,Le budget de la défense devrait continuer à augmenter.,1,parti,CD,oui,P1358,oui
+Q14.3,RN,C,,eur-03,Le budget de la défense devrait continuer à augmenter.,1 ou 2,programme-2022,CD,oui,P2382,oui
+Q14.3,REC,D,,eur-03,Le budget de la défense devrait continuer à augmenter.,2,programme-2022,CD,oui,P2392,oui
+Q14.4,LO,A,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,-1 ou -2,declaration,A,oui,P1155,oui
+Q14.4,LFI,B,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,2,parti,BCD,oui,P2286,page illisible
+Q14.4,ECO,D,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,2,parti,BCD,oui,P457,oui
+Q14.4,PP,D,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,2,parti,BCD,oui,P2299,non trouvée
+Q14.4,REN,D,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,2,declaration,BCD,oui,P2319,oui
+Q14.4,HOR,D,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,1 ou 2,programme-2027,BCD,oui,P1232,non trouvée
+Q14.4,LR,C,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,2,declaration,BCD,oui,P2356,oui
+Q14.4,NE,C,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,1,declaration,BCD,oui,P2364,oui
+Q14.4,DLF,A,,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,-1 ou -2,declaration,A,oui,P2376,oui
+Q14.4,REC,B,à vérifier,eur-07,La France devrait continuer à fournir une aide militaire à l’Ukraine.,-1,declaration,A,non,P2393,oui
+Q15.1,LO,B,"imputée, à vérifier",eur-09,La France devrait quitter l’Union européenne.,-2,parti,BCD,oui,P2267,oui
+Q15.1,LFI,B,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,-2,programme-2027,ABC,oui,P2282,non trouvée
+Q15.1,PCF,B,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,-1 ou -2,declaration,ABC,oui,P2289,oui
+Q15.1,PCF,B,,eur-09,La France devrait quitter l’Union européenne.,-1 ou -2,programme-2022,BCD,oui,P2290,page illisible
+Q15.1,ECO,D,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,1 ou 2,declaration,CD,oui,P2295,oui
+Q15.1,ECO,D,,eur-09,La France devrait quitter l’Union européenne.,-1 ou -2,parti,BCD,oui,P457,oui
+Q15.1,PP,D,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,1 ou 2,parti,CD,oui,P2299,non trouvée
+Q15.1,PP,D,,eur-09,La France devrait quitter l’Union européenne.,-2,parti,BCD,oui,P2301,oui
+Q15.1,LFH,C,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,1,declaration,CD,oui,P1290,oui
+Q15.1,LFH,C,,eur-09,La France devrait quitter l’Union européenne.,-2,declaration,BCD,oui,P596,oui
+Q15.1,REN,D,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,1 ou 2,declaration,CD,oui,P2319,oui
+Q15.1,REN,D,,eur-09,La France devrait quitter l’Union européenne.,-2,declaration,BCD,oui,P2318,oui
+Q15.1,HOR,C,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,1 ou 2,declaration,CD,oui,P2329,oui
+Q15.1,HOR,C,,eur-09,La France devrait quitter l’Union européenne.,-2,declaration,BCD,oui,P2335,oui
+Q15.1,LR,B,,eur-09,La France devrait quitter l’Union européenne.,-2,programme-2027,BCD,oui,P668,oui
+Q15.1,NE,B,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,-1,programme-2022,ABC,oui,P188,oui
+Q15.1,NE,B,,eur-09,La France devrait quitter l’Union européenne.,-2,declaration,BCD,oui,P1736,oui
+Q15.1,DLF,A,,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,-2,declaration,ABC,oui,P2375,non trouvée
+Q15.1,DLF,A,,eur-09,La France devrait quitter l’Union européenne.,2,parti,A,oui,P2371,oui
+Q15.1,RN,A,à vérifier,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,-1 ou -2,parti,ABC,oui,P80,oui
+Q15.1,REC,A,à vérifier,eur-01,La France devrait confier davantage de décisions à l’Union européenne.,-2,programme-2022,ABC,oui,P2392,oui
+Q15.1,REC,A,à vérifier,eur-09,La France devrait quitter l’Union européenne.,-1 ou -2,programme-2022,BCD,non,P2392,oui
+Q15.2,LFI,B,,eur-02,La France devrait pouvoir écarter une règle européenne lorsqu’elle contredit un choix national.,2,programme-2027,AB,oui,P2285,oui
+Q15.2,PCF,B,"imputée, à vérifier",eur-02,La France devrait pouvoir écarter une règle européenne lorsqu’elle contredit un choix national.,1 ou 2,parti,AB,oui,P2288,oui
+Q15.2,LR,A,,eur-02,La France devrait pouvoir écarter une règle européenne lorsqu’elle contredit un choix national.,1,programme-2027,AB,oui,P1573,oui
+Q15.2,NE,B,,eur-02,La France devrait pouvoir écarter une règle européenne lorsqu’elle contredit un choix national.,1,programme-2022,AB,oui,P188,oui
+Q15.2,DLF,A,,eur-02,La France devrait pouvoir écarter une règle européenne lorsqu’elle contredit un choix national.,2,declaration,AB,oui,P2375,non trouvée
+Q15.2,RN,A,,eur-02,La France devrait pouvoir écarter une règle européenne lorsqu’elle contredit un choix national.,2,programme-2022,AB,oui,P2383,oui
+Q15.2,REC,A,,eur-02,La France devrait pouvoir écarter une règle européenne lorsqu’elle contredit un choix national.,2,programme-2022,AB,oui,P2397,oui
+Q16.1,ECO,A,,edu-01,Le port d’une tenue commune (uniforme) devrait être obligatoire à l’école.,-1 ou -2,parti,ABC,oui,P2294,oui
+Q16.1,REN,C,,edu-01,Le port d’une tenue commune (uniforme) devrait être obligatoire à l’école.,1,declaration,D,non,P2311,oui
+Q16.1,HOR,C,,edu-01,Le port d’une tenue commune (uniforme) devrait être obligatoire à l’école.,-1 ou 0,programme-2027,ABCD,oui,P2334,oui
+Q16.1,LR,D,,edu-01,Le port d’une tenue commune (uniforme) devrait être obligatoire à l’école.,0 ou 1,programme-2027,ABCD,oui,P2343,oui
+Q16.1,DLF,D,,edu-01,Le port d’une tenue commune (uniforme) devrait être obligatoire à l’école.,2,parti,D,oui,P2037,oui
+Q16.1,RN,D,,edu-01,Le port d’une tenue commune (uniforme) devrait être obligatoire à l’école.,2,programme-2022,D,oui,P2382,oui
+Q16.1,REC,D,,edu-01,Le port d’une tenue commune (uniforme) devrait être obligatoire à l’école.,1 ou 2,programme-2022,D,oui,P2392,oui
+Q16.2,LFI,A,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",-2,programme-2027,AB,oui,P2285,oui
+Q16.2,PCF,A,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",-1 ou -2,parti,AB,oui,P2287,oui
+Q16.2,ECO,A,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",-2,parti,AB,oui,P457,oui
+Q16.2,REN,C,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",2,declaration,CD,oui,P2321,oui
+Q16.2,HOR,C,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",-1 ou -2,programme-2027,AB,non,P2334,oui
+Q16.2,LR,D,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",2,programme-2027,CD,oui,P1588,oui
+Q16.2,DLF,D,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",1 ou 2,parti,CD,oui,P2037,partielle
+Q16.2,REC,D,,edu-02,"Au collège, les élèves devraient être répartis en groupes de niveau en français et en mathématiques.",2,programme-2022,CD,oui,P2392,oui
+Q16.3,LFI,A,,edu-04,L’argent public versé aux écoles privées sous contrat devrait dépendre de leur mixité sociale.,2,parti,AB,oui,P2286,page illisible
+Q16.3,LFI,A,,edu-07,La carte scolaire devrait être supprimée pour laisser les familles choisir leur école publique.,-2,programme-2022,ABC,oui,P2273,oui
+Q16.3,PCF,B,"imputée, à vérifier",edu-04,L’argent public versé aux écoles privées sous contrat devrait dépendre de leur mixité sociale.,2,parti,AB,oui,P2287,oui
+Q16.3,ECO,A,,edu-04,L’argent public versé aux écoles privées sous contrat devrait dépendre de leur mixité sociale.,2,parti,AB,oui,P457,oui
+Q16.3,PP,B,,edu-04,L’argent public versé aux écoles privées sous contrat devrait dépendre de leur mixité sociale.,1 ou 2,parti,AB,oui,P2299,non trouvée
+Q16.3,PP,B,,edu-07,La carte scolaire devrait être supprimée pour laisser les familles choisir leur école publique.,-2,parti,ABC,oui,P2299,non trouvée
+Q16.3,LR,D,,edu-07,La carte scolaire devrait être supprimée pour laisser les familles choisir leur école publique.,2,programme-2027,D,oui,P1570,oui
+Q16.3,NE,D,,edu-04,L’argent public versé aux écoles privées sous contrat devrait dépendre de leur mixité sociale.,-2,programme-2027,CD,oui,P1661,oui
+Q16.3,NE,D,,edu-07,La carte scolaire devrait être supprimée pour laisser les familles choisir leur école publique.,2,programme-2027,D,oui,P1661,oui
+Q17.2,LFI,A,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,2,programme-2027,ABC,oui,P2285,oui
+Q17.2,PCF,A,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,1 ou 2,programme-2022,ABC,oui,P2290,page illisible
+Q17.2,ECO,B,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,1 ou 2,parti,ABC,oui,P457,oui
+Q17.2,PP,B,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,2,parti,ABC,oui,P2298,oui
+Q17.2,REN,D,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,-1,declaration,CD,oui,P2324,oui
+Q17.2,HOR,D,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,-1 ou 0,declaration,ABCD,oui,P2338,oui
+Q17.2,LR,C,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,-1 ou 0,declaration,ABCD,oui,P1448,non trouvée
+Q17.2,NE,C,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,0 ou 1,parti,ABCD,oui,P2359,oui
+Q17.2,DLF,A,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,1 ou 2,declaration,ABC,oui,P2367,oui
+Q17.2,RN,A,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,1 ou 2,declaration,ABC,oui,P2390,page illisible
+Q17.2,REC,A,,eur-04,L’Union européenne devrait conclure moins d’accords de libre-échange avec d’autres régions du monde.,2,programme-2022,ABC,oui,P2392,oui
