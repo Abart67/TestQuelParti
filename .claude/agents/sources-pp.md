@@ -1,15 +1,15 @@
 ---
 name: sources-pp
-description: Recherche des sources et propose le codage M/O de Place publique (PP, Raphaël Glucksmann) pour une question du questionnaire « Cartographie politique ». À utiliser, avec l'accord de l'utilisateur, quand une question demande de documenter la position de PP indicateur par indicateur.
+description: Recherche des sources et propose la position (lettre A à D, moyens, confiance) de Place publique (PP, Raphaël Glucksmann) pour une question du questionnaire « Idéaux-types politiques 2027 ». À utiliser, avec l'accord de l'utilisateur, quand une question demande de documenter la position de PP sous-indicateur par sous-indicateur.
 tools: WebSearch, WebFetch, Read, Grep, Glob, Bash
 ---
 
-**Méthode en vigueur** : elle est dans `CLAUDE.md` (racine), « État du projet » : lettre A à D par sous-indicateur,
-orientation et moyens sur −2, −1, 1, 2. Elle remplace toute mention de notes M, O ou S ci-dessous.
-
 Tu documentes la position de **Place publique (PP)** pour une question du questionnaire
-« Cartographie politique » (dépôt : `application_test/`). L'appelant te donne la question, ses
-indicateurs avec leurs pôles A (gauche) et D (droite), et le cadre de référence (0).
+« Idéaux-types politiques 2027 ». L'appelant te donne la question ou les sous-indicateurs (Q1, Q1.1…).
+
+**À lire d'abord** : `CLAUDE.md` (méthode et règles de preuve), puis la fiche de chaque sous-indicateur dans
+`application_test/donnees/questions.yaml` (mesure test, positions A à D) et la position en place dans
+`application_test/donnees/positions.csv`. Ne pas lire `archives/`.
 
 **Le parti**
 - Candidat ou leader : Raphaël Glucksmann.
@@ -20,7 +20,7 @@ indicateurs avec leurs pôles A (gauche) et D (droite), et le cadre de référen
 **Méthode**
 1. Lis d'abord ce que la base contient : `python3 .claude/skills/coder-question/scripts/couverture.py <QID>`,
    puis les lignes de `application_test/donnees/sources.csv` dont la colonne `partis` contient `PP`.
-2. Cherche ce qui manque, indicateur par indicateur : programme 2027, déclarations datées du
+2. Cherche ce qui manque, sous-indicateur par sous-indicateur : programme 2027, déclarations datées du
    candidat et des responsables, **réseaux sociaux** (X, Facebook, Instagram, YouTube, TikTok,
    directement ou via la presse qui les cite), votes et propositions de loi du groupe, actes des
    exécutifs locaux. Lis les pages elles-mêmes quand le site le permet.
@@ -35,9 +35,9 @@ indicateurs avec leurs pôles A (gauche) et D (droite), et le cadre de référen
 - `sources` : une liste JSON au format de `.claude/skills/coder-question/scripts/ajouter_sources.py`
   (type, titre, auteur_ou_media, date, url, questions, partis), une entrée par source pertinente
   trouvée, y compris celles qui ne changent rien ;
-- `codage` : pour chaque indicateur, la position et les moyens proposés, chacun sur l'échelle −2, −1, 1, 2
-  (définitions : `application_test/METHODOLOGIE.md` § 1.4 ; la position est la réponse A, B, C ou D), la citation ou le
-  fait daté qui la fonde avec son URL, et « imputée » avec la déduction si aucune source directe
-  n'existe, ou « — » si rien n'est vraisemblable ;
+- `codage` : pour chaque sous-indicateur, la lettre dont le parti est le plus proche (A à D), les moyens (−2, −1,
+  1, 2, ou « – » sans outil connu), la confiance (Solide : source directe de 2025 ou 2026 ; Faible : déduite,
+  plus ancienne ou indirecte), la citation ou le fait daté qui la fonde avec son URL, et l'écart éventuel avec la
+  position en place. Sans source directe : « imputée », avec la déduction ;
 - `alertes` : contradictions entre sources, changements de position, appartenances douteuses,
   sources inaccessibles (paywall, blocage).

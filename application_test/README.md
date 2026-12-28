@@ -1,9 +1,8 @@
 # Cartographie politique
 
-Application Streamlit de positionnement politique, conçue d'abord pour le smartphone.
-Le répondant répond à 14 questions (environ 5 minutes) et obtient sa famille politique (ou un
-« Profil hybride »), ses partis les plus proches, sa position sur 5 axes thématiques et ses
-points d'accord et de désaccord avec son parti le plus proche, face à 13 partis.
+Application Streamlit de positionnement politique, conçue d'abord pour le téléphone. Le répondant prend position sur
+67 mesures, regroupées en 17 questions. Il obtient sa famille politique (ou un « Profil hybride »), ses partis les
+plus proches parmi 13, sa position sur 5 axes et ses points d'accord et de désaccord.
 
 ## Lancer l'application
 
@@ -12,46 +11,43 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Organisation du dépôt
+## Organisation
 
 ```
-app.py                      interface Streamlit
-moteur.py                   calculs (distance, axes, familles, profil hybride)
-donnees/
-  questions.yaml            thèmes, 17 questions, 67 sous-indicateurs, réponses et précisions
-  partis.csv                partis, couleurs, ordre
-  positions.csv             note de chaque parti sur chaque sous-indicateur (+ justification, sources)
-  sources.csv               références
-  parametres.yaml           poids, charges croisées, axes, familles, seuils
-  validation/ches2024_france.csv   données CHES 2024 pour la validation externe
+app.py, moteur.py           interface et calculs
+donnees/                    questionnaire, méthode, positions, sources, paramètres : la seule référence
+notice/
+  ideaux-types-2027.odt     méthode et questionnaire, modifiable à la main
+  positions-partis-2027.odt positions des 13 partis, modifiable à la main
+  reference.json            état des données à la dernière génération (ne pas modifier)
 scripts/
-  valider.py                contrôles + rapport de cohérence (à lancer après chaque modification)
-  generer_notice.py         régénère NOTICE_CODAGE.md
-  calibrer_seuils.py        calibre les seuils du profil hybride par simulation
-NOTICE_CODAGE.md            justification sourcée de chaque codage (générée)
+  notices.py                génère les notices, vérifie et reporte les changements faits à la main
+  valider.py                contrôles et rapport de cohérence
+  calibrer_seuils.py        seuils du profil hybride par simulation
+NOTICE_CODAGE.md            positions en version lisible sur GitHub (générée)
 METHODOLOGIE.md             justification des méthodes
-CLAUDE.md                   consignes pour gérer les données avec Claude
+CLAUDE.md                   consignes pour Claude
 ```
 
-## Gérer les données
+## Modifier une notice à la main
 
-Toutes les modifications passent par `donnees/` (voir `CLAUDE.md`). Exemples de demandes à
-Claude dans le dépôt :
+1. Ouvrir le fichier .odt dans LibreOffice ou Word, modifier, enregistrer. Garder les numéros (Q1, Q1.1), les lettres,
+   les sigles et les intitulés en gras.
+2. Voir ce qui a changé, sans rien écrire :
 
-- « Passe Les Républicains en C sur la question 8, source : … »
-- « Reformule la modalité B de Q5 pour qu'elle tienne sur deux lignes. »
-- « Baisse le poids du thème International à 0,5 et montre-moi l'effet sur les familles. »
-- « Liste les codages en confiance faible et cherche des sources pour les vérifier. »
+```bash
+python scripts/notices.py verifier
+```
 
-Après chaque modification : `python scripts/valider.py` puis `python scripts/generer_notice.py`.
+3. Reporter les changements dans l'application et régénérer les notices :
 
-## Fichiers obsolètes
+```bash
+python scripts/notices.py verifier --appliquer
+```
 
-Les anciens fichiers `matrice_distances.csv`, `scores_normalises_axes.csv`,
-`classes_partis.csv` et `positions_partis.csv` ne sont plus utilisés : distances, axes et
-familles sont recalculés à partir de `donnees/`. Ils peuvent être supprimés du dépôt.
+Ou renvoyer le fichier à Claude, qui fait la vérification et montre la liste des changements avant de les reporter.
 
 ## Licence des données externes
 
-`donnees/validation/ches2024_france.csv` est extrait du Chapel Hill Expert Survey 2024
-(Rovny et al., chesdata.eu), à citer en cas de réutilisation.
+`donnees/validation/ches2024_france.csv` est extrait du Chapel Hill Expert Survey 2024 (Rovny et al., chesdata.eu), à
+citer en cas de réutilisation.

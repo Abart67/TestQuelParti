@@ -1,43 +1,63 @@
-# Instructions globales (tout le dépôt, toutes les sessions)
+# Instructions globales (tout le dépôt, toutes les conversations)
 
-Ces règles valent pour tout travail dans ce dépôt, quelle que soit la question ou le fichier
-traité. Les consignes propres à l'application sont dans `application_test/CLAUDE.md`.
-`application_test/donnees/sources.csv` tient lieu de mémoire entre les sessions : il est
-consulté avant toute recherche.
+Lues par chaque conversation et par chaque fil du projet. Les consignes propres aux fichiers de
+l'application sont dans `application_test/CLAUDE.md` : **les lire avant de toucher à `application_test/`**.
+`application_test/donnees/sources.csv` tient lieu de mémoire : il est consulté avant toute recherche.
+**Ne jamais se référer à `archives/`** (méthodes et questionnaires dépassés).
 
 ## État du projet (à lire en premier, 28 décembre 2026)
 
-- **Un seul questionnaire fait foi** : « Idéaux-types politiques 2027 », validé par l'utilisateur
-  (17 questions, 67 sous-indicateurs). **Le répondant prend une position par sous-indicateur**, parmi
-  quatre (A à D) : les positions idéal-typiques sont les réponses, les « précisions » les expliquent.
-  Il est dans `application_test/donnees/questions.yaml` ; les notes des 13 partis, sous-indicateur par
-  sous-indicateur, sont dans `donnees/positions.csv` (lettre, orientation, moyens, confiance). Ne reformuler ni les questions ni les réponses. L'ancien questionnaire est
-  supprimé ; `donnees_alt/`, `scripts_alt/` et `notice/` sont des travaux antérieurs, sans autorité.
-- **Calcul** : par sous-indicateur, note = 0,75 × orientation + 0,25 × moyens, avec A = −2, B = −1,
-  C = 1, D = 2. L'orientation seule donne la lettre. L'application compare le répondant et les partis sur les
-  67 sous-indicateurs ; chaque question pèse autant dans son thème. Résumé par question, hors
-  application : lettre d'après la moyenne des orientations : A jusqu'à −1,5 ; B jusqu'à 0 ; C
-  jusqu'à 1,5 ; D à partir de 1,5 ; une moyenne nulle s'écrit B/C. L'ancien calcul M, O, S ne
-  s'applique plus.
-- **Moyens** : ±2 pour un outil de rupture (interdire, supprimer, nationaliser, changer la
-  Constitution, seuil très élevé) ; ±1 pour un outil mesuré (seuil, incitation, vote, règle maintenue).
-- **Confiance d'un sous-indicateur** : « Solide » = source directe de 2025 ou 2026 ; « Faible » =
-  déduite, plus ancienne ou indirecte. Par question ou par parti : haute à partir de 70 % de solides,
-  moyenne de 50 à 69 %, faible en dessous.
-- **Affichage** : sur téléphone, chaque écran du questionnaire tient sans défilement ; ni lettre ni
-  ordre A à D visibles.
-- **International** (Q14, Q15, Q17) : de A à D, on va du retrait à l'intégration, pas de la gauche à
-  la droite.
-- **Clause révolutionnaire (28 décembre 2026)** : 18 cases vides de LO alignées sur la plus à gauche des
-  positions de LFI et du PCF (Faible) ; écologie exclue : LO reste non classée sur Q9.1, Q9.2 et Q9.4.
-- **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (Q12, Faible) ; RN en D sur
-  l'éducation à la sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17) ;
-  sur les procureurs (Q13.1, Faible), DLF en D et NE en C.
-- **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12),
-  règles de preuve associées, relèvements de confiance du PCF.
-- **À reprendre** : 41 liens morts, 30 adresses en double.
-- En cas de contradiction avec une règle plus bas (échelle, classification, M et O), cette section
-  prime.
+- **Un seul questionnaire fait foi** : « Idéaux-types politiques 2027 », validé par l'utilisateur (17 questions,
+  67 sous-indicateurs, 13 partis). Le répondant prend **une position par sous-indicateur**, parmi quatre (A à D).
+  Les « précisions » expliquent les réponses. Ne reformuler ni les questions ni les réponses.
+- **Où sont les choses** : questionnaire dans `donnees/questions.yaml`, règles de la méthode dans
+  `donnees/methode.yaml`, positions dans `donnees/positions.csv`, références dans `donnees/sources.csv`
+  (dossier `application_test/`). Tout le reste en découle.
+- **Notices modifiables à la main** (`application_test/notice/`) : `ideaux-types-2027.odt` (méthode et
+  questionnaire) et `positions-partis-2027.odt` (positions). Quand l'utilisateur les a modifiées ou en renvoie une :
+  `python scripts/notices.py verifier [fichier]`, lui montrer les changements, puis `--appliquer` après son accord.
+- **Calcul** : par sous-indicateur, note = 0,75 × orientation + 0,25 × moyens, avec A = −2, B = −1, C = 1, D = 2.
+  L'orientation seule donne la lettre. L'application compare le répondant et les partis sur les 67
+  sous-indicateurs ; chaque question pèse autant dans son thème. Résumé par question (notices seulement) : lettre
+  d'après la moyenne des orientations : A jusqu'à −1,5 ; B jusqu'à 0 ; C jusqu'à 1,5 ; D à partir de 1,5 ; une
+  moyenne nulle s'écrit B/C.
+- **Frontière entre B et C** : B défend l'existant ou le change dans un sens progressiste ; C le conserve ou le
+  change dans un sens conservateur. Pas de case neutre.
+- **Moyens** : ±2 pour un outil de rupture (interdire, supprimer, nationaliser, changer la Constitution, seuil très
+  élevé) ; ±1 pour un outil mesuré (seuil, incitation, vote, règle maintenue) ; vide sans outil connu.
+- **Confiance d'un sous-indicateur** : « Solide » = source directe de 2025 ou 2026 ; « Faible » = déduite, plus
+  ancienne ou indirecte. Par question ou par parti : bonne à partir de 70 % de solides, moyenne de 50 à 69 %,
+  faible en dessous.
+- **Affichage** : sur téléphone, chaque écran du questionnaire tient sans défilement ; ni lettre ni ordre A à D
+  visibles.
+- **International** (Q14, Q15, Q17) : de A à D, on va du retrait à l'intégration, pas de la gauche à la droite.
+- **Clause « position révolutionnaire »** (28 décembre 2026) : les cases de LO restées vides sont alignées sur la
+  plus proche de A entre LFI et le PCF (Faible) ; écologie exclue : LO reste non classée sur Q9.1, Q9.2 et Q9.4.
+- **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (Q12.1, Faible), en D sur l'éducation à la
+  sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17.2) ; sur les procureurs (Q13.1, Faible),
+  DLF en D et NE en C ; LO en B sur Q15.
+- **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
+  associées, relèvements de confiance du PCF.
+- **À reprendre** : 41 liens morts, 30 adresses en double ; 22 positions notées « Solide » dont les sources liées
+  sont toutes antérieures à 2025 (Q6.1 REC, Q6.4 RN, Q7.2 ECO, Q7.3 LFI et ECO, Q7.4 ECO, PP et REC, Q11.2 REC,
+  Q11.4 DLF, Q11.5 RN et REC, Q12.1 REC, Q13.1 LR, Q13.2 RN, Q14.1 HOR, DLF et RN, Q14.2 DLF, Q15.1 REC,
+  Q15.2 RN, Q16.2 RN) : trouver la source récente ou passer en « Faible ».
+- En cas de contradiction avec une règle plus bas, cette section prime.
+
+## Travailler en projet (plusieurs fils)
+
+- **Chaque fil part de `main`** et travaille sur sa propre branche. Rien n'arrive dans les autres fils tant que ce
+  n'est pas fusionné dans `main` : le dire à l'utilisateur en fin de travail. Fusionner ou pousser sur `main`
+  seulement avec son accord.
+- **Un seul fil à la fois écrit dans `donnees/`** (numéros de sources, positions). Les autres cherchent, vérifient et
+  proposent. Avant d'écrire puis avant de pousser : `git fetch origin main` et `git merge origin/main`.
+- **En cas de conflit** : `sources.csv`, garder les deux ajouts et renuméroter les siens, y compris dans
+  `positions.csv` ; notices et `reference.json`, prendre la version de `main` puis relancer
+  `python scripts/notices.py generer`.
+- **Fini veut dire** : `python scripts/valider.py` sans erreur bloquante, notices régénérées, commit poussé.
+- **Garder une décision** : toute règle ou tout arbitrage de l'utilisateur est inscrit ici, dans « État du projet »,
+  dans le même tour. Les autres fils ne voient pas la conversation.
+- **Dépôt public** : ne pas y mettre d'extraits de presse, de livrets ou de fichiers personnels sans accord.
 
 ## Règles permanentes
 
@@ -71,10 +91,8 @@ consulté avant toute recherche.
   la position manque ;
   un programme publié prime sur une déclaration contraire. Quand rien n'est publié, une note
   peut être imputée par déduction logique ou par corrélation vraisemblable avec les autres
-  positions sourcées du parti. Elle est justifiée par écrit, marquée « imputée », et la
-  confiance du parti sur la question est au plus « moyenne » (« faible » si plus de la moitié
-  des indicateurs sont imputés). Une imputation cède dès qu'une source directe la contredit.
-  Détail dans `application_test/METHODOLOGIE.md` § 1.4.
+  positions sourcées du parti. Elle est justifiée par écrit (« Déduite : … ») et sa confiance est
+  « Faible ». Une imputation cède dès qu'une source directe la contredit.
 
 - **Toujours une position** : chaque parti reçoit une modalité, par ordre de priorité : programme
   sourcé, puis prises de position publiques, sinon imputation argumentée (vote du groupe
@@ -84,34 +102,7 @@ consulté avant toute recherche.
   l'ordre : relancer une recherche dans toute la base (`sources.csv`, tous thèmes, et relire les
   pages inscrites), puis chercher sur le web (programmes, déclarations, votes), enfin, en dernier
   recours, imputer une position probable, argumentée et marquée « imputée ».
-- **Pas de singleton** : aucune modalité ne garde un seul parti ; chercher le médoïde, comparer
-  des algorithmes de classification et soumettre les alternatives à l'utilisateur
-  (`application_test/METHODOLOGIE.md` § 1.4).
-- **Clause « position révolutionnaire »** : pour chaque question, proposer un indicateur binaire
-  R (1 pour LO quand ses sources subordonnent la mesure au renversement du capitalisme, 0 pour les
-  autres partis). Le score de LO est alors porté au maximum de gauche des autres partis, sans le
-  dépasser, et LO est classée la plus à gauche à égalité. Application sur décision de
-  l'utilisateur, question par question (`application_test/METHODOLOGIE.md` § 1.4).
-  Version 3 : décidée pour tout l'axe économique (Q1 à Q4), l'immigration (Q5), les écarts de salaire
-  entre femmes et hommes (Q7) et les médias (Q8).
-- **Classification à chaque classement** : pour chaque question, proposer en plus des seuils les
-  découpages de Jenks sur S, de la classification hiérarchique et des k-médoïdes, avec un test de
-  sensibilité aux poids ; l'utilisateur choisit.
-- **Reclasser quand une position bouge** : pour chaque sous-thème, dès que le code d'un parti change
-  (nouvelle source, imputation levée, arbitrage), refaire la classification selon les règles
-  (4 classes au plus, pas de singleton, variance intra-classe minimale, comparaison avec les
-  k-médoïdes et la classification hiérarchique, stabilité), puis afficher le classement des
-  13 partis à côté de l'actuel (`positions.csv`), en signalant les partis qui changent de classe et
-  les cas fragiles. Version 3 : `application_test/scripts_alt/classer_sous_themes.py`. Ce
-  classement est descriptif : il ne modifie pas `positions.csv` sans accord.
-- **Échelle de notation −2, −1, 1, 2 (version alternative)** : c'est celle des quatre réponses montrées
-  au répondant (A = −2, B = −1, C = 1, D = 2). −2 : rupture à gauche avec le cadre actuel, ou position
-  la plus à gauche ; −1 : statu quo progressiste, ou changement modéré s'il existe une position plus à
-  gauche ; 1 : statu quo conservateur, ou changement modéré s'il existe une position plus à droite ;
-  2 : rupture à droite, ou position la plus à droite. Pas de 0. Les **moyens** (l'outil proposé) sont
-  notés sur la même échelle, sans changer la réponse attribuée. L'ancienne notation M (0 à 3) / O (−3 à
-  +3) ne sert plus qu'à l'application actuelle (`application_test/METHODOLOGIE.md` § 1.4).
-- **Coder le maintien d'une règle (version 3)** : une mesure n'est ni progressiste ni conservatrice en
+- **Coder le maintien d'une règle** : une mesure n'est ni progressiste ni conservatrice en
   soi ; le signe dépend de ce à quoi le parti s'oppose. Le texte de la mesure prime (maintien écrit en A
   ou en B). Sinon, et pour choisir ce côté à la rédaction, s'arrêter à la première question qui
   tranche : (1) qui veut changer la règle aujourd'hui : seulement le camp B, maintien côté A (−) ;
@@ -124,8 +115,7 @@ consulté avant toute recherche.
   ou « conservateur ».
 - **Ordre des preuves pour imputer** : programme publié, déclaration datée du candidat, déclaration
   d'un responsable, votes des élus (Assemblée, Sénat, Parlement européen via HowTheyVote.eu),
-  déduction, corrélation ; une source hors consensus ne fonde jamais seule une note
-  (`application_test/METHODOLOGIE.md` § 1.4).
+  déduction, corrélation ; une source hors consensus ne fonde jamais seule une note.
 - **Règle stricte pour changer une lettre** : ne proposer un changement de lettre que si une source de
   2025 ou 2026 correspond clairement au texte d'une autre modalité. Les autres cas (mesure à cheval sur
   deux modalités, preuve plus ancienne, vote seul) sont seulement signalés et la lettre en place est
@@ -133,7 +123,7 @@ consulté avant toute recherche.
 - **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
   questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
 - **Choix du modèle** : avant chaque étape ou tâche, proposer le modèle et l'effort adaptés, avec
-  la commande à taper (`/model`) : Opus, effort élevé, pour la conception, le codage M/O,
+  la commande à taper (`/model`) : Opus, effort élevé, pour la conception, le codage,
   l'arbitrage des sources et les simulations ; Sonnet, effort moyen, pour l'extraction mécanique,
   l'inscription de sources, la mise en forme et l'écriture de fichiers selon un gabarit validé ;
   Haiku, effort faible, pour les vérifications simples et les relectures de format.
@@ -175,14 +165,13 @@ consulté avant toute recherche.
    texte long coupé) ; légende d'une publication Instagram avec son lien ; canaux Telegram publics, avec
    recherche par mot (`https://t.me/s/<canal>?q=<mot>`). Les profils X et Instagram et le contenu des
    vidéos YouTube ne se lisent pas de façon fiable : demander le lien, la capture ou la transcription.
-5. **Synthèse** : suivre le gabarit de `application_test/METHODOLOGIE.md` § 1.4 (cadre, tableau,
-   écarts, points à trancher).
+5. **Synthèse** : tableau parti, position en place, position proposée, moyens, confiance, fait daté avec
+   son lien ; puis les écarts et les points à trancher.
 6. **Sous-agents** (recherches parallèles par parti) : seulement après accord explicite de
    l'utilisateur, demandé à chaque fois. Les 13 agents `.claude/agents/sources-<sigle>.md`
    cherchent et proposent sans modifier de fichier ; Claude inscrit leurs sources et arbitre.
 
-Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec quatre
-scripts : `couverture.py` (sources par parti pour une question), `chercher_base.py` (recherche de mots
-dans le texte complet des sources d'un parti), `calcul.py` (M̄, Ō, S,
-modalités de niveau 1 et 2, cas limites, plafond de confiance) et `ajouter_sources.py`
-(ajout sans doublon dans `sources.csv`).
+Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec cinq scripts :
+`couverture.py` (sources par parti pour une question), `chercher_bm25.py` (recherche par pertinence),
+`chercher_base.py` (mots dans le texte complet des sources d'un parti), `lire.py` (ouvrir une source) et
+`ajouter_sources.py` (ajout sans doublon dans `sources.csv`).

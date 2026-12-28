@@ -14,7 +14,7 @@ Q17 libre-échange. Sigles : LO LFI PCF ECO PP LFH REN HOR LR NE DLF RN REC.
 
 **Version de référence du questionnaire** : `application_test/donnees/questions.yaml` (questions et réponses)
 et `application_test/donnees/positions.csv` (notes par sous-indicateur, motifs et sources). Elle prime sur
-toute autre version, sauf indication contraire de l'utilisateur. L'ancien questionnaire de l'application a été
+toute autre version, sauf indication contraire de l'utilisateur. Ne pas lire `archives/` : l'ancien questionnaire a été
 supprimé : ne pas s'y référer.
 
 **Ordre de recherche (obligatoire)**

@@ -2,6 +2,8 @@
 # Textes repris sans reformulation du questionnaire validé « Idéaux-types politiques 2027 » (28/12/2026).
 # Le répondant prend UNE position (A à D) par sous-indicateur ; la question ne sert qu'à les regrouper.
 #   precisions = partie « Détail » (idéal-type de chaque réponse, commun aux sous-indicateurs de la question) ;
+#   syntheses = résumé de chaque réponse à l'échelle de la question (notice seulement) ;
+#   appui = mesure d'appui, a_noter = réserve de codage (notice seulement, facultatifs) ;
 #   enjeu = déterminant commun de la question ; mesure = mesure test ; A à D = positions idéal-typiques.
 # Les identifiants (Q1.1, Q1.2…) sont ceux de positions.csv : ne pas les renuméroter.
 # Valeurs de A, B, C, D : parametres.yaml, echelle_reponses. Après modification : python scripts/valider.py
@@ -23,6 +25,11 @@ questions:
     theme: eco
     titre: "Fiscalité"
     enjeu: "Qui porte l'effort : le capital et les plus aisés, ou personne de plus grâce à la baisse de la dépense ?"
+    syntheses:
+      A: "Imposer fortement les grandes fortunes, les héritages et les profits, et rendre l'impôt sur le revenu bien plus progressif."
+      B: "Relever l'impôt des très hauts patrimoines et des multinationales, sans alourdir celui des autres ménages ni des PME."
+      C: "N'augmenter aucun impôt, garder les règles actuelles sur le capital et baisser de façon ciblée les prélèvements sur le travail et la production."
+      D: "Supprimer l'impôt sur la fortune, réduire massivement celui des entreprises et aller vers un impôt plus proportionnel."
     precisions:
       A:
         titre: "Taxer le capital pour redistribuer"
@@ -40,6 +47,8 @@ questions:
       - id: Q1.1
         nom: "Fortune"
         mesure: "Impôt annuel sur les grandes fortunes (ISF, impôt plancher de 2 %)."
+        appui: "Imposition des gros héritages, qui confirme le clivage au moment de la transmission."
+        a_noter: "DLF a retiré de son site, en décembre 2026, son impôt sur les très grandes fortunes (P78) : à surveiller."
         positions:
           A: "Créer un impôt plancher ou un ISF renforcé, biens professionnels compris, et taxer très fortement les très gros héritages."
           B: "Demander une contribution supplémentaire aux très hauts patrimoines et aux grosses successions, en ménageant l'outil de travail."
@@ -48,6 +57,7 @@ questions:
       - id: Q1.2
         nom: "Entreprises"
         mesure: "Niveau des impôts de production et de l'impôt sur les sociétés."
+        appui: "Existence d'une compensation (baisse des aides, taxe nouvelle), qui sépare l'allègement ciblé de l'allègement général."
         positions:
           A: "Augmenter l'impôt des grandes entreprises (barème progressif, surtaxe sur les profits) et conditionner les aides."
           B: "Stabiliser l'impôt des entreprises et ne taxer davantage que les superprofits ou les multinationales."
@@ -56,6 +66,7 @@ questions:
       - id: Q1.3
         nom: "Impôt sur le revenu"
         mesure: "Progressivité du barème."
+        appui: "Taxation des revenus du capital (prélèvement forfaitaire à 31,4 %), qui dit si capital et travail sont traités à égalité."
         positions:
           A: "Multiplier les tranches, relever fortement le taux du sommet et taxer le capital comme le travail."
           B: "Garder le barème, taxer davantage les revenus du capital et supprimer des niches pour alléger les salaires."
@@ -65,6 +76,11 @@ questions:
     theme: eco
     titre: "Retraite"
     enjeu: "La retraite est-elle un droit garanti par la solidarité, ou un revenu à équilibrer par le travail et l'épargne ?"
+    syntheses:
+      A: "Partir à 60 ans à taux plein, par répartition seule, avec des cotisations nouvelles sur le capital et aucune pension sous le SMIC."
+      B: "Revenir vers 62 ans, garder la répartition comme seul pilier obligatoire et protéger les pensions contre l'inflation."
+      C: "Travailler jusque vers 64 ans, ajouter une capitalisation d'appoint et modérer la hausse des pensions."
+      D: "Travailler jusqu'à 65 ans ou plus et faire de la capitalisation un pilier central, la répartition devenant un socle."
     precisions:
       A:
         titre: "Étendre le droit au repos"
@@ -82,6 +98,8 @@ questions:
       - id: Q2.1
         nom: "Âge"
         mesure: "Âge légal de départ."
+        appui: "Durée de cotisation exigée, qui révèle les relèvements d'âge indirects."
+        a_noter: "LFH et REN suppriment l'âge légal au profit d'une règle de durée ou de points : même effet attendu, d'où la même lettre."
         positions:
           A: "Abaisser l'âge à 60 ans à taux plein, avec 40 annuités au plus."
           B: "Abroger la réforme de 2023 et revenir autour de 62 ans, plus tôt pour les carrières longues ou pénibles."
@@ -90,6 +108,7 @@ questions:
       - id: Q2.2
         nom: "Financement"
         mesure: "Place de la capitalisation dans la retraite obligatoire."
+        appui: "Prélèvement mobilisé en premier (capital, retraités aisés, épargne des actifs)."
         positions:
           A: "Refuser toute capitalisation et augmenter les cotisations, y compris sur les revenus financiers."
           B: "Garder la répartition seule et demander un effort aux plus aisés."
@@ -98,6 +117,8 @@ questions:
       - id: Q2.3
         nom: "Calcul des pensions"
         mesure: "Indexation des pensions sur l'inflation."
+        appui: "Pension minimale garantie, qui dit où s'arrête la solidarité."
+        a_noter: "Indicateur transversal : LR et RN défendent ici l'indexation, contre le bloc central."
         positions:
           A: "Garantir toute carrière complète au niveau du SMIC, supprimer la décote et revaloriser toutes les pensions."
           B: "Indexer toutes les pensions sur l'inflation et relever les plus petites."
@@ -107,6 +128,11 @@ questions:
     theme: eco
     titre: "Intervention de l'État"
     enjeu: "Qui possède et gère les biens essentiels : la collectivité ou le marché ?"
+    syntheses:
+      A: "Nationaliser les secteurs clés et les grandes banques, rétablir les monopoles publics et gérer les services en régie."
+      B: "Garder ou reprendre les monopoles naturels, orienter l'épargne par des fonds publics et protéger le service public."
+      C: "Laisser le marché opérer sous contrôle, ouvrir à la concurrence et réduire le nombre d'agences et de postes."
+      D: "Limiter l'État au régalien, déléguer ou privatiser tout ce qui peut l'être et mettre les services en concurrence."
     precisions:
       A:
         titre: "Mettre en commun"
@@ -124,6 +150,7 @@ questions:
       - id: Q3.1
         nom: "Transports"
         mesure: "Statut des autoroutes."
+        appui: "Statut du rail (monopole ou concurrence), qui confirme si le public est un principe ou une exception."
         positions:
           A: "Nationaliser sans attendre les autoroutes et rétablir le monopole public ferroviaire."
           B: "Reprendre les autoroutes en gestion publique, au plus tard à la fin des concessions, et investir dans un rail public."
@@ -132,6 +159,8 @@ questions:
       - id: Q3.2
         nom: "Banques et épargne"
         mesure: "Contrôle public du crédit."
+        appui: "Outil pour orienter l'épargne des ménages (obligation, fonds public, incitation)."
+        a_noter: "D est posée par symétrie : aucune mesure bancaire explicite trouvée chez NE ni REC."
         positions:
           A: "Nationaliser les grandes banques ou créer un pôle public bancaire qui dirige le crédit."
           B: "Laisser les banques privées, mais orienter l'épargne par un fonds public ou des obligations de réinvestissement."
@@ -140,6 +169,7 @@ questions:
       - id: Q3.3
         nom: "Entreprises publiques"
         mesure: "Nationaliser une entreprise stratégique en difficulté (votes sur ArcelorMittal, 2025 et 2026)."
+        appui: "Avenir des participations de l'État (garder, limiter, céder)."
         positions:
           A: "Nationaliser les entreprises des secteurs clés, avec un pouvoir des salariés."
           B: "Garder les monopoles naturels publics et prendre des participations ciblées, sans nationaliser largement."
@@ -148,6 +178,7 @@ questions:
       - id: Q3.4
         nom: "Gestion des services"
         mesure: "Régie publique ou délégation au privé."
+        appui: "Évolution du nombre d'agents, qui mesure l'ambition réelle."
         positions:
           A: "Gérer les services en régie, sans but lucratif, et embaucher massivement."
           B: "Garder la gestion publique des services essentiels et limiter l'externalisation."
@@ -157,6 +188,11 @@ questions:
     theme: eco
     titre: "Travail"
     enjeu: "Le salarié est-il d'abord protégé par la loi, ou l'emploi d'abord libéré par le contrat ?"
+    syntheses:
+      A: "Travailler 32 heures, empêcher les licenciements des entreprises rentables, remettre la loi au-dessus des accords et indemniser tous les chômeurs."
+      B: "Garder les 35 heures et le CDI comme normes, donner priorité à la branche et maintenir la durée d'indemnisation."
+      C: "Garder le cadre légal mais laisser l'entreprise l'adapter, et resserrer les conditions d'indemnisation."
+      D: "Mettre fin à la durée légale unique, réduire le Code du travail à quelques principes et limiter le chômage à un an."
     precisions:
       A:
         titre: "Partager et sécuriser le travail"
@@ -174,6 +210,7 @@ questions:
       - id: Q4.1
         nom: "Temps de travail"
         mesure: "Durée légale hebdomadaire."
+        appui: "Régime des heures supplémentaires, qui montre comment on contourne ou renforce la norme."
         positions:
           A: "Passer à 32 heures sans perte de salaire."
           B: "Maintenir les 35 heures comme norme légale effective."
@@ -182,6 +219,7 @@ questions:
       - id: Q4.2
         nom: "Contrats et licenciement"
         mesure: "Règles du licenciement économique."
+        appui: "Forme du contrat de référence (CDI, contrat unique)."
         positions:
           A: "Interdire les licenciements des entreprises rentables et faire du CDI la seule norme."
           B: "Garder les protections du CDI et refuser toute simplification du licenciement."
@@ -190,6 +228,8 @@ questions:
       - id: Q4.3
         nom: "Négociation"
         mesure: "Rang de l'accord d'entreprise face à la branche et à la loi."
+        appui: "Volume du Code du travail (complet, allégé, réduit à des principes)."
+        a_noter: "REN et LR partagent la lettre D : « Constitution du travail » et code en 50 principes suivent la même logique. REC est déduit de son projet de code en cent pages : le parti ne dit rien du rang des accords."
         positions:
           A: "Rétablir le principe de faveur : un accord ne peut qu'améliorer la branche et la loi."
           B: "Donner priorité à l'accord de branche sur l'accord d'entreprise."
@@ -198,6 +238,8 @@ questions:
       - id: Q4.4
         nom: "Assurance chômage"
         mesure: "Durée maximale d'indemnisation."
+        appui: "Conditions d'ouverture et plafonnement, qui confirment le durcissement."
+        a_noter: "Le RN a voté en juin 2026 un chômage plus court après une rupture conventionnelle : à traiter dans la note de moyens."
         positions:
           A: "Abroger les réformes et indemniser tous les privés d'emploi, sans limite courte."
           B: "Annuler les derniers durcissements et garder la durée actuelle (18 mois)."
@@ -207,6 +249,11 @@ questions:
     theme: soc
     titre: "Immigration"
     enjeu: "D'où viennent les droits : de la résidence ou de la nationalité ?"
+    syntheses:
+      A: "Régulariser largement, garantir le droit du sol, donner les mêmes droits à tous les résidents et n'ajouter aucun interdit religieux."
+      B: "Garder des voies légales, régulariser par le travail, maintenir le droit du sol et la laïcité dans leur cadre actuel."
+      C: "Fixer des quotas, durcir l'accès à la nationalité et aux aides, et étendre l'interdiction des signes religieux à certains lieux."
+      D: "Arrêter presque toute immigration, supprimer le droit du sol, réserver les aides aux Français et interdire le voile dans l'espace public."
     precisions:
       A:
         titre: "Des droits liés à la résidence"
@@ -224,6 +271,7 @@ questions:
       - id: Q5.1
         nom: "Entrée et séjour"
         mesure: "Volume de l'immigration légale visé."
+        appui: "Sort des sans-papiers, qui confirme l'ouverture ou la fermeture."
         positions:
           A: "Ouvrir les voies légales, donner un titre long et régulariser largement les sans-papiers."
           B: "Maintenir une immigration encadrée par des objectifs et régulariser par le travail."
@@ -240,6 +288,7 @@ questions:
       - id: Q5.3
         nom: "Égalité des droits"
         mesure: "Délai de résidence exigé pour les prestations sociales."
+        appui: "Droit de vote local des étrangers, qui sépare égalité sociale et égalité politique."
         positions:
           A: "Donner les mêmes prestations sans délai et le droit de vote aux élections locales."
           B: "Maintenir l'égalité sociale mais réserver le droit de vote aux nationaux."
@@ -248,6 +297,7 @@ questions:
       - id: Q5.4
         nom: "Intégration et laïcité"
         mesure: "Lieux où le port du voile est interdit."
+        a_noter: "L'une des mesures les plus nettes du questionnaire : les 13 partis sont placés sans déduction."
         positions:
           A: "Limiter la neutralité à l'État et refuser toute nouvelle interdiction pour les usagers."
           B: "Garder le cadre actuel (école, agents publics, visage découvert), sans l'étendre ni le réduire."
@@ -257,6 +307,11 @@ questions:
     theme: soc
     titre: "Culture"
     enjeu: "La culture sert-elle d'abord à émanciper et diversifier, ou à transmettre un héritage national ?"
+    syntheses:
+      A: "Porter la culture à 1 % du PIB, soutenir les récits minoritaires, reconnaître les crimes coloniaux et laisser évoluer la langue."
+      B: "Garantir les budgets, protéger la liberté de création sans la diriger et regarder le passé de façon critique."
+      C: "Donner priorité au patrimoine et aux grandes œuvres, stabiliser le budget et assumer une fierté nationale sans repentance."
+      D: "Réserver l'argent public à l'héritage français, réduire le reste et protéger la langue et les racines par la loi."
     precisions:
       A:
         titre: "Émanciper et décentrer"
@@ -274,6 +329,7 @@ questions:
       - id: Q6.1
         nom: "Héritage et identité"
         mesure: "Reconnaissance officielle du passé colonial."
+        appui: "Définition de la nation inscrite dans le droit ou les programmes (diversité, universalisme, racines)."
         positions:
           A: "Reconnaître la colonisation comme un crime, ouvrir des réparations et assumer une nation en mélange."
           B: "Reconnaître les torts, restituer des œuvres et contextualiser, sans logique de réparation."
@@ -282,6 +338,8 @@ questions:
       - id: Q6.2
         nom: "Budget"
         mesure: "Part des moyens publics consacrée à la culture."
+        appui: "Affectation dominante (création ou patrimoine), qui dit ce que l'on finance."
+        a_noter: "1 % du PIB et 1 % du budget de l'État ne se valent pas : le premier est plusieurs fois supérieur (P280)."
         positions:
           A: "Porter le budget culturel à 1 % du PIB."
           B: "Garantir 1 % du budget de l'État ou des crédits protégés de l'inflation, création comprise."
@@ -290,6 +348,7 @@ questions:
       - id: Q6.3
         nom: "Œuvres à thèmes critiques"
         mesure: "Condition mise à la subvention d'une œuvre contestée (féministe, queer, décoloniale)."
+        a_noter: "Pour LR et HOR, la preuve vient de décisions régionales, pas d'un programme."
         positions:
           A: "Soutenir activement ces œuvres, par la parité et des aides dédiées."
           B: "Garantir la liberté de création et sanctionner les entraves, sans orienter les contenus."
@@ -298,6 +357,7 @@ questions:
       - id: Q6.4
         nom: "Langue"
         mesure: "Statut de l'écriture inclusive."
+        appui: "Place des langues régionales, utile à gauche mais moins clivante à droite."
         positions:
           A: "Permettre et encourager l'écriture inclusive, et promouvoir les langues régionales."
           B: "Laisser l'usage libre, sans obligation ni interdiction."
@@ -307,6 +367,11 @@ questions:
     theme: soc
     titre: "Famille et bioéthique"
     enjeu: "L'individu choisit-il seul, ou la loi protège-t-elle une norme commune ?"
+    syntheses:
+      A: "Élargir les droits existants, laisser chacun déclarer son genre, lever les freins à l'IVG et imposer l'égalité par la sanction."
+      B: "Appliquer pleinement les lois votées, simplifier les démarches et renforcer l'accès effectif et la transparence."
+      C: "Ne revenir sur aucun droit voté, mais n'en ouvrir aucun autre et soutenir d'abord les familles."
+      D: "Abroger une partie des lois récentes, interdire les transitions des mineurs et donner priorité à la natalité."
     precisions:
       A:
         titre: "L’autodétermination"
@@ -324,6 +389,8 @@ questions:
       - id: Q7.1
         nom: "Bioéthique"
         mesure: "Avenir de la loi de 2026 sur l'aide à mourir."
+        appui: "PMA pour toutes, qui vérifie que la position vaut aussi pour le début de vie."
+        a_noter: "La GPA est écartée : peu de partis ont une position écrite et le bloc central est divisé (HOR contre, REN ouvert au débat)."
         positions:
           A: "Élargir l'aide à mourir et la PMA au-delà des conditions actuelles."
           B: "Appliquer la loi votée, avec ses garde-fous, et garder la PMA pour toutes."
@@ -332,6 +399,7 @@ questions:
       - id: Q7.2
         nom: "LGBTQI+ et état civil"
         mesure: "Procédure de changement de sexe à l'état civil."
+        appui: "Transition médicale des mineurs, qui départage nettement C et D."
         positions:
           A: "Permettre le changement sur simple déclaration, gratuite, et rembourser les soins de transition."
           B: "Remplacer le juge par une démarche administrative encadrée."
@@ -340,6 +408,8 @@ questions:
       - id: Q7.3
         nom: "Femmes, IVG et violences"
         mesure: "Clause de conscience propre à l'IVG."
+        appui: "Congé pour règles douloureuses, qui mesure la volonté d'ouvrir de nouveaux droits."
+        a_noter: "Aucune source lue ne montre un parti voulant abolir l'IVG : D mesure une réserve, pas une interdiction."
         positions:
           A: "Supprimer la clause propre à l'IVG et créer de nouveaux droits, comme le congé menstruel."
           B: "Garder la clause, garantir un accès réel à l'IVG et donner plus de moyens contre les violences."
@@ -348,6 +418,8 @@ questions:
       - id: Q7.4
         nom: "Égalité et famille"
         mesure: "Obligation de transparence et de sanction sur les écarts de salaire."
+        appui: "But de la politique familiale (égalité, soutien, natalité)."
+        a_noter: "D repose sur une déduction : à confirmer quand Reconquête publiera son programme 2027."
         positions:
           A: "Imposer la parité et l'égalité salariale, sous peine de sanctions et d'exclusion des marchés publics."
           B: "Appliquer la transparence salariale, partager le congé parental et aider les familles modestes ou seules."
@@ -357,6 +429,11 @@ questions:
     theme: soc
     titre: "Médias et information"
     enjeu: "L'information est-elle un bien commun à protéger, ou un marché à libérer ?"
+    syntheses:
+      A: "Financer largement un audiovisuel public indépendant, démanteler les concentrations et réserver les aides à la presse indépendante."
+      B: "Garantir le financement public, abaisser les seuils de concentration et étendre la régulation aux plateformes."
+      C: "Garder un audiovisuel public plus resserré, maintenir les règles actuelles et ne pas étendre la régulation."
+      D: "Privatiser l'audiovisuel public, lever les limites de concentration, couper les aides et supprimer le régulateur."
     precisions:
       A:
         titre: "Un bien commun"
@@ -374,6 +451,7 @@ questions:
       - id: Q8.1
         nom: "Audiovisuel public"
         mesure: "Statut de France Télévisions et de Radio France."
+        appui: "Mode de financement (contribution dédiée, dotation, réduction)."
         positions:
           A: "Le renforcer par une contribution universelle et progressive."
           B: "Le maintenir à son périmètre actuel avec un financement garanti sur plusieurs années."
@@ -382,6 +460,7 @@ questions:
       - id: Q8.2
         nom: "Concentration"
         mesure: "Plafond de détention par un même groupe (vote du 12/02/2026)."
+        appui: "Droit des rédactions d'agréer leur directeur."
         positions:
           A: "Interdire à un groupe de cumuler plusieurs grands médias et donner un droit d'agrément aux rédactions."
           B: "Abaisser les seuils de la loi de 1986 et protéger l'indépendance des rédactions."
@@ -390,6 +469,8 @@ questions:
       - id: Q8.3
         nom: "Aides à la presse"
         mesure: "Montant des aides publiques."
+        appui: "Critère d'attribution (indépendance, pluralisme, aucun)."
+        a_noter: "Indicateur le moins documenté du thème : six placements sur douze sont déduits. DLF est en D parce qu’il supprime les aides directes ; un chèque versé par chaque foyer au média de son choix les remplacerait."
         positions:
           A: "Augmenter les aides et les réserver à la presse indépendante des grands groupes."
           B: "Garder l'enveloppe et la réformer en faveur du pluralisme."
@@ -398,6 +479,7 @@ questions:
       - id: Q8.4
         nom: "Régulation"
         mesure: "Pouvoirs de l'Arcom."
+        appui: "Extension aux plateformes et influenceurs."
         positions:
           A: "Donner à l'Arcom des sanctions plus fortes, jusqu'à la suspension de programmes ou de fréquences."
           B: "Étendre ses missions aux plateformes numériques."
@@ -407,6 +489,11 @@ questions:
     theme: ecol
     titre: "Mix énergétique"
     enjeu: "Vise-t-on la sobriété et le tout-renouvelable, ou l'abondance nucléaire ?"
+    syntheses:
+      A: "Sortir du nucléaire et des fossiles, viser 100 % de renouvelables et réduire la consommation par la règle."
+      B: "Prolonger le nucléaire, accélérer les renouvelables, financer la rénovation et tenir le calendrier de sortie des fossiles."
+      C: "Relancer le nucléaire, garder des renouvelables d'appoint et électrifier les usages plutôt que les réduire."
+      D: "Faire du nucléaire l'essentiel du mix, arrêter l'éolien et refuser toute interdiction sur les usages fossiles."
     precisions:
       A:
         titre: "Sobriété et 100 % renouvelable"
@@ -424,6 +511,8 @@ questions:
       - id: Q9.1
         nom: "Nucléaire"
         mesure: "Construction de nouveaux réacteurs EPR2."
+        appui: "Sort du parc existant (fermer, prolonger, étendre)."
+        a_noter: "LO refuse de trancher tant que l'économie reste capitaliste : hors échelle."
         positions:
           A: "Renoncer aux nouveaux réacteurs et fermer progressivement les centrales."
           B: "Prolonger le parc et ne construire qu'un nombre limité de réacteurs, après évaluation des coûts."
@@ -432,6 +521,7 @@ questions:
       - id: Q9.2
         nom: "Renouvelables"
         mesure: "Soutien public à l'éolien et au solaire."
+        appui: "Objectif chiffré (100 %, doublement, plafond)."
         positions:
           A: "Viser 100 % de renouvelables avec un soutien public massif."
           B: "Accélérer nettement, jusqu'à doubler la production, à côté du nucléaire."
@@ -440,6 +530,7 @@ questions:
       - id: Q9.3
         nom: "Sobriété"
         mesure: "Rénovation des logements : obligation, aide ou retrait."
+        a_noter: "DLF double MaPrimeRénov' : sa place en B contredit son profil D sur le reste de la question."
         positions:
           A: "Planifier la baisse de la consommation par des normes et des rénovations en masse."
           B: "Aider les ménages à consommer moins : rénovation, pompes à chaleur, voiture électrique en location sociale."
@@ -448,6 +539,7 @@ questions:
       - id: Q9.4
         nom: "Énergies fossiles"
         mesure: "Fin de vente des voitures thermiques neuves en 2035."
+        appui: "Calendrier de sortie du pétrole et du gaz."
         positions:
           A: "Programmer la sortie complète par des interdictions et la fin des financements."
           B: "Tenir l'échéance de 2035 et accompagner les ménages."
@@ -457,6 +549,11 @@ questions:
     theme: ecol
     titre: "Rôle de l'État (écologie)"
     enjeu: "L'État doit-il contraindre, accompagner, inciter ou se retirer ?"
+    syntheses:
+      A: "Imposer une planification écologique, durcir les normes, changer les modes de vie par la règle et faire payer les plus riches."
+      B: "Programmer l'investissement public, garder les normes, offrir des alternatives et protéger les ménages modestes."
+      C: "Garder les objectifs climatiques, simplifier les normes et compter sur l'innovation et l'investissement privé."
+      D: "Supprimer agences et normes, refuser les restrictions et faire passer le pouvoir d'achat et la production avant le climat."
     precisions:
       A:
         titre: "Planifier et contraindre"
@@ -474,6 +571,7 @@ questions:
       - id: Q10.1
         nom: "Planification"
         mesure: "Existence d'un plan écologique contraignant."
+        appui: "Sort des agences (Ademe, Office français de la biodiversité)."
         positions:
           A: "Inscrire une règle verte dans la Constitution et imposer un plan aux entreprises."
           B: "Voter une programmation pluriannuelle financée par l'investissement public."
@@ -482,6 +580,8 @@ questions:
       - id: Q10.2
         nom: "Normes"
         mesure: "Pesticides : vote sur la loi Duplomb (08/07/2025) et la loi d'urgence agricole (20/07/2026)."
+        appui: "Sort du principe de précaution."
+        a_noter: "Le principe de précaution n'est explicitement visé que par LR ; pour les autres, D repose sur les votes et les suppressions de normes."
         positions:
           A: "Durcir les normes et interdire rapidement les pesticides dangereux."
           B: "Refuser tout recul et réduire les pesticides par étapes."
@@ -490,6 +590,8 @@ questions:
       - id: Q10.3
         nom: "Modes de vie"
         mesure: "Restrictions de circulation (zones à faibles émissions, vote du 14/04/2026)."
+        appui: "Limites sur l'avion, la vitesse ou la viande."
+        a_noter: "LFI veut suspendre les zones à faibles émissions pour raison sociale : la note de moyens doit le signaler."
         positions:
           A: "Changer les habitudes par la règle : vitesse, avion, alimentation."
           B: "Offrir d'abord des alternatives accessibles, avec quelques taxes ciblées."
@@ -515,6 +617,11 @@ questions:
     theme: reg
     titre: "Prisons et sanctions"
     enjeu: "La peine sert-elle d'abord à réinsérer ou à neutraliser et punir ?"
+    syntheses:
+      A: "Faire de la prison le dernier recours, plafonner le nombre de détenus, aménager les peines et donner priorité à l'éducation des mineurs."
+      B: "Laisser le juge individualiser, exécuter chaque peine dans un lieu adapté et rénover les prisons."
+      C: "Sanctionner dès la première infraction, limiter les aménagements et construire des places."
+      D: "Imposer des peines minimales, supprimer les aménagements, construire massivement et juger les mineurs comme des adultes dès 16 ans."
     precisions:
       A:
         titre: "Réinsérer d’abord"
@@ -532,6 +639,7 @@ questions:
       - id: Q11.1
         nom: "Réponse pénale"
         mesure: "Recours aux courtes peines de prison."
+        appui: "Place des peines alternatives."
         positions:
           A: "Interdire les très courtes peines et faire des alternatives la règle."
           B: "Combiner alternatives et courtes peines dans des lieux adaptés."
@@ -540,6 +648,7 @@ questions:
       - id: Q11.2
         nom: "Sévérité"
         mesure: "Peines planchers."
+        appui: "Perpétuité réelle, qui distingue la fermeté ciblée de la fermeté générale."
         positions:
           A: "Refuser toute peine automatique et réduire l'échelle des peines."
           B: "Garder l'individualisation et l'échelle actuelle."
@@ -548,6 +657,8 @@ questions:
       - id: Q11.3
         nom: "Exécution des peines"
         mesure: "Rôle du juge de l'application des peines."
+        appui: "Aménagements et réductions de peine automatiques."
+        a_noter: "Ordre inattendu : REN et HOR sont ici plus à droite que le RN, qui ne propose pas de supprimer ce juge."
         positions:
           A: "Aménager par principe et libérer sous contrainte quand la prison déborde."
           B: "Garder ce juge et des aménagements décidés au cas par cas."
@@ -556,6 +667,8 @@ questions:
       - id: Q11.4
         nom: "Prison"
         mesure: "Nombre de places à construire."
+        appui: "Régulation du nombre de détenus."
+        a_noter: "DLF : chiffre de 2022 (40 000 places, P872), non repris dans son livret de 2026."
         positions:
           A: "Arrêter de construire et plafonner le nombre de détenus."
           B: "Rénover, garantir des conditions dignes et créer surtout des structures éducatives."
@@ -564,6 +677,7 @@ questions:
       - id: Q11.5
         nom: "Mineurs"
         mesure: "Excuse de minorité."
+        appui: "Âge de la majorité pénale."
         positions:
           A: "Rétablir la primauté de l'éducatif et supprimer la logique d'enfermement des mineurs."
           B: "Garder l'excuse de minorité et renforcer la protection judiciaire de la jeunesse."
@@ -573,6 +687,11 @@ questions:
     theme: reg
     titre: "Sécurité"
     enjeu: "Faut-il d'abord encadrer la force publique ou l'armer davantage ?"
+    syntheses:
+      A: "Dissoudre les unités de choc, interdire les armes mutilantes et la surveillance biométrique, et confier le contrôle à un organe indépendant."
+      B: "Renforcer la présence de terrain, revoir le maintien de l'ordre et interdire la reconnaissance faciale."
+      C: "Donner plus de moyens et de technologies aux forces de l'ordre, dans un cadre légal limité."
+      D: "Employer des moyens d'exception, présumer la légitime défense et autoriser la reconnaissance faciale."
     precisions:
       A:
         titre: "Une police sous contrôle"
@@ -590,6 +709,8 @@ questions:
       - id: Q12.1
         nom: "Doctrine et moyens"
         mesure: "Mission prioritaire de la police (apaiser, être présente, reprendre le terrain)."
+        appui: "Rôle des polices municipales."
+        a_noter: "LO refuse l'institution elle-même : hors échelle, notée A par convention."
         positions:
           A: "Donner priorité à la désescalade et dissoudre les unités d'intervention contestées."
           B: "Recréer une police de proximité nombreuse, appuyée sur la prévention."
@@ -598,6 +719,7 @@ questions:
       - id: Q12.2
         nom: "Force et armement"
         mesure: "Présomption d'usage légitime de l'arme (scrutin n° 7987 du 07/07/2026)."
+        appui: "Armes de maintien de l'ordre (LBD, grenades), qui complète à gauche."
         positions:
           A: "Abroger les règles de tir de 2017 et interdire LBD et grenades."
           B: "Refuser la présomption et retirer les armes mutilantes des manifestations."
@@ -606,6 +728,8 @@ questions:
       - id: Q12.3
         nom: "Surveillance"
         mesure: "Reconnaissance faciale dans l'espace public."
+        appui: "Vidéosurveillance algorithmique, qui sépare A de B et B de C."
+        a_noter: "Indicateur transversal : DLF défend ici les libertés publiques. REC est placé d’après un comparateur et une proposition de Sarah Knafo à Paris."
         positions:
           A: "Interdire la reconnaissance faciale et la vidéosurveillance algorithmique, réduire les caméras."
           B: "Interdire la reconnaissance faciale et encadrer strictement les caméras."
@@ -615,6 +739,11 @@ questions:
     theme: reg
     titre: "Exécutif et justice"
     enjeu: "En cas de conflit, qui a le dernier mot : le juge ou le pouvoir élu ?"
+    syntheses:
+      A: "Couper tout lien entre parquet et ministre, créer une vraie cour constitutionnelle et abroger les lois d'exception."
+      B: "Renforcer l'indépendance et les moyens des juges, respecter les cours européennes et limiter l'exception."
+      C: "Garder les institutions, rendre les juges plus responsables et réviser la Constitution quand elle bloque une réforme."
+      D: "Permettre de passer outre une censure, faire primer la loi nationale, interdire les syndicats de magistrats et élargir l'exception."
     precisions:
       A:
         titre: "Une justice pleinement indépendante"
@@ -632,6 +761,8 @@ questions:
       - id: Q13.1
         nom: "Parquet"
         mesure: "Nomination et statut des procureurs."
+        appui: "Instructions du ministre dans les affaires individuelles."
+        a_noter: "HOR veut rétablir les instructions individuelles du ministre ; LR est déduit du vote de ses sénateurs en 2013, RN du vote de Gilbert Collard et Marion Maréchal-Le Pen contre l’avis conforme en 2016."
         positions:
           A: "Donner aux procureurs le même statut que les juges et rompre tout lien avec le ministre."
           B: "Confier la politique pénale à une autorité indépendante de l'exécutif, ou exiger un avis conforme pour nommer."
@@ -640,6 +771,7 @@ questions:
       - id: Q13.2
         nom: "Juges constitutionnels et européens"
         mesure: "Possibilité de passer outre une censure du Conseil constitutionnel."
+        appui: "Primauté de la loi nationale sur la Convention européenne des droits de l'homme."
         positions:
           A: "Créer une cour constitutionnelle indépendante, dans une nouvelle République."
           B: "Garder ces contrôles, les rendre plus impartiaux et refuser toute dérogation."
@@ -648,6 +780,8 @@ questions:
       - id: Q13.3
         nom: "Statut des juges"
         mesure: "Syndicats de magistrats."
+        appui: "Responsabilité disciplinaire, qui précise l'intention."
+        a_noter: "HOR rejoint ici LR et RN : l'indicateur isole surtout Renaissance."
         positions:
           A: "Étendre les libertés syndicales et ouvrir la magistrature à d'autres profils."
           B: "Conforter le statut, les moyens et l'indépendance du Conseil supérieur de la magistrature."
@@ -656,6 +790,8 @@ questions:
       - id: Q13.4
         nom: "Pouvoirs d'exception"
         mesure: "Régime d'état d'urgence."
+        appui: "Durée et contrôle du juge."
+        a_noter: "L'« état d'urgence sociale » de LFI relève de l'économie : il ne compte pas ici."
         positions:
           A: "Abroger les dispositions d'exception entrées dans le droit commun."
           B: "Limiter l'exception aux crises graves, sous contrôle du juge."
@@ -665,6 +801,11 @@ questions:
     theme: reg
     titre: "Éducation"
     enjeu: "L'école doit-elle d'abord réunir les élèves ou les distinguer ?"
+    syntheses:
+      A: "Supprimer la sélection, garder tous les élèves ensemble, réduire l'argent public du privé et enseigner l'émancipation."
+      B: "Garder le collège unique, aider davantage les élèves fragiles et exiger la mixité du privé."
+      C: "Rétablir examens, groupes de niveau et sanctions graduées, et donner priorité aux savoirs fondamentaux."
+      D: "Imposer l'uniforme, mettre fin au collège unique, laisser choisir l'école et centrer les programmes sur la nation."
     precisions:
       A:
         titre: "Une école commune"
@@ -682,6 +823,8 @@ questions:
       - id: Q16.1
         nom: "Autorité"
         mesure: "Réponse à l’indiscipline (prévenir, sanctionner, exclure)."
+        appui: "Uniforme (refusé, facultatif, obligatoire)."
+        a_noter: "LR est en D pour ses internats disciplinaires ; RN, DLF et REC, pour l'uniforme obligatoire. Aujourd’hui, un établissement peut déjà adopter une tenue commune dans son règlement intérieur."
         positions:
           A: "Prévenir d’abord : plus d'adultes dans l’école, le dialogue avant la sanction, pas d’uniforme."
           B: "Garder les règles actuelles, où chaque établissement décide des sanctions et de la tenue, et mieux soutenir les enseignants."
@@ -690,6 +833,8 @@ questions:
       - id: Q16.2
         nom: "Sélection"
         mesure: "Maintien du collège unique."
+        appui: "Accès au lycée et au supérieur (brevet, Parcoursup)."
+        a_noter: "Parcoursup seul ne discrimine pas : LFI, NE et RN veulent tous le supprimer, pour des raisons opposées."
         positions:
           A: "Supprimer toute sélection, du collège à l'université."
           B: "Garder le collège unique et corriger Parcoursup."
@@ -698,6 +843,8 @@ questions:
       - id: Q16.3
         nom: "Mixité et privé"
         mesure: "Financement public de l'école privée sous contrat."
+        appui: "Carte scolaire, qui confirme la priorité à la mixité ou au choix."
+        a_noter: "La place du RN vient d’un comparateur, sans citation ; celle de REC, de déclarations de 2022 et 2024."
         positions:
           A: "Réduire le financement du privé et renforcer la carte scolaire."
           B: "Maintenir le financement en échange d'obligations de mixité."
@@ -706,6 +853,7 @@ questions:
       - id: Q16.4
         nom: "Contenus"
         mesure: "Éducation à la vie affective et à la sexualité."
+        appui: "Enseignement de l'histoire, qui confirme l'opposition entre esprit critique et récit national."
         positions:
           A: "Appliquer pleinement cette éducation et enseigner l'égalité et l'esprit critique."
           B: "Appliquer le programme de 2025 et élargir la place des arts et de la culture."
@@ -715,6 +863,11 @@ questions:
     theme: int
     titre: "Défense et OTAN"
     enjeu: "Jusqu'où la France s'engage-t-elle dans une défense collective ?"
+    syntheses:
+      A: "Quitter l'OTAN, refuser toute défense européenne, geler le budget militaire et cesser les livraisons d'armes."
+      B: "Sortir du commandement intégré, coopérer entre États sans armée commune et limiter l'aide à l'Ukraine."
+      C: "Rester dans l'OTAN en y organisant les Européens, porter l'effort vers 3 % du PIB et soutenir l'Ukraine dans la durée."
+      D: "S'intégrer pleinement, mutualiser la défense européenne, viser 3,5 % du PIB et accroître l'aide à l'Ukraine."
     precisions:
       A:
         titre: "Le retrait"
@@ -732,6 +885,7 @@ questions:
       - id: Q14.1
         nom: "OTAN"
         mesure: "Degré de participation à l'OTAN."
+        a_noter: "ECO est classé sur son programme (pilier européen de l'OTAN), avant l’accord avec LFI qui prévoit une sortie. LO : hors échelle, placée par la clause « position révolutionnaire »."
         positions:
           A: "Quitter l'Alliance."
           B: "Rester dans l'Alliance mais sortir du commandement intégré."
@@ -740,6 +894,8 @@ questions:
       - id: Q14.2
         nom: "Défense européenne"
         mesure: "Niveau de mise en commun (rien, coopération, industrie, armée ou fonds commun)."
+        appui: "Partage de la dissuasion nucléaire."
+        a_noter: "Le RN a voté en décembre 2025 les incitations à l'industrie de défense (P1309) : il refuse la mise en commun, pas l'argent pour les usines."
         positions:
           A: "Refuser toute défense européenne et toute mise en commun de la dissuasion."
           B: "Coopérer entre États volontaires, sans armée européenne."
@@ -748,6 +904,7 @@ questions:
       - id: Q14.3
         nom: "Budget de l'armée"
         mesure: "Part du PIB visée."
+        a_noter: "ECO, PP et RN sont placés d’après le vote du 1er juillet 2026 sur la loi de programmation militaire, sans objectif chiffré de leur part."
         positions:
           A: "Geler ou baisser le budget militaire."
           B: "Plafonner autour de 2 à 2,5 % et refuser les objectifs de l'OTAN."
@@ -756,6 +913,8 @@ questions:
       - id: Q14.4
         nom: "Ukraine"
         mesure: "Aide militaire."
+        appui: "Perspective d'adhésion à l'Union européenne ou à l'OTAN."
+        a_noter: "La place de REC vient de 2022. LFI est classé sur son programme, avant l’accord avec ECO : priorité au cessez-le-feu et refus des missiles à longue portée, sans rien dire du volume de l’aide."
         positions:
           A: "Cesser l'aide militaire et pousser à une négociation immédiate."
           B: "Réduire l'aide et donner priorité à la diplomatie."
@@ -765,6 +924,11 @@ questions:
     theme: int
     titre: "Union européenne"
     enjeu: "Où se trouve le dernier niveau de décision : la nation ou l'Union ?"
+    syntheses:
+      A: "Sortir de l'Union ou s'en affranchir, faire primer la loi nationale, rétablir le veto et ne plus contribuer au budget."
+      B: "Renégocier pour reprendre des compétences, déroger au droit européen dans certains domaines et réduire la contribution."
+      C: "Garder les traités, avancer à quelques pays et élargir la majorité qualifiée à des domaines choisis."
+      D: "Signer un nouveau traité, généraliser la majorité qualifiée et doter l'Union de ressources propres."
     precisions:
       A:
         titre: "Reprendre sa souveraineté"
@@ -782,6 +946,7 @@ questions:
       - id: Q15.1
         nom: "Traités"
         mesure: "Avenir des traités européens."
+        a_noter: "LFI et RN partagent la lettre mais pas le but (social d'un côté, national de l'autre) : la note de moyens les sépare."
         positions:
           A: "Sortir de l'Union."
           B: "Renégocier pour rendre des compétences aux États, sans sortir."
@@ -790,6 +955,7 @@ questions:
       - id: Q15.2
         nom: "Primauté du droit"
         mesure: "Rang du droit européen face à la loi française."
+        a_noter: "LFI invoque la non-régression sociale et écologique, LR et NE l'immigration."
         positions:
           A: "Faire primer la loi nationale en toute matière."
           B: "Écarter le droit européen dans des domaines définis."
@@ -798,6 +964,7 @@ questions:
       - id: Q15.3
         nom: "Décisions"
         mesure: "Champ du vote à la majorité qualifiée."
+        a_noter: "LFI, d’après son programme, lève le veto sur la fiscalité mais veut s’en servir contre le libre-échange et l’élargissement."
         positions:
           A: "Rendre à chaque État un droit de veto général."
           B: "Garder l'unanimité là où elle existe."
@@ -806,6 +973,8 @@ questions:
       - id: Q15.4
         nom: "Budget"
         mesure: "Contribution de la France au budget européen."
+        appui: "Ressources propres et emprunt commun."
+        a_noter: "LFI est classé sur son programme, avant l’accord avec ECO : contribution réduite et vote contre le cadre 2028-2034."
         positions:
           A: "Supprimer la contribution nette."
           B: "Réduire nettement la contribution."
@@ -815,6 +984,11 @@ questions:
     theme: int
     titre: "Libre-échange"
     enjeu: "Le commerce doit-il être freiné ou facilité ?"
+    syntheses:
+      A: "Suspendre les accords, n'en signer aucun autre et rétablir des droits de douane et des quotas."
+      B: "Renégocier les accords et n'ouvrir le marché qu'aux produits respectant nos normes sociales et écologiques."
+      C: "Garder les accords, décider au cas par cas et défendre les secteurs stratégiques."
+      D: "Ratifier et multiplier les accords, et n'élever de barrières que contre la fraude ou le dumping."
     precisions:
       A:
         titre: "Le protectionnisme"
@@ -832,6 +1006,7 @@ questions:
       - id: Q17.1
         nom: "Accords en vigueur"
         mesure: "Ratification de l'accord avec le Canada (CETA, votes de 2019 et 2024)."
+        a_noter: "LR a voté contre la ratification en 2019 et 2024 mais ne demande ni dénonciation ni renégociation : C par déduction."
         positions:
           A: "Suspendre ou dénoncer les accords appliqués."
           B: "Les renégocier pour y inscrire des normes et des protections."
@@ -840,6 +1015,7 @@ questions:
       - id: Q17.2
         nom: "Nouveaux accords"
         mesure: "Votes européens de 2026 sur les accords avec le Mexique et l'Indonésie."
+        a_noter: "Le Mercosur ne discrimine pas : aucun des 13 partis ne le défend en l'état."
         positions:
           A: "Refuser tout nouvel accord."
           B: "N'accepter que des accords imposant nos normes, sans exception."
@@ -848,6 +1024,7 @@ questions:
       - id: Q17.3
         nom: "Barrières"
         mesure: "Droits de douane et taxe carbone aux frontières."
+        appui: "Préférence européenne ou nationale dans les achats publics."
         positions:
           A: "Instaurer des droits de douane et des quotas nationaux."
           B: "Conditionner l'entrée au respect de nos normes, avec une taxe carbone étendue."
@@ -856,6 +1033,7 @@ questions:
       - id: Q17.4
         nom: "Principe"
         mesure: "Valeur accordée au libre-échange."
+        a_noter: "LO rejette à la fois protectionnisme et libre-échange : hors échelle sur toute la question, placée par la clause « position révolutionnaire »."
         positions:
           A: "Rompre avec le libre-échange."
           B: "Le subordonner à la justice sociale, à l'écologie ou à la production nationale."
