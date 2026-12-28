@@ -40,11 +40,11 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **Positions « Solide » aux sources anciennes** (28 décembre 2026, validé par l'utilisateur) : les 22 cases ont été
   revues. Q7.3 ECO et Q13.1 LR passent en « Faible », lettre inchangée (Q13.1 LR est à cheval entre C et D) ;
   Q12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
+- **Projet en ligne d'un parti** (28 décembre 2026) : ses pages de projet à jour comptent comme position actuelle, même
+  si un livret récent ne reprend pas la mesure.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
-- **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double ;
-  Q11.4 : le « à noter » présente les 40 000 places de DLF comme un chiffre de 2022 absent de son livret, alors que ses
-  pages de projet de décembre 2026 les reprennent (texte à corriger seulement si l'utilisateur le demande).
+- **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
 - En cas de contradiction avec une règle plus bas, cette section prime.
 
 ## Travailler en projet (plusieurs fils)
