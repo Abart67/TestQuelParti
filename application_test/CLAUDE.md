@@ -31,7 +31,8 @@ jamais dans `app.py`.
    contient des modifications à la main non reportées : passer d'abord par « verifier ».
 3. Si les poids, les charges ou beaucoup de positions changent : `python scripts/calibrer_seuils.py`, puis
    proposer les seuils à l'utilisateur et mettre à jour `METHODOLOGIE.md`.
-4. Résumer à l'utilisateur ce qui a changé dans les résultats (familles, axes, alertes).
+4. `python scripts/controle.py` : contrôle final (données, notices, application), à réussir avant de pousser.
+5. Résumer à l'utilisateur ce qui a changé dans les résultats (familles, axes, alertes).
 
 ## Notices modifiées à la main
 

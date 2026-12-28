@@ -22,7 +22,8 @@ notice/
   reference.json            état des données à la dernière génération (ne pas modifier)
 scripts/
   notices.py                génère les notices, vérifie et reporte les changements faits à la main
-  valider.py                contrôles et rapport de cohérence
+  controle.py               contrôle complet avant publication (données, notices, application)
+  valider.py                rapport de cohérence détaillé
   calibrer_seuils.py        seuils du profil hybride par simulation
 NOTICE_CODAGE.md            positions en version lisible sur GitHub (générée)
 METHODOLOGIE.md             justification des méthodes

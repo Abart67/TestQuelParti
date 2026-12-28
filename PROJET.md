@@ -1,14 +1,26 @@
-# Fiche du projet Claude Code
+# Mise en route du projet Claude Code
 
-À recopier dans le projet (claude.ai/code, Projets). Les règles de travail sont dans `CLAUDE.md`, que chaque fil lit
-tout seul : ne pas les recopier ici ni dans la mémoire du projet.
+Tout ce qu'il faut recopier dans le projet (claude.ai/code, Projets). Les règles de travail sont dans `CLAUDE.md`, que
+chaque fil lit tout seul : ne pas les recopier ailleurs.
+
+## 1. Créer le projet
 
 - **Nom** : Cartographie politique 2027
-- **Objectif** : Tenir à jour l'application de positionnement politique : positions sourcées de 13 partis sur
+- **Sujet du projet** : Tenir à jour l'application de positionnement politique : positions sourcées de 13 partis sur
   67 sous-indicateurs, notices et interface.
-- **Contexte** : dépôt `Abart67/TestQuelParti`.
+- **Contexte** : dépôt `Abart67/TestQuelParti` seulement. Pas de fichier à ajouter : les notices sont dans le dépôt.
+- **Project coordinator** : activé.
 
-## Instructions du projet (Paramètres du projet > Général > Instructions)
+## 2. Régler le projet (Paramètres du projet)
+
+| Réglage | Où | Valeur |
+|---|---|---|
+| Modèle du coordinateur | Général | Sonnet |
+| Modèle et effort des fils | Général | Sonnet, effort moyen. Demander Opus, effort élevé, dans le message quand il faut coder ou arbitrer |
+| Environnement | Environnement | `testquelparti` (accès au web ouvert), pas `Default` |
+| Dépôts de chaque fil | Environnement | `Abart67/TestQuelParti` |
+
+## 3. Instructions du projet (Général > Instructions)
 
 ```text
 Ce projet tient à jour l'application « Cartographie politique » (dépôt Abart67/TestQuelParti) : questionnaire « Idéaux-types politiques 2027 », positions de 13 partis, sources, notices .odt et interface.
@@ -16,19 +28,57 @@ Ce projet tient à jour l'application « Cartographie politique » (dépôt Abar
 - Réponds en français, simplement et brièvement.
 - Lis CLAUDE.md, puis application_test/CLAUDE.md, avant de commencer. Ne te réfère jamais au dossier archives/.
 - Pars de main, avec une branche par fil. Ouvre une pull request en brouillon quand un fil change des fichiers. Ne fusionne pas et ne pousse pas sur main sans mon accord.
-- Un seul fil à la fois écrit dans application_test/donnees/. Les autres cherchent, vérifient et proposent.
+- Un seul fil à la fois écrit dans application_test/donnees/. Les autres cherchent, vérifient et proposent. Deux fils au plus en même temps.
+- Propose les fils et attends mon accord avant de les lancer. Réponds aux petites questions sans ouvrir de fil.
 - Ne change aucune position ni aucun texte du questionnaire sans mon accord : montre un tableau avant et après, avec la source datée. J'arbitre.
 - Consulte la base de sources avant le web. Inscris toute source utile dans sources.csv.
-- Quand je renvoie une notice .odt, lance « python scripts/notices.py verifier <fichier> » et montre-moi les changements avant de les reporter.
-- Avant de dire qu'un travail est fini : valider.py sans erreur bloquante, notices régénérées, branche poussée.
+- Quand je renvoie une notice .odt, lance « python scripts/notices.py verifier <fichier> » depuis application_test/ et montre-moi les changements avant de les reporter.
+- Avant de dire qu'un travail est fini : « python scripts/controle.py » réussi, branche poussée, et dis-moi ce qui n'est pas encore sur main.
 - Pas de sous-agent sans mon accord.
 - Inscris chaque décision que je prends dans « État du projet » de CLAUDE.md.
 - S'il te manque un accès, une source ou une information, dis-le et arrête-toi : ne devine pas.
 ```
 
-## Exemples de demandes
+## 4. Premier message (vérifie que tout est bien réglé)
 
-- « Voici la notice des positions que j'ai modifiée : vérifie ce qui a changé. »
-- « Trouve une source de 2025 ou 2026 pour les 22 positions Solides dont les sources sont anciennes. »
-- « Vérifie les positions de Place publique sur Q17 et propose les corrections. »
-- « Remplace les liens morts de la base. »
+```text
+Ouvre un fil de vérification, sans rien modifier : lis CLAUDE.md et application_test/CLAUDE.md, lance « python scripts/controle.py » depuis application_test/, puis dis-moi en dix lignes au plus : le questionnaire en vigueur, le calcul d'une note, la règle pour changer une lettre, le nombre de positions solides, faibles et non classées, et le résultat du contrôle.
+```
+
+Réponse attendue : « Idéaux-types politiques 2027 », 17 questions et 67 sous-indicateurs ; 0,75 × orientation + 0,25 × moyens ;
+source de 2025 ou 2026 correspondant clairement à une autre réponse, et accord de l'utilisateur ; 680 solides, 188 faibles,
+3 non classées (28 décembre 2026) ; « CONTRÔLE RÉUSSI ». Un autre résultat signale un réglage à corriger.
+
+## 5. Premières tâches (une à la fois, dans cet ordre)
+
+**Positions « Solide » mal étayées** (Opus, effort élevé ; écrit dans les données)
+
+```text
+Pour les 22 positions « Solide » dont les sources sont antérieures à 2025 (liste : python scripts/controle.py --rapide), cherche une source directe de 2025 ou 2026, dans la base puis sur le web. Montre un tableau : position, source trouvée et date, proposition (garder Solide ou passer en Faible). N'écris les positions qu'après mon accord.
+```
+
+**Liens morts et doublons** (Sonnet, effort moyen ; écrit dans les données)
+
+```text
+Repère les liens morts et les adresses en double de sources.csv. Propose un remplacement pour chaque lien mort (nouvelle adresse ou archive) et, pour les doublons, le numéro à garder en vérifiant où l'autre est cité. Montre la liste avant d'écrire.
+```
+
+**Cases à revérifier** (Opus, effort élevé ; propose seulement)
+
+```text
+Revérifie les positions sur la primauté du droit européen (Q15.2) qui citent P1109, et la position de Place publique sur les nouveaux accords commerciaux (Q17.2) : vérifie que ses sources parlent bien de Place publique, et pas seulement du Parti socialiste. Propose sans écrire.
+```
+
+**Confiance du PCF et de Reconquête** (Opus, effort élevé ; propose seulement)
+
+```text
+Liste les positions « Faible » du PCF puis de Reconquête, et cherche pour chacune une source directe de 2025 ou 2026. Commence par la base. Propose les relèvements de confiance et les éventuels changements de lettre, sans écrire.
+```
+
+## 6. Au quotidien
+
+- **Modifier une notice à la main** : ouvrir le .odt du dossier `application_test/notice/`, modifier, enregistrer, l'envoyer
+  dans le projet avec « Vérifie ce qui a changé ».
+- **Donner une source** : coller le lien. Le fil l'inscrit et dit si une position est touchée.
+- **Publier** : répondre « fusionne » dans le fil. Avant cela, les autres fils ne voient pas le travail.
+- **Règle durable** : dire « inscris cette décision », pour qu'elle aille dans `CLAUDE.md`.

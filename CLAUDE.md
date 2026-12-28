@@ -38,7 +38,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   DLF en D et NE en C ; LO en B sur Q15.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
-- **À reprendre** : 41 liens morts, 30 adresses en double ; 22 positions notées « Solide » dont les sources liées
+- **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double ;
+  22 positions notées « Solide » dont les sources liées
   sont toutes antérieures à 2025 (Q6.1 REC, Q6.4 RN, Q7.2 ECO, Q7.3 LFI et ECO, Q7.4 ECO, PP et REC, Q11.2 REC,
   Q11.4 DLF, Q11.5 RN et REC, Q12.1 REC, Q13.1 LR, Q13.2 RN, Q14.1 HOR, DLF et RN, Q14.2 DLF, Q15.1 REC,
   Q15.2 RN, Q16.2 RN) : trouver la source récente ou passer en « Faible ».
@@ -54,7 +55,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **En cas de conflit** : `sources.csv`, garder les deux ajouts et renuméroter les siens, y compris dans
   `positions.csv` ; notices et `reference.json`, prendre la version de `main` puis relancer
   `python scripts/notices.py generer`.
-- **Fini veut dire** : `python scripts/valider.py` sans erreur bloquante, notices régénérées, commit poussé.
+- **Fini veut dire** : notices régénérées, `python scripts/controle.py` réussi (données, notices, application ; aussi
+  lancé par GitHub à chaque pull request), commit poussé.
 - **Garder une décision** : toute règle ou tout arbitrage de l'utilisateur est inscrit ici, dans « État du projet »,
   dans le même tour. Les autres fils ne voient pas la conversation.
 - **Dépôt public** : ne pas y mettre d'extraits de presse, de livrets ou de fichiers personnels sans accord.

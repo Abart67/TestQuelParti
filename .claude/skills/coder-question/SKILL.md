@@ -20,6 +20,8 @@ Règles : `CLAUDE.md` à la racine (sources, preuves, confiance, méthode) et `a
    - `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "mots" --parti NE [--question Q13]` ;
    - `python3 .claude/skills/coder-question/scripts/chercher_base.py NE "motif|autre motif"` : texte complet ;
    - `python3 .claude/skills/coder-question/scripts/lire.py P123 "motif"` : ouvrir une source.
+   Les pages sont téléchargées à la première recherche d'un fil : si beaucoup de sources sont dites illisibles,
+   relancer la même commande une fois.
    Dire à l'utilisateur ce que la base donne avant toute recherche web sur la position d'un parti.
 3. **Chercher ce qui manque** : une recherche par parti (programme, déclarations datées, réseaux sociaux,
    votes), en lisant les pages. Inscrire aussitôt chaque source utile :
@@ -32,7 +34,7 @@ Règles : `CLAUDE.md` à la racine (sources, preuves, confiance, méthode) et `a
    lien, sources ; puis les cas limites et les points à trancher. L'utilisateur arbitre.
 6. **Écrire après accord** : `positions.csv` avec le module `csv` (fins de ligne `\r\n`), `orientation` accordée
    à la lettre (A = −2, B = −1, C = 1, D = 2). Puis, depuis `application_test/` :
-   `python scripts/valider.py` et `python scripts/notices.py generer`. Commit et push sur la branche de travail.
+   `python scripts/notices.py generer` puis `python scripts/controle.py`. Commit et push sur la branche de travail.
 
 Sous-agents `sources-<sigle>` (un par parti) : seulement après accord de l'utilisateur, demandé à chaque fois.
 Ils cherchent et proposent sans modifier de fichier.

@@ -1,0 +1,95 @@
+# -*- coding: utf-8 -*-
+"""
+Contrôle complet, à lancer avant de dire qu'un travail est fini (aussi exécuté par GitHub à chaque envoi).
+
+    python scripts/controle.py            # tout (environ 10 s)
+    python scripts/controle.py --rapide   # sans ouvrir l'application
+
+Code de sortie 1 si un point bloque. Les points « à revoir » n'empêchent pas la publication.
+"""
+import csv
+import json
+import re
+import subprocess
+import sys
+from collections import Counter
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(RACINE), str(RACINE / "scripts")]
+import notices  # noqa: E402
+
+bloquants, revoir = [], []
+
+
+def donnees():
+    r = subprocess.run([sys.executable, str(RACINE / "scripts/valider.py"), "--court"], capture_output=True, text=True, encoding="utf-8")
+    if r.returncode:
+        bloquants.append("données invalides :\n" + (r.stdout + r.stderr).strip())
+    sources = notices.lire_csv("sources.csv")
+    bloquants.extend(f"sources.csv : numéro {i} utilisé {n} fois" for i, n in Counter(s["id"] for s in sources).items() if n > 1)
+    urls = Counter(s["url"].strip().rstrip("/") for s in sources if s["url"].strip())
+    if n := sum(1 for v in urls.values() if v > 1):
+        revoir.append(f"{n} adresses inscrites plusieurs fois dans sources.csv")
+    dates = {s["id"]: s["date"][:4] for s in sources}
+    vieux, sans = [], []
+    for r in notices.lire_csv("positions.csv"):
+        ids = re.findall(r"[A-Z]+\d+", r["sources"])
+        if r["confiance"] == "solide" and not any(dates.get(i, "") >= "2025" for i in ids):
+            (vieux if ids else sans).append(f"{r['indicateur']} {r['parti']}")
+    if sans:
+        revoir.append(f"{len(sans)} positions « Solide » sans source liée : {', '.join(sans)}")
+    if vieux:
+        revoir.append(f"{len(vieux)} positions « Solide » dont les sources liées sont antérieures à 2025 : {', '.join(vieux)}")
+
+
+def notices_a_jour():
+    v = notices.empreinte(notices.etat_donnees())
+    if not notices.REFERENCE.exists() or json.loads(notices.REFERENCE.read_text(encoding="utf-8"))["version"] != v:
+        bloquants.append("notices en retard sur les données : python scripts/notices.py generer")
+    for f in (notices.IDEAUX, notices.POSITIONS):
+        if not f.exists():
+            bloquants.append(f"{f.name} absent : python scripts/notices.py generer")
+            continue
+        ch, pb = notices.comparer(f)
+        if ch or pb:
+            bloquants.append(f"{f.name} : {len(ch)} changement(s) à la main non reporté(s), {len(pb)} problème(s) : "
+                             "python scripts/notices.py verifier")
+
+
+def application():
+    import moteur as m
+    from streamlit.testing.v1 import AppTest
+    d = m.charger(RACINE / "donnees")
+    for p in d.sigles:
+        at = AppTest.from_file(str(RACINE / "app.py"), default_timeout=60).run()
+        at.session_state["answers"] = {q: m.LETTRES[int(x)] if (x := d.rangs.loc[p, q]) == x else "B" for q in d.qids}
+        at.session_state["nav"], at.session_state["q_idx"] = "Questionnaire", len(d.qids)
+        at.run()
+        at.button(key="btn_validate").click().run()
+        if at.exception:
+            bloquants.append(f"application : erreur avec les réponses de {p} : {at.exception[0].value}")
+        elif (r := at.session_state["results"]["rattachement"])["parti_proche"] != p:
+            bloquants.append(f"application : les réponses de {p} donnent {r['parti_proche']}")
+    for nav in ("Accueil", "Profil des partis", "Méthodologie"):
+        at.session_state["nav"] = nav
+        if at.run().exception:
+            bloquants.append(f"application : erreur sur la page {nav}")
+
+
+def main():
+    donnees()
+    notices_a_jour()
+    if "--rapide" not in sys.argv and not bloquants:
+        application()
+    if revoir:
+        print(f"À REVOIR ({len(revoir)})", *("  ! " + x for x in revoir), sep="\n", end="\n\n")
+    if bloquants:
+        print(f"BLOQUANT ({len(bloquants)})", *("  ✗ " + x for x in bloquants), sep="\n")
+        return 1
+    print("CONTRÔLE RÉUSSI : données, notices" + ("" if "--rapide" in sys.argv else " et application") + ".")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
