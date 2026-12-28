@@ -259,7 +259,7 @@ Q6.2,NE,C,1,1,solide,"Budget préservé, complété par le privé",P1825
 Q6.2,DLF,C,1,1,solide,Crédits du patrimoine doublés,P327
 Q6.2,RN,D,2,2,solide,Centre national du cinéma supprimé,P1817;P1829
 Q6.2,REC,D,2,2,solide,Dépenses d'intervention réduites,P260
-Q6.3,LO,,,,non classé,Aucune position trouvée sur les conditions de subvention,
+Q6.3,LO,A,-2,-2,faible,"Clause révolutionnaire : alignée sur LFI. Position propre : dénonce une censure et une coupe de subvention (2015, 2016)",P2678;P2679
 Q6.3,LFI,A,-2,-2,solide,Parité imposée,P1841
 Q6.3,PCF,B,-1,-1,solide,Financements pérennes,P532
 Q6.3,ECO,A,-2,-2,solide,"Décolonisation des arts, restitutions",P302
@@ -324,7 +324,7 @@ Q7.3,NE,C,1,1,solide,"Droit défendu, sans extension",P1959
 Q7.3,DLF,D,2,1,faible,Abstention sur la Constitution. Position de 2024,P1963
 Q7.3,RN,C,1,1,faible,Clause défendue. Position de 2020,P1934
 Q7.3,REC,D,2,1,faible,"Droit conservé, sans extension. Position de 2024",P262
-Q7.4,LO,,,,non classé,Juge la loi sans effet et demande une hausse de tous les salaires : hors échelle,
+Q7.4,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : juge la loi sans effet et demande une hausse de tous les salaires : hors échelle,
 Q7.4,LFI,A,-2,-2,solide,"Parité imposée, marchés publics fermés",P1841;P1942;P1937
 Q7.4,PCF,A,-2,-1,faible,Sanctions en l'absence de données. Position de 2021,P1941
 Q7.4,ECO,A,-2,-2,solide,Sanctions financières dissuasives,P1937
@@ -337,7 +337,7 @@ Q7.4,NE,C,1,1,solide,"Quotient familial déplafonné, prime de naissance",P77;P2
 Q7.4,DLF,B,-1,-1,solide,Score d'égalité et label,P2035
 Q7.4,RN,C,1,1,solide,Refus d'aller au-delà des règles européennes,P1937;P1939;P1938
 Q7.4,REC,D,2,1,solide,Universalité des allocations familiales rétablie,P1937
-Q8.1,LO,,,,non classé,Soutient les grévistes mais refuse de financer davantage un média jugé au service du pouvoir : hors échelle,
+Q8.1,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : soutient les grévistes mais refuse de financer davantage un média jugé au service du pouvoir : hors échelle,
 Q8.1,LFI,A,-2,-2,solide,Contribution universelle et progressive,P1981;P2116
 Q8.1,PCF,A,-2,-1,solide,Financement garanti dans la durée,P1981;P2116
 Q8.1,ECO,A,-2,-2,solide,Contribution dédiée,P1975;P2116
@@ -363,7 +363,7 @@ Q8.2,NE,D,2,2,solide,Refus de toute limite,P291
 Q8.2,DLF,B,-1,-1,faible,Marchés publics interdits aux propriétaires de médias. Position de 2022,P573
 Q8.2,RN,D,2,2,solide,Groupes plus gros souhaités,P1964;P1966;P1977
 Q8.2,REC,D,2,2,solide,Suppression de l'Arcom,P2555;P2556
-Q8.3,LO,,,,non classé,Aucune position trouvée,
+Q8.3,LO,A,-2,,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique l'argent public versé aux journaux des milliardaires (2016),P2676
 Q8.3,LFI,A,-2,,faible,Déduite de la ligne générale,P1976
 Q8.3,PCF,A,-2,,faible,Déduite de la ligne générale,
 Q8.3,ECO,A,-2,-1,solide,Refonte et hausse,P1971
@@ -376,7 +376,7 @@ Q8.3,NE,D,2,,faible,Déduite de la ligne générale,P1994
 Q8.3,DLF,D,2,1,solide,"Aides directes supprimées, chèque citoyen à la place",P1314
 Q8.3,RN,D,2,2,solide,Amendements de baisse ou de suppression,P1971;P1976;P1817
 Q8.3,REC,D,2,2,solide,Subventions à la presse supprimées,P2221;P117
-Q8.4,LO,,,,non classé,Aucune mesure trouvée sur les pouvoirs de l'Arcom,
+Q8.4,LO,A,-2,-1,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : aucune mesure trouvée sur les pouvoirs de l'Arcom,P1990
 Q8.4,LFI,A,-2,-1,faible,Sanctions renforcées. Position de 2024,P1988
 Q8.4,PCF,A,-2,-1,faible,Vote pour garder les sanctions renforcées. Position de 2024,P1967
 Q8.4,ECO,A,-2,-2,solide,Suspension temporaire de programmes,P1982;P1967
@@ -532,7 +532,7 @@ Q11.2,NE,C,1,1,solide,Planchers pour les agresseurs de policiers,P846
 Q11.2,DLF,D,2,2,solide,Référendum sur la peine de mort,P870
 Q11.2,RN,D,2,2,solide,Planchers et perpétuité réelle,P778
 Q11.2,REC,D,2,2,solide,"Planchers pour tout crime et délit, cumul des peines",P945
-Q11.3,LO,,,,non classé,"Critique la prison, sans mesure sur les aménagements",
+Q11.3,LO,A,-2,-2,faible,"Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique la prison, sans mesure sur les aménagements",P899
 Q11.3,LFI,A,-2,-2,solide,"Aménagement rétabli pour tous, régulation",P910;P906
 Q11.3,PCF,A,-2,-1,solide,Peines aménagées,P1003
 Q11.3,ECO,A,-2,-2,solide,Libération de plein droit en cas de surpopulation,P987;P988
@@ -610,7 +610,7 @@ Q12.3,NE,C,1,2,solide,Analyse par IA et drones généralisés,P846
 Q12.3,DLF,B,-1,-1,faible,Traçage sans consentement interdit. Position de 2024,P568
 Q12.3,RN,D,2,2,solide,Développement de la reconnaissance faciale,P1800
 Q12.3,REC,C,1,1,faible,500 caméras proposées à Paris. Proposition municipale et comparateur,P265
-Q13.1,LO,,,,non classé,Aucune mesure trouvée sur le lien entre procureurs et ministre,
+Q13.1,LO,A,-2,-1,faible,Clause révolutionnaire : alignée sur LFI. Position propre : juge les procureurs soumis au gouvernement et au patronat (2009),P2675
 Q13.1,LFI,A,-2,-1,solide,"Indépendance, sans procédure détaillée",P1045
 Q13.1,PCF,B,-1,,faible,Déduite de la ligne générale,P1111
 Q13.1,ECO,A,-2,-2,solide,Statut unique des juges et procureurs,P1083;P306;P1045;P1111
@@ -619,11 +619,11 @@ Q13.1,LFH,B,-1,-2,solide,Procureur général de la Nation élu,P1120
 Q13.1,REN,C,1,,faible,Déduite de la ligne générale,
 Q13.1,HOR,D,2,2,solide,Instructions individuelles du ministre rétablies,P920
 Q13.1,LR,D,2,1,solide,Instruction générale de poursuite aux parquets,P1111
-Q13.1,NE,,,,non classé,Aucune mesure trouvée sur le lien entre procureurs et ministre,
-Q13.1,DLF,,,,non classé,Aucune mesure trouvée sur le lien entre procureurs et ministre,
+Q13.1,NE,C,1,1,faible,Déduite : double le nombre de procureurs sans changer leur lien avec le ministre ; veut un pouvoir judiciaire « limité et équilibré » (28 décembre 2026),P77;P2682
+Q13.1,DLF,D,2,1,faible,"Déduite : contestation forte des juges (syndicats remplacés, contrôle de performance des tribunaux, procédure pénale réécrite sous l'autorité du gouvernement), sans mesure propre aux procureurs",P2036;P566
 Q13.1,RN,C,1,,faible,Déduite de la ligne générale ; vote de deux élus en 2016 contre l'avis conforme,
 Q13.1,REC,D,2,2,faible,Retour des instructions du ministre (déduit). Déduite : dénonce la loi de 2013 qui interdit les instructions individuelles (23/06/2026),
-Q13.2,LO,,,,non classé,Aucune mesure trouvée : critique l'ensemble des institutions,
+Q13.2,LO,A,-2,,faible,Clause révolutionnaire : alignée sur LFI. Position propre : critique l'ensemble des institutions, sans mesure trouvée,
 Q13.2,LFI,A,-2,,faible,Déduite de la ligne générale,
 Q13.2,PCF,B,-1,-1,solide,Vote contre la prééminence nationale,P1109
 Q13.2,ECO,A,-2,-2,solide,Cour constitutionnelle,P306;P1109
@@ -636,7 +636,7 @@ Q13.2,NE,D,2,2,solide,Sortie de la Convention en dernier recours,P1072
 Q13.2,DLF,D,2,2,solide,Primauté du droit national,P1234
 Q13.2,RN,D,2,2,solide,Référendum et révision constitutionnelle,P1031
 Q13.2,REC,D,2,2,solide,Vote aux deux tiers ou référendum,P1087;P1034
-Q13.3,LO,,,,non classé,Aucune mesure trouvée,
+Q13.3,LO,A,-2,-1,faible,Clause révolutionnaire : alignée sur LFI. Position propre : critique l'interdiction des syndicats de magistrats (15 décembre 2026),P2674
 Q13.3,LFI,A,-2,-1,faible,Accès élargi à la magistrature. Position de 2024,P1043
 Q13.3,PCF,B,-1,,faible,Déduite de la ligne générale,
 Q13.3,ECO,B,-1,-1,solide,Statut unifié,P1083
@@ -714,7 +714,7 @@ Q16.4,NE,C,1,1,solide,Recentrage sur les fondamentaux,P1129;P1661
 Q16.4,DLF,D,2,2,solide,Programme supprimé,P1129;P2037
 Q16.4,RN,D,2,1,faible,"École recentrée sur les savoirs fondamentaux. D arbitrée par vous ; aucun moyen de suppression au programme actuel, moyens notés C",
 Q16.4,REC,D,2,2,solide,"Programme refusé, propagande interdite (2022)",P262
-Q14.1,LO,,,,non classé,Critique l'OTAN mais juge qu'en sortir ne changerait rien : hors échelle,
+Q14.1,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique l'OTAN mais juge qu'en sortir ne changerait rien : hors échelle,
 Q14.1,LFI,A,-2,-2,solide,"Sortie du commandement intégré, puis de l'Alliance",P1230
 Q14.1,PCF,A,-2,-2,solide,Fin de toute participation,P163;P1003
 Q14.1,ECO,C,1,1,solide,Pilier européen de l'OTAN,P457
@@ -766,7 +766,7 @@ Q14.4,NE,C,1,1,solide,Aide sans envoi de soldats,P1376
 Q14.4,DLF,A,-2,-2,solide,Arrêt de l'aide française,P271;P573
 Q14.4,RN,B,-1,-1,solide,"Aide financière coupée, matériel maintenu",P1310
 Q14.4,REC,A,-2,-2,faible,"Cessez-le-feu immédiat, aucune arme (2022). Position de 2022",P262;P1310
-Q15.1,LO,,,,non classé,Refuse à la fois l'Union actuelle et la sortie : hors échelle,
+Q15.1,LO,B,-1,-1,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle,
 Q15.1,LFI,B,-1,-1,solide,"Droit d'objection, révision par référendum",P1229
 Q15.1,PCF,B,-1,,solide,"Position générale du parti, sans outil précisé",P2060
 Q15.1,ECO,D,2,2,solide,Europe fédérale,P1295
@@ -779,7 +779,7 @@ Q15.1,NE,B,-1,-1,solide,"Nouveau traité, référendum d'arbitrage",P1288
 Q15.1,DLF,A,-2,-2,solide,Référendum de sortie,P2034
 Q15.1,RN,B,-1,-1,solide,"Primauté constitutionnelle, traités modifiés",P1800
 Q15.1,REC,B,-1,-1,solide,Europe des nations,P1655
-Q15.2,LO,,,,non classé,Refuse à la fois l'Union actuelle et la sortie : hors échelle,
+Q15.2,LO,B,-1,-2,faible,Clause révolutionnaire : alignée sur LFI. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle,
 Q15.2,LFI,B,-1,-2,solide,Désobéissance aux règles bloquantes,P1276
 Q15.2,PCF,C,1,1,faible,Vote contre la prééminence nationale. Déduite de la ligne générale,P1109
 Q15.2,ECO,D,2,1,solide,Vote contre la prééminence nationale,P1109
@@ -792,7 +792,7 @@ Q15.2,NE,B,-1,-1,solide,Article 55 révisé pour l'immigration,P1072
 Q15.2,DLF,A,-2,-2,solide,Droit national supérieur,P1234
 Q15.2,RN,A,-2,-1,solide,Droit européen écarté sans dénonciation,P1031
 Q15.2,REC,A,-2,-2,solide,Article 55 modifié,P1034
-Q15.3,LO,,,,non classé,Refuse à la fois l'Union actuelle et la sortie : hors échelle,
+Q15.3,LO,B,-1,-1,faible,Clause révolutionnaire : alignée sur PCF. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle,
 Q15.3,LFI,C,1,1,solide,Fin du veto des paradis fiscaux,P1238;P1239;P1277
 Q15.3,PCF,B,-1,-1,faible,Unanimité gardée en défense et politique étrangère (2023). Position de 2023,P1284
 Q15.3,ECO,D,2,2,solide,Vetos supprimés,P1238;P1239;P1277;P1295
@@ -805,7 +805,7 @@ Q15.3,NE,B,-1,1,solide,Règle actuelle de majorité conservée,P1289
 Q15.3,DLF,A,-2,,solide,"Position générale du parti, sans outil précisé",P1251;P2672
 Q15.3,RN,A,-2,-1,faible,Vote contre l'extension. Déduite de la ligne générale,P1238;P1239
 Q15.3,REC,A,-2,-1,faible,Vote contre l'extension. Déduite de la ligne générale,P1238
-Q15.4,LO,,,,non classé,Refuse à la fois l'Union actuelle et la sortie : hors échelle,
+Q15.4,LO,B,-1,-1,faible,Clause révolutionnaire : alignée sur LFI. Position propre : refuse à la fois l'Union actuelle et la sortie : hors échelle,
 Q15.4,LFI,B,-1,-1,solide,Contribution réduite d'environ 9 Md€,P1240
 Q15.4,PCF,C,1,1,faible,Fonds structurels augmentés (2024). Position de 2024,
 Q15.4,ECO,D,2,1,solide,Vote pour le cadre 2028-2034,P1240
@@ -818,7 +818,7 @@ Q15.4,NE,C,1,-1,faible,Aucun transfert budgétaire nouveau. Déduite de la ligne
 Q15.4,DLF,A,-2,-2,solide,Contribution nette supprimée,P1234;P78
 Q15.4,RN,B,-1,-2,solide,"11,1 Md€ de moins par an",P1228;P1240
 Q15.4,REC,B,-1,-1,solide,Vote contre le cadre 2028-2034,P1240
-Q17.1,LO,,,,non classé,Rejette à la fois le protectionnisme et le libre-échange : hors échelle,
+Q17.1,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle,
 Q17.1,LFI,A,-2,-2,solide,Accords suspendus,P1434;P1432;P1684
 Q17.1,PCF,A,-2,-2,solide,Accords dénoncés (2022),P1434;P1445;P1684;P1685
 Q17.1,ECO,A,-2,-1,solide,Refus de ratifier le CETA,P1434;P306;P1432;P1685
@@ -831,7 +831,7 @@ Q17.1,NE,C,1,,faible,Déduite de la ligne générale,P1434
 Q17.1,DLF,A,-2,-2,solide,Rupture de plusieurs accords,P1434;P1684
 Q17.1,RN,B,-1,-1,faible,Agriculture exclue des accords. Position de 2024,P1434;P1432;P1684;P1685;P1680
 Q17.1,REC,B,-1,-1,faible,Audit et renégociation. Position de 2024,P1434;P1432;P1685;P1655
-Q17.2,LO,,,,non classé,Rejette à la fois le protectionnisme et le libre-échange : hors échelle,
+Q17.2,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle,
 Q17.2,LFI,A,-2,-2,solide,Refus de ratifier,P1429;P1430;P1434;P1451
 Q17.2,PCF,A,-2,-2,solide,Fin des traités de libre-échange,P1434;P1451
 Q17.2,ECO,B,-1,-1,solide,Clauses miroirs exigées,P1429;P1430;P1434;P306
@@ -844,7 +844,7 @@ Q17.2,NE,C,1,1,solide,Élevage exclu ou clause miroir,P1434;P1451
 Q17.2,DLF,A,-2,-2,solide,"Renégociation générale, veto",P1434;P1451
 Q17.2,RN,A,-2,-1,faible,"Moratoire, abstention sur l'Indonésie. Moratoire du programme européen de 2024 ; position atténuée en 2026 (abstention)",P1429;P1430;P1434;P1657;P1451
 Q17.2,REC,A,-2,-1,solide,"Veto (2022), abstention sur l'Indonésie",P1429;P1430;P1434;P1659;P1451
-Q17.3,LO,,,,non classé,Rejette à la fois le protectionnisme et le libre-échange : hors échelle,
+Q17.3,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle,
 Q17.3,LFI,A,-2,-2,solide,Bouclier douanier,P1434;P1433
 Q17.3,PCF,B,-1,-1,faible,Importations alimentaires moins-disantes taxées (2022). Position de 2022,P1434
 Q17.3,ECO,B,-1,-1,solide,Clauses miroirs,P1434;P1433
@@ -857,7 +857,7 @@ Q17.3,NE,D,2,1,solide,Clauses de sauvegarde,P1434;P1666
 Q17.3,DLF,A,-2,-2,solide,Droits de douane relevés,P1434;P2033
 Q17.3,RN,B,-1,-1,solide,Taxe carbone aux frontières,P1434;P1657;P1433
 Q17.3,REC,A,-2,-2,solide,Taxe de 50 % sur les voitures électriques chinoises,P1434;P1655;P1433
-Q17.4,LO,,,,non classé,Rejette à la fois le protectionnisme et le libre-échange : hors échelle,
+Q17.4,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI et PCF. Position propre : rejette à la fois le protectionnisme et le libre-échange : hors échelle,
 Q17.4,LFI,A,-2,-2,solide,Protectionnisme écologique,P1486;P1434
 Q17.4,PCF,A,-2,-2,solide,Remplacement de l'OMC (2022),P1458;P1434
 Q17.4,ECO,B,-1,-1,solide,Commerce soumis aux normes,P1434

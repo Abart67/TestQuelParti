@@ -187,6 +187,12 @@ l'utilisateur, question par question ; elle est inscrite dans la justification d
 quand la position révolutionnaire ne se situe pas sur l'axe de la question (Q17 : LO refuse à la
 fois les accords de libre-échange et le protectionnisme). Décision de l'utilisateur du 21/12/2026.
 
+**Mise à jour du 28/12/2026 (décision de l'utilisateur).** La clause s'applique désormais à toutes les
+cases vides de LO, Q17 comprise, sauf l'écologie (Q9.1, Q9.2 et Q9.4 restent non classées) : 18
+sous-indicateurs. LO y reçoit la position et les moyens les plus proches du pôle A parmi LFI et PCF,
+avec la confiance « Faible ». Ces deux partis servent de référence parce que, sur l'international, le
+pôle A n'est pas la gauche : sur Q15, il correspond à DLF, et LO refuse la sortie de l'Union.
+
 **Pondération des indicateurs.** Chaque indicateur d'une question porte un poids, **1 par défaut**,
 fixé par l'utilisateur pour cette question (par exemple 1 ; 1 ; 0,75 pour doctrine, force,
 surveillance). M̄ et Ō sont des moyennes pondérées : M̄ = Σ(poids × M) / Σ(poids des indicateurs

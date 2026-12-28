@@ -27,9 +27,12 @@ consulté avant toute recherche.
 - **Affichage** : sur téléphone, chaque écran du questionnaire tient sans défilement ; ni lettre ni
   ordre A à D visibles.
 - **International** (Q14, Q15, Q17) : de A à D, on va du retrait à l'intégration, pas de la gauche à
-  la droite. Lutte ouvrière n'y est classée que sur une partie de Q14.
+  la droite.
+- **Clause révolutionnaire (28 décembre 2026)** : 18 cases vides de LO alignées sur la plus à gauche des
+  positions de LFI et du PCF (Faible) ; écologie exclue : LO reste non classée sur Q9.1, Q9.2 et Q9.4.
 - **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (Q12, Faible) ; RN en D sur
-  l'éducation à la sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17).
+  l'éducation à la sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17) ;
+  sur les procureurs (Q13.1, Faible), DLF en D et NE en C.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12),
   règles de preuve associées, relèvements de confiance du PCF.
 - **À reprendre** : 41 liens morts, 30 adresses en double.
