@@ -1,6 +1,6 @@
 {
-"version": "3dad37bb7a",
-"mention": "28/12/2026, 3dad37bb7a",
+"version": "5ec31056c2",
+"mention": "28/12/2026, 5ec31056c2",
 "etat": {
 "methode|Idéal-type": "Chaque position accentue une logique cohérente, au sens de Max Weber. Aucun parti n'a à la remplir entièrement : on lui donne la lettre dont il est le plus proche.",
 "methode|Position du répondant": "Le répondant prend une position par sous-indicateur. Les positions idéal-typiques sont les réponses proposées ; la partie « Détail » de la question les explique : ce qui changerait, puis l'idée défendue.",
@@ -511,7 +511,7 @@
 "Q11.4|nom": "Prison",
 "Q11.4|mesure": "Nombre de places à construire.",
 "Q11.4|appui": "Régulation du nombre de détenus.",
-"Q11.4|a_noter": "DLF : chiffre de 2022 (40 000 places, P872), non repris dans son livret de 2026.",
+"Q11.4|a_noter": "DLF : chiffre de 2022 (40 000 places), repris dans son projet en ligne (décembre 2026), absent de son livret de 2026.",
 "Q11.4|A": "Arrêter de construire et plafonner le nombre de détenus.",
 "Q11.4|B": "Rénover, garantir des conditions dignes et créer surtout des structures éducatives.",
 "Q11.4|C": "Construire de 15 000 à 30 000 places environ.",

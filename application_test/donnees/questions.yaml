@@ -668,7 +668,7 @@ questions:
         nom: "Prison"
         mesure: "Nombre de places à construire."
         appui: "Régulation du nombre de détenus."
-        a_noter: "DLF : chiffre de 2022 (40 000 places, P872), non repris dans son livret de 2026."
+        a_noter: "DLF : chiffre de 2022 (40 000 places), repris dans son projet en ligne (décembre 2026), absent de son livret de 2026."
         positions:
           A: "Arrêter de construire et plafonner le nombre de détenus."
           B: "Rénover, garantir des conditions dignes et créer surtout des structures éducatives."

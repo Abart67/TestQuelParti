@@ -42,9 +42,7 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   Q12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
-- **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double ;
-  Q11.4 : le « à noter » présente les 40 000 places de DLF comme un chiffre de 2022 absent de son livret, alors que ses
-  pages de projet de décembre 2026 les reprennent (texte à corriger seulement si l'utilisateur le demande).
+- **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
 - En cas de contradiction avec une règle plus bas, cette section prime.
 
 ## Travailler en projet (plusieurs fils)
@@ -59,8 +57,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   `python scripts/notices.py generer`.
 - **Fini veut dire** : notices régénérées, `python scripts/controle.py` réussi (données, notices, application ; aussi
   lancé par GitHub à chaque pull request), commit poussé.
-- **Garder une décision** : toute règle ou tout arbitrage de l'utilisateur est inscrit ici, dans « État du projet »,
-  dans le même tour. Les autres fils ne voient pas la conversation.
+- **Garder une décision** : tout arbitrage de l'utilisateur est inscrit ici, dans « État du projet », dans le même
+  tour ; une règle seulement après lui avoir demandé. Les autres fils ne voient pas la conversation.
 - **Dépôt public** : ne pas y mettre d'extraits de presse, de livrets ou de fichiers personnels sans accord.
 - **Documents de l'utilisateur** (PDF, Word, tableurs, images, notes) : dans le dépôt privé `Abart67/biblioth-que` ou dans l'onglet
   Contexte du projet (`/mnt/project-files`). `chercher_bibliotheque.py` y cherche page par page. Un document qui fonde
@@ -69,6 +67,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 
 ## Règles permanentes
 
+- **Règle absolue : demander avant d'inscrire une règle** (29 décembre 2026) : aucune règle n'est inscrite (ici ou
+  ailleurs) sans l'accord préalable de l'utilisateur. Claude ne prend pas l'initiative ; il peut proposer des règles.
 - **Base de sources cumulative** : toute source donnée par l'utilisateur est ajoutée à
   `sources.csv`, même si elle ne sert pas tout de suite, pour constituer une base de
   connaissance réutilisable. Si seule l'adresse du site est donnée, l'inscrire avec la mention
