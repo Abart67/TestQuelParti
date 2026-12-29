@@ -2,11 +2,13 @@
 """Affiche, pour une question, les sources déjà inscrites par parti et la position actuelle.
 
 Usage : python3 couverture.py Q6 [--toutes]
+        python3 couverture.py Q6.4        # un seul sous-indicateur, d'après les tags (« ? » : tag proposé, à vérifier)
   --toutes : liste aussi les sources de la question sans parti identifié.
 La position actuelle donne les lettres par indicateur de la grille (donnees/positions.csv).
 Lit application_test/donnees/{partis,sources}.csv (chemins relatifs à la racine du dépôt).
 """
 import csv
+import signal
 import sys
 from pathlib import Path
 
@@ -23,15 +25,22 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 1:
         sys.exit(__doc__)
-    q = args[0].upper()
+    q, _, sous = args[0].upper().partition(".")
+    complet = f"{q}.{sous}" if sous else ""
     partis = sorted(lire("partis.csv"), key=lambda r: int(r["ordre"]))
     pos = {}
     for r in lire("positions.csv"):
-        if r["indicateur"].split(".")[0] == q:
+        if r["indicateur"] == complet or not complet and r["indicateur"].split(".")[0] == q:
             pos.setdefault(r["parti"], []).append(r["modalite"] or "–")
-    src = [r for r in lire("sources.csv")
-           if q in [x.strip() for x in r.get("questions", "").split(";")]]
-    print(f"{q} : {len(src)} sources inscrites\n")
+    src = []
+    for r in lire("sources.csv"):
+        tags = [x.strip() for x in r.get("tags", "").split(";")]
+        if complet and f"{complet}?" in tags:
+            r["id"] += "?"
+        if complet in tags or f"{complet}?" in tags if complet else q in [x.strip() for x in r.get("questions", "").split(";")]:
+            src.append(r)
+    src.sort(key=lambda r: r["id"].endswith("?"))
+    print(f"{complet or q} : {len(src)} sources inscrites\n")
     print("| Parti | Position actuelle | Sources de la base (id) |")
     print("|---|---|---|")
     for p in partis:
@@ -48,4 +57,5 @@ def main():
 
 
 if __name__ == "__main__":
+    signal.signal(signal.SIGPIPE, signal.SIG_DFL)
     main()

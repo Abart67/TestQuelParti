@@ -41,10 +41,18 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **Positions « Solide » aux sources anciennes** (28 décembre 2026, validé par l'utilisateur) : les 22 cases ont été
   revues. Q7.3 ECO et Q13.1 LR passent en « Faible », lettre inchangée (Q13.1 LR est à cheval entre C et D) ;
   Q12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
+- **Q11.1 DLF** (29 décembre 2026, validé par l'utilisateur) : lettre D gardée, « Faible » devient « Solide » (livret Justice,
+  P2036, p. 3).
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
-- **Recherche dans les documents** (28 décembre 2026) : on reste sur la recherche par mots (BM25), pas de RAG.
+- **Recherche dans la base et les documents** (29 décembre 2026, remplace « BM25, pas de RAG ») : « RAG allégé », avec
+  `chercher.py`. Il combine mots exacts, sens des mots et questionnaire (`donnees/champs_lexicaux.yaml`). Le texte des sources
+  est archivé dans le dépôt privé `biblioth-que` (`textes/`), jamais ici.
+- **Tags** (29 décembre 2026) : la colonne `tags` de `sources.csv` donne les sous-indicateurs dont parle la source. `Q12.3` est
+  certain (cité par une position ou vérifié par lecture), `Q12.3?` est proposé par l'algorithme et reste à vérifier.
+- **Agent documentaliste** (29 décembre 2026) : Sonnet, effort moyen. Il range et analyse les documents de l'utilisateur et vérifie
+  les tags proposés ; l'assistant politique, lui, répond aux questions. Aucun des deux ne change une position.
 - En cas de contradiction avec une règle plus bas, cette section prime.
 
 ## Travailler en projet (plusieurs fils)
@@ -63,7 +71,7 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   tour ; une règle seulement après lui avoir demandé. Les autres fils ne voient pas la conversation.
 - **Dépôt public** : ne pas y mettre d'extraits de presse, de livrets ou de fichiers personnels sans accord.
 - **Documents de l'utilisateur** (PDF, Word, tableurs, images, notes) : dans le dépôt privé `Abart67/biblioth-que` ou dans l'onglet
-  Contexte du projet (`/mnt/project-files`). `chercher_bibliotheque.py` y cherche page par page. Un document qui fonde
+  Contexte du projet (`/mnt/project-files`). `chercher.py` y cherche en même temps que dans la base, page par page. Un document qui fonde
   une position est inscrit dans `sources.csv` par sa **référence seulement** (titre, auteur, date, page, lien public s'il
   existe) ; son texte n'est jamais copié dans ce dépôt.
 
@@ -181,8 +189,9 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
    l'utilisateur, demandé à chaque fois. Les 13 agents `.claude/agents/sources-<sigle>.md`
    cherchent et proposent sans modifier de fichier ; Claude inscrit leurs sources et arbitre.
 
-Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec six scripts :
-`couverture.py` (sources par parti pour une question), `chercher_bm25.py` (recherche par pertinence),
+Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec ces scripts :
+`couverture.py` (sources par parti pour une question), `chercher.py` (recherche dans toute la base et les documents),
 `chercher_base.py` (mots dans le texte complet des sources d'un parti), `lire.py` (ouvrir une source),
-`chercher_bibliotheque.py` (documents déposés par l'utilisateur) et
-`ajouter_sources.py` (ajout sans doublon dans `sources.csv`).
+`chercher_bibliotheque.py` (liste et pages des documents de l'utilisateur), `analyser_document.py` (fiche d'un document),
+`ajouter_sources.py` (ajout sans doublon dans `sources.csv`, puis archive du texte), `archiver.py` (textes des sources),
+`tags.py` (colonne `tags`) et `tester_recherche.py` (mesure de la recherche, à relancer après tout changement).

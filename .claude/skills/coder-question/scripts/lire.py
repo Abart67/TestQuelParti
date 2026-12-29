@@ -1,4 +1,4 @@
-"""Affiche le texte d'une source de la base, entier ou autour d'un motif. Même cache que chercher_base.py.
+"""Affiche le texte d'une source de la base, entier ou autour d'un motif. Texte archivé d'abord, sinon la page.
 
 Usage : python3 .claude/skills/coder-question/scripts/lire.py P2151 ["motif|autre motif"] [--n 8]
 """
@@ -6,7 +6,7 @@ import argparse
 import csv
 import re
 
-from chercher_base import CSV, texte
+from chercher_base import CSV, texte_source
 
 
 def main():
@@ -20,7 +20,7 @@ def main():
     if not r:
         raise SystemExit(f"{a.id} absent de la base.")
     print(f"{r['id']} | {r['date']} | {r['type']} | {r['auteur_ou_media']}\n{r['titre']}\n{r['url']}\n")
-    t = texte(r["url"])
+    t = texte_source(r)
     if len(t) < 500:
         print("Page illisible automatiquement : ouvrir le lien autrement.")
     elif not a.motif:

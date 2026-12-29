@@ -1014,7 +1014,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | Courtes peines dès la première infraction | P920, P922 |
 | LR | C | 1 | ●● | Peines de deux semaines à un mois | P971 |
 | NE | D | 2 | ●● | Alternatives refusées | P291 |
-| DLF | D | — | ●○ | Déduite de la ligne générale | — |
+| DLF | D | — | ●● | Mandat de dépôt de principe, sursis sans prison limité à deux condamnations (p. 3) | P2036 |
 | RN | D | 2 | ●● | Alternatives refusées | P1800 |
 | REC | D | 2 | ●● | Ligne tout-répressif | P933 |
 

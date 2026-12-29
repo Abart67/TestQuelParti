@@ -516,7 +516,7 @@ Q11.1,REN,C,1,1,solide,Réparation et travail d'intérêt général sous trois m
 Q11.1,HOR,C,1,1,solide,Courtes peines dès la première infraction,P920;P922
 Q11.1,LR,C,1,1,solide,Peines de deux semaines à un mois,P971
 Q11.1,NE,D,2,2,solide,Alternatives refusées,P291
-Q11.1,DLF,D,2,,faible,Déduite de la ligne générale,
+Q11.1,DLF,D,2,,solide,"Mandat de dépôt de principe, sursis sans prison limité à deux condamnations (p. 3)",P2036
 Q11.1,RN,D,2,2,solide,Alternatives refusées,P1800
 Q11.1,REC,D,2,2,solide,Ligne tout-répressif,P933
 Q11.2,LO,A,-2,-1,solide,Critique des peines planchers,P886

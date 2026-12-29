@@ -11,7 +11,9 @@ jamais dans `app.py`.
 | `donnees/questions.yaml` | 17 questions, 67 sous-indicateurs : enjeu, synthèses, précisions, mesure test, appui, « à noter », positions A à D. Textes validés, à ne pas reformuler | Sur demande, garder la mise en forme |
 | `donnees/methode.yaml` | Règles de la méthode affichées dans la notice | Sur demande |
 | `donnees/positions.csv` | Une ligne par (sous-indicateur, parti) : modalite, orientation, moyens, confiance, justification, sources | Après accord, avec le module `csv` |
-| `donnees/sources.csv` | Références (id, type, titre, auteur ou média, date, url, questions, partis) | `ajouter_sources.py` |
+| `donnees/sources.csv` | Références (id, type, titre, auteur ou média, date, url, questions, partis, tags) | `ajouter_sources.py`, `tags.py` |
+| `donnees/champs_lexicaux.yaml` | Mots qui signalent chaque sous-indicateur, pour la recherche seulement | Édition directe, puis `tester_recherche.py` |
+| `donnees/validation/requetes_recherche.yaml` | Requêtes d'essai de la recherche | Édition directe |
 | `donnees/partis.csv` | Sigle, nom, couleur, leader de référence, ordre | Édition directe |
 | `donnees/parametres.yaml` | Poids des thèmes, charges croisées, libellés des axes, familles, seuils du profil hybride | Édition directe |
 | `donnees/validation/ches2024_france.csv` | Données CHES 2024 pour la validation externe | Ne pas modifier |

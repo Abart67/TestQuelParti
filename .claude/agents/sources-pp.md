@@ -19,8 +19,8 @@ Tu documentes la position de **Place publique (PP)** pour une question du questi
 
 **Méthode**
 1. Lis d'abord ce que la base contient : `python3 .claude/skills/coder-question/scripts/couverture.py <QID>`,
-   puis les lignes de `application_test/donnees/sources.csv` dont la colonne `partis` contient `PP`.
-   Puis les documents déposés par l'utilisateur : `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "<mots>"`.
+   puis, pour chaque sous-indicateur, `python3 .claude/skills/coder-question/scripts/chercher.py "<mots>" --parti PP --tag <Q1.1>`
+   (sources archivées et documents de l'utilisateur) et `lire.py <ID>` pour ouvrir celles qui comptent.
 2. Cherche ce qui manque, sous-indicateur par sous-indicateur : programme 2027, déclarations datées du
    candidat et des responsables, **réseaux sociaux** (X, Facebook, Instagram, YouTube, TikTok,
    directement ou via la presse qui les cite), votes et propositions de loi du groupe, actes des
@@ -34,7 +34,7 @@ Tu documentes la position de **Place publique (PP)** pour une question du questi
 
 **Ne modifie aucun fichier du dépôt.** Rends à l'appelant :
 - `sources` : une liste JSON au format de `.claude/skills/coder-question/scripts/ajouter_sources.py`
-  (type, titre, auteur_ou_media, date, url, questions, partis), une entrée par source pertinente
+  (type, titre, auteur_ou_media, date, url, questions, partis, tags), une entrée par source pertinente
   trouvée, y compris celles qui ne changent rien ;
 - `codage` : pour chaque sous-indicateur, la lettre dont le parti est le plus proche (A à D), les moyens (−2, −1,
   1, 2, ou « – » sans outil connu), la confiance (Solide : source directe de 2025 ou 2026 ; Faible : déduite,
