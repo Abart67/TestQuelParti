@@ -41,6 +41,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **Positions « Solide » aux sources anciennes** (28 décembre 2026, validé par l'utilisateur) : les 22 cases ont été
   revues. Q7.3 ECO et Q13.1 LR passent en « Faible », lettre inchangée (Q13.1 LR est à cheval entre C et D) ;
   Q12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
+- **Q11.1 DLF** (29 décembre 2026, validé par l'utilisateur) : lettre D gardée, « Faible » devient « Solide » (livret Justice,
+  P2036, p. 3).
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
