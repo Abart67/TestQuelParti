@@ -30,7 +30,7 @@ regles:
   - nom: "Confiance par parti"
     texte: "Bonne à partir de 70 % de positions solides sur les 67 sous-indicateurs, moyenne de 50 à 69 %, faible en dessous de 50 %."
   - nom: "Clause « position révolutionnaire »"
-    texte: "Lutte ouvrière subordonne souvent la mesure au renversement du capitalisme. Ses cases sans position sont alignées sur la plus proche de A entre LFI et le PCF, en confiance faible. L'écologie est exclue : Lutte ouvrière reste non classée sur Q9.1, Q9.2 et Q9.4."
+    texte: "Lutte ouvrière subordonne souvent la mesure au renversement du capitalisme. Ses cases sans position sont alignées sur la plus proche de A entre LFI et le PCF, en confiance faible. Exception : sur Q9.4, sa position B est déduite de ses propres textes."
   - nom: "Reconquête"
     texte: "Aucun programme 2027 publié : une partie des positions vient de 2022 ou de 2024, année signalée dans la justification."
   - nom: "Les Écologistes et La France insoumise"

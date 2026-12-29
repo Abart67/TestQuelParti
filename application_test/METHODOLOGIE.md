@@ -31,7 +31,7 @@ dans `notice/positions-partis-2027.odt`. Les versions précédentes et leur mét
   indirecte. Dans l'ordre des preuves : programme publié, déclaration datée du candidat, déclaration d'un
   responsable, vote des élus, déduction.
 - **Lutte ouvrière** : ses cases sans position sont alignées sur la plus proche de A entre LFI et le PCF (clause
-  « position révolutionnaire »), sauf en écologie, où elle reste non classée sur trois sous-indicateurs.
+  « position révolutionnaire ») ; sur Q9.4, sa position B est déduite de ses propres textes.
 
 ### 1.3 Règles d'expérience utilisateur (téléphone)
 
@@ -113,8 +113,8 @@ l'offre partisane. Un répondant au-delà d'un parti extrême est affiché à la
 
 ### 2.5 Familles de partis
 
-Classification ascendante hiérarchique de Ward en 5 familles, sur les réponses pondérées (racine des poids) ; les
-trois cases non classées de LO sont remplacées par la médiane.
+Classification ascendante hiérarchique de Ward en 5 familles, sur les réponses pondérées (racine des poids) ; une
+case non classée serait remplacée par la médiane (aucune au 29 décembre 2026).
 
 | Famille | Partis |
 |---|---|
@@ -199,7 +199,7 @@ experts. `scripts/valider.py` recalcule ces corrélations à chaque modification
 ## 4. Limites
 
 - L'écart entre deux réponses est fixé par convention (−2, −1, 1, 2).
-- 871 positions, dont 680 solides, 188 faibles et 3 non classées (Lutte ouvrière, écologie). Une partie des positions
+- 871 positions, dont 678 solides et 193 faibles, aucune non classée (29 décembre 2026). Une partie des positions
   de Reconquête date de 2022 ou de 2024, faute de programme 2027.
 - Plusieurs positions viennent de comparateurs qui renvoient à des sources primaires datées ; les programmes
   évoluent pendant la campagne.
