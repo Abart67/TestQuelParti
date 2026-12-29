@@ -40,6 +40,8 @@ def main():
         s = {k: str(s.get(k, "")).strip() for k in CLES}
         if not s["titre"]:
             sys.exit(f"Source sans titre : {s}")
+        if faux := [t for t in re.split(r"\s*;\s*", s["tags"]) if t and t != "aucun" and not re.fullmatch(r"Q\d+\.\d\??", t)]:
+            sys.exit(f"Tags mal écrits : {faux} (attendu : « Q6.4 ; Q7.1? »)")
         if s["url"] and s["url"] in urls and "page exacte à préciser" not in s["titre"]:
             ignor.append(s["url"])
             continue

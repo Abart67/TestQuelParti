@@ -49,6 +49,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   est archivé dans le dépôt privé `biblioth-que` (`textes/`), jamais ici.
 - **Tags** (29 décembre 2026) : la colonne `tags` de `sources.csv` donne les sous-indicateurs dont parle la source. `Q12.3` est
   certain (cité par une position ou vérifié par lecture), `Q12.3?` est proposé par l'algorithme et reste à vérifier.
+- **Agent documentaliste** (29 décembre 2026) : Sonnet, effort moyen. Il range et analyse les documents de l'utilisateur et vérifie
+  les tags proposés ; l'assistant politique, lui, répond aux questions. Aucun des deux ne change une position.
 - En cas de contradiction avec une règle plus bas, cette section prime.
 
 ## Travailler en projet (plusieurs fils)

@@ -109,6 +109,14 @@ positions :
 J'ai déposé DLF_2026_Livret-Justice.pdf. Compare-le aux positions de DLF sur Q11 et Q13 : montre les écarts avec la page, sans rien écrire.
 ```
 
+L'agent **documentaliste** (Sonnet, effort moyen) range et analyse tes documents, puis vérifie les tags des sources. Il ne change
+aucune position :
+
+```text
+Demande au documentaliste de classer et d'analyser mes nouveaux documents.
+Demande au documentaliste de vérifier les tags de 20 sources de LO.
+```
+
 Les agents `sources-<sigle>` (un par parti) cherchent, eux, des sources sur le web pour un parti : « Lance l'agent sur le PCF ».
 
 ## 7. Au quotidien
