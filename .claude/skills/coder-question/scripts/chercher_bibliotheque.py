@@ -33,7 +33,7 @@ TYPES = {".pdf", ".epub", ".html", ".htm", ".md", ".txt", ".csv", ".json"} | BUR
 MAX_OCR = 60   # pages lues au plus dans un PDF scanné
 ENV = os.environ | {"OMP_THREAD_LIMIT": "1"}   # un cœur par page : bien plus rapide quand plusieurs pages sont lues à la fois
 CACHE = Path.home() / ".cache" / "bibliotheque"
-IGNORES = {"README.md", "LISEZ-MOI.md", "methode.md", "contexte.yaml", "index.csv"}
+IGNORES = {"README.md", "CLAUDE.md", "LISEZ-MOI.md", "methode.md", "contexte.yaml", "index.csv"}
 HORS_DOCUMENTS = {"textes", "moteur", "fiches"}
 
 
