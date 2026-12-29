@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cherche dans les documents déposés par l'utilisateur, page par page (BM25).
+"""Ouvre les documents déposés par l'utilisateur, page par page. Avec une requête, lance chercher.py sur ces seuls documents.
 
 Usage : python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "syndicats magistrats" [--fichier DLF] [--n 8]
         python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py --liste
@@ -13,18 +13,16 @@ Ces documents sont privés : ne pas en copier le texte dans ce dépôt, qui est 
 import argparse
 import hashlib
 import json
-import math
 import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
-from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from chercher_bm25 import B, K1, mots
+import yaml
 
 DEPOT = Path(__file__).resolve().parents[4]
 DOSSIERS = [DEPOT.parent / "biblioth-que", Path("/mnt/project-files")]
@@ -35,7 +33,8 @@ TYPES = {".pdf", ".epub", ".html", ".htm", ".md", ".txt", ".csv", ".json"} | BUR
 MAX_OCR = 60   # pages lues au plus dans un PDF scanné
 ENV = os.environ | {"OMP_THREAD_LIMIT": "1"}   # un cœur par page : bien plus rapide quand plusieurs pages sont lues à la fois
 CACHE = Path.home() / ".cache" / "bibliotheque"
-IGNORES = {"README.md", "modele_fiche.md"}
+IGNORES = {"README.md", "LISEZ-MOI.md", "methode.md", "contexte.yaml", "index.csv"}
+HORS_DOCUMENTS = {"textes", "moteur", "fiches"}
 
 
 def lancer(*cmd):
@@ -100,6 +99,31 @@ def pages(f):
     return p
 
 
+def fichiers(filtre="", autres=()):
+    """Documents lisibles et leur dossier. Les textes archivés, les fiches et les fichiers de réglage n'en font pas partie."""
+    out = []
+    for d in DOSSIERS + [Path(x) for x in autres]:
+        if not d.is_dir():
+            continue
+        for f in d.rglob("*"):
+            rel = f.relative_to(d)
+            if (f.is_file() and not any(x.startswith(".") for x in rel.parts) and f.name not in IGNORES
+                    and not (d == DOSSIERS[0] and rel.parts[0] in HORS_DOCUMENTS)
+                    and filtre.lower() in str(rel).lower()):
+                out.append((f, d))
+    return sorted(x for x in out if x[0].suffix.lower() in TYPES)
+
+
+def fiches():
+    """En-têtes des fiches (dossier fiches/), par chemin du document décrit."""
+    out = {}
+    for f in (DOSSIERS[0] / "fiches").glob("*.md"):
+        t = f.read_text(encoding="utf-8")
+        if t.startswith("---") and (x := yaml.safe_load(t.split("---")[1])) and x.get("fichier"):
+            out[x["fichier"]] = x
+    return out
+
+
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("requete", nargs="?", default="")
@@ -109,57 +133,25 @@ def main():
     a.add_argument("--liste", action="store_true")
     a.add_argument("--dossier", action="append", default=[])
     a = a.parse_args()
-    tous = sorted((f, d) for d in DOSSIERS + [Path(x) for x in a.dossier] if d.is_dir() for f in d.rglob("*")
-                  if f.is_file() and not any(x.startswith(".") for x in f.relative_to(d).parts) and f.name not in IGNORES
-                  and a.fichier.lower() in str(f.relative_to(d)).lower())
-    fichiers = [x for x in tous if x[0].suffix.lower() in TYPES]
-    non_lus = [str(f.relative_to(d)) for f, d in tous if f.suffix.lower() not in TYPES]
-    if non_lus:
-        print("Format non lu :", ", ".join(non_lus), "\n")
-    if not fichiers:
-        sys.exit("Aucun document. Déposer les fichiers dans le dépôt privé « biblioth-que » (dossier pdfs/) et l'ajouter au "
+    if a.requete:
+        import chercher
+        return chercher.lancer([a.requete, "--documents", "--n", str(a.n)])
+    tous = fichiers(a.fichier, a.dossier)
+    if not tous:
+        sys.exit("Aucun document. Déposer les fichiers dans le dépôt privé « biblioth-que » (dossier a-classer/) et l'ajouter au "
                  "projet, ou les déposer dans l'onglet Contexte du projet.")
     with ThreadPoolExecutor(4) as ex:
-        textes = list(ex.map(lambda x: pages(x[0]), fichiers))
-    docs = [(str(f.relative_to(d)), p) for (f, d), p in zip(fichiers, textes)]
-    vides = [n for n, p in docs if len("".join(p).split()) < 5 * len(p[:5])]
-    if images := [str(f) for f, _ in fichiers if f.suffix.lower() in IMAGES]:
-        print("Images : le texte est lu ci-dessous ; pour un graphique, un tableau ou une affiche, ouvrir le fichier avec l'outil Read :",
-              *images, "", sep="\n  ")
-    if a.liste or (not a.requete and not a.page):
-        for n, p in docs:
-            print(f"{n} : {len(p)} page(s){' ; pas de texte lisible' if n in vides else ''}")
-        return
-    if a.page:
-        for n, p in docs:
-            print(f"== {n}, page {a.page}\n{p[a.page - 1].strip() if a.page <= len(p) else '(page absente)'}")
-        return
-    q = set(mots(a.requete))
-    if not q:
-        sys.exit("Requête vide.")
-    blocs = []
-    for n, ps in docs:
-        for k, t in enumerate(ps, 1):
-            t = t.split()
-            for i in range(0, max(1, len(t)), 200):
-                x = " ".join(t[i:i + 250])
-                m = mots(x)
-                blocs.append((n, k, len(m), Counter(y for y in m if y in q), x))
-    moyenne = sum(b[2] for b in blocs) / len(blocs) or 1
-    df = Counter(y for b in blocs for y in b[3])
-    idf = {y: math.log(1 + (len(blocs) - df[y] + .5) / (df[y] + .5)) for y in q}
-    notes = {}
-    for n, k, long, c, x in blocs:
-        s = sum(idf[y] * v * (K1 + 1) / (v + K1 * (1 - B + B * long / moyenne)) for y, v in c.items())
-        if s > notes.get((n, k), (0,))[0]:
-            notes[n, k] = (s, x)
-    for (n, k), (s, x) in sorted(notes.items(), key=lambda z: -z[1][0])[:a.n]:
-        i = next((m.start() for m in re.finditer(r"\S+", x) if set(mots(m[0])) & q), 0)
-        print(f"{n}, page {k}  ({s:.1f})\n    … {x[max(0, i - 120):i + 330]} …\n")
-    if not notes:
-        print("Aucun passage.")
-    if vides:
-        print("Sans texte lisible :", ", ".join(vides))
+        textes = list(ex.map(lambda x: pages(x[0]), tous))
+    decrits = fiches()
+    for (f, d), p in zip(tous, textes):
+        nom = str(f.relative_to(d))
+        if a.page:
+            print(f"== {nom}, page {a.page}\n{p[a.page - 1].strip() if a.page <= len(p) else '(page absente)'}")
+            continue
+        vide = len("".join(p).split()) < 5 * len(p[:5])
+        print(f"{nom} : {len(p)} page(s){' ; pas de texte lisible' if vide else ''}{'' if nom in decrits else ' ; sans fiche'}")
+        if f.suffix.lower() in IMAGES:
+            print(f"   image : ouvrir aussi le fichier avec l'outil Read ({f})")
 
 
 if __name__ == "__main__":

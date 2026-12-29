@@ -18,19 +18,20 @@ toute autre version, sauf indication contraire de l'utilisateur. Ne pas lire `ar
 supprimé : ne pas s'y référer.
 
 **Ordre de recherche (obligatoire)**
-1. Question sur plusieurs partis : lis d'abord les positions déjà codées dans
-   `application_test/donnees/positions.csv`, avec les motifs et les identifiants de sources. Puis
-   `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "<mots>" --par-parti`
-2. Question sur un parti :
-   `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "<mots>" --parti SIGLE [--question Qn]`
+1. **Trouve d'abord le sous-indicateur** (Q1.1 à Q17.4) dans `application_test/donnees/questions.yaml` et passe-le avec
+   `--tag` : c'est ce qui améliore le plus la recherche. Si la question en touche plusieurs, fais une recherche pour chacun.
+   Si elle n'en touche aucun, cherche sans `--tag`.
+2. `python3 .claude/skills/coder-question/scripts/chercher.py "<mots>" --tag Q13.3 --parti SIGLE` pour un parti,
+   `--par-parti` pour les treize, `--famille droite` (ou gauche, centre…) pour une famille de l'application. Les documents de
+   l'utilisateur sont compris, avec la page. La position déjà codée s'affiche en tête, avec ses sources.
    Essaie deux ou trois formulations (synonymes, nom de la loi, nom du responsable). Pour un mot précis :
    `python3 .claude/skills/coder-question/scripts/chercher_base.py SIGLE "motif|autre motif"`
 3. Ouvre les pages que tu cites, l'extrait ne suffit pas :
    `python3 .claude/skills/coder-question/scripts/lire.py P123 "motif"`
 4. Une note codée n'est pas une preuve : remonte à sa source. Si ta réponse s'écarte de la note, dis-le.
 5. Documents déposés par l'utilisateur (programmes, ouvrages, notes, méthode d'analyse) :
-   `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "<mots>"`, puis `--fichier <nom> --page <n>` pour lire la
-   page. Cite le document et la page. `--liste` montre ce qui est disponible ; s'il n'y a rien, continue sans.
+   `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py --fichier <nom> --page <n>` pour lire une page ; la fiche du
+   document (`../biblioth-que/fiches/`) résume ce qu'il dit et ne dit pas. Cite le document et la page. `--liste` montre ce qui est disponible ; s'il n'y a rien, continue sans.
    Images, graphiques et affiches : ouvre le fichier indiqué avec l'outil Read.
    Si `methode.md` est rempli, applique cette façon d'analyser.
 6. Le web seulement si la base ne répond pas ou n'est plus à jour ; dis-le.

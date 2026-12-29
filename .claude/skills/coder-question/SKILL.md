@@ -17,17 +17,19 @@ Règles : `CLAUDE.md` à la racine (sources, preuves, confiance, méthode) et `a
    d'appui, quatre positions, « à noter ». Lire la position en place dans `positions.csv`.
 2. **Partir de la base** (depuis la racine du dépôt) :
    - `python3 .claude/skills/coder-question/scripts/couverture.py Q13` : sources de la question par parti ;
-   - `python3 .claude/skills/coder-question/scripts/chercher_bm25.py "mots" --parti NE [--question Q13]` ;
+   - `python3 .claude/skills/coder-question/scripts/chercher.py "mots" --parti NE --tag Q13.3` : sources et documents de
+     l'utilisateur, par pertinence. **Toujours indiquer `--tag`** : c'est ce qui améliore le plus les résultats ;
    - `python3 .claude/skills/coder-question/scripts/chercher_base.py NE "motif|autre motif"` : texte complet ;
    - `python3 .claude/skills/coder-question/scripts/lire.py P123 "motif"` : ouvrir une source.
-   - `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py "mots"` : documents déposés par l'utilisateur,
-     page par page (`--liste`, `--fichier nom --page 12`).
-   Les pages sont téléchargées à la première recherche d'un fil : si beaucoup de sources sont dites illisibles,
-   relancer la même commande une fois.
+   - `python3 .claude/skills/coder-question/scripts/chercher_bibliotheque.py --fichier nom --page 12` : page d'un document
+     déposé par l'utilisateur (`--liste` pour les voir tous).
+   Le texte des sources vient de `biblioth-que/textes/`. « Titre seul » veut dire que la page n'a pas pu être lue : l'ouvrir
+   autrement, sans conclure que le parti n'en parle pas.
    Dire à l'utilisateur ce que la base donne avant toute recherche web sur la position d'un parti.
 3. **Chercher ce qui manque** : une recherche par parti (programme, déclarations datées, réseaux sociaux,
    votes), en lisant les pages. Inscrire aussitôt chaque source utile :
-   `python3 .claude/skills/coder-question/scripts/ajouter_sources.py nouvelles.json`.
+   `python3 .claude/skills/coder-question/scripts/ajouter_sources.py nouvelles.json`, avec les `tags` lus dans la source. Le texte
+   est archivé dans `biblioth-que`, à commiter aussi.
 4. **Choisir la lettre** : la position idéal-typique dont le parti est le plus proche, d'après la mesure test.
    L'orientation seule donne la lettre. Puis noter les **moyens** (−2, −1, 1, 2, ou vide sans outil connu) et la
    **confiance** (Solide : source directe de 2025 ou 2026 ; Faible : déduite, plus ancienne ou indirecte).

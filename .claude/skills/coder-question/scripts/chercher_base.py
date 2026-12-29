@@ -1,8 +1,8 @@
 """Cherche des mots dans le texte complet des sources déjà inscrites (tous thèmes). À lancer AVANT toute recherche web.
 
 Usage : python3 .claude/skills/coder-question/scripts/chercher_base.py REC "dividende|flat.?tax|plus-value" [--lot 1/2] [--n 3]
-Affiche les extraits, puis les sources illisibles (à ouvrir autrement). Pages gardées en cache hors du dépôt
-(~/.cache/sources_base). --lot 1/2 et 2/2 : à lancer en parallèle pour les partis qui ont beaucoup de sources.
+Affiche les extraits, puis les sources illisibles (à ouvrir autrement). Lit d'abord les textes archivés dans
+biblioth-que (textes/), sinon télécharge la page (cache : ~/.cache/sources_base). --lot 1/2 et 2/2 : à lancer en parallèle pour les partis qui ont beaucoup de sources.
 Dans une page qui traite plusieurs partis, seuls les extraits qui citent le parti ou son candidat sont gardés.
 """
 import argparse
@@ -25,6 +25,7 @@ NOMS = {"LO": "Arthaud|Lutte ouvrière", "LFI": "Mélenchon|insoumis", "PCF": "R
 
 
 def texte(url):
+    """Télécharge une page (ou la reprend dans le cache) et en extrait le texte."""
     if not url.startswith("http"):
         return ""
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -42,6 +43,12 @@ def texte(url):
     return re.sub(r"\s+", " ", t)
 
 
+def texte_source(r):
+    """Texte d'une source : archive de biblioth-que d'abord, sinon la page elle-même."""
+    from archiver import archive
+    return archive(r["id"]) or texte(r["url"])
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("parti")
@@ -54,7 +61,7 @@ def main():
         lignes = [r for r in csv.DictReader(f) if a.parti in re.split(r"\s*;\s*", r["partis"])]
     lot = lignes[k - 1::n]
     ex = ThreadPoolExecutor(20)
-    taches = [(r, ex.submit(texte, r["url"])) for r in lot]
+    taches = [(r, ex.submit(texte_source, r)) for r in lot]
     wait([t for _, t in taches], timeout=70)
     illisibles, lues = [], 0
     for r, t in taches:

@@ -1,0 +1,88 @@
+# Champs lexicaux : les mots qui, dans une page, signalent chaque sous-indicateur. Lus par la recherche (moteur_recherche.py).
+# Ils servent à trouver des sources, jamais à coder une position ; les mots des deux camps y figurent côte à côte.
+# Pour améliorer la recherche : ajouter un mot à la bonne ligne, puis lancer tester_recherche.py.
+
+# Q1 Fiscalité
+Q1.1: "ISF IFI impôt fortune patrimoine milliardaires ultra-riches taxe Zucman impôt plancher héritage succession droits de succession donation holdings superhéritages biens professionnels grandes fortunes actifs financiers justice fiscale confiscatoire exil fiscal transmission"  # Fortune
+Q1.2: "impôt sur les sociétés IS CVAE CFE C3S impôts de production compétitivité superprofits surtaxe multinationales bénéfices aides aux entreprises crédit impôt recherche conditionnalité politique de l'offre TPE PME charges patronales dividendes"  # Entreprises
+Q1.3: "impôt sur le revenu barème tranches progressivité flat tax PFU prélèvement forfaitaire quotient familial niches fiscales CSG heures supplémentaires défiscalisées classes moyennes taux marginal foyers fiscaux redistribution"  # Impôt sur le revenu
+# Q2 Retraite
+Q2.1: "âge légal départ retraite 60 ans 62 ans 64 ans 65 ans 67 ans annuités trimestres carrières longues réforme Borne abrogation suspension pénibilité durée de cotisation retraite à points"  # Âge
+Q2.2: "capitalisation répartition fonds de pension épargne retraite PER cotisations financement déficit des retraites COR fonds souverain régime obligatoire surcotisation partage du capital solidarité entre générations"  # Financement
+Q2.3: "indexation pensions inflation revalorisation gel année blanche sous-indexation petites retraites minimum vieillesse minimum contributif pouvoir d'achat des retraités désindexation pension de réversion SMIC"  # Calcul des pensions
+# Q3 Intervention de l'État
+Q3.1: "autoroutes concessions péages Vinci Eiffage nationalisation renationaliser sociétés d'autoroutes SNCF rail concessionnaires fin des concessions vignette tarifs"  # Transports
+Q3.2: "banques crédit pôle public bancaire Banque de France BCE livret A épargne réglementée Caisse des dépôts Bpifrance socialisation des banques financement de l'économie spéculation séparation bancaire"  # Banques et épargne
+Q3.3: "nationalisation ArcelorMittal acier sidérurgie Dunkerque Florange souveraineté industrielle entreprise stratégique réindustrialisation participation de l'État désindustrialisation EDF fleurons reprise plans de licenciement"  # Entreprises publiques
+Q3.4: "services publics régie publique eau délégation de service public privatisation externalisation remunicipalisation Veolia Suez concurrence marché usagers collectivités partenariat public-privé cantines crèches"  # Gestion des services
+# Q4 Travail
+Q4.1: "durée du travail 35 heures 32 heures semaine de quatre jours 39 heures temps de travail heures supplémentaires RTT jours fériés sixième semaine de congés payés travailler plus réduction du temps de travail annualisation"  # Temps de travail
+Q4.2: "licenciement économique plans sociaux PSE barème prud'homal CDI CDD intérim contrat unique précarité flexibilité code du travail licenciements boursiers droit de veto CSE rupture conventionnelle ordonnances Macron"  # Contrats et licenciement
+Q4.3: "négociation collective accord d'entreprise branche hiérarchie des normes convention collective syndicats dialogue social représentants des salariés principe de faveur ordonnances Macron loi El Khomri référendum d'entreprise CSE"  # Négociation
+Q4.4: "assurance chômage indemnisation allocation durée dégressivité Unédic France Travail demandeurs d'emploi chômeurs contrôle radiation offres raisonnables RSA assistanat droits au chômage"  # Assurance chômage
+# Q5 Immigration
+Q5.1: "immigration légale étrangers quotas moratoire regroupement familial asile titres de séjour visas régularisation sans-papiers OQTF accueil migrants réfugiés plafonds immigration zéro référendum frontières métiers en tension expulsions"  # Entrée et séjour
+Q5.2: "droit du sol nationalité naturalisation droit du sang double nationalité déchéance Mayotte code de la nationalité assimilation acquisition binationaux"  # Nationalité
+Q5.3: "priorité nationale préférence nationale prestations sociales allocations familiales APL aide médicale d'État AME délai de résidence étrangers aides sociales égalité des droits non contributives RSA solidarité"  # Égalité des droits
+Q5.4: "voile laïcité signes religieux islam islamisme abaya université sorties scolaires sport loi 1904 1905 séparatisme communautarisme neutralité islamophobie espace public mineures assimilation"  # Intégration et laïcité
+# Q6 Culture
+Q6.1: "mémoire coloniale colonisation Algérie repentance excuses crimes contre l'humanité esclavage réparations restitution roman national histoire de France patrimoine identité harkis racines chrétiennes récit national"  # Héritage et identité
+Q6.2: "budget de la culture 1 % ministère de la Culture intermittents spectacle vivant création théâtres musées pass Culture CNC exception culturelle coupes budgétaires mécénat patrimoine artistes"  # Budget
+Q6.3: "subventions œuvres liberté de création censure wokisme parité diversité féministe queer décolonial propagande programmation culturelle neutralité artistes contestés conditionnalité cinéma"  # Œuvres à thèmes critiques
+Q6.4: "écriture inclusive langue française point médian francophonie loi Toubon langues régionales masculin neutre documents administratifs Académie française anglicismes proposition de loi interdiction"  # Langue
+# Q7 Famille et bioéthique
+Q7.1: "fin de vie aide à mourir euthanasie suicide assisté soins palliatifs clause de conscience bioéthique PMA GPA dignité malades loi Claeys-Leonetti convention citoyenne Falorni"  # Bioéthique
+Q7.2: "transidentité personnes transgenres changement de sexe état civil autodétermination LGBT LGBTQI transition mineurs bloqueurs de puberté thérapies de conversion identité de genre homophobie transphobie mariage pour tous"  # LGBTQI+ et état civil
+Q7.3: "IVG avortement clause de conscience constitution droits des femmes féminicides violences conjugales violences sexuelles consentement viol planning familial contraception Veil délit d'entrave"  # Femmes, IVG et violences
+Q7.4: "égalité salariale femmes hommes écarts de salaire index égalité congé parental congé de naissance transparence sanctions familles monoparentales politique familiale natalité allocations familiales parité"  # Égalité et famille
+# Q8 Médias et information
+Q8.1: "audiovisuel public France Télévisions Radio France privatisation redevance holding ARTE France Inter service public indépendance financement neutralité chaînes publiques Franceinfo commission d'enquête"  # Audiovisuel public
+Q8.2: "concentration des médias Bolloré Vivendi Canal+ milliardaires propriétaires pluralisme indépendance des rédactions seuils détention actionnaires journalistes loi de 1986 droit d'agrément Lagardère"  # Concentration
+Q8.3: "aides à la presse subventions journaux presse écrite pluralisme tarifs postaux TVA réduite médias indépendants journalistes conditionnées suppression distribution"  # Aides à la presse
+Q8.4: "Arcom régulation CNews C8 pluralisme sanctions fréquences désinformation réseaux sociaux liberté d'expression plateformes temps de parole ingérences censure DSA"  # Régulation
+# Q9 Mix énergétique
+Q9.1: "nucléaire EPR EPR2 réacteurs centrales EDF Flamanville Fessenheim sortie du nucléaire relance atome déchets Bure souveraineté énergétique électricité décarbonée ASN PPE prolongation"  # Nucléaire
+Q9.2: "énergies renouvelables éolien éoliennes solaire photovoltaïque panneaux moratoire subventions parcs offshore biomasse intermittence PPE 100 % renouvelable paysages transition énergétique"  # Renouvelables
+Q9.3: "rénovation énergétique isolation logements passoires thermiques DPE MaPrimeRénov sobriété précarité énergétique chauffage pompe à chaleur propriétaires bailleurs interdiction de louer bâtiments"  # Sobriété
+Q9.4: "voitures thermiques 2035 moteur électrique véhicules automobile pétrole gaz énergies fossiles hydrocarbures leasing social constructeurs Total Green Deal interdiction de vente biocarburants"  # Énergies fossiles
+# Q10 Rôle de l'État (écologie)
+Q10.1: "planification écologique règle verte plan climat neutralité carbone 2050 stratégie bas-carbone Green Deal pacte vert État stratège objectifs contraignants adaptation biodiversité SGPE écologie punitive"  # Planification
+Q10.2: "pesticides loi Duplomb acétamipride néonicotinoïdes glyphosate agriculture agriculteurs normes environnementales surtransposition bio agroécologie eau mégabassines élevage ZAN biodiversité"  # Normes
+Q10.3: "ZFE zones à faibles émissions voiture Crit'Air circulation mobilité automobilistes avion transports en commun gratuité train limitation de vitesse interdictions ruralité vélo"  # Modes de vie
+Q10.4: "taxe carbone carburants essence gazole TICPE TVA 5,5 % électricité gaz factures énergie prix blocage des prix chèque énergie gilets jaunes pouvoir d'achat fiscalité écologique"  # Climat ou pouvoir d'achat
+Q10.5: "financement de la transition investissements verts ISF climatique pollueur-payeur dette emprunt fonds publics privés entreprises polluantes jets privés justice climatique milliards par an"  # Qui paie
+# Q11 Prisons et sanctions
+Q11.1: "courtes peines prison ferme incarcération peines alternatives travail d'intérêt général bracelet électronique sursis réponse pénale laxisme délinquance impunité délits probation ultra-courtes"  # Réponse pénale
+Q11.2: "peines planchers récidive récidivistes minimales sévérité individualisation des peines automaticité perpétuité peines incompressibles laxisme judiciaire multirécidivistes cumul des peines"  # Sévérité
+Q11.3: "aménagement de peine juge de l'application des peines JAP réductions de peine libération conditionnelle remises exécution des peines réinsertion sorties semi-liberté rétention de sûreté"  # Exécution des peines
+Q11.4: "places de prison surpopulation carcérale détenus construction établissements pénitentiaires régulation carcérale surveillants narcotrafiquants quartiers haute sécurité cellules prisons à l'étranger maisons d'arrêt dignité"  # Prison
+Q11.5: "mineurs délinquants excuse de minorité majorité pénale justice des enfants ordonnance de 1945 centres éducatifs fermés protection judiciaire de la jeunesse PJJ éducatif parents responsabilité pénale comparution immédiate"  # Mineurs
+# Q12 Sécurité
+Q12.1: "police de proximité gendarmerie forces de l'ordre effectifs policiers maintien de l'ordre narcotrafic quartiers contrôles au faciès IGPN police municipale patrouilles BAC CRS sécurité du quotidien autorité"  # Doctrine et moyens
+Q12.2: "légitime défense présomption usage des armes policiers violences policières tirs refus d'obtempérer LBD loi de 2017 article 435-1 armement police municipale désarmement permis de tuer"  # Force et armement
+Q12.3: "vidéosurveillance vidéoprotection reconnaissance faciale algorithmique caméras drones biométrie CNIL libertés publiques fichage intelligence artificielle JO surveillance de masse vie privée"  # Surveillance
+# Q13 Exécutif et justice
+Q13.1: "procureurs parquet indépendance de la justice garde des Sceaux Conseil supérieur de la magistrature CSM nomination avis conforme politique pénale instructions parquet national financier procureur général élection des juges"  # Parquet
+Q13.2: "Conseil constitutionnel CEDH référendum État de droit gouvernement des juges censure révision constitutionnelle article 11 Cour européenne souveraineté populaire contrôle de constitutionnalité hiérarchie des normes lit de justice"  # Juges constitutionnels et européens
+Q13.3: "magistrats Syndicat de la magistrature impartialité juges politisés responsabilité des juges neutralité liberté syndicale mur des cons devoir de réserve École nationale de la magistrature sanctions récusation"  # Statut des juges
+Q13.4: "état d'urgence article 16 pouvoirs exceptionnels libertés publiques perquisitions assignation à résidence antiterrorisme article 49.3 état de siège VIe République contrôle du Parlement sécuritaire"  # Pouvoirs d'exception
+# Q16 Éducation
+Q16.1: "école autorité discipline sanctions uniforme professeurs harcèlement scolaire exclusion élèves conseil de discipline respect violence scolaire portable CPE enseignants tenue unique"  # Autorité
+Q16.2: "collège unique groupes de niveau sélection brevet Parcoursup orientation baccalauréat apprentissage redoublement mixité hétérogénéité filières lycée professionnel choc des savoirs méritocratie examen d'entrée en sixième"  # Sélection
+Q16.3: "école privée sous contrat financement enseignement catholique mixité sociale carte scolaire Stanislas forfait d'externat liberté scolaire loi Debré ségrégation chèque éducation contrôle Bétharram"  # Mixité et privé
+Q16.4: "éducation à la sexualité EVARS vie affective programme consentement théorie du genre parents stéréotypes homophobie enfants infirmières scolaires idéologie associations primaire"  # Contenus
+# Q14 Défense et OTAN
+Q14.1: "OTAN Alliance atlantique commandement intégré sortie États-Unis Trump atlantisme non-alignement indépendance nationale dissuasion nucléaire impérialisme article 5 gaullisme"  # OTAN
+Q14.2: "défense européenne armée européenne souveraineté européenne industrie de défense SAFE fonds européen parapluie nucléaire coopération autonomie stratégique SCAF préférence européenne pilier européen"  # Défense européenne
+Q14.3: "budget de la défense loi de programmation militaire LPM PIB 3 % 5 % armées réarmement effort de guerre milliards munitions service militaire service national réservistes économie de guerre"  # Budget de l'armée
+Q14.4: "Ukraine Russie Poutine Zelensky livraison d'armes aide militaire troupes sanctions paix négociations cessez-le-feu avoirs russes gelés adhésion soutien Kiev missiles coalition des volontaires"  # Ukraine
+# Q15 Union européenne
+Q15.1: "traités européens Union européenne Bruxelles Commission désobéissance renégociation Frexit fédéralisme souverainisme Europe des nations élargissement révision Lisbonne euro alliance européenne"  # Traités
+Q15.2: "primauté du droit européen souveraineté CJUE Constitution bouclier constitutionnel droit national supérieur article 55 article 88 directives surtransposition référendum identité constitutionnelle"  # Primauté du droit
+Q15.3: "majorité qualifiée unanimité veto Conseil européen Parlement européen initiative législative fédéral politique étrangère commune fiscalité coopérations renforcées États membres institutions européennes"  # Décisions
+Q15.4: "contribution française budget européen rabais PAC cadre financier pluriannuel ressources propres emprunt commun eurobonds contributeur net fonds de cohésion milliards plan de relance NextGenerationEU"  # Budget
+# Q17 Libre-échange
+Q17.1: "CETA Canada ratification accord commercial Sénat agriculture viande bovine tribunaux d'arbitrage libre-échange normes sanitaires vote clauses miroirs TAFTA éleveurs"  # Accords en vigueur
+Q17.2: "Mercosur accords de libre-échange Mexique Indonésie Inde agriculteurs vote Parlement européen von der Leyen clause de sauvegarde ratification Commission européenne dénonciation"  # Nouveaux accords
+Q17.3: "droits de douane protectionnisme taxe carbone aux frontières MACF barrières douanières Chine Trump importations concurrence déloyale made in France préférence européenne TVA sociale petits colis Shein quotas d'importation"  # Barrières
+Q17.4: "libre-échange mondialisation protectionnisme solidaire OMC commerce international démondialisation exportations altermondialisme concurrence juste échange réciprocité souveraineté économique internationalisme ouverture des marchés"  # Principe

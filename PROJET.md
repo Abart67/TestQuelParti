@@ -83,7 +83,7 @@ Liste les positions « Faible » du PCF puis de Reconquête, et cherche pour cha
 
 | Où | Pour quoi | Comment |
 |---|---|---|
-| Dépôt privé `biblioth-que`, dossier `pdfs/` | Base durable : programmes, livrets, ouvrages, notes de lecture | GitHub > `pdfs/` > Add file > Upload files (25 Mo par fichier) |
+| Dépôt privé `biblioth-que`, dossier `a-classer/` | Base durable : programmes, livrets, ouvrages, notes de lecture | GitHub > `a-classer/` > Add file > Upload files (25 Mo par fichier). Claude nomme, range et analyse le fichier |
 | Onglet **Contexte** du projet | Ajout rapide ou gros fichier (jusqu'à 480 Mo) | Déposer le fichier dans l'onglet |
 | Message du projet | Un seul document pour une seule tâche | Joindre au message |
 
