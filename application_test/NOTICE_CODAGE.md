@@ -1,6 +1,6 @@
 # Notice de codage des positions des partis
 
-*Générée automatiquement le 28/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
+*Générée automatiquement le 29/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
 
 ## Méthode de codage
 
