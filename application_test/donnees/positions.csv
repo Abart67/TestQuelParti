@@ -389,7 +389,7 @@ Q8.4,NE,C,1,1,solide,Refus d'inclure les influenceurs,P1986
 Q8.4,DLF,D,2,2,solide,Remplacement par une fondation de téléspectateurs,P1997
 Q8.4,RN,D,2,2,solide,Dissolution de l'Arcom,P2531
 Q8.4,REC,D,2,2,solide,Suppression de l'Arcom,P1982
-Q9.1,LO,,,,non classé,Refuse de trancher tant que l'économie reste capitaliste : hors échelle,
+Q9.1,LO,A,-2,-2,faible,Clause révolutionnaire : alignée sur LFI. Position propre : critique les nouveaux EPR2 (10 décembre 2026) mais refuse le débat « pour ou contre le nucléaire » : hors échelle,P2699;P2702
 Q9.1,LFI,A,-2,-2,solide,"EPR2 arrêtés, fermeture à 60 ans",P322;P1141;P1140
 Q9.1,PCF,C,1,2,solide,20 EPR2 et 12 petits réacteurs,P1140
 Q9.1,ECO,A,-2,-2,solide,Sortie planifiée,P322;P1140
@@ -402,7 +402,7 @@ Q9.1,NE,D,2,1,solide,Six EPR et de petits réacteurs,P1140;P1143
 Q9.1,DLF,D,2,2,solide,70 % de l'électricité au moins,P1140;P1149
 Q9.1,RN,D,2,2,solide,Fessenheim rouverte,P1140;P1800
 Q9.1,REC,D,2,2,solide,14 EPR d'ici 2045,P1140;P1150
-Q9.2,LO,,,,non classé,Refuse de trancher tant que l'économie reste capitaliste : hors échelle,
+Q9.2,LO,A,-2,-2,faible,"Clause révolutionnaire : alignée sur LFI. Position propre : critique des subventions qui suivent à peine les besoins (12 novembre 2025), sans objectif proposé : hors échelle",P2705
 Q9.2,LFI,A,-2,-2,solide,100 % en 2060,P322
 Q9.2,PCF,B,-1,,solide,"Position générale du parti, sans outil précisé",P2060;P1753
 Q9.2,ECO,A,-2,-2,solide,"100 % visé, 44 % dès 2030",P322;P457
@@ -428,7 +428,7 @@ Q9.3,NE,D,2,1,solide,Bonus-malus à la place de l'interdiction de louer,P1140;P1
 Q9.3,DLF,B,-1,-1,solide,MaPrimeRénov' doublée,P1140
 Q9.3,RN,D,2,2,solide,Fin de MaPrimeRénov',P1140;P1156
 Q9.3,REC,D,2,2,solide,Certificats d'économie d'énergie et ANAH supprimés,P1140;P1176
-Q9.4,LO,,,,non classé,Position nuancée sur 2035 : y voit une règle au service des constructeurs,
+Q9.4,LO,B,-1,-1,faible,"Déduite : qualifie la levée de l'interdiction de 2035 de « feu vert aux pollueurs » (17 décembre 2025), sans demander elle-même cette échéance",P2707;P2708;P2709
 Q9.4,LFI,A,-2,-2,solide,"Sortie en 2050, financements arrêtés",P322;P1140;P1167
 Q9.4,PCF,B,-1,,faible,Déduite de la ligne générale,P1140
 Q9.4,ECO,A,-2,-2,solide,Poids lourds thermiques interdits en 2040,P322;P1140;P1167

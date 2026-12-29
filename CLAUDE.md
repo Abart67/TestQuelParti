@@ -32,7 +32,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   visibles.
 - **International** (Q14, Q15, Q17) : de A à D, on va du retrait à l'intégration, pas de la gauche à la droite.
 - **Clause « position révolutionnaire »** (28 décembre 2026) : les cases de LO restées vides sont alignées sur la
-  plus proche de A entre LFI et le PCF (Faible) ; écologie exclue : LO reste non classée sur Q9.1, Q9.2 et Q9.4.
+  plus proche de A entre LFI et le PCF (Faible), écologie comprise depuis le 29 décembre 2026 : LO en A
+  sur Q9.1 et Q9.2. Exception : LO en B sur Q9.4 (Faible), déduite de sa critique du recul sur 2035. Plus aucune case vide.
 - **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (Q12.1, Faible), en D sur l'éducation à la
   sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17.2) ; sur les procureurs (Q13.1, Faible),
   DLF en D et NE en C ; LO en B sur Q15 ; RN en B sur la primauté du droit européen (Q15.2, Solide : écarté seulement

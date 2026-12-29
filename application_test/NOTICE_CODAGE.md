@@ -777,7 +777,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Refuse de trancher tant que l'économie reste capitaliste : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : critique les nouveaux EPR2 (10 décembre 2026) mais refuse le débat « pour ou contre le nucléaire » : hors échelle | P2699, P2702 |
 | LFI | A | -2 | ●● | EPR2 arrêtés, fermeture à 60 ans | P322, P1141, P1140 |
 | PCF | C | 2 | ●● | 20 EPR2 et 12 petits réacteurs | P1140 |
 | ECO | A | -2 | ●● | Sortie planifiée | P322, P1140 |
@@ -802,7 +802,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Refuse de trancher tant que l'économie reste capitaliste : hors échelle | — |
+| LO | A | -2 | ●○ | Clause révolutionnaire : alignée sur LFI. Position propre : critique des subventions qui suivent à peine les besoins (12 novembre 2025), sans objectif proposé : hors échelle | P2705 |
 | LFI | A | -2 | ●● | 100 % en 2060 | P322 |
 | PCF | B | — | ●● | Position générale du parti, sans outil précisé | P2060, P1753 |
 | ECO | A | -2 | ●● | 100 % visé, 44 % dès 2030 | P322, P457 |
@@ -852,7 +852,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 | Parti | Position | Moyens | Confiance | Justification | Sources |
 |---|---|---|---|---|---|
-| LO | non classé | — | — | Position nuancée sur 2035 : y voit une règle au service des constructeurs | — |
+| LO | B | -1 | ●○ | Déduite : qualifie la levée de l'interdiction de 2035 de « feu vert aux pollueurs » (17 décembre 2025), sans demander elle-même cette échéance | P2707, P2708, P2709 |
 | LFI | A | -2 | ●● | Sortie en 2050, financements arrêtés | P322, P1140, P1167 |
 | PCF | B | — | ●○ | Déduite de la ligne générale | P1140 |
 | ECO | A | -2 | ●● | Poids lourds thermiques interdits en 2040 | P322, P1140, P1167 |
@@ -2103,6 +2103,12 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P2693** — Les Républicains, « Retailleau, « Il faut créer une cour disciplinaire de la magistrature » (« ce n'est pas d'indépendance du parquet dont nous avons besoin mais d'un parquet qui respecte les circulaires du ministre ») » (2026-06-06). <https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/>
 - **P2694** — Public Sénat, « Affaire Lyhanna : Bruno Retailleau veut que « les circulaires du ministre soient strictement appliquées dans la discipline » par le parquet » (2026-06-08). <https://www.publicsenat.fr/actualites/politique/affaire-lyhanna-bruno-retailleau-juge-que-gerald-darmanin-a-fait-son-travail-et-met-en-cause-une-forme-de-laxisme-dans-linstitution-judiciaire>
 - **P2698** — franceinfo, « IVG : Mathilde Panot et Mélanie Vogel veulent « l'abrogation de la double clause de conscience » » (2024-03-04). <https://www.franceinfo.fr/societe/ivg/ivg-apres-la-constitutionnalisation-mathilde-panot-et-melanie-vogel-veulent-l-abrogation-de-la-double-clause-de-conscience_6403486.html>
+- **P2699** — Lutte ouvrière (brève), « Nucléaire : poule aux œufs d'or (huit EPR2 de plus : choix fait pour EDF et le BTP, bénéfices par rapport aux renouvelables « n'ont rien d'évident » ; ne propose ni sortie ni relance) » (2026-12-10). <https://lutte-ouvriere.org/portail/breves/nucleaire-poule-ufs-dor-210603.html>
+- **P2702** — Lutte ouvrière (journal n° 2794), « Nucléaire : l'État à la botte du capital (« la question n'est pas de savoir si on est pour ou contre le nucléaire ») » (2022-02-16). <https://journal.lutte-ouvriere.org/2022/02/16/nucleaire-letat-la-botte-du-capital_209343.html>
+- **P2705** — Lutte ouvrière (journal n° 2989), « Climat : les capitalistes nous poussent dans la fournaise (éditorial signé Nathalie Arthaud ; subventions à l'éolien et au solaire, rythme qui suit tout juste les besoins) » (2025-11-12). <https://lutte-ouvriere.org/journal/article/climat-capitalistes-poussent-fournaise-188412.html>
+- **P2707** — Lutte ouvrière (brève), « Commission européenne : aux petits soins des grands industriels (levée de l'interdiction de 2035 : « feu vert aux pollueurs ») » (2025-12-17). <https://lutte-ouvriere.org/portail/breves/commission-europeenne-petits-soins-grands-industriels-189245.html>
+- **P2708** — Lutte ouvrière (journal n° 2994), « Voitures thermiques : l'Europe au secours des constructeurs (recul sur l'échéance de 2035) » (2025-12-17). <https://lutte-ouvriere.org/journal/article/voitures-thermiques-leurope-secours-constructeurs-189283.html>
+- **P2709** — Lutte ouvrière (journal n° 2981), « Voitures thermiques : l'UE au service des constructeurs automobiles (critique du recul sur 2035 ; juge « assez illusoire » l'avancée écologique de la voiture électrique) » (2025-09-17). <https://lutte-ouvriere.org/journal/article/voitures-thermiques-lue-service-constructeurs-automobiles-187086.html>
 - **P271** — Quizz du Berger, « Programme Debout la France 2027 : toutes ses positions (pass Culture gardé mais ciblé) » (2026). <https://www.quizz-du-berger.com/parti/debout-la-france>
 - **P277** — La France humaniste (D. de Villepin), « La République culturelle : Vivants, toujours ! (seuil de 507 h, budget en euros constants, 1 % artistique étendu) » (2026-07-23). <https://lafrancehumaniste.fr/articles/la-republique-culturelle.html>
 - **P278** — MonVote2027, « Dominique de Villepin : programme et positions » (2026). <https://monvote2027.fr/candidat/devillepin>

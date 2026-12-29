@@ -48,8 +48,8 @@ Ouvre un fil de vérification, sans rien modifier : lis CLAUDE.md et application
 ```
 
 Réponse attendue : « Idéaux-types politiques 2027 », 17 questions et 67 sous-indicateurs ; 0,75 × orientation + 0,25 × moyens ;
-source de 2025 ou 2026 correspondant clairement à une autre réponse, et accord de l'utilisateur ; 678 solides, 190 faibles,
-3 non classées (28 décembre 2026) ; « CONTRÔLE RÉUSSI ». Un autre résultat signale un réglage à corriger.
+source de 2025 ou 2026 correspondant clairement à une autre réponse, et accord de l'utilisateur ; 678 solides, 193 faibles,
+aucune non classée (29 décembre 2026) ; « CONTRÔLE RÉUSSI ». Un autre résultat signale un réglage à corriger.
 
 ## 5. Premières tâches (une à la fois, dans cet ordre)
 
