@@ -659,7 +659,7 @@ Q13.4,REN,C,1,,faible,Déduite de la ligne générale,
 Q13.4,HOR,C,1,1,solide,État d'urgence court et localisé,P690
 Q13.4,LR,D,2,2,solide,"État d'urgence antitrafic, Constitution révisée",P669;P1075
 Q13.4,NE,C,1,1,solide,État d'urgence pour des perquisitions administratives,P2532
-Q13.4,DLF,D,2,2,faible,Loi d'exception avec l'armée (2012). Position de 2012,P570
+Q13.4,DLF,D,2,2,faible,Loi d'exception avec l'armée (2012). Position de 2012,P842;P565;P271;P1963;P2717;P570
 Q13.4,RN,D,2,,faible,Déduite de la ligne générale,
 Q13.4,REC,C,1,1,faible,État d'urgence demandé pendant les émeutes (2023). Position de 2023,
 Q16.1,LO,A,-2,-1,solide,Opposition à l'uniforme,P1743;P425;P1129

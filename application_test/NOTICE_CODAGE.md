@@ -1289,7 +1289,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | État d'urgence court et localisé | P690 |
 | LR | D | 2 | ●● | État d'urgence antitrafic, Constitution révisée | P669, P1075 |
 | NE | C | 1 | ●● | État d'urgence pour des perquisitions administratives | P2532 |
-| DLF | D | 2 | ●○ | Loi d'exception avec l'armée (2012). Position de 2012 | P570 |
+| DLF | D | 2 | ●○ | Loi d'exception avec l'armée (2012). Position de 2012 | P842, P565, P271, P1963, P2717, P570 |
 | RN | D | — | ●○ | Déduite de la ligne générale | — |
 | REC | C | 1 | ●○ | État d'urgence demandé pendant les émeutes (2023). Position de 2023 | — |
 
@@ -2110,6 +2110,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P2708** — Lutte ouvrière (journal n° 2994), « Voitures thermiques : l'Europe au secours des constructeurs (recul sur l'échéance de 2035) » (2025-12-17). <https://lutte-ouvriere.org/journal/article/voitures-thermiques-leurope-secours-constructeurs-189283.html>
 - **P2709** — Lutte ouvrière (journal n° 2981), « Voitures thermiques : l'UE au service des constructeurs automobiles (critique du recul sur 2035 ; juge « assez illusoire » l'avancée écologique de la voiture électrique) » (2025-09-17). <https://lutte-ouvriere.org/journal/article/voitures-thermiques-lue-service-constructeurs-automobiles-187086.html>
 - **P271** — Quizz du Berger, « Programme Debout la France 2027 : toutes ses positions (pass Culture gardé mais ciblé) » (2026). <https://www.quizz-du-berger.com/parti/debout-la-france>
+- **P2717** — Sud Radio, « N. Dupont-Aignan : le débat sur l'état d'urgence était « accablant » (demande un « état d'urgence renforcé » et l'incarcération des fichés S les plus dangereux, après les attentats du 13 novembre 2015) » (2015-11-23). <https://www.sudradio.fr/politique/n-dupont-aignan-le-debat-sur-letat-durgence-etait-accablant>
 - **P277** — La France humaniste (D. de Villepin), « La République culturelle : Vivants, toujours ! (seuil de 507 h, budget en euros constants, 1 % artistique étendu) » (2026-07-23). <https://lafrancehumaniste.fr/articles/la-republique-culturelle.html>
 - **P278** — MonVote2027, « Dominique de Villepin : programme et positions » (2026). <https://monvote2027.fr/candidat/devillepin>
 - **P288** — Lutte ouvrière, « Le site de Nathalie Arthaud » (2026). <https://www.nathalie-arthaud.info/>

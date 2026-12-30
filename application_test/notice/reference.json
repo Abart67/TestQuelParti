@@ -1,6 +1,6 @@
 {
-"version": "1b397f3c94",
-"mention": "30/12/2026, 1b397f3c94",
+"version": "97094a089c",
+"mention": "30/12/2026, 97094a089c",
 "etat": {
 "methode|Idéal-type": "Chaque position accentue une logique cohérente, au sens de Max Weber. Aucun parti n'a à la remplir entièrement : on lui donne la lettre dont il est le plus proche.",
 "methode|Position du répondant": "Le répondant prend une position par sous-indicateur. Les positions idéal-typiques sont les réponses proposées ; la partie « Détail » de la question les explique : ce qui changerait, puis l'idée défendue.",
@@ -4096,7 +4096,7 @@
 "Q13.4|DLF|moyens": "2",
 "Q13.4|DLF|confiance": "faible",
 "Q13.4|DLF|justification": "Loi d'exception avec l'armée (2012). Position de 2012",
-"Q13.4|DLF|sources": "P570",
+"Q13.4|DLF|sources": "P842;P565;P271;P1963;P2717;P570",
 "Q13.4|RN|modalite": "D",
 "Q13.4|RN|moyens": "",
 "Q13.4|RN|confiance": "faible",
