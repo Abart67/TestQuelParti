@@ -97,8 +97,9 @@ immigration, souveraineté nationale et rejet de l'intégration européenne (Hoo
 Une charge négative inverse le sens de lecture de la question sur l'axe touché.
 
 Les charges de Q10 et Q16 relèvent du recoupement entre transition, école, valeurs et marché. La charge d'une question
-est répartie entre ses sous-indicateurs. Les charges croisées n'agissent que sur les axes ; la distance (proximité,
-familles) reste calculée sous-indicateur par sous-indicateur, pour que chaque réponse compte une seule fois. Les
+est répartie entre ses sous-indicateurs. Les charges croisées agissent sur les axes, donc sur les
+familles (§ 2.5), dont le découpage serait le même sans elles ; la distance (proximité) reste calculée sous-indicateur par
+sous-indicateur, pour que chaque réponse compte une seule fois. Les
 simulations qui ont fixé ces valeurs en décembre 2026 portaient sur l'ancien questionnaire (`../archives/`) ; la
 validation externe (§ 3.2) reste bonne avec le nouveau.
 
@@ -113,21 +114,29 @@ l'offre partisane. Un répondant au-delà d'un parti extrême est affiché à la
 
 ### 2.5 Familles de partis
 
-Classification ascendante hiérarchique de Ward en 5 familles, sur les réponses pondérées (racine des poids) ; une
-case non classée serait remplacée par la médiane (aucune au 29 décembre 2026).
+Classement global en 4 familles, validé par l'utilisateur le 30 décembre 2026 : classification ascendante hiérarchique de
+Ward sur les 5 axes centrés et réduits, chaque axe comptant autant (réglage `base: axes`).
 
 | Famille | Partis |
 |---|---|
 | Gauche de rupture | LO, LFI, PCF |
 | Social-libéralisme | ECO, PP, LFH |
-| Centre libéral | REN, HOR |
-| Droite libérale et conservatrice | LR, NE, REC |
-| Droite nationale et souverainiste | DLF, RN |
+| Centre et droite libérale | REN, HOR, LR, NE |
+| Droite nationale et souverainiste | DLF, RN, REC |
 
-Avec les 67 sous-indicateurs, les liens moyen et complet rangent les Écologistes avec la gauche de rupture et
-laissent Place publique avec La France humaniste. Ward est gardée : elle sépare les Écologistes de la gauche de
-rupture, dont ils s'écartent nettement sur l'international. Les Écologistes et Reconquête sont les cas limites. Les
-noms des familles se modifient dans `parametres.yaml`.
+- **Deux dimensions.** Une ACP sur les 5 axes donne un clivage gauche-droite (77 % de la variance : économie, sociétal,
+  écologie et régalien, corrélés entre eux de 0,90 à 0,99) et l'axe international (21 %).
+- **Deux méthodes, un résultat.** Les k-médoïdes (k = 4, optimum exact) donnent les mêmes classes.
+- **Pourquoi 4.** Les fusions se font à 1,79 puis à 3,45 : la coupure à 4 passe dans un large écart. À 5 familles, elle
+  passait entre 1,48 et 1,79.
+- **Solidité.** Quand on déplace les positions « Faible » d'une lettre ou qu'on retire au sort des sous-indicateurs, le
+  découpage ressort à l'identique dans 95 à 96 % des cas (Ward) et 75 à 80 % (k-médoïdes). LR est le cas limite : les
+  k-médoïdes le placent avec DLF, RN et REC dans 19 à 24 % des cas. Les Écologistes sont en bordure de leur famille.
+- **Autre calcul possible.** Sur les 67 sous-indicateurs pondérés (`base: reponses`, en vigueur jusqu'au 30 décembre 2026),
+  4 familles placeraient REC avec REN, HOR, LR et NE. Les 5 familles étaient alors : LO, LFI, PCF ; ECO, PP, LFH ;
+  REN, HOR ; LR, NE, REC ; DLF, RN.
+
+Les noms des familles se modifient dans `parametres.yaml`.
 
 ### 2.6 Rattachement du répondant : cohérence garantie
 
@@ -154,10 +163,10 @@ bien classés.
 | Seuils | Cohérents bien classés | Contradictoires signalés |
 |---|---|---|
 | **0,005 / 0,20 (retenu)** | **99,9 %** | **93 %** |
-| 0,025 / 0,22 (proposé par la règle) | 100 % | 87 % |
-| 0,005 / 0,18 | 99 % | 99 % |
+| 0,005 / 0,22 (proposé par la règle) | 100 % | 86 % |
+| 0,005 / 0,18 | 99 % | 98 % |
 
-Calcul du 28/12/2026 avec les 67 sous-indicateurs. Le seuil d'éloignement de 0,18 ferait légèrement mieux ; il n'est
+Calcul du 30/12/2026 avec les 4 familles. Le seuil d'éloignement de 0,18 ferait légèrement mieux ; il n'est
 pas adopté.
 
 Ces seuils reposent sur des répondants simulés : ils devront être recalibrés avec les réponses
@@ -174,8 +183,8 @@ adjectifs sont dans `parametres.yaml`. Pas de tendance pour un profil hybride.
 ### 3.1 Cohérence interne
 
 - Chaque parti, pris comme répondant, est rattaché à sa propre famille, sans « hybride ».
-- Pouvoir discriminant (η², part des écarts entre partis expliquée par leur famille) : de 0,51 (Q17.3, barrières
-  commerciales) à 0,99 ; de 0,84 à 0,97 selon les axes.
+- Pouvoir discriminant (η², part des écarts entre partis expliquée par leur famille) : de 0,56 (Q2.3)
+  à 0,98 ; de 0,89 à 0,96 selon les axes.
 - Redondances : une cinquantaine de paires de sous-indicateurs d'un même thème sont corrélées à plus de 0,95. Avec
   13 partis très structurés, c'est attendu (König et Jäckle, L08) ; ces questions restent utiles pour les
   répondants, dont les opinions sont moins alignées que celles des partis.

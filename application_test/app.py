@@ -731,8 +731,10 @@ Les sujets sur lesquels un parti n'est pas classé sont ignorés pour ce parti.
     st.subheader("Familles de partis")
     fam_cfg = p["classification"]
     meth = {"ward": "Ward", "average": "lien moyen", "complete": "lien complet"}[fam_cfg["methode"]]
+    base = ("leurs positions sur les 5 axes, chaque axe comptant autant" if fam_cfg.get("base") == "axes"
+            else "leurs réponses à chaque sujet")
     st.write(f"Les partis sont regroupés en {fam_cfg['nb_familles']} familles par classification ascendante "
-             f"hiérarchique (méthode de {meth}). Vous êtes rattaché à la famille du parti dont vous êtes le plus proche : "
+             f"hiérarchique (méthode de {meth}), d'après {base}. Vous êtes rattaché à la famille du parti dont vous êtes le plus proche : "
              "votre famille est donc toujours celle de votre premier parti.")
     Z, _ = m._linkage(D)
     ddata = dendrogram(Z, no_plot=True)
@@ -785,7 +787,7 @@ Les sujets sur lesquels un parti n'est pas classé sont ignorés pour ce parti.
         shown["abs"] = shown["V-test"].abs()
         shown = shown.sort_values(["Famille", "abs"], ascending=[True, False]).drop(columns="abs")
         st.dataframe(shown, hide_index=True, width="stretch")
-        st.caption("Seuls les écarts dont |V| ≥ 1,96 sont affichés. Les familles comptent 2 ou 3 partis : les V-tests "
+        st.caption("Seuls les écarts dont |V| ≥ 1,96 sont affichés. Les familles comptent 3 ou 4 partis : les V-tests "
                    "décrivent les profils sans constituer une inférence statistique.")
 
     st.subheader("Limites")

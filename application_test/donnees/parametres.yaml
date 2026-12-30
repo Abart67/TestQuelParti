@@ -11,7 +11,7 @@ echelle_reponses: [-2, -1, 1, 2]
 poids_moyens: 0.25
 
 # ------------------------------------------------------------------
-# 1. Poids des thèmes dans la distance (proximité et familles)
+# 1. Poids des thèmes dans la distance (proximité ; familles si classification.base = reponses)
 # ------------------------------------------------------------------
 # Le poids d'un thème est réparti également entre ses questions, puis entre les sous-indicateurs
 # de chaque question, et multiplié par
@@ -71,7 +71,8 @@ charges_croisees:
 # Charges par modalité (généralisation des charges croisées) :
 # quand une réponse est exactement la modalité indiquée, un point supplémentaire est ajouté à
 # la moyenne de l'axe `axe`. Il s'ajoute comme une question de plus : numérateur += charge × valeur,
-# dénominateur += charge. Seul l'affichage des axes est concerné (pas la distance ni les familles).
+# dénominateur += charge. Les axes sont concernés, donc les familles (classification.base = axes),
+# mais pas la distance.
 #   question   : id du sous-indicateur déclencheur (ex. Q8.1)
 #   modalite   : lettre de la modalité qui déclenche (une position intermédiaire « C/D » ne déclenche pas)
 #   axe        : id du thème dont on modifie la moyenne
@@ -111,8 +112,10 @@ axes:
 # 4. Familles de partis (classification ascendante hiérarchique)
 # ------------------------------------------------------------------
 classification:
+  # Découpage validé par l'utilisateur le 30/12/2026 (ACP, CAH et k-médoïdes sur les 5 axes, METHODOLOGIE.md § 2.5).
+  base: axes              # axes (5 axes centrés et réduits) ou reponses (67 sous-indicateurs pondérés)
   methode: ward           # ward, average (lien moyen) ou complete (lien complet)
-  nb_familles: 5
+  nb_familles: 4
   # Une famille reçoit le nom dont le parti « ancre » fait partie. Chaque famille issue
   # de la classification doit contenir exactement une ancre (contrôlé par valider.py).
   familles:
@@ -122,15 +125,12 @@ classification:
     - nom: Social-libéralisme
       ancre: ECO
       description: Redistribution ciblée, priorité écologique, Europe intégrée.
-    - nom: Centre libéral
-      ancre: REN
-      description: Libéralisme économique, libéralisme culturel modéré, pro-européen.
-    - nom: Droite libérale et conservatrice
-      ancre: LR
-      description: Libéralisme économique, conservatisme, fermeté régalienne, Europe des nations.
+    - nom: Centre et droite libérale
+      ancre: HOR
+      description: Libéralisme économique, fermeté régalienne ; du centre pro-européen à la droite conservatrice.
     - nom: Droite nationale et souverainiste
       ancre: RN
-      description: Priorité nationale, souverainisme, protection sociale ciblée, fermeté régalienne.
+      description: Priorité nationale, souverainisme, conservatisme, fermeté régalienne.
 
 # ------------------------------------------------------------------
 # 5. Rattachement du répondant et « Profil hybride »
@@ -143,7 +143,7 @@ classification:
 #     à `distance_max`).
 # Valeurs calibrées par simulation (`python scripts/calibrer_seuils.py`, décembre 2026) :
 # 99 % des profils cohérents bien classés, 93 % des profils contradictoires signalés
-# (recalibré le 28/12/2026 avec les 67 sous-indicateurs : seuils inchangés).
+# (recalibré le 30/12/2026 avec les 4 familles : seuils inchangés).
 # Une distance de 0,20 correspond à une proximité de 80 % avec le parti le plus proche.
 # À recalibrer avec les réponses réelles des premiers utilisateurs.
 profil_hybride:
