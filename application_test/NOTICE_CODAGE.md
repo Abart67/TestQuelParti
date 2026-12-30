@@ -4,7 +4,7 @@
 
 ## Méthode de codage
 
-Chaque parti reçoit, pour chaque sous-indicateur, la position dont il est le plus proche. L'orientation (A = −2, B = −1, C = 1, D = 2) donne la lettre ; les moyens notent la force de l'outil proposé sur la même échelle. Note = 0,75 × orientation + 0,25 × moyens. Un parti non classé sur un sous-indicateur est ignoré dans les calculs qui le concernent.
+Chaque parti reçoit, pour chaque question, la position dont il est le plus proche. L'orientation (A = −2, B = −1, C = 1, D = 2) donne la lettre ; les moyens notent la force de l'outil proposé sur la même échelle. Note = 0,75 × orientation + 0,25 × moyens. Un parti non classé sur une question est ignoré dans les calculs qui la concernent.
 
 Confiance : **●● solide** — source directe de 2025 ou 2026 ; **●○ faible** — position déduite, plus ancienne ou indirecte.
 
@@ -12,7 +12,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## Économie et social
 
-### Q1.1. Fiscalité · Fortune
+### S1.1. Fiscalité · Fortune
 
 *Impôt annuel sur les grandes fortunes (ISF, impôt plancher de 2 %).*
 
@@ -37,7 +37,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | -1 | ●● | Impôt sur la fortune financière à la place de l'IFI | P1999, P2000, P2135, P2133 |
 | REC | D | 2 | ●● | IFI et successions en ligne directe supprimés | P2152 |
 
-### Q1.2. Fiscalité · Entreprises
+### S1.2. Fiscalité · Entreprises
 
 *Niveau des impôts de production et de l'impôt sur les sociétés.*
 
@@ -62,7 +62,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | CFE, CVAE et C3S supprimées, rachats d'actions taxés | P1181, P2134 |
 | REC | D | 2 | ●● | 30 Md€ d'impôts de production en moins | P2191 |
 
-### Q1.3. Fiscalité · Impôt sur le revenu
+### S1.3. Fiscalité · Impôt sur le revenu
 
 *Progressivité du barème.*
 
@@ -87,7 +87,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | Exonération des moins de 30 ans | P2011, P2008, P2169 |
 | REC | D | 2 | ●● | CSG supprimée sur les revenus d'activité | P2032 |
 
-### Q2.1. Retraite · Âge
+### S2.1. Retraite · Âge
 
 *Âge légal de départ.*
 
@@ -112,7 +112,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | 60 à 62 ans selon l'âge du premier emploi | P2041 |
 | REC | D | 2 | ●● | 64 ans, puis 65 ans à partir de 2032 | P39 |
 
-### Q2.2. Retraite · Financement
+### S2.2. Retraite · Financement
 
 *Place de la capitalisation dans la retraite obligatoire.*
 
@@ -137,7 +137,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | Second pilier obligatoire sur fonds existants | P35 |
 | REC | D | 2 | ●● | Sortie de la répartition en 20 à 30 ans | P37 |
 
-### Q2.3. Retraite · Calcul des pensions
+### S2.3. Retraite · Calcul des pensions
 
 *Indexation des pensions sur l'inflation.*
 
@@ -162,7 +162,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | Indexation garantie pendant cinq ans | P2041 |
 | REC | D | 2 | ●● | Comptes individuels, régimes alignés | P2670, P2393 |
 
-### Q3.1. Intervention de l'État · Transports
+### S3.1. Intervention de l'État · Transports
 
 *Statut des autoroutes.*
 
@@ -187,7 +187,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -2 | ●● | Autoroutes renationalisées, péages en baisse de 15 % | P1722, P1724 |
 | REC | C | 1 | ●○ | Refus de renationaliser (2022). Position de 2022 | P262 |
 
-### Q3.2. Intervention de l'État · Banques et épargne
+### S3.2. Intervention de l'État · Banques et épargne
 
 *Contrôle public du crédit.*
 
@@ -212,7 +212,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | Fonds souverain français | P1722 |
 | REC | D | — | ●○ | Déduite de la ligne générale | — |
 
-### Q3.3. Intervention de l'État · Entreprises publiques
+### S3.3. Intervention de l'État · Entreprises publiques
 
 *Nationaliser une entreprise stratégique en difficulté (votes sur ArcelorMittal, 2025 et 2026).*
 
@@ -237,7 +237,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | Action préférentielle de l'État, abstention au vote | P1737, P1738, P1739 |
 | REC | C | 1 | ●○ | Fonds souverain pour les participations (2022). Position de 2022 | P1733 |
 
-### Q3.4. Intervention de l'État · Gestion des services
+### S3.4. Intervention de l'État · Gestion des services
 
 *Régie publique ou délégation au privé.*
 
@@ -262,7 +262,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | Économies sur les agences | P1156 |
 | REC | D | 2 | ●● | 800 000 postes supprimés | P1734 |
 
-### Q4.1. Travail · Temps de travail
+### S4.1. Travail · Temps de travail
 
 *Durée légale hebdomadaire.*
 
@@ -287,7 +287,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | 1 | ●○ | Dérogation par accord de branche (2024). Position de 2024 | P2065 |
 | REC | C | 1 | ●○ | Heures supplémentaires exonérées (2022). Position de 2022 | — |
 
-### Q4.2. Travail · Contrats et licenciement
+### S4.2. Travail · Contrats et licenciement
 
 *Règles du licenciement économique.*
 
@@ -312,7 +312,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | 1 | ●● | Moins de normes, mais code conservé | P2075, P2066 |
 | REC | C | — | ●○ | Déduite de la ligne générale | — |
 
-### Q4.3. Travail · Négociation
+### S4.3. Travail · Négociation
 
 *Rang de l'accord d'entreprise face à la branche et à la loi.*
 
@@ -337,7 +337,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●○ | Loi Travail abrogée (2017). Position de 2017 | P90, P2076 |
 | REC | D | 2 | ●● | Code réduit à une centaine de pages | P2539 |
 
-### Q4.4. Travail · Assurance chômage
+### S4.4. Travail · Assurance chômage
 
 *Durée maximale d'indemnisation.*
 
@@ -364,7 +364,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## Sociétal et culturel
 
-### Q5.1. Immigration · Entrée et séjour
+### S5.1. Immigration · Entrée et séjour
 
 *Volume de l'immigration légale visé.*
 
@@ -389,7 +389,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Asile demandé à l'étranger seulement | P1800, P1804 |
 | REC | D | 2 | ●● | Immigration négative, départs organisés | P262 |
 
-### Q5.2. Immigration · Nationalité
+### S5.2. Immigration · Nationalité
 
 *Droit du sol pour les enfants nés en France.*
 
@@ -414,7 +414,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Suppression par référendum | P2127, P1800 |
 | REC | D | 2 | ●● | Suppression du droit du sol | P2127, P262 |
 
-### Q5.3. Immigration · Égalité des droits
+### S5.3. Immigration · Égalité des droits
 
 *Délai de résidence exigé pour les prestations sociales.*
 
@@ -439,7 +439,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Priorité nationale, RSA après cinq ans de travail | P1860, P2118, P1800 |
 | REC | D | 2 | ●● | Aides supprimées pour les extra-européens | P262 |
 
-### Q5.4. Immigration · Intégration et laïcité
+### S5.4. Immigration · Intégration et laïcité
 
 *Lieux où le port du voile est interdit.*
 
@@ -464,7 +464,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 1 | ●● | Interdiction par étapes, par décret | P1866 |
 | REC | D | 2 | ●● | Voile et kippa interdits | P1872 |
 
-### Q6.1. Culture · Héritage et identité
+### S6.1. Culture · Héritage et identité
 
 *Reconnaissance officielle du passé colonial.*
 
@@ -489,7 +489,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 1 | ●● | Service national du patrimoine | P1838, P442 |
 | REC | D | 2 | ●● | Passé colonial défendu, aucune repentance | P2548, P2549, P2550, P2547, P1846 |
 
-### Q6.2. Culture · Budget
+### S6.2. Culture · Budget
 
 *Part des moyens publics consacrée à la culture.*
 
@@ -514,7 +514,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Centre national du cinéma supprimé | P1817, P1829 |
 | REC | D | 2 | ●● | Dépenses d'intervention réduites | P260 |
 
-### Q6.3. Culture · Œuvres à thèmes critiques
+### S6.3. Culture · Œuvres à thèmes critiques
 
 *Condition mise à la subvention d'une œuvre contestée (féministe, queer, décoloniale).*
 
@@ -539,7 +539,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●○ | Contrôle des contenus dans des mairies. Position de 2024 | P444, P442 |
 | REC | D | 2 | ●○ | Associations militantes privées de subventions (2022). Position de 2022 | P444, P704 |
 
-### Q6.4. Culture · Langue
+### S6.4. Culture · Langue
 
 *Statut de l'écriture inclusive.*
 
@@ -564,7 +564,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Proposition de loi d'interdiction dans le supérieur et la recherche (décembre 2025) | P2626, P337 |
 | REC | D | — | ●○ | Déduite de la ligne générale | — |
 
-### Q7.1. Famille et bioéthique · Bioéthique
+### S7.1. Famille et bioéthique · Bioéthique
 
 *Avenir de la loi de 2026 sur l'aide à mourir.*
 
@@ -589,7 +589,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | Vote contre, sans abrogation annoncée | P1910 |
 | REC | D | 2 | ●● | Abrogation de la loi de 2021 sur la PMA | P262 |
 
-### Q7.2. Famille et bioéthique · LGBTQI+ et état civil
+### S7.2. Famille et bioéthique · LGBTQI+ et état civil
 
 *Procédure de changement de sexe à l'état civil.*
 
@@ -614,7 +614,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●○ | Proposition de loi d'interdiction pour les mineurs. Position de 2024 | P1920, P1921 |
 | REC | D | 2 | ●○ | Transition des mineurs interdite. Position de 2022 | P262 |
 
-### Q7.3. Famille et bioéthique · Femmes, IVG et violences
+### S7.3. Famille et bioéthique · Femmes, IVG et violences
 
 *Clause de conscience propre à l'IVG.*
 
@@ -639,7 +639,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●○ | Clause défendue. Position de 2020 | P1934 |
 | REC | D | 1 | ●○ | Droit conservé, sans extension. Position de 2024 | P262 |
 
-### Q7.4. Famille et bioéthique · Égalité et famille
+### S7.4. Famille et bioéthique · Égalité et famille
 
 *Obligation de transparence et de sanction sur les écarts de salaire.*
 
@@ -664,7 +664,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | Refus d'aller au-delà des règles européennes | P1937, P1939, P1938 |
 | REC | D | 1 | ●● | Universalité des allocations familiales rétablie | P2553, P1937 |
 
-### Q8.1. Médias et information · Audiovisuel public
+### S8.1. Médias et information · Audiovisuel public
 
 *Statut de France Télévisions et de Radio France.*
 
@@ -689,7 +689,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Privatisation, dotation réduite de 92 % | P1981, P2116 |
 | REC | D | 2 | ●● | Privatisation totale | P1981 |
 
-### Q8.2. Médias et information · Concentration
+### S8.2. Médias et information · Concentration
 
 *Plafond de détention par un même groupe (vote du 12/02/2026).*
 
@@ -714,7 +714,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Groupes plus gros souhaités | P1964, P1966, P1977 |
 | REC | D | 2 | ●● | Suppression de l'Arcom | P2555, P2556 |
 
-### Q8.3. Médias et information · Aides à la presse
+### S8.3. Médias et information · Aides à la presse
 
 *Montant des aides publiques.*
 
@@ -739,7 +739,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Amendements de baisse ou de suppression | P1971, P1976, P1817 |
 | REC | D | 2 | ●● | Subventions à la presse supprimées | P2221, P117 |
 
-### Q8.4. Médias et information · Régulation
+### S8.4. Médias et information · Régulation
 
 *Pouvoirs de l'Arcom.*
 
@@ -766,7 +766,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## Écologie
 
-### Q9.1. Mix énergétique · Nucléaire
+### S9.1. Mix énergétique · Nucléaire
 
 *Construction de nouveaux réacteurs EPR2.*
 
@@ -791,7 +791,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Fessenheim rouverte | P1140, P1800 |
 | REC | D | 2 | ●● | 14 EPR d'ici 2045 | P1140, P1150 |
 
-### Q9.2. Mix énergétique · Renouvelables
+### S9.2. Mix énergétique · Renouvelables
 
 *Soutien public à l'éolien et au solaire.*
 
@@ -816,7 +816,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Moratoire | P1156 |
 | REC | D | 2 | ●● | Nouveaux projets éoliens interdits | P262 |
 
-### Q9.3. Mix énergétique · Sobriété
+### S9.3. Mix énergétique · Sobriété
 
 *Rénovation des logements : obligation, aide ou retrait.*
 
@@ -841,7 +841,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Fin de MaPrimeRénov' | P1140, P1156 |
 | REC | D | 2 | ●● | Certificats d'économie d'énergie et ANAH supprimés | P1140, P1176 |
 
-### Q9.4. Mix énergétique · Énergies fossiles
+### S9.4. Mix énergétique · Énergies fossiles
 
 *Fin de vente des voitures thermiques neuves en 2035.*
 
@@ -866,7 +866,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | TVA à 5,5 % sur les carburants | P1140, P1167, P1800, P1412 |
 | REC | D | 2 | ●● | Refus de l'interdiction de 2035 | P1140, P1167, P262 |
 
-### Q10.1. Rôle de l'État (écologie) · Planification
+### S10.1. Rôle de l'État (écologie) · Planification
 
 *Existence d'un plan écologique contraignant.*
 
@@ -891,7 +891,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Agences environnementales réduites | P1140, P1156 |
 | REC | D | 2 | ●● | Pacte vert abrogé | P1140, P1172 |
 
-### Q10.2. Rôle de l'État (écologie) · Normes
+### S10.2. Rôle de l'État (écologie) · Normes
 
 *Pesticides : vote sur la loi Duplomb (08/07/2025) et la loi d'urgence agricole (20/07/2026).*
 
@@ -916,7 +916,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Vote pour, objectif de zéro artificialisation supprimé | P1157, P1158, P1140, P1156 |
 | REC | D | 2 | ●● | Plan de réduction des pesticides supprimé | P1140, P1172 |
 
-### Q10.3. Rôle de l'État (écologie) · Modes de vie
+### S10.3. Rôle de l'État (écologie) · Modes de vie
 
 *Restrictions de circulation (zones à faibles émissions, vote du 14/04/2026).*
 
@@ -941,7 +941,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Vote pour supprimer ces zones | P1140, P1163 |
 | REC | D | 2 | ●● | Zones supprimées, retour aux 90 km/h (2022) | P1140, P1173 |
 
-### Q10.4. Rôle de l'État (écologie) · Climat ou pouvoir d'achat
+### S10.4. Rôle de l'État (écologie) · Climat ou pouvoir d'achat
 
 *Taxes sur l'énergie et les carburants.*
 
@@ -966,7 +966,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | TVA à 5,5 % sur les carburants | P1140, P1412, P1410 |
 | REC | D | 1 | ●● | Refus de hausser la taxe carbone (2022) | P1140, P1173 |
 
-### Q10.5. Rôle de l'État (écologie) · Qui paie
+### S10.5. Rôle de l'État (écologie) · Qui paie
 
 *Source principale du financement de la transition.*
 
@@ -993,7 +993,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## Régalien
 
-### Q11.1. Prisons et sanctions · Réponse pénale
+### S11.1. Prisons et sanctions · Réponse pénale
 
 *Recours aux courtes peines de prison.*
 
@@ -1018,7 +1018,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Alternatives refusées | P1800 |
 | REC | D | 2 | ●● | Ligne tout-répressif | P933 |
 
-### Q11.2. Prisons et sanctions · Sévérité
+### S11.2. Prisons et sanctions · Sévérité
 
 *Peines planchers.*
 
@@ -1043,7 +1043,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Planchers et perpétuité réelle | P778 |
 | REC | D | 2 | ●● | Planchers dès la première condamnation (violence, effraction, trafic), cumul des peines | P2576, P2685, P2609, P945 |
 
-### Q11.3. Prisons et sanctions · Exécution des peines
+### S11.3. Prisons et sanctions · Exécution des peines
 
 *Rôle du juge de l'application des peines.*
 
@@ -1068,7 +1068,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | Aménagements supprimés pour les violences | P1010, P1011 |
 | REC | D | 2 | ●● | Juge de l'application des peines supprimé | P934 |
 
-### Q11.4. Prisons et sanctions · Prison
+### S11.4. Prisons et sanctions · Prison
 
 *Nombre de places à construire.*
 
@@ -1093,7 +1093,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | 30 000 places | P1800 |
 | REC | D | 2 | ●● | 100 000 à 200 000 places | P937 |
 
-### Q11.5. Prisons et sanctions · Mineurs
+### S11.5. Prisons et sanctions · Mineurs
 
 *Excuse de minorité.*
 
@@ -1118,7 +1118,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Majorité pénale à 16 ans | P2612, P1009, P1008 |
 | REC | D | 2 | ●● | Excuse de minorité et code de la justice pénale des mineurs supprimés (2026) | P2578, P2686, P2609, P945 |
 
-### Q12.1. Sécurité · Doctrine et moyens
+### S12.1. Sécurité · Doctrine et moyens
 
 *Mission prioritaire de la police (apaiser, être présente, reprendre le terrain).*
 
@@ -1143,7 +1143,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 1 | ●○ | Police municipale obligatoire dès 10 000 habitants. Déduite de la ligne générale | P821 |
 | REC | D | 1 | ●● | Police : ordre d'aller au contact des émeutiers, « l'heure n'est plus à l'apaisement » (octobre 2026) | P2684, P2564, P2571, P704 |
 
-### Q12.2. Sécurité · Force et armement
+### S12.2. Sécurité · Force et armement
 
 *Présomption d'usage légitime de l'arme (scrutin n° 7987 du 07/07/2026).*
 
@@ -1168,7 +1168,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Présomption de légitime défense | P29, P778 |
 | REC | D | 2 | ●● | Présomption de légitime défense pour la police | P29, P704 |
 
-### Q12.3. Sécurité · Surveillance
+### S12.3. Sécurité · Surveillance
 
 *Reconnaissance faciale dans l'espace public.*
 
@@ -1193,7 +1193,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Développement de la reconnaissance faciale | P1800 |
 | REC | C | 1 | ●○ | 500 caméras proposées à Paris. Proposition municipale et comparateur | P265 |
 
-### Q13.1. Exécutif et justice · Parquet
+### S13.1. Exécutif et justice · Parquet
 
 *Nomination et statut des procureurs.*
 
@@ -1218,7 +1218,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | — | ●○ | Déduite de la ligne générale ; vote de deux élus en 2016 contre l'avis conforme | — |
 | REC | D | 2 | ●○ | Retour des instructions du ministre (déduit). Déduite : dénonce la loi de 2013 qui interdit les instructions individuelles (23/06/2026) | — |
 
-### Q13.2. Exécutif et justice · Juges constitutionnels et européens
+### S13.2. Exécutif et justice · Juges constitutionnels et européens
 
 *Possibilité de passer outre une censure du Conseil constitutionnel.*
 
@@ -1243,7 +1243,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Référendum et révision constitutionnelle ; le peuple tranche après une censure | P2610, P1031 |
 | REC | D | 2 | ●● | Vote aux deux tiers ou référendum | P1087, P1034 |
 
-### Q13.3. Exécutif et justice · Statut des juges
+### S13.3. Exécutif et justice · Statut des juges
 
 *Syndicats de magistrats.*
 
@@ -1268,7 +1268,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Syndicalisation interdite | P1079 |
 | REC | D | — | ●● | Position générale du parti, sans outil précisé | P937 |
 
-### Q13.4. Exécutif et justice · Pouvoirs d'exception
+### S13.4. Exécutif et justice · Pouvoirs d'exception
 
 *Régime d'état d'urgence.*
 
@@ -1293,7 +1293,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | — | ●○ | Déduite de la ligne générale | — |
 | REC | C | 1 | ●○ | État d'urgence demandé pendant les émeutes (2023). Position de 2023 | — |
 
-### Q16.1. Éducation · Autorité
+### S16.1. Éducation · Autorité
 
 *Réponse à l’indiscipline (prévenir, sanctionner, exclure).*
 
@@ -1318,7 +1318,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Uniforme obligatoire | P458, P1131 |
 | REC | D | 2 | ●○ | Uniforme obligatoire. Position de 2022 | P1134 |
 
-### Q16.2. Éducation · Sélection
+### S16.2. Éducation · Sélection
 
 *Maintien du collège unique.*
 
@@ -1343,7 +1343,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | D | 2 | ●● | Fin du collège unique, brevet exigé pour entrer au lycée | P2692, P1131, P1422 |
 | REC | D | 2 | ●● | Collège unique supprimé, classes de niveau | P1136 |
 
-### Q16.3. Éducation · Mixité et privé
+### S16.3. Éducation · Mixité et privé
 
 *Financement public de l'école privée sous contrat.*
 
@@ -1368,7 +1368,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●● | Proposition de loi sur la parité de financement | P2630 |
 | REC | D | 2 | ●● | Accords de 1992 sur l'enseignement privé rompus | P2580, P2581 |
 
-### Q16.4. Éducation · Contenus
+### S16.4. Éducation · Contenus
 
 *Éducation à la vie affective et à la sexualité.*
 
@@ -1395,7 +1395,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 
 ## International
 
-### Q14.1. Défense et OTAN · OTAN
+### S14.1. Défense et OTAN · OTAN
 
 *Degré de participation à l'OTAN.*
 
@@ -1420,7 +1420,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | 1 | ●● | Sortie reportée après la guerre | P2690, P2689, P1381 |
 | REC | B | -1 | ●○ | Sortie du commandement intégré. Position de 2024 | P1381 |
 
-### Q14.2. Défense et OTAN · Défense européenne
+### S14.2. Défense et OTAN · Défense européenne
 
 *Niveau de mise en commun (rien, coopération, industrie, armée ou fonds commun).*
 
@@ -1445,7 +1445,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | A | 1 | ●● | Vote pour les incitations industrielles | P1309 |
 | REC | A | -2 | ●○ | Fin de l'intégration militaire. Position de 2022 | P1309, P1380 |
 
-### Q14.3. Défense et OTAN · Budget de l'armée
+### S14.3. Défense et OTAN · Budget de l'armée
 
 *Part du PIB visée.*
 
@@ -1470,7 +1470,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | C | 1 | ●○ | Vote pour la hausse de 2026. Vote de 2026, sans objectif chiffré | — |
 | REC | C | 1 | ●○ | 70 Md€ en 2030 (2022). Position de 2022 | P2039 |
 
-### Q14.4. Défense et OTAN · Ukraine
+### S14.4. Défense et OTAN · Ukraine
 
 *Aide militaire.*
 
@@ -1495,7 +1495,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | Aide financière coupée, matériel maintenu | P1310 |
 | REC | A | -2 | ●○ | Cessez-le-feu immédiat, aucune arme (2022). Position de 2022 | P262, P1310 |
 
-### Q15.1. Union européenne · Traités
+### S15.1. Union européenne · Traités
 
 *Avenir des traités européens.*
 
@@ -1520,7 +1520,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | Primauté constitutionnelle, traités modifiés | P1800 |
 | REC | B | -1 | ●● | Europe des nations, les États ayant le dernier mot | P2596, P2688, P2687, P2598, P1655 |
 
-### Q15.2. Union européenne · Primauté du droit
+### S15.2. Union européenne · Primauté du droit
 
 *Rang du droit européen face à la loi française.*
 
@@ -1545,7 +1545,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | Droit européen appliqué sauf s'il est contraire à la Constitution, à réviser d'abord sur l'immigration | P2610, P1071, P1031 |
 | REC | A | -2 | ●● | Article 55 modifié | P1034 |
 
-### Q15.3. Union européenne · Décisions
+### S15.3. Union européenne · Décisions
 
 *Champ du vote à la majorité qualifiée.*
 
@@ -1570,7 +1570,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | A | -1 | ●○ | Vote contre l'extension. Déduite de la ligne générale | P1238, P1239 |
 | REC | A | -1 | ●○ | Vote contre l'extension. Déduite de la ligne générale | P1238 |
 
-### Q15.4. Union européenne · Budget
+### S15.4. Union européenne · Budget
 
 *Contribution de la France au budget européen.*
 
@@ -1595,7 +1595,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -2 | ●● | 11,1 Md€ de moins par an | P1228, P1240 |
 | REC | B | -1 | ●● | Vote contre le cadre 2028-2034 | P1240 |
 
-### Q17.1. Libre-échange · Accords en vigueur
+### S17.1. Libre-échange · Accords en vigueur
 
 *Ratification de l'accord avec le Canada (CETA, votes de 2019 et 2024).*
 
@@ -1620,7 +1620,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●○ | Agriculture exclue des accords. Position de 2024 | P1434, P1432, P1684, P1685, P1680 |
 | REC | B | -1 | ●○ | Audit et renégociation. Position de 2024 | P1434, P1432, P1685, P1655 |
 
-### Q17.2. Libre-échange · Nouveaux accords
+### S17.2. Libre-échange · Nouveaux accords
 
 *Votes européens de 2026 sur les accords avec le Mexique et l'Indonésie.*
 
@@ -1645,7 +1645,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | A | -1 | ●○ | Moratoire, abstention sur l'Indonésie. Moratoire du programme européen de 2024 ; position atténuée en 2026 (abstention) | P1429, P1430, P1434, P1657, P1451 |
 | REC | A | -1 | ●● | Veto (2022), abstention sur l'Indonésie | P1429, P1430, P1434, P1659, P1451 |
 
-### Q17.3. Libre-échange · Barrières
+### S17.3. Libre-échange · Barrières
 
 *Droits de douane et taxe carbone aux frontières.*
 
@@ -1670,7 +1670,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | RN | B | -1 | ●● | Taxe carbone aux frontières | P1434, P1657, P1433 |
 | REC | A | -2 | ●● | Taxe de 50 % sur les voitures électriques chinoises | P1434, P1655, P1433 |
 
-### Q17.4. Libre-échange · Principe
+### S17.4. Libre-échange · Principe
 
 *Valeur accordée au libre-échange.*
 

@@ -4,8 +4,8 @@
 Usage : python3 ajouter_sources.py nouvelles.json
 nouvelles.json : liste d'objets avec les clés
   type (presse, comparateur, programme, document, etude, litterature, vote),
-  titre, auteur_ou_media, date, url, questions (ex. "Q6 ; Q7"), partis (ex. "NE ; LR"),
-  tags (sous-indicateurs lus dans la source, ex. "Q6.4 ; Q7.1" ; « Q7.1? » si c'est à vérifier).
+  titre, auteur_ou_media, date, url, sujets (ex. "S6 ; S7"), partis (ex. "NE ; LR"),
+  tags (questions lues dans la source, ex. "S6.4 ; S7.1" ; « S7.1? » si c'est à vérifier).
 Le texte de chaque page ajoutée est aussitôt archivé dans biblioth-que (à commiter aussi).
 Les identifiants P.. sont attribués à la suite. Une URL déjà présente est ignorée, sauf si le
 titre contient « page exacte à préciser » (adresse de domaine seule). Écrit avec le module csv
@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 FICHIER = Path(__file__).resolve().parents[4] / "application_test" / "donnees" / "sources.csv"
-CLES = ["type", "titre", "auteur_ou_media", "date", "url", "questions", "partis", "tags"]
+CLES = ["type", "titre", "auteur_ou_media", "date", "url", "sujets", "partis", "tags"]
 
 
 def main():
@@ -37,11 +37,13 @@ def main():
     n = max(int(m.group(1)) for r in lignes[1:] if (m := re.fullmatch(r"P(\d+)", r[0])))
     ajout, ignor = [], []
     for s in nouvelles:
+        if inconnues := set(s) - set(CLES):
+            sys.exit(f"Clés inconnues : {sorted(inconnues)} (attendu : {', '.join(CLES)})")
         s = {k: str(s.get(k, "")).strip() for k in CLES}
         if not s["titre"]:
             sys.exit(f"Source sans titre : {s}")
-        if faux := [t for t in re.split(r"\s*;\s*", s["tags"]) if t and t != "aucun" and not re.fullmatch(r"Q\d+\.\d\??", t)]:
-            sys.exit(f"Tags mal écrits : {faux} (attendu : « Q6.4 ; Q7.1? »)")
+        if faux := [t for t in re.split(r"\s*;\s*", s["tags"]) if t and t != "aucun" and not re.fullmatch(r"S\d+\.\d\??", t)]:
+            sys.exit(f"Tags mal écrits : {faux} (attendu : « S6.4 ; S7.1? »)")
         if s["url"] and s["url"] in urls and "page exacte à préciser" not in s["titre"]:
             ignor.append(s["url"])
             continue

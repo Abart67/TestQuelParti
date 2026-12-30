@@ -8,14 +8,14 @@ jamais dans `app.py`.
 
 | Fichier | Contenu | Qui le modifie |
 |---|---|---|
-| `donnees/questions.yaml` | 17 questions, 67 sous-indicateurs : enjeu, synthèses, précisions, mesure test, appui, « à noter », positions A à D. Textes validés, à ne pas reformuler | Sur demande, garder la mise en forme |
+| `donnees/questions.yaml` | 5 thèmes, 17 sujets (S1), 67 questions (S1.1) : enjeu, synthèses, précisions, mesure test, appui, « à noter », positions A à D. Textes validés, à ne pas reformuler | Sur demande, garder la mise en forme |
 | `donnees/methode.yaml` | Règles de la méthode affichées dans la notice | Sur demande |
-| `donnees/positions.csv` | Une ligne par (sous-indicateur, parti) : modalite, orientation, moyens, confiance, justification, sources | Après accord, avec le module `csv` |
-| `donnees/sources.csv` | Références (id, type, titre, auteur ou média, date, url, questions, partis, tags) | `ajouter_sources.py`, `tags.py` |
-| `donnees/champs_lexicaux.yaml` | Mots qui signalent chaque sous-indicateur, pour la recherche seulement | Édition directe, puis `tester_recherche.py` |
+| `donnees/positions.csv` | Une ligne par (question, parti) : modalite, orientation, moyens, confiance, justification, sources | Après accord, avec le module `csv` |
+| `donnees/sources.csv` | Références (id, type, titre, auteur ou média, date, url, sujets, partis, tags) | `ajouter_sources.py`, `tags.py` |
+| `donnees/champs_lexicaux.yaml` | Mots qui signalent chaque question, pour la recherche seulement | Édition directe, puis `tester_recherche.py` |
 | `donnees/validation/requetes_recherche.yaml` | Requêtes d'essai de la recherche | Édition directe |
 | `donnees/partis.csv` | Sigle, nom, couleur, leader de référence, ordre | Édition directe |
-| `donnees/parametres.yaml` | Poids des thèmes, charges croisées, libellés des axes, familles, seuils du profil hybride | Édition directe |
+| `donnees/parametres.yaml` | Poids des thèmes, charges croisées, pôles des thèmes (`axes`), familles, seuils du profil hybride | Édition directe |
 | `donnees/validation/ches2024_france.csv` | Données CHES 2024 pour la validation externe | Ne pas modifier |
 | `notice/ideaux-types-2027.odt` | Notice : méthode, questionnaire, partis proches | **Par l'utilisateur, à la main** ; sinon générée |
 | `notice/positions-partis-2027.odt` | Notice : positions, moyens, confiance, justification, sources | **Par l'utilisateur, à la main** ; sinon générée |
@@ -28,14 +28,14 @@ jamais dans `app.py`.
 
 ## Après toute modification de `donnees/` (depuis `application_test/`)
 
-1. `python scripts/valider.py` : aucune erreur bloquante ne doit rester. Lire familles, axes et corrélations avec
+1. `python scripts/valider.py` : aucune erreur bloquante ne doit rester. Lire familles, positions par thème et corrélations avec
    le CHES (alerte si rho < 0,7).
 2. `python scripts/notices.py generer` : régénère les deux .odt et `NOTICE_CODAGE.md`. Le script refuse si un .odt
    contient des modifications à la main non reportées : passer d'abord par « verifier ».
 3. Si les poids, les charges ou beaucoup de positions changent : `python scripts/calibrer_seuils.py`, puis
    proposer les seuils à l'utilisateur et mettre à jour `METHODOLOGIE.md`.
 4. `python scripts/controle.py` : contrôle final (données, notices, application), à réussir avant de pousser.
-5. Résumer à l'utilisateur ce qui a changé dans les résultats (familles, axes, alertes).
+5. Résumer à l'utilisateur ce qui a changé dans les résultats (familles, thèmes, alertes).
 
 ## Notices modifiées à la main
 
@@ -50,22 +50,22 @@ jamais dans `app.py`.
 
 ## Tâches courantes
 
-**Changer la position d'un parti** : modifier la ligne `(sous-indicateur, parti)` ; mettre à jour **en même temps**
+**Changer la position d'un parti** : modifier la ligne `(question, parti)` ; mettre à jour **en même temps**
 `orientation` (accordée à la lettre), `moyens` (−2, −1, 1, 2 ou vide), `justification` (fait daté, sans jugement),
 `sources` (ids séparés par `;`) et `confiance` (`solide`, `faible` ou `non classé`). Modalité vide = parti non
-classé, ignoré sur ce sous-indicateur.
+classé, ignoré sur cette question.
 
 **Ajouter une source** : id unique (`P..` presse, `R..` comparateur, `L..` littérature, `M..` programme), colonnes
-`questions` (« Q6 ; Q7 ») et `partis` (« NE ; LR ») remplies.
+`sujets` (« S6 ; S7 ») et `partis` (« NE ; LR ») remplies.
 
 **Changer un texte du questionnaire** : seulement à la demande de l'utilisateur. Question ≤ 120 caractères, réponse
 ≤ 150. **Ne jamais inverser l'ordre des réponses** ni renuméroter. Si le sens d'une réponse change, revérifier les
 13 partis. Contrôler que l'écran tient sans défilement sur téléphone.
 
-**Changer un poids** : `poids_themes` ou `multiplicateurs_questions` dans `parametres.yaml`, avec un commentaire qui
+**Changer un poids** : `poids_themes` ou `multiplicateurs_sujets` dans `parametres.yaml`, avec un commentaire qui
 justifie le choix (source). Puis valider et recalibrer les seuils.
 
-**Ajouter un parti** : ligne dans `partis.csv` et une ligne par sous-indicateur dans `positions.csv`. Si `valider.py`
+**Ajouter un parti** : ligne dans `partis.csv` et une ligne par question dans `positions.csv`. Si `valider.py`
 signale une famille sans ancre ou avec deux ancres, proposer un nouveau découpage avant de modifier quoi que ce soit.
 
 ## Niveaux de sources

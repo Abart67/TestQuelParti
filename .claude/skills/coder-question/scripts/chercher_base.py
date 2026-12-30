@@ -78,7 +78,7 @@ def main():
             x = t[max(0, m.start() - 180):m.end() + 180]
             if m.start() - fin < 180 or not (seul or re.search(NOMS[a.parti], x)):
                 continue
-            print(f"{r['id']} [{r['questions']}] … {x}\n")
+            print(f"{r['id']} [{r['sujets']}] … {x}\n")
             vus, fin = vus + 1, m.end()
             if vus >= a.n:
                 break

@@ -34,10 +34,10 @@ def main():
              "`python scripts/generer_notice.py`.*\n")
     L.append("## Méthode de codage\n")
     L.append(
-        "Chaque parti reçoit, pour chaque sous-indicateur, la position dont il est le plus proche. L'orientation "
+        "Chaque parti reçoit, pour chaque question, la position dont il est le plus proche. L'orientation "
         "(A = −2, B = −1, C = 1, D = 2) donne la lettre ; les moyens notent la force de l'outil proposé sur la "
-        "même échelle. Note = 0,75 × orientation + 0,25 × moyens. Un parti non classé sur un sous-indicateur est "
-        "ignoré dans les calculs qui le concernent.\n")
+        "même échelle. Note = 0,75 × orientation + 0,25 × moyens. Un parti non classé sur une question est "
+        "ignoré dans les calculs qui la concernent.\n")
     L.append("Confiance : **●● solide** — source directe de 2025 ou 2026 ; **●○ faible** — position déduite, "
              "plus ancienne ou indirecte.\n")
     L.append("Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : ils citent, pour "

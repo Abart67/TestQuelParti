@@ -1,11 +1,11 @@
-# Questionnaire : thèmes, questions et sous-indicateurs.
+# Questionnaire, en trois niveaux : 5 thèmes > 17 sujets (S1 à S17) > 67 questions (S1.1 à S17.4).
 # Textes repris sans reformulation du questionnaire validé « Idéaux-types politiques 2027 » (28/12/2026).
-# Le répondant prend UNE position (A à D) par sous-indicateur ; la question ne sert qu'à les regrouper.
-#   precisions = partie « Détail » (idéal-type de chaque réponse, commun aux sous-indicateurs de la question) ;
-#   syntheses = résumé de chaque réponse à l'échelle de la question (notice seulement) ;
+# Le répondant prend UNE position (A à D) par question ; le sujet ne sert qu'à les regrouper.
+#   precisions = partie « Détail » (idéal-type de chaque réponse, commun aux questions du sujet) ;
+#   syntheses = résumé de chaque réponse à l'échelle du sujet (notice seulement) ;
 #   appui = mesure d'appui, a_noter = réserve de codage (notice seulement, facultatifs) ;
-#   enjeu = déterminant commun de la question ; mesure = mesure test ; A à D = positions idéal-typiques.
-# Les identifiants (Q1.1, Q1.2…) sont ceux de positions.csv : ne pas les renuméroter.
+#   enjeu = déterminant commun du sujet ; mesure = mesure test ; A à D = positions idéal-typiques.
+# Les identifiants (S1.1, S1.2…) sont ceux de positions.csv : ne pas les renuméroter.
 # Valeurs de A, B, C, D : parametres.yaml, echelle_reponses. Après modification : python scripts/valider.py
 
 themes:
@@ -20,8 +20,8 @@ themes:
   - id: int
     nom: International
 
-questions:
-  - id: Q1
+sujets:
+  - id: S1
     theme: eco
     titre: "Fiscalité"
     enjeu: "Qui porte l'effort : le capital et les plus aisés, ou personne de plus grâce à la baisse de la dépense ?"
@@ -43,8 +43,8 @@ questions:
       D:
         titre: "Baisser fortement l’impôt"
         texte: "L’impôt sur la fortune et l’impôt sur l’héritage entre parents et enfants disparaîtraient. Les entreprises paieraient nettement moins et l’impôt sur le revenu augmenterait moins vite avec les revenus. L’idée : laisser plus d’argent à ceux qui travaillent, investissent et transmettent."
-    indicateurs:
-      - id: Q1.1
+    questions:
+      - id: S1.1
         nom: "Fortune"
         mesure: "Impôt annuel sur les grandes fortunes (ISF, impôt plancher de 2 %)."
         appui: "Imposition des gros héritages, qui confirme le clivage au moment de la transmission."
@@ -54,7 +54,7 @@ questions:
           B: "Demander une contribution supplémentaire aux très hauts patrimoines et aux grosses successions, en ménageant l'outil de travail."
           C: "Garder un impôt limité (IFI ou équivalent), refuser l'ISF général, l'impôt plancher et toute hausse sur les successions."
           D: "Supprimer tout impôt sur la fortune et l'impôt sur les successions en ligne directe."
-      - id: Q1.2
+      - id: S1.2
         nom: "Entreprises"
         mesure: "Niveau des impôts de production et de l'impôt sur les sociétés."
         appui: "Existence d'une compensation (baisse des aides, taxe nouvelle), qui sépare l'allègement ciblé de l'allègement général."
@@ -63,7 +63,7 @@ questions:
           B: "Stabiliser l'impôt des entreprises et ne taxer davantage que les superprofits ou les multinationales."
           C: "Baisser les impôts de production en compensant par moins d'aides ou par une autre taxe."
           D: "Baisser massivement et sans compensation l'impôt sur les sociétés et les impôts de production."
-      - id: Q1.3
+      - id: S1.3
         nom: "Impôt sur le revenu"
         mesure: "Progressivité du barème."
         appui: "Taxation des revenus du capital (prélèvement forfaitaire à 31,4 %), qui dit si capital et travail sont traités à égalité."
@@ -72,7 +72,7 @@ questions:
           B: "Garder le barème, taxer davantage les revenus du capital et supprimer des niches pour alléger les salaires."
           C: "Garder barème et prélèvement forfaitaire, n'accorder que des allègements ciblés (familles, jeunes, heures supplémentaires)."
           D: "Réduire la progressivité : tranches allégées, quotient familial déplafonné, prélèvement sur le capital abaissé."
-  - id: Q2
+  - id: S2
     theme: eco
     titre: "Retraite"
     enjeu: "La retraite est-elle un droit garanti par la solidarité, ou un revenu à équilibrer par le travail et l'épargne ?"
@@ -94,8 +94,8 @@ questions:
       D:
         titre: "Basculer vers l’épargne"
         texte: "On travaillerait jusqu’à 65 ans ou plus. La pension viendrait en grande partie d’un compte d’épargne à son nom, placé sur les marchés, et la solidarité garantirait un minimum. L’idée : avec moins d’actifs par retraité, l’épargne est plus sûre que les cotisations."
-    indicateurs:
-      - id: Q2.1
+    questions:
+      - id: S2.1
         nom: "Âge"
         mesure: "Âge légal de départ."
         appui: "Durée de cotisation exigée, qui révèle les relèvements d'âge indirects."
@@ -105,7 +105,7 @@ questions:
           B: "Abroger la réforme de 2023 et revenir autour de 62 ans, plus tôt pour les carrières longues ou pénibles."
           C: "Garder l'équilibre de 2023 : départ vers 64 ans, ou âge libre réglé par la durée, la décote et la surcote."
           D: "Relever l'âge à 65 ans ou plus et allonger la durée de cotisation."
-      - id: Q2.2
+      - id: S2.2
         nom: "Financement"
         mesure: "Place de la capitalisation dans la retraite obligatoire."
         appui: "Prélèvement mobilisé en premier (capital, retraités aisés, épargne des actifs)."
@@ -114,17 +114,17 @@ questions:
           B: "Garder la répartition seule et demander un effort aux plus aisés."
           C: "Ajouter un étage de capitalisation publique ou collective, sans toucher au rôle principal de la répartition."
           D: "Faire de la capitalisation le pilier central et réduire la répartition à un socle ou l'éteindre peu à peu."
-      - id: Q2.3
+      - id: S2.3
         nom: "Calcul des pensions"
         mesure: "Indexation des pensions sur l'inflation."
         appui: "Pension minimale garantie, qui dit où s'arrête la solidarité."
-        a_noter: "Indicateur transversal : LR et RN défendent ici l'indexation, contre le bloc central."
+        a_noter: "Question transversale : LR et RN défendent ici l'indexation, contre le bloc central."
         positions:
           A: "Garantir toute carrière complète au niveau du SMIC, supprimer la décote et revaloriser toutes les pensions."
           B: "Indexer toutes les pensions sur l'inflation et relever les plus petites."
           C: "Geler ou moduler l'indexation pour équilibrer les comptes, en protégeant les petites pensions."
           D: "Garantir un socle minimal ; au-delà, la pension dépend du compte individuel et n'est plus toujours indexée."
-  - id: Q3
+  - id: S3
     theme: eco
     titre: "Intervention de l'État"
     enjeu: "Qui possède et gère les biens essentiels : la collectivité ou le marché ?"
@@ -146,8 +146,8 @@ questions:
       D:
         titre: "Un État recentré"
         texte: "L’État se concentrerait sur ses missions de base : sécurité, justice, défense, diplomatie. Le reste serait confié au privé dès que c’est possible, y compris une part de l’assurance maladie. L’idée : la concurrence offre plus de choix et coûte moins cher."
-    indicateurs:
-      - id: Q3.1
+    questions:
+      - id: S3.1
         nom: "Transports"
         mesure: "Statut des autoroutes."
         appui: "Statut du rail (monopole ou concurrence), qui confirme si le public est un principe ou une exception."
@@ -156,7 +156,7 @@ questions:
           B: "Reprendre les autoroutes en gestion publique, au plus tard à la fin des concessions, et investir dans un rail public."
           C: "Remettre les concessions en concurrence à leur échéance et garder une SNCF publique face à des concurrents."
           D: "Confier les transports à des opérateurs privés dès que la concurrence est possible."
-      - id: Q3.2
+      - id: S3.2
         nom: "Banques et épargne"
         mesure: "Contrôle public du crédit."
         appui: "Outil pour orienter l'épargne des ménages (obligation, fonds public, incitation)."
@@ -166,7 +166,7 @@ questions:
           B: "Laisser les banques privées, mais orienter l'épargne par un fonds public ou des obligations de réinvestissement."
           C: "Laisser l'épargne privée et l'inciter, par la fiscalité, à financer les entreprises."
           D: "Laisser l'épargne entièrement libre, l'État renonçant à l'orienter ou à la garantir."
-      - id: Q3.3
+      - id: S3.3
         nom: "Entreprises publiques"
         mesure: "Nationaliser une entreprise stratégique en difficulté (votes sur ArcelorMittal, 2025 et 2026)."
         appui: "Avenir des participations de l'État (garder, limiter, céder)."
@@ -175,7 +175,7 @@ questions:
           B: "Garder les monopoles naturels publics et prendre des participations ciblées, sans nationaliser largement."
           C: "Limiter l'État actionnaire aux entreprises de souveraineté et refuser les nationalisations."
           D: "Céder les participations publiques et privatiser ce qui n'est pas régalien."
-      - id: Q3.4
+      - id: S3.4
         nom: "Gestion des services"
         mesure: "Régie publique ou délégation au privé."
         appui: "Évolution du nombre d'agents, qui mesure l'ambition réelle."
@@ -184,7 +184,7 @@ questions:
           B: "Garder la gestion publique des services essentiels et limiter l'externalisation."
           C: "Rationaliser : supprimer des postes et des agences, déléguer au cas par cas."
           D: "Faire de la concurrence la règle, protection sociale comprise, et recentrer l'État sur le régalien."
-  - id: Q4
+  - id: S4
     theme: eco
     titre: "Travail"
     enjeu: "Le salarié est-il d'abord protégé par la loi, ou l'emploi d'abord libéré par le contrat ?"
@@ -206,8 +206,8 @@ questions:
       D:
         titre: "Libérer le contrat"
         texte: "Il n’y aurait plus de durée du travail identique pour tous. Le Code du travail serait réduit à quelques principes et l’indemnisation du chômage durerait environ un an. L’idée : si embaucher et se séparer est plus simple, les entreprises recrutent davantage."
-    indicateurs:
-      - id: Q4.1
+    questions:
+      - id: S4.1
         nom: "Temps de travail"
         mesure: "Durée légale hebdomadaire."
         appui: "Régime des heures supplémentaires, qui montre comment on contourne ou renforce la norme."
@@ -216,7 +216,7 @@ questions:
           B: "Maintenir les 35 heures comme norme légale effective."
           C: "Garder 35 heures comme référence, avec plus de latitude par accord et des heures supplémentaires détaxées."
           D: "Mettre fin aux 35 heures : la durée se fixe dans l'entreprise."
-      - id: Q4.2
+      - id: S4.2
         nom: "Contrats et licenciement"
         mesure: "Règles du licenciement économique."
         appui: "Forme du contrat de référence (CDI, contrat unique)."
@@ -225,7 +225,7 @@ questions:
           B: "Garder les protections du CDI et refuser toute simplification du licenciement."
           C: "Garder le cadre de 2017 : indemnités plafonnées et rupture conventionnelle."
           D: "Créer un contrat unique à droits progressifs, plus simple à rompre."
-      - id: Q4.3
+      - id: S4.3
         nom: "Négociation"
         mesure: "Rang de l'accord d'entreprise face à la branche et à la loi."
         appui: "Volume du Code du travail (complet, allégé, réduit à des principes)."
@@ -235,7 +235,7 @@ questions:
           B: "Donner priorité à l'accord de branche sur l'accord d'entreprise."
           C: "Garder la primauté de l'accord d'entreprise dans un code simplifié mais complet."
           D: "Réduire le code à quelques principes et renvoyer tout le reste à la négociation."
-      - id: Q4.4
+      - id: S4.4
         nom: "Assurance chômage"
         mesure: "Durée maximale d'indemnisation."
         appui: "Conditions d'ouverture et plafonnement, qui confirment le durcissement."
@@ -245,7 +245,7 @@ questions:
           B: "Annuler les derniers durcissements et garder la durée actuelle (18 mois)."
           C: "Garder l'essentiel de la durée mais durcir les conditions d'accès."
           D: "Limiter l'indemnisation à 12 mois environ, avec plafond ou dégressivité."
-  - id: Q5
+  - id: S5
     theme: soc
     titre: "Immigration"
     enjeu: "D'où viennent les droits : de la résidence ou de la nationalité ?"
@@ -267,8 +267,8 @@ questions:
       D:
         titre: "La priorité nationale"
         texte: "Les arrivées seraient réduites au minimum. La nationalité se transmettrait par les parents ou s’obtiendrait par l’assimilation, et certaines aides seraient réservées aux Français. L’idée : la solidarité nationale doit d’abord aller aux nationaux."
-    indicateurs:
-      - id: Q5.1
+    questions:
+      - id: S5.1
         nom: "Entrée et séjour"
         mesure: "Volume de l'immigration légale visé."
         appui: "Sort des sans-papiers, qui confirme l'ouverture ou la fermeture."
@@ -277,7 +277,7 @@ questions:
           B: "Maintenir une immigration encadrée par des objectifs et régulariser par le travail."
           C: "Réduire fortement par des quotas votés, une sélection par le travail et un regroupement familial restreint."
           D: "Viser un quasi-arrêt : regroupement familial supprimé ou marginal, aucune régularisation, retours organisés."
-      - id: Q5.2
+      - id: S5.2
         nom: "Nationalité"
         mesure: "Droit du sol pour les enfants nés en France."
         positions:
@@ -285,7 +285,7 @@ questions:
           B: "Garder le droit du sol actuel, à la majorité et sur tout le territoire."
           C: "Garder le droit du sol mais exiger une démarche et des conditions."
           D: "Supprimer le droit du sol : nationalité par filiation ou par assimilation."
-      - id: Q5.3
+      - id: S5.3
         nom: "Égalité des droits"
         mesure: "Délai de résidence exigé pour les prestations sociales."
         appui: "Droit de vote local des étrangers, qui sépare égalité sociale et égalité politique."
@@ -294,7 +294,7 @@ questions:
           B: "Maintenir l'égalité sociale mais réserver le droit de vote aux nationaux."
           C: "Exiger plusieurs années de résidence ou de travail avant les aides non contributives."
           D: "Réserver aux Français les aides non contributives et leur donner priorité au logement social."
-      - id: Q5.4
+      - id: S5.4
         nom: "Intégration et laïcité"
         mesure: "Lieux où le port du voile est interdit."
         a_noter: "L'une des mesures les plus nettes du questionnaire : les 13 partis sont placés sans déduction."
@@ -303,7 +303,7 @@ questions:
           B: "Garder le cadre actuel (école, agents publics, visage découvert), sans l'étendre ni le réduire."
           C: "Étendre l'interdiction à certains publics ou lieux : mineures, université, sport, services publics."
           D: "Interdire le voile dans tout l'espace public."
-  - id: Q6
+  - id: S6
     theme: soc
     titre: "Culture"
     enjeu: "La culture sert-elle d'abord à émanciper et diversifier, ou à transmettre un héritage national ?"
@@ -325,8 +325,8 @@ questions:
       D:
         titre: "Défendre une identité"
         texte: "Les aides seraient concentrées sur le patrimoine et la culture française, et supprimées ailleurs. Une loi interdirait l’écriture inclusive, qui marque les deux genres dans un mot. L’idée : une nation se protège en défendant sa langue et ses racines."
-    indicateurs:
-      - id: Q6.1
+    questions:
+      - id: S6.1
         nom: "Héritage et identité"
         mesure: "Reconnaissance officielle du passé colonial."
         appui: "Définition de la nation inscrite dans le droit ou les programmes (diversité, universalisme, racines)."
@@ -335,7 +335,7 @@ questions:
           B: "Reconnaître les torts, restituer des œuvres et contextualiser, sans logique de réparation."
           C: "Assumer une fierté nationale et refuser la repentance, sans nier les zones d'ombre."
           D: "Inscrire les racines et l'identité dans le droit et défendre le bilan du passé national."
-      - id: Q6.2
+      - id: S6.2
         nom: "Budget"
         mesure: "Part des moyens publics consacrée à la culture."
         appui: "Affectation dominante (création ou patrimoine), qui dit ce que l'on finance."
@@ -345,7 +345,7 @@ questions:
           B: "Garantir 1 % du budget de l'État ou des crédits protégés de l'inflation, création comprise."
           C: "Stabiliser la dépense, donner priorité au patrimoine et développer le mécénat."
           D: "Réduire la dépense culturelle et ses opérateurs, patrimoine excepté."
-      - id: Q6.3
+      - id: S6.3
         nom: "Œuvres à thèmes critiques"
         mesure: "Condition mise à la subvention d'une œuvre contestée (féministe, queer, décoloniale)."
         a_noter: "Pour LR et HOR, la preuve vient de décisions régionales, pas d'un programme."
@@ -354,7 +354,7 @@ questions:
           B: "Garantir la liberté de création et sanctionner les entraves, sans orienter les contenus."
           C: "Laisser créer librement, mais laisser l'élu choisir ce qu'il subventionne."
           D: "Écarter ces œuvres des financements publics au profit du patrimoine et du répertoire national."
-      - id: Q6.4
+      - id: S6.4
         nom: "Langue"
         mesure: "Statut de l'écriture inclusive."
         appui: "Place des langues régionales, utile à gauche mais moins clivante à droite."
@@ -363,7 +363,7 @@ questions:
           B: "Laisser l'usage libre, sans obligation ni interdiction."
           C: "L'écarter des textes officiels et de l'école par simple consigne, en féminisant les titres."
           D: "L'interdire par la loi dans tous les documents publics et l'enseignement."
-  - id: Q7
+  - id: S7
     theme: soc
     titre: "Famille et bioéthique"
     enjeu: "L'individu choisit-il seul, ou la loi protège-t-elle une norme commune ?"
@@ -385,8 +385,8 @@ questions:
       D:
         titre: "La norme familiale restaurée"
         texte: "La loi sur l’aide à mourir serait abrogée et les traitements de transition interdits avant 18 ans. L’État encouragerait les naissances. L’IVG ne serait pas supprimée. L’idée : la loi doit protéger la vie, l’enfance et la famille."
-    indicateurs:
-      - id: Q7.1
+    questions:
+      - id: S7.1
         nom: "Bioéthique"
         mesure: "Avenir de la loi de 2026 sur l'aide à mourir."
         appui: "PMA pour toutes, qui vérifie que la position vaut aussi pour le début de vie."
@@ -396,7 +396,7 @@ questions:
           B: "Appliquer la loi votée, avec ses garde-fous, et garder la PMA pour toutes."
           C: "Ne rien abroger mais geler toute extension et miser sur les soins palliatifs."
           D: "Abroger l'aide à mourir et revenir à la loi antérieure sur la fin de vie."
-      - id: Q7.2
+      - id: S7.2
         nom: "LGBTQI+ et état civil"
         mesure: "Procédure de changement de sexe à l'état civil."
         appui: "Transition médicale des mineurs, qui départage nettement C et D."
@@ -405,7 +405,7 @@ questions:
           B: "Remplacer le juge par une démarche administrative encadrée."
           C: "Garder la procédure devant le juge et n'ajouter aucune catégorie nouvelle."
           D: "Interdire la transition des mineurs et refuser toute nouvelle reconnaissance."
-      - id: Q7.3
+      - id: S7.3
         nom: "Femmes, IVG et violences"
         mesure: "Clause de conscience propre à l'IVG."
         appui: "Congé pour règles douloureuses, qui mesure la volonté d'ouvrir de nouveaux droits."
@@ -415,7 +415,7 @@ questions:
           B: "Garder la clause, garantir un accès réel à l'IVG et donner plus de moyens contre les violences."
           C: "Ne rien retirer ni ajouter, et répondre aux violences surtout par la sanction pénale."
           D: "Refuser la constitutionnalisation de l'IVG et promouvoir d'abord la natalité."
-      - id: Q7.4
+      - id: S7.4
         nom: "Égalité et famille"
         mesure: "Obligation de transparence et de sanction sur les écarts de salaire."
         appui: "But de la politique familiale (égalité, soutien, natalité)."
@@ -425,7 +425,7 @@ questions:
           B: "Appliquer la transparence salariale, partager le congé parental et aider les familles modestes ou seules."
           C: "Refuser d'aller au-delà des règles européennes et soutenir toutes les familles par des allocations."
           D: "Faire de la natalité nationale et de la famille traditionnelle le but de la politique familiale."
-  - id: Q8
+  - id: S8
     theme: soc
     titre: "Médias et information"
     enjeu: "L'information est-elle un bien commun à protéger, ou un marché à libérer ?"
@@ -447,8 +447,8 @@ questions:
       D:
         titre: "Un marché libre"
         texte: "Les principales chaînes et radios publiques seraient vendues. L’État verserait moins d’aides à la presse, voire aucune, et l’Arcom, l’autorité de contrôle, disparaîtrait. L’idée : le public choisit lui-même, et la concurrence garantit la diversité des opinions."
-    indicateurs:
-      - id: Q8.1
+    questions:
+      - id: S8.1
         nom: "Audiovisuel public"
         mesure: "Statut de France Télévisions et de Radio France."
         appui: "Mode de financement (contribution dédiée, dotation, réduction)."
@@ -457,7 +457,7 @@ questions:
           B: "Le maintenir à son périmètre actuel avec un financement garanti sur plusieurs années."
           C: "Le garder public mais le regrouper, le réduire ou céder une chaîne."
           D: "Le privatiser en tout ou pour l'essentiel."
-      - id: Q8.2
+      - id: S8.2
         nom: "Concentration"
         mesure: "Plafond de détention par un même groupe (vote du 12/02/2026)."
         appui: "Droit des rédactions d'agréer leur directeur."
@@ -466,17 +466,17 @@ questions:
           B: "Abaisser les seuils de la loi de 1986 et protéger l'indépendance des rédactions."
           C: "Garder les règles actuelles et refuser de nouvelles limites."
           D: "Laisser grandir les groupes : la concurrence suffit au pluralisme."
-      - id: Q8.3
+      - id: S8.3
         nom: "Aides à la presse"
         mesure: "Montant des aides publiques."
         appui: "Critère d'attribution (indépendance, pluralisme, aucun)."
-        a_noter: "Indicateur le moins documenté du thème : six placements sur douze sont déduits. DLF est en D parce qu’il supprime les aides directes ; un chèque versé par chaque foyer au média de son choix les remplacerait."
+        a_noter: "Question la moins documentée du thème : six placements sur douze sont déduits. DLF est en D parce qu’il supprime les aides directes ; un chèque versé par chaque foyer au média de son choix les remplacerait."
         positions:
           A: "Augmenter les aides et les réserver à la presse indépendante des grands groupes."
           B: "Garder l'enveloppe et la réformer en faveur du pluralisme."
           C: "Reconduire les aides actuelles, sans hausse ni refonte."
           D: "Réduire fortement ou supprimer les aides."
-      - id: Q8.4
+      - id: S8.4
         nom: "Régulation"
         mesure: "Pouvoirs de l'Arcom."
         appui: "Extension aux plateformes et influenceurs."
@@ -485,7 +485,7 @@ questions:
           B: "Étendre ses missions aux plateformes numériques."
           C: "Garder ses pouvoirs actuels, sans les étendre."
           D: "Supprimer l'Arcom."
-  - id: Q9
+  - id: S9
     theme: ecol
     titre: "Mix énergétique"
     enjeu: "Vise-t-on la sobriété et le tout-renouvelable, ou l'abondance nucléaire ?"
@@ -507,8 +507,8 @@ questions:
       D:
         titre: "Le tout-nucléaire sans contrainte"
         texte: "Presque toute l’électricité viendrait du nucléaire. Les aides à l’éolien s’arrêteraient et les voitures à essence neuves resteraient autorisées après 2035. L’idée : le nucléaire suffit à produire une électricité propre, sans imposer de contraintes aux ménages."
-    indicateurs:
-      - id: Q9.1
+    questions:
+      - id: S9.1
         nom: "Nucléaire"
         mesure: "Construction de nouveaux réacteurs EPR2."
         appui: "Sort du parc existant (fermer, prolonger, étendre)."
@@ -518,7 +518,7 @@ questions:
           B: "Prolonger le parc et ne construire qu'un nombre limité de réacteurs, après évaluation des coûts."
           C: "Lancer un vaste programme de réacteurs, en complément des renouvelables."
           D: "Faire du nucléaire l'essentiel de l'électricité, prolonger au maximum et écarter l'intermittence."
-      - id: Q9.2
+      - id: S9.2
         nom: "Renouvelables"
         mesure: "Soutien public à l'éolien et au solaire."
         appui: "Objectif chiffré (100 %, doublement, plafond)."
@@ -527,16 +527,16 @@ questions:
           B: "Accélérer nettement, jusqu'à doubler la production, à côté du nucléaire."
           C: "Développer les renouvelables là où ils sont rentables, avec des aides limitées."
           D: "Arrêter les aides et suspendre les nouveaux projets éoliens."
-      - id: Q9.3
+      - id: S9.3
         nom: "Sobriété"
         mesure: "Rénovation des logements : obligation, aide ou retrait."
-        a_noter: "DLF double MaPrimeRénov' : sa place en B contredit son profil D sur le reste de la question."
+        a_noter: "DLF double MaPrimeRénov' : sa place en B contredit son profil D sur le reste du sujet."
         positions:
           A: "Planifier la baisse de la consommation par des normes et des rénovations en masse."
           B: "Aider les ménages à consommer moins : rénovation, pompes à chaleur, voiture électrique en location sociale."
           C: "Miser sur l'électrification et l'innovation plutôt que sur la baisse de la consommation."
           D: "Lever les obligations et réduire les aides : chacun consomme selon ses moyens."
-      - id: Q9.4
+      - id: S9.4
         nom: "Énergies fossiles"
         mesure: "Fin de vente des voitures thermiques neuves en 2035."
         appui: "Calendrier de sortie du pétrole et du gaz."
@@ -545,7 +545,7 @@ questions:
           B: "Tenir l'échéance de 2035 et accompagner les ménages."
           C: "Garder l'objectif de sortie, mais par l'électrification et avec des échéances assouplies."
           D: "Refuser toute date limite et baisser les taxes sur les carburants."
-  - id: Q10
+  - id: S10
     theme: ecol
     titre: "Rôle de l'État (écologie)"
     enjeu: "L'État doit-il contraindre, accompagner, inciter ou se retirer ?"
@@ -567,8 +567,8 @@ questions:
       D:
         titre: "Déréguler"
         texte: "Des normes et des agences environnementales seraient supprimées, tout comme les zones interdites aux voitures anciennes. Les taxes sur l’énergie baisseraient. L’idée : l’écologie ne doit ni appauvrir les ménages ni pénaliser les agriculteurs et les entreprises français."
-    indicateurs:
-      - id: Q10.1
+    questions:
+      - id: S10.1
         nom: "Planification"
         mesure: "Existence d'un plan écologique contraignant."
         appui: "Sort des agences (Ademe, Office français de la biodiversité)."
@@ -577,7 +577,7 @@ questions:
           B: "Voter une programmation pluriannuelle financée par l'investissement public."
           C: "Garder des objectifs nationaux et laisser le choix des moyens aux acteurs."
           D: "Renoncer à planifier et supprimer ou réduire les agences environnementales."
-      - id: Q10.2
+      - id: S10.2
         nom: "Normes"
         mesure: "Pesticides : vote sur la loi Duplomb (08/07/2025) et la loi d'urgence agricole (20/07/2026)."
         appui: "Sort du principe de précaution."
@@ -587,7 +587,7 @@ questions:
           B: "Refuser tout recul et réduire les pesticides par étapes."
           C: "Simplifier et s'en tenir au niveau européen."
           D: "Supprimer des normes et retirer le principe de précaution de la Constitution."
-      - id: Q10.3
+      - id: S10.3
         nom: "Modes de vie"
         mesure: "Restrictions de circulation (zones à faibles émissions, vote du 14/04/2026)."
         appui: "Limites sur l'avion, la vitesse ou la viande."
@@ -597,7 +597,7 @@ questions:
           B: "Offrir d'abord des alternatives accessibles, avec quelques taxes ciblées."
           C: "S'en remettre au choix de chacun, avec des incitations."
           D: "Supprimer les restrictions existantes au nom de la liberté."
-      - id: Q10.4
+      - id: S10.4
         nom: "Climat ou pouvoir d'achat"
         mesure: "Taxes sur l'énergie et les carburants."
         positions:
@@ -605,7 +605,7 @@ questions:
           B: "Garder un prix du carbone et compenser les ménages modestes."
           C: "Protéger la facture sans renoncer aux objectifs climatiques."
           D: "Baisser les taxes sur l'énergie, même si le climat passe après."
-      - id: Q10.5
+      - id: S10.5
         nom: "Qui paie"
         mesure: "Source principale du financement de la transition."
         positions:
@@ -613,7 +613,7 @@ questions:
           B: "Mobiliser l'emprunt et le budget publics, avec un prix du carbone redistribué."
           C: "S'appuyer sur l'investissement privé et des fonds publics limités."
           D: "Réduire la dépense verte pour ne faire payer personne."
-  - id: Q11
+  - id: S11
     theme: reg
     titre: "Prisons et sanctions"
     enjeu: "La peine sert-elle d'abord à réinsérer ou à neutraliser et punir ?"
@@ -635,8 +635,8 @@ questions:
       D:
         titre: "Punir sévèrement"
         texte: "La loi fixerait une peine minimale que le juge devrait en principe prononcer (peine plancher). Les peines seraient exécutées en entier, et les 16-17 ans jugés comme des adultes. L’idée : des peines lourdes protègent mieux la société et les victimes."
-    indicateurs:
-      - id: Q11.1
+    questions:
+      - id: S11.1
         nom: "Réponse pénale"
         mesure: "Recours aux courtes peines de prison."
         appui: "Place des peines alternatives."
@@ -645,7 +645,7 @@ questions:
           B: "Combiner alternatives et courtes peines dans des lieux adaptés."
           C: "Sanctionner vite et systématiquement, courtes peines comprises, dès la première infraction."
           D: "Faire de la prison la réponse normale et écarter les alternatives."
-      - id: Q11.2
+      - id: S11.2
         nom: "Sévérité"
         mesure: "Peines planchers."
         appui: "Perpétuité réelle, qui distingue la fermeté ciblée de la fermeté générale."
@@ -654,7 +654,7 @@ questions:
           B: "Garder l'individualisation et l'échelle actuelle."
           C: "Réserver les peines minimales aux récidivistes ou aux crimes les plus graves."
           D: "Généraliser les peines minimales et instaurer la perpétuité réelle."
-      - id: Q11.3
+      - id: S11.3
         nom: "Exécution des peines"
         mesure: "Rôle du juge de l'application des peines."
         appui: "Aménagements et réductions de peine automatiques."
@@ -664,7 +664,7 @@ questions:
           B: "Garder ce juge et des aménagements décidés au cas par cas."
           C: "Garder ce juge mais supprimer les réductions et aménagements automatiques."
           D: "Supprimer ce juge : la peine prononcée est la peine exécutée."
-      - id: Q11.4
+      - id: S11.4
         nom: "Prison"
         mesure: "Nombre de places à construire."
         appui: "Régulation du nombre de détenus."
@@ -674,7 +674,7 @@ questions:
           B: "Rénover, garantir des conditions dignes et créer surtout des structures éducatives."
           C: "Construire de 15 000 à 30 000 places environ."
           D: "Construire 40 000 places ou davantage."
-      - id: Q11.5
+      - id: S11.5
         nom: "Mineurs"
         mesure: "Excuse de minorité."
         appui: "Âge de la majorité pénale."
@@ -683,7 +683,7 @@ questions:
           B: "Garder l'excuse de minorité et renforcer la protection judiciaire de la jeunesse."
           C: "Rendre l'excuse de minorité non automatique et juger plus vite les mineurs."
           D: "Fixer la majorité pénale à 16 ans ou moins."
-  - id: Q12
+  - id: S12
     theme: reg
     titre: "Sécurité"
     enjeu: "Faut-il d'abord encadrer la force publique ou l'armer davantage ?"
@@ -705,8 +705,8 @@ questions:
       D:
         titre: "Une police offensive et protégée"
         texte: "Un policier qui tire serait présumé avoir agi légalement, sauf preuve du contraire. Des moyens exceptionnels permettraient de reprendre certains quartiers, et la reconnaissance faciale serait autorisée au moins contre les menaces graves. L’idée : ceux qui protègent doivent être soutenus."
-    indicateurs:
-      - id: Q12.1
+    questions:
+      - id: S12.1
         nom: "Doctrine et moyens"
         mesure: "Mission prioritaire de la police (apaiser, être présente, reprendre le terrain)."
         appui: "Rôle des polices municipales."
@@ -716,7 +716,7 @@ questions:
           B: "Recréer une police de proximité nombreuse, appuyée sur la prévention."
           C: "Accroître la présence visible et étendre les polices municipales armées."
           D: "Reprendre les quartiers par des moyens d'exception, avec des unités de choc renforcées."
-      - id: Q12.2
+      - id: S12.2
         nom: "Force et armement"
         mesure: "Présomption d'usage légitime de l'arme (scrutin n° 7987 du 07/07/2026)."
         appui: "Armes de maintien de l'ordre (LBD, grenades), qui complète à gauche."
@@ -725,17 +725,17 @@ questions:
           B: "Refuser la présomption et retirer les armes mutilantes des manifestations."
           C: "S'en tenir à la présomption encadrée votée en 2026."
           D: "Étendre à une présomption générale de légitime défense."
-      - id: Q12.3
+      - id: S12.3
         nom: "Surveillance"
         mesure: "Reconnaissance faciale dans l'espace public."
         appui: "Vidéosurveillance algorithmique, qui sépare A de B et B de C."
-        a_noter: "Indicateur transversal : DLF défend ici les libertés publiques. REC est placé d’après un comparateur et une proposition de Sarah Knafo à Paris."
+        a_noter: "Question transversale : DLF défend ici les libertés publiques. REC est placé d’après un comparateur et une proposition de Sarah Knafo à Paris."
         positions:
           A: "Interdire la reconnaissance faciale et la vidéosurveillance algorithmique, réduire les caméras."
           B: "Interdire la reconnaissance faciale et encadrer strictement les caméras."
           C: "Pérenniser la vidéosurveillance algorithmique, sans reconnaissance faciale en temps réel."
           D: "Autoriser la reconnaissance faciale, au moins pour les menaces graves."
-  - id: Q13
+  - id: S13
     theme: reg
     titre: "Exécutif et justice"
     enjeu: "En cas de conflit, qui a le dernier mot : le juge ou le pouvoir élu ?"
@@ -757,8 +757,8 @@ questions:
       D:
         titre: "Le dernier mot au peuple et aux élus"
         texte: "Quand le Conseil constitutionnel annule une loi, un référendum ou le Parlement pourrait la rétablir. La loi française l’emporterait sur les décisions des juges européens, et les magistrats ne pourraient plus se syndiquer. L’idée : le dernier mot revient au peuple et à ses élus."
-    indicateurs:
-      - id: Q13.1
+    questions:
+      - id: S13.1
         nom: "Parquet"
         mesure: "Nomination et statut des procureurs."
         appui: "Instructions du ministre dans les affaires individuelles."
@@ -768,7 +768,7 @@ questions:
           B: "Confier la politique pénale à une autorité indépendante de l'exécutif, ou exiger un avis conforme pour nommer."
           C: "Garder un parquet hiérarchisé sous un ministre qui ne donne pas d'instruction individuelle."
           D: "Rendre au ministre l'autorité directe sur les procureurs, instructions comprises."
-      - id: Q13.2
+      - id: S13.2
         nom: "Juges constitutionnels et européens"
         mesure: "Possibilité de passer outre une censure du Conseil constitutionnel."
         appui: "Primauté de la loi nationale sur la Convention européenne des droits de l'homme."
@@ -777,17 +777,17 @@ questions:
           B: "Garder ces contrôles, les rendre plus impartiaux et refuser toute dérogation."
           C: "Accepter la censure mais réviser la Constitution quand elle bloque."
           D: "Permettre au peuple ou au Parlement de l'emporter et faire primer la loi nationale."
-      - id: Q13.3
+      - id: S13.3
         nom: "Statut des juges"
         mesure: "Syndicats de magistrats."
         appui: "Responsabilité disciplinaire, qui précise l'intention."
-        a_noter: "HOR rejoint ici LR et RN : l'indicateur isole surtout Renaissance."
+        a_noter: "HOR rejoint ici LR et RN : la question isole surtout Renaissance."
         positions:
           A: "Étendre les libertés syndicales et ouvrir la magistrature à d'autres profils."
           B: "Conforter le statut, les moyens et l'indépendance du Conseil supérieur de la magistrature."
           C: "Ouvrir ce Conseil aux victimes et au Parlement pour mieux contrôler les juges."
           D: "Interdire les syndicats de magistrats et créer une responsabilité renforcée."
-      - id: Q13.4
+      - id: S13.4
         nom: "Pouvoirs d'exception"
         mesure: "Régime d'état d'urgence."
         appui: "Durée et contrôle du juge."
@@ -797,7 +797,7 @@ questions:
           B: "Limiter l'exception aux crises graves, sous contrôle du juge."
           C: "Créer une exception ciblée, courte et localisée contre le narcotrafic."
           D: "Installer des pouvoirs d'exception étendus dans la Constitution ou la loi."
-  - id: Q16
+  - id: S16
     theme: reg
     titre: "Éducation"
     enjeu: "L'école doit-elle d'abord réunir les élèves ou les distinguer ?"
@@ -819,8 +819,8 @@ questions:
       D:
         titre: "Une école de l’autorité et du choix"
         texte: "Tous les élèves porteraient la même tenue et seraient orientés plus tôt vers des filières différentes. Les plus violents iraient dans des établissements spécialisés. Les parents choisiraient librement l’école, publique ou privée, et l’histoire de France serait au centre des cours. L’idée : l’ordre et le choix des familles font réussir l’école."
-    indicateurs:
-      - id: Q16.1
+    questions:
+      - id: S16.1
         nom: "Autorité"
         mesure: "Réponse à l’indiscipline (prévenir, sanctionner, exclure)."
         appui: "Uniforme (refusé, facultatif, obligatoire)."
@@ -830,7 +830,7 @@ questions:
           B: "Garder les règles actuelles, où chaque établissement décide des sanctions et de la tenue, et mieux soutenir les enseignants."
           C: "Appliquer les mêmes sanctions dans tous les établissements et encourager l'uniforme sans l’imposer."
           D: "Placer les élèves violents dans des établissements spécialisés et rendre l'uniforme obligatoire partout."
-      - id: Q16.2
+      - id: S16.2
         nom: "Sélection"
         mesure: "Maintien du collège unique."
         appui: "Accès au lycée et au supérieur (brevet, Parcoursup)."
@@ -840,7 +840,7 @@ questions:
           B: "Garder le collège unique et corriger Parcoursup."
           C: "Garder un collège commun mais avec groupes de niveau, examens et brevet exigé."
           D: "Mettre fin au collège unique et orienter plus tôt selon les résultats."
-      - id: Q16.3
+      - id: S16.3
         nom: "Mixité et privé"
         mesure: "Financement public de l'école privée sous contrat."
         appui: "Carte scolaire, qui confirme la priorité à la mixité ou au choix."
@@ -850,7 +850,7 @@ questions:
           B: "Maintenir le financement en échange d'obligations de mixité."
           C: "Garder l'équilibre actuel et donner plus d'autonomie aux écoles publiques."
           D: "Laisser les familles choisir : carte scolaire supprimée ou financement qui suit l'élève."
-      - id: Q16.4
+      - id: S16.4
         nom: "Contenus"
         mesure: "Éducation à la vie affective et à la sexualité."
         appui: "Enseignement de l'histoire, qui confirme l'opposition entre esprit critique et récit national."
@@ -859,7 +859,7 @@ questions:
           B: "Appliquer le programme de 2025 et élargir la place des arts et de la culture."
           C: "Recentrer l'école sur les savoirs fondamentaux."
           D: "Supprimer ce programme et recentrer l'histoire sur le récit national."
-  - id: Q14
+  - id: S14
     theme: int
     titre: "Défense et OTAN"
     enjeu: "Jusqu'où la France s'engage-t-elle dans une défense collective ?"
@@ -881,8 +881,8 @@ questions:
       D:
         titre: "L’engagement maximal"
         texte: "La France participerait pleinement à l’OTAN et à une défense européenne commune, payée ensemble. Le budget militaire atteindrait 3,5 % de la richesse produite, et l’aide à l’Ukraine augmenterait. L’idée : face aux menaces, seule une défense commune et forte dissuade."
-    indicateurs:
-      - id: Q14.1
+    questions:
+      - id: S14.1
         nom: "OTAN"
         mesure: "Degré de participation à l'OTAN."
         a_noter: "ECO est classé sur son programme (pilier européen de l'OTAN), avant l’accord avec LFI qui prévoit une sortie. LO : hors échelle, placée par la clause « position révolutionnaire »."
@@ -891,7 +891,7 @@ questions:
           B: "Rester dans l'Alliance mais sortir du commandement intégré."
           C: "Rester pleinement membre et y bâtir un pilier européen."
           D: "Peser pleinement dans l'Alliance, commandement intégré compris."
-      - id: Q14.2
+      - id: S14.2
         nom: "Défense européenne"
         mesure: "Niveau de mise en commun (rien, coopération, industrie, armée ou fonds commun)."
         appui: "Partage de la dissuasion nucléaire."
@@ -901,7 +901,7 @@ questions:
           B: "Coopérer entre États volontaires, sans armée européenne."
           C: "Mutualiser l'industrie, les achats et une partie du commandement."
           D: "Créer une défense commune avec un financement européen massif."
-      - id: Q14.3
+      - id: S14.3
         nom: "Budget de l'armée"
         mesure: "Part du PIB visée."
         a_noter: "ECO, PP et RN sont placés d’après le vote du 1er juillet 2026 sur la loi de programmation militaire, sans objectif chiffré de leur part."
@@ -910,7 +910,7 @@ questions:
           B: "Plafonner autour de 2 à 2,5 % et refuser les objectifs de l'OTAN."
           C: "Atteindre environ 3 % en quelques années."
           D: "Viser 3,5 %, conformément aux engagements de l'OTAN."
-      - id: Q14.4
+      - id: S14.4
         nom: "Ukraine"
         mesure: "Aide militaire."
         appui: "Perspective d'adhésion à l'Union européenne ou à l'OTAN."
@@ -920,7 +920,7 @@ questions:
           B: "Réduire l'aide et donner priorité à la diplomatie."
           C: "Maintenir l'aide tant que dure la guerre, sans engagement nouveau."
           D: "Augmenter l'aide, saisir les avoirs russes et ouvrir l'adhésion."
-  - id: Q15
+  - id: S15
     theme: int
     titre: "Union européenne"
     enjeu: "Où se trouve le dernier niveau de décision : la nation ou l'Union ?"
@@ -942,8 +942,8 @@ questions:
       D:
         titre: "L’Europe fédérale"
         texte: "Un nouveau traité donnerait plus de pouvoir à l’Union. Un pays seul ne pourrait plus bloquer une décision, et l’Union aurait ses propres impôts et emprunts. L’idée : face aux grandes puissances, les Européens pèsent davantage unis."
-    indicateurs:
-      - id: Q15.1
+    questions:
+      - id: S15.1
         nom: "Traités"
         mesure: "Avenir des traités européens."
         a_noter: "LFI et RN partagent la lettre mais pas le but (social d'un côté, national de l'autre) : la note de moyens les sépare."
@@ -952,7 +952,7 @@ questions:
           B: "Renégocier pour rendre des compétences aux États, sans sortir."
           C: "Garder les traités et avancer par des coopérations entre États volontaires."
           D: "Adopter un traité de refondation vers une Europe fédérale."
-      - id: Q15.2
+      - id: S15.2
         nom: "Primauté du droit"
         mesure: "Rang du droit européen face à la loi française."
         a_noter: "LFI invoque la non-régression sociale et écologique, LR et NE l'immigration."
@@ -961,7 +961,7 @@ questions:
           B: "Écarter le droit européen dans des domaines définis."
           C: "Accepter la primauté, la Constitution restant la limite."
           D: "Défendre une primauté pleine, garantie par la Cour de justice."
-      - id: Q15.3
+      - id: S15.3
         nom: "Décisions"
         mesure: "Champ du vote à la majorité qualifiée."
         a_noter: "LFI, d’après son programme, lève le veto sur la fiscalité mais veut s’en servir contre le libre-échange et l’élargissement."
@@ -970,7 +970,7 @@ questions:
           B: "Garder l'unanimité là où elle existe."
           C: "Étendre la majorité qualifiée à certains domaines, comme la fiscalité."
           D: "Généraliser la majorité qualifiée et renforcer le Parlement européen."
-      - id: Q15.4
+      - id: S15.4
         nom: "Budget"
         mesure: "Contribution de la France au budget européen."
         appui: "Ressources propres et emprunt commun."
@@ -980,7 +980,7 @@ questions:
           B: "Réduire nettement la contribution."
           C: "Maintenir l'effort en le réorientant."
           D: "Augmenter le budget commun par des ressources propres et l'emprunt."
-  - id: Q17
+  - id: S17
     theme: int
     titre: "Libre-échange"
     enjeu: "Le commerce doit-il être freiné ou facilité ?"
@@ -1002,8 +1002,8 @@ questions:
       D:
         titre: "L’ouverture assumée"
         texte: "La France signerait davantage d’accords commerciaux et taxerait peu les importations, sauf en cas de fraude ou de vente à perte. L’idée : le commerce fait baisser les prix, ouvre des marchés aux entreprises et crée de l’emploi."
-    indicateurs:
-      - id: Q17.1
+    questions:
+      - id: S17.1
         nom: "Accords en vigueur"
         mesure: "Ratification de l'accord avec le Canada (CETA, votes de 2019 et 2024)."
         a_noter: "LR a voté contre la ratification en 2019 et 2024 mais ne demande ni dénonciation ni renégociation : C par déduction."
@@ -1012,7 +1012,7 @@ questions:
           B: "Les renégocier pour y inscrire des normes et des protections."
           C: "Les garder sans les étendre et contrôler strictement leur application."
           D: "Les ratifier et les appliquer pleinement."
-      - id: Q17.2
+      - id: S17.2
         nom: "Nouveaux accords"
         mesure: "Votes européens de 2026 sur les accords avec le Mexique et l'Indonésie."
         a_noter: "Le Mercosur ne discrimine pas : aucun des 13 partis ne le défend en l'état."
@@ -1021,7 +1021,7 @@ questions:
           B: "N'accepter que des accords imposant nos normes, sans exception."
           C: "Décider au cas par cas, en excluant les secteurs sensibles comme l'élevage."
           D: "Multiplier les accords pour ouvrir des marchés et réduire les dépendances."
-      - id: Q17.3
+      - id: S17.3
         nom: "Barrières"
         mesure: "Droits de douane et taxe carbone aux frontières."
         appui: "Préférence européenne ou nationale dans les achats publics."
@@ -1030,10 +1030,10 @@ questions:
           B: "Conditionner l'entrée au respect de nos normes, avec une taxe carbone étendue."
           C: "Protéger les secteurs stratégiques par la préférence européenne."
           D: "Limiter les barrières au dumping avéré et à la réciprocité."
-      - id: Q17.4
+      - id: S17.4
         nom: "Principe"
         mesure: "Valeur accordée au libre-échange."
-        a_noter: "LO rejette à la fois protectionnisme et libre-échange : hors échelle sur toute la question, placée par la clause « position révolutionnaire »."
+        a_noter: "LO rejette à la fois protectionnisme et libre-échange : hors échelle sur tout le sujet, placée par la clause « position révolutionnaire »."
         positions:
           A: "Rompre avec le libre-échange."
           B: "Le subordonner à la justice sociale, à l'écologie ou à la production nationale."

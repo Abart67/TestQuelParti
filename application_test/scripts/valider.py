@@ -73,13 +73,13 @@ def main():
         print(f"  {p:4s} -> {r['famille']} (hybride={r['hybride']}) {flag}")
 
     ax = m.axes_partis(d)
-    print("\nPOSITIONS DES PARTIS SUR LES AXES (-1 à +1)")
+    print("\nPOSITIONS DES PARTIS PAR THÈME (-1 à +1)")
     print(ax.round(2).to_string())
 
     print("\nPOUVOIR DISCRIMINANT (η² : part de variance expliquée par les familles)")
     eq = pd.Series({qq: m.eta_carre(d.valeurs[qq], fam) for qq in d.qids}).round(2)
     print("  questions :", eq.to_dict())
-    print("  axes      :", {k: round(m.eta_carre(ax[k], fam), 2) for k in ax})
+    print("  thèmes    :", {k: round(m.eta_carre(ax[k], fam), 2) for k in ax})
 
     C = d.valeurs.corr(method="spearman")
     red = [(i, j, round(float(C.loc[i, j]), 2)) for i in d.qids for j in d.qids

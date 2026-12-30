@@ -9,15 +9,16 @@ position de parti est dans `NOTICE_CODAGE.md` et dans les notices .odt du dossie
 ### 1.1 Principes
 
 - **Pouvoir discriminant.** Le choix des questions détermine largement le résultat d'un test de positionnement
-  (Walgrave et al. 2009, L01 ; Lefevere et Walgrave 2014, L02). Chaque sous-indicateur porte sur un enjeu où les
+  (Walgrave et al. 2009, L01 ; Lefevere et Walgrave 2014, L02). Chaque question porte sur un enjeu où les
   partis se distinguent réellement.
-- **Une position par sous-indicateur.** 17 questions regroupent 67 sous-indicateurs. Chacun repose sur une mesure
+- **Trois niveaux.** 5 thèmes, 17 sujets (S1 à S17) et 67 questions (S1.1 à S17.4).
+- **Une position par question.** Chaque question repose sur une mesure
   test, c'est-à-dire une décision concrète, et propose quatre positions idéal-typiques, de A à D.
 - **Idéaux-types.** Chaque position accentue une logique cohérente, au sens de Max Weber. Un parti n'a pas à la
   remplir entièrement : il reçoit la lettre dont il est le plus proche.
 - **Pas de case neutre.** B défend l'existant ou le change dans un sens progressiste ; C le conserve ou le change
   dans un sens conservateur.
-- **International.** Q14, Q15 et Q17 vont du retrait (A) à l'intégration (D), et non de la gauche à la droite.
+- **International.** S14, S15 et S17 vont du retrait (A) à l'intégration (D), et non de la gauche à la droite.
 
 Le texte complet du questionnaire et des règles est dans `notice/ideaux-types-2027.odt` ; les positions des partis,
 dans `notice/positions-partis-2027.odt`. Les versions précédentes et leur méthode sont dans `../archives/`.
@@ -31,7 +32,7 @@ dans `notice/positions-partis-2027.odt`. Les versions précédentes et leur mét
   indirecte. Dans l'ordre des preuves : programme publié, déclaration datée du candidat, déclaration d'un
   responsable, vote des élus, déduction.
 - **Lutte ouvrière** : ses cases sans position sont alignées sur la plus proche de A entre LFI et le PCF (clause
-  « position révolutionnaire ») ; sur Q9.4, sa position B est déduite de ses propres textes.
+  « position révolutionnaire ») ; sur S9.4, sa position B est déduite de ses propres textes.
 
 ### 1.3 Règles d'expérience utilisateur (téléphone)
 
@@ -54,12 +55,11 @@ La proximité repose sur une distance de Manhattan pondérée et normalisée :
 
 La distance de Manhattan (« city-block ») est la référence des tests de positionnement pour des
 réponses ordinales (Louwerse et Rosema 2014, L03). Les questions qu'un parti ne code pas sont
-ignorées pour lui (somme des poids limitée aux questions codées). Dans cette section, « question » désigne l'unité de
-calcul, c'est-à-dire le sous-indicateur, sauf mention contraire.
+ignorées pour lui (somme des poids limitée aux questions codées).
 
 ### 2.2 Pondération des questions
 
-Le poids d'un thème est réparti également entre ses questions, puis entre les sous-indicateurs de chacune, et normalisé :
+Le poids d'un thème est réparti également entre ses sujets, puis entre les questions de chacun, et normalisé :
 
 | Thème | Poids | Justification |
 |---|---|---|
@@ -70,42 +70,42 @@ Le poids d'un thème est réparti également entre ses questions, puis entre les
 | International | 0,6 | Enjeux internationaux au second plan pour les électeurs (L12) ; vous souhaitiez réduire leur poids. |
 
 Pondérer par thème plutôt que par question évite qu'un thème pèse plus simplement parce qu'il
-compte plus de questions (effet de sélection des questions, L01). Un multiplicateur par question
-est possible (`multiplicateurs_questions`), avec une justification obligatoire. Aucun n'est appliqué.
+compte plus de questions (effet de sélection des questions, L01). Un multiplicateur par sujet
+est possible (`multiplicateurs_sujets`), avec une justification obligatoire. Aucun n'est appliqué.
 
 ### 2.3 Une réponse qui compte sur un autre thème : les charges croisées
 
 Interprétation retenue de votre demande (« une réponse peut pondérer la position d'une autre
-réponse, éventuellement dans un autre thème ») : une question peut contribuer, avec un poids
-réduit, à l'axe d'un autre thème. C'est la forme rigoureuse de ce lien. Une règle conditionnelle
+réponse, éventuellement dans un autre thème ») : un sujet peut contribuer, avec un poids
+réduit, à un autre thème. C'est la forme rigoureuse de ce lien. Une règle conditionnelle
 du type « si A à telle question, alors… » exigerait d'estimer ces interactions sur des données de
 répondants, que l'application n'a pas encore ; fixée à la main, elle introduirait un biais du
 concepteur.
 
-Charges en vigueur (`parametres.yaml`). Celle de Q5 est justifiée par le **clivage transnational**, qui associe
+Charges en vigueur (`parametres.yaml`). Celle de S5 est justifiée par le **clivage transnational**, qui associe
 immigration, souveraineté nationale et rejet de l'intégration européenne (Hooghe et Marks 2018, L05 ; CHES 2024, L06) :
 
-| Question | Axe touché | Charge | Effet |
+| Sujet | Thème touché | Charge | Effet |
 |---|---|---|---|
-| Q5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souveraineté » (active depuis le 21/12/2026). |
-| Q13 Exécutif et Justice | International | 0 | Faire primer le droit national sur le droit européen tirerait vers le même pôle (neutralisée). |
-| Q10 Rôle de l'État dans la transition | Sociétal | +0,5 | Les contraintes sur les modes de vie tirent vers le pôle « progressisme », leur refus vers le pôle « conservatisme » (active). |
-| Q10 Rôle de l'État dans la transition | Économique | +0,5 | Planification et normes contre marché et innovation (active). |
-| Q16 Éducation | Sociétal | +0,5 | L'école d'autorité et de transmission nationale tire vers le pôle « conservatisme » (active). |
-| Q16 Éducation | Économique | +0,25 | Le libre choix de l'école et l'autonomie tirent vers le pôle « libéralisme » (active). |
+| S5 Immigration | International | −0,5 | Restreindre l'immigration tire vers le pôle « souveraineté » (active depuis le 21/12/2026). |
+| S13 Exécutif et Justice | International | 0 | Faire primer le droit national sur le droit européen tirerait vers le même pôle (neutralisée). |
+| S10 Rôle de l'État dans la transition | Sociétal | +0,5 | Les contraintes sur les modes de vie tirent vers le pôle « progressisme », leur refus vers le pôle « conservatisme » (active). |
+| S10 Rôle de l'État dans la transition | Économique | +0,5 | Planification et normes contre marché et innovation (active). |
+| S16 Éducation | Sociétal | +0,5 | L'école d'autorité et de transmission nationale tire vers le pôle « conservatisme » (active). |
+| S16 Éducation | Économique | +0,25 | Le libre choix de l'école et l'autonomie tirent vers le pôle « libéralisme » (active). |
 
-Une charge négative inverse le sens de lecture de la question sur l'axe touché.
+Une charge négative inverse le sens de lecture du sujet sur le thème touché.
 
-Les charges de Q10 et Q16 relèvent du recoupement entre transition, école, valeurs et marché. La charge d'une question
-est répartie entre ses sous-indicateurs. Les charges croisées agissent sur les axes, donc sur les
-familles (§ 2.5), dont le découpage serait le même sans elles ; la distance (proximité) reste calculée sous-indicateur par
-sous-indicateur, pour que chaque réponse compte une seule fois. Les
+Les charges de S10 et S16 relèvent du recoupement entre transition, école, valeurs et marché. La charge d'un sujet
+est répartie entre ses questions. Les charges croisées agissent sur les thèmes, donc sur les
+familles (§ 2.5), dont le découpage serait le même sans elles ; la distance (proximité) reste calculée question par
+question, pour que chaque réponse compte une seule fois. Les
 simulations qui ont fixé ces valeurs en décembre 2026 portaient sur l'ancien questionnaire (`../archives/`) ; la
 validation externe (§ 3.2) reste bonne avec le nouveau.
 
-### 2.4 Axes normalisés de −1 à +1
+### 2.4 Scores par thème, normalisés de −1 à +1
 
-Score brut d'un axe = moyenne des réponses du thème, pondérée par les charges. Puis :
+Score brut d'un thème = moyenne des réponses du thème, pondérée par les charges. Puis :
 
     score = 2 × (brut − min des partis) / (max des partis − min des partis) − 1
 
@@ -115,7 +115,7 @@ l'offre partisane. Un répondant au-delà d'un parti extrême est affiché à la
 ### 2.5 Familles de partis
 
 Classement global en 4 familles, validé par l'utilisateur le 30 décembre 2026 : classification ascendante hiérarchique de
-Ward sur les 5 axes centrés et réduits, chaque axe comptant autant (réglage `base: axes`).
+Ward sur les 5 thèmes centrés et réduits, chaque thème comptant autant (réglage `base: themes`).
 
 | Famille | Partis |
 |---|---|
@@ -124,15 +124,15 @@ Ward sur les 5 axes centrés et réduits, chaque axe comptant autant (réglage `
 | Droite libérale | REN, HOR, LR, NE |
 | Droite nationaliste | DLF, RN, REC |
 
-- **Deux dimensions.** Une ACP sur les 5 axes donne un clivage gauche-droite (77 % de la variance : économie, sociétal,
-  écologie et régalien, corrélés entre eux de 0,90 à 0,99) et l'axe international (21 %).
+- **Deux dimensions.** Une ACP sur les 5 thèmes donne un clivage gauche-droite (77 % de la variance : économie, sociétal,
+  écologie et régalien, corrélés entre eux de 0,90 à 0,99) et le thème international (21 %).
 - **Deux méthodes, un résultat.** Les k-médoïdes (k = 4, optimum exact) donnent les mêmes classes.
 - **Pourquoi 4.** Les fusions se font à 1,79 puis à 3,45 : la coupure à 4 passe dans un large écart. À 5 familles, elle
   passait entre 1,48 et 1,79.
-- **Solidité.** Quand on déplace les positions « Faible » d'une lettre ou qu'on retire au sort des sous-indicateurs, le
+- **Solidité.** Quand on déplace les positions « Faible » d'une lettre ou qu'on retire au sort des questions, le
   découpage ressort à l'identique dans 95 à 96 % des cas (Ward) et 75 à 80 % (k-médoïdes). LR est le cas limite : les
   k-médoïdes le placent avec DLF, RN et REC dans 19 à 24 % des cas. Les Écologistes sont en bordure de leur famille.
-- **Autre calcul possible.** Sur les 67 sous-indicateurs pondérés (`base: reponses`, en vigueur jusqu'au 30 décembre 2026),
+- **Autre calcul possible.** Sur les 67 questions pondérées (`base: reponses`, en vigueur jusqu'au 30 décembre 2026),
   4 familles placeraient REC avec REN, HOR, LR et NE. Les 5 familles étaient alors : LO, LFI, PCF ; ECO, PP, LFH ;
   REN, HOR ; LR, NE, REC ; DLF, RN.
 
@@ -185,20 +185,20 @@ réelles des premiers utilisateurs (« validation dynamique » de Germann et al.
 ### 2.8 Tendances
 
 - **Répondant** : pourcentages d'appartenance aux trois autres familles (§ 2.6), par ordre décroissant, profil hybride compris.
-- **Parti** (page « Profil des partis ») : un axe donne une « tendance » quand le score du parti dépasse le plus haut score
+- **Parti** (page « Profil des partis ») : un thème donne une « tendance » quand le score du parti dépasse le plus haut score
   des autres partis de sa famille ou passe sous le plus bas. Les adjectifs sont dans `parametres.yaml`.
 
 ### 2.9 Carte des partis
 
-Plan des deux premières composantes de l'ACP du § 2.5 (98 % de la variance des 5 axes), avec une enveloppe par famille.
+Plan des deux premières composantes de l'ACP du § 2.5 (98 % de la variance des 5 thèmes), avec une enveloppe par famille.
 
-- **Répondant** : point supplémentaire. Ses scores sur les axes sont centrés et réduits avec la moyenne et l'écart-type des
+- **Répondant** : point supplémentaire. Ses scores par thème sont centrés et réduits avec la moyenne et l'écart-type des
   13 partis, puis projetés : il n'influe ni sur les composantes ni sur les familles.
 - **Cercle de corrélation** : tracé sans les vecteurs et agrandi jusqu'à entourer les partis ; c'est un repère, sans échelle.
 - **Lisibilité** : les étiquettes qui se touchent sont écartées de quelques pixels. Quand l'icône du répondant est décalée,
   un point relié à l'icône marque sa position exacte.
-- **Écart possible avec l'encart** : la carte résume les 5 axes, la famille du répondant se calcule sur les 67
-  sous-indicateurs. Sur 800 répondants simulés proches d'une famille, l'icône était toujours plus près d'un parti de cette
+- **Écart possible avec l'encart** : la carte résume les 5 thèmes, la famille du répondant se calcule sur les 67
+  questions. Sur 800 répondants simulés proches d'une famille, l'icône était toujours plus près d'un parti de cette
   famille ; pour les profils hybrides, elle peut être plus près d'une autre.
 
 ## 3. Validation
@@ -206,18 +206,18 @@ Plan des deux premières composantes de l'ACP du § 2.5 (98 % de la variance des
 ### 3.1 Cohérence interne
 
 - Chaque parti, pris comme répondant, est rattaché à sa propre famille, sans « hybride ».
-- Pouvoir discriminant (η², part des écarts entre partis expliquée par leur famille) : de 0,56 (Q2.3)
-  à 0,98 ; de 0,89 à 0,96 selon les axes.
-- Redondances : une cinquantaine de paires de sous-indicateurs d'un même thème sont corrélées à plus de 0,95. Avec
+- Pouvoir discriminant (η², part des écarts entre partis expliquée par leur famille) : de 0,56 (S2.3)
+  à 0,98 ; de 0,89 à 0,96 selon les thèmes.
+- Redondances : une cinquantaine de paires de questions d'un même thème sont corrélées à plus de 0,95. Avec
   13 partis très structurés, c'est attendu (König et Jäckle, L08) ; ces questions restent utiles pour les
   répondants, dont les opinions sont moins alignées que celles des partis.
 
 ### 3.2 Validation externe : Chapel Hill Expert Survey 2024 (L06)
 
-Corrélations de rang entre les axes de l'application et les positions estimées par les experts
+Corrélations de rang entre les thèmes de l'application et les positions estimées par les experts
 du CHES, pour les 9 partis communs (le PS sert d'approximation pour Place publique) :
 
-| Axe | Variable CHES | rho |
+| Thème | Variable CHES | rho |
 |---|---|---|
 | Économie et social | lrecon (gauche-droite économique) | 1,00 |
 | Sociétal et culturel | galtan (libertaire-autoritaire) | 0,97 |

@@ -28,7 +28,7 @@ def donnees():
         bloquants.append("données invalides :\n" + (r.stdout + r.stderr).strip())
     sources = notices.lire_csv("sources.csv")
     bloquants.extend(f"sources.csv : numéro {i} utilisé {n} fois" for i, n in Counter(s["id"] for s in sources).items() if n > 1)
-    connus = {r["indicateur"] for r in notices.lire_csv("positions.csv")}
+    connus = {r["question"] for r in notices.lire_csv("positions.csv")}
     if faux := [f"{s['id']} ({t})" for s in sources for t in re.split(r"\s*;\s*", s.get("tags", "")) if t and t != "aucun" and t.rstrip("?") not in connus]:
         bloquants.append(f"sources.csv : tags inconnus : {', '.join(faux[:10])}")
     urls = Counter(s["url"].strip().rstrip("/") for s in sources if s["url"].strip())
@@ -39,7 +39,7 @@ def donnees():
     for r in notices.lire_csv("positions.csv"):
         ids = re.findall(r"[A-Z]+\d+", r["sources"])
         if r["confiance"] == "solide" and not any(dates.get(i, "") >= "2025" for i in ids):
-            (vieux if ids else sans).append(f"{r['indicateur']} {r['parti']}")
+            (vieux if ids else sans).append(f"{r['question']} {r['parti']}")
     if sans:
         revoir.append(f"{len(sans)} positions « Solide » sans source liée : {', '.join(sans)}")
     if vieux:

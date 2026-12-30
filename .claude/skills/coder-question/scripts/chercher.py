@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Cherche dans toute la base (sources archivées et documents de l'utilisateur), de la plus à la moins pertinente.
 
-Usage : python3 chercher.py "impôt fortune financière" [--parti RN] [--tag Q1.1] [--question Q1] [--n 10]
+Usage : python3 chercher.py "impôt fortune financière" [--parti RN] [--tag S1.1] [--sujet S1] [--n 10]
         python3 chercher.py "peines planchers" --par-parti          # les 2 meilleures sources de chacun des 13 partis
         python3 chercher.py "retraites" --famille droite            # partis des familles calculées par l'application
         python3 chercher.py "école" --documents                     # documents de l'utilisateur seulement, avec la page
-Indiquer --tag quand le sous-indicateur est connu : c'est ce qui améliore le plus les résultats. Sinon la recherche le
-devine et affiche sa devinette, avec la position déjà codée. Un parti nommé dans la requête est reconnu. « Hors de Q… » montre
+Indiquer --tag quand la question est connue : c'est ce qui améliore le plus les résultats. Sinon la recherche la
+devine et affiche sa devinette, avec la position déjà codée. Un parti nommé dans la requête est reconnu. « Hors de S… » montre
 les sources proches de la requête mais rangées ailleurs. Le classement sert à choisir quoi lire : il ne prouve rien.
 """
 import argparse
@@ -53,7 +53,7 @@ def une_source(ix, r, q, k, taille=70):
     print(f"    … {texte} …\n" if texte else "")
 
 
-def afficher(ix, r, q, n, qid=None):
+def afficher(ix, r, q, n, sujet=None):
     note, brut = r["note"], r["brut"]
     montres = [k for k in (-note).argsort(kind="stable")[:n] if note[k] > 0]
     if not montres:
@@ -61,9 +61,9 @@ def afficher(ix, r, q, n, qid=None):
     for k in montres:
         une_source(ix, r, q, k)
     # sans l'aide du questionnaire, ces sources seraient en tête : sujet voisin, ou tag oublié
-    ailleurs = [k for k in (-brut).argsort(kind="stable")[:n] if r["exact"][k] > 0 and k not in montres and qid not in ix.questions[k]]
-    if qid and ailleurs:
-        print(f"-- Hors de {qid}, mais proches de la requête (sujet voisin, ou question à ajouter) :")
+    ailleurs = [k for k in (-brut).argsort(kind="stable")[:n] if r["exact"][k] > 0 and k not in montres and sujet not in ix.sujets[k]]
+    if sujet and ailleurs:
+        print(f"-- Hors de {sujet}, mais proches de la requête (sujet voisin, ou sujet à ajouter) :")
         for k in ailleurs[:3 if n > 2 else 1]:
             une_source(ix, r, q, k, 35)
 
@@ -72,16 +72,16 @@ def lancer(args=None):
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("requete")
     a.add_argument("--parti", choices=list(NOMS))
-    a.add_argument("--tag", help="sous-indicateur, ex. Q12.3")
-    a.add_argument("--question", help="ne garder que les sources de cette question, ex. Q12")
+    a.add_argument("--tag", help="question, ex. S12.3")
+    a.add_argument("--sujet", help="ne garder que les sources de ce sujet, ex. S12")
     a.add_argument("--par-parti", action="store_true")
     a.add_argument("--famille", help="mot d'une famille de partis : droite, gauche, centre, nationale…")
     a.add_argument("--documents", action="store_true")
     a.add_argument("--n", type=int, default=10)
     a = a.parse_args(args)
     ix = Index()
-    if a.tag and a.tag not in ix.ids_si:
-        raise SystemExit(f"Sous-indicateur inconnu : {a.tag}")
+    if a.tag and a.tag not in ix.qids:
+        raise SystemExit(f"Question inconnue : {a.tag}")
     if not (a.parti or a.par_parti or a.famille):
         cites, reste = partis_cites(a.requete)
         if len(cites) == 1:
@@ -95,24 +95,24 @@ def lancer(args=None):
     if a.documents and not any(s.get("fichier") for s in ix.sources):
         raise SystemExit("Aucun document déposé.")
     p = ix.deviner(ix.etendre(a.requete))
-    ordre = [ix.ids_si.index(a.tag)] if a.tag else [j for j in (-p).argsort()[:3] if p[j] >= .1]
-    print("Sous-indicateur indiqué :" if a.tag else "Sous-indicateurs devinés (préciser --tag si c'est le bon) :",
-          " ; ".join(f"{ix.ids_si[j]} {ix.si[j]['nom']}" + ("" if a.tag else f" ({p[j]:.0%})") for j in ordre) or "aucun, la requête sort du questionnaire", "\n")
-    qid = ix.q_si[ordre[0]] if ordre and (a.tag or p[ordre[0]] >= .4) and not a.question else None
+    ordre = [ix.qids.index(a.tag)] if a.tag else [j for j in (-p).argsort()[:3] if p[j] >= .1]
+    print("Question indiquée :" if a.tag else "Questions devinées (préciser --tag si c'est la bonne) :",
+          " ; ".join(f"{ix.qids[j]} {ix.questions[j]['nom']}" + ("" if a.tag else f" ({p[j]:.0%})") for j in ordre) or "aucune, la requête sort du questionnaire", "\n")
+    sujet = ix.sujet_de[ordre[0]] if ordre and (a.tag or p[ordre[0]] >= .4) and not a.sujet else None
     partis = list(NOMS) if a.par_parti else partis_de_famille(a.famille) if a.famille else [a.parti]
     if not partis:
         raise SystemExit(f"Aucune famille ne contient « {a.famille} ».")
-    codees = {(r["indicateur"], r["parti"]): r for r in lire_csv("positions.csv")}
+    codees = {(r["question"], r["parti"]): r for r in lire_csv("positions.csv")}
     for parti in partis:
         if len(partis) > 1:
             print(f"== {parti}")
-        if parti and ordre and (r := codees.get((ix.ids_si[ordre[0]], parti))):
-            print(f"Position déjà codée sur {r['indicateur']} : orientation {r['modalite'] or 'non classée'}, "
+        if parti and ordre and (r := codees.get((ix.qids[ordre[0]], parti))):
+            print(f"Position déjà codée sur {r['question']} : orientation {r['modalite'] or 'non classée'}, "
                   f"moyens {r['moyens'] or 'sans outil connu'} ({r['confiance']}) : "
                   f"{r['justification']} [{r['sources'] or 'sans source'}]\n")
-        afficher(ix, ix.chercher(a.requete, parti, a.question, a.tag, a.documents), q, 2 if len(partis) > 1 else a.n, qid)
+        afficher(ix, ix.chercher(a.requete, parti, a.sujet, a.tag, a.documents), q, 2 if len(partis) > 1 else a.n, sujet)
     illisibles = [s["id"] for s in ix.sources if ix.etat.get(s["id"], "lisible") != "lisible" and not s.get("fichier")
-                  and (partis == [None] or set(partis) & set(decoupe(s["partis"]))) and (not a.question or a.question in decoupe(s["questions"]))]
+                  and (partis == [None] or set(partis) & set(decoupe(s["partis"]))) and (not a.sujet or a.sujet in decoupe(s["sujets"]))]
     if illisibles and not a.documents:
         print(f"{len(illisibles)} sources du périmètre sont sans texte (titre seul), à ouvrir autrement au besoin : "
               + ", ".join(illisibles[:15]) + (" …" if len(illisibles) > 15 else ""))

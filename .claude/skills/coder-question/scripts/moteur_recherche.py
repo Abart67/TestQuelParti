@@ -3,8 +3,8 @@
 Utilisé par chercher.py, tags.py et tester_recherche.py. Trois classements sont fusionnés selon le rang de chaque source :
   1. les mots de la requête, ramenés à leur racine, dans des passages de 120 mots précédés du titre de la source ;
   2. la proximité de sens, avec des vecteurs de mots déjà calculés (biblioth-que/moteur/mots.npz) ;
-  3. la proximité avec la fiche et le champ lexical du sous-indicateur deviné (ou indiqué).
-Les sources rattachées à ce sous-indicateur (colonne « tags ») ou à sa question remontent, d'autant plus que la devinette
+  3. la proximité avec la fiche et le champ lexical de la question devinée (ou indiquée).
+Les sources rattachées à cette question (colonne « tags ») ou à son sujet remontent, d'autant plus que la devinette
 est sûre. La devinette apprend des décisions déjà prises : justifications des positions et titres des sources citées.
 Sans biblioth-que, la recherche marche encore, plus lentement et avec les mots seuls.
 L'index est reconstruit en moins d'une minute quand les données changent (~/.cache/recherche) ; il n'est jamais commité.
@@ -35,9 +35,9 @@ VECTEURS = BIBLIO / "moteur" / "mots.npz"
 CACHE = Path.home() / ".cache" / "recherche"
 FENETRE, PAS = 120, 90                    # mots par passage, décalage entre deux passages
 K1, B = 1.5, 0.75                         # BM25
-# Réglages choisis sur les questions impaires et contrôlés sur les paires le 29/12/2026 (tester_recherche.py)
+# Réglages choisis sur les sujets impairs et contrôlés sur les pairs le 29/12/2026 (tester_recherche.py)
 P_MOTS, P_SENS, P_FICHE = 2, 0.5, 2       # poids des trois classements
-BONUS, BONUS_INDIQUE = 1.5, 3             # sources de la question ou du sous-indicateur : deviné, indiqué
+BONUS, BONUS_INDIQUE = 1.5, 3             # sources du sujet ou de la question : devinée, indiquée
 TEMPERATURE = 0.1                         # plus bas : la devinette est plus tranchée
 HORS_SUJET, EN_SUJET = 0.25, 0.40         # ressemblance au questionnaire : devinette ignorée en dessous, entière au-dessus
 RIDGE, POIDS_MOTS = 1, 2                  # apprentissage de la devinette
@@ -71,26 +71,26 @@ def contexte():
     return (yaml.safe_load(f.read_text(encoding="utf-8")) or {}) if f.exists() else {}
 
 
-def sous_indicateurs():
+def lire_questions():
     q = yaml.safe_load((DONNEES / "questions.yaml").read_text(encoding="utf-8"))
     champs = yaml.safe_load((DONNEES / "champs_lexicaux.yaml").read_text(encoding="utf-8"))
     return [{"id": i["id"], "nom": f"{t['titre']} · {i['nom']}", "champ": champs.get(i["id"], ""),
              "fiche": " ".join([t["titre"], i["nom"], i["mesure"], i.get("appui") or "", *i["positions"].values()])}
-            for t in q["questions"] for i in t["indicateurs"]]
+            for t in q["sujets"] for i in t["questions"]]
 
 
 def exemples(sauf=None):
-    """Textes dont on connaît le sous-indicateur : questionnaire, justifications des positions, titres des sources citées.
+    """Textes dont on connaît la question : questionnaire, justifications des positions, titres des sources citées.
     sauf : parti laissé de côté, pour mesurer sans tricher."""
     q = yaml.safe_load((DONNEES / "questions.yaml").read_text(encoding="utf-8"))
-    ex = [(i["id"], x) for t in q["questions"] for i in t["indicateurs"]
+    ex = [(i["id"], x) for t in q["sujets"] for i in t["questions"]
           for x in [i["mesure"], i["nom"] + " " + t["titre"], *i["positions"].values()]]
     titres = {s["id"]: s["titre"] for s in lire_csv("sources.csv")}
     for r in lire_csv("positions.csv"):
         if r["parti"] != sauf:
             if r["justification"] and "Déduite de la ligne" not in r["justification"]:
-                ex.append((r["indicateur"], r["justification"]))
-            ex += [(r["indicateur"], titres[i]) for i in decoupe(r["sources"]) if i in titres]
+                ex.append((r["question"], r["justification"]))
+            ex += [(r["question"], titres[i]) for i in decoupe(r["sources"]) if i in titres]
     return ex
 
 
@@ -123,7 +123,7 @@ def documents():
         partis = x.get("partis") or ([nom[1]] if nom and nom[1] in NOMS else [])
         docs.append({"id": x.get("source") or rel, "titre": x.get("titre") or f.stem.replace("_", " "), "type": x.get("type", "document"),
                      "date": str(x.get("date", "")), "auteur_ou_media": x.get("auteur", ""), "url": rel, "partis": " ; ".join(partis),
-                     "questions": " ; ".join(dict.fromkeys(t.split(".")[0] for t in x.get("tags", []))),
+                     "sujets": " ; ".join(dict.fromkeys(t.split(".")[0] for t in x.get("tags", []))),
                      "tags": " ; ".join(x.get("tags", [])), "fichier": f})
     return docs
 
@@ -139,8 +139,8 @@ class Index:
             self.sources.append(s)
         self.sources += lies.values()
         self.etat = {i: r["etat"] for i, r in archiver.lire_etat().items()}
-        self.si = sous_indicateurs()
-        self.ids_si = [i["id"] for i in self.si]
+        self.questions = lire_questions()
+        self.qids = [i["id"] for i in self.questions]
         self.vecteurs = Vecteurs() if VECTEURS.exists() else None
         if not self._charger():
             if bavard:
@@ -155,7 +155,7 @@ class Index:
         for f in [archiver.ETAT, VECTEURS, Path(__file__), *(d["fichier"] for d in self.docs)]:
             if f.exists():
                 h.update(f"{f}|{hashlib.md5(f.read_bytes()).hexdigest()}".encode())
-        # ni les tags ni les questions : les changer ne demande pas de tout relire
+        # ni les tags ni les sujets : les changer ne demande pas de tout relire
         h.update(json.dumps([[s[c] for c in ("id", "titre", "auteur_ou_media", "partis", "url")] for s in self.sources]).encode())
         return h.hexdigest()[:16]
 
@@ -253,22 +253,22 @@ class Index:
         self.M = sp.csc_matrix((z["m_data"], z["m_ind"], z["m_ptr"]), shape=tuple(z["forme"]))
         self.E = z["E"].astype(np.float32) / 127 if "E" in z else None
         self.partis = [set(decoupe(s["partis"])) for s in self.sources]
-        self.questions = [set(decoupe(s["questions"])) for s in self.sources]
-        self.q_si = [i.split(".")[0] for i in self.ids_si]
-        self.masque = np.array([[q in x for q in self.q_si] for x in self.questions], dtype=np.float32)
+        self.sujets = [set(decoupe(s["sujets"])) for s in self.sources]
+        self.sujet_de = [i.split(".")[0] for i in self.qids]
+        self.masque = np.array([[s in x for s in self.sujet_de] for x in self.sujets], dtype=np.float32)
         tags = [{t.rstrip("?") for t in decoupe(s.get("tags", ""))} for s in self.sources]
-        self.tags = np.array([[i in t for i in self.ids_si] for t in tags], dtype=np.float32)
-        self.regler_champs([i["champ"] for i in self.si])
+        self.tags = np.array([[i in t for i in self.qids] for t in tags], dtype=np.float32)
+        self.regler_champs([i["champ"] for i in self.questions])
         c = contexte()
         self.synonymes = {str(k).lower(): str(v) for k, v in (c.get("synonymes") or {}).items()}
         pr, an = c.get("priorites_types") or {}, c.get("priorite_recente", 1)
         self.priorite = np.array([pr.get(s["type"], 1) * (an if s["date"][:4] >= "2025" else 1) for s in self.sources], dtype=np.float32)
 
     def regler_champs(self, champs):
-        self.mots_si = [set(racines(i["fiche"] + " " + c)) for i, c in zip(self.si, champs)]
+        self.mots_q = [set(racines(i["fiche"] + " " + c)) for i, c in zip(self.questions, champs)]
         self.V = None
         if self.vecteurs:
-            V = np.array([self.vecteurs(i["fiche"]) + self.vecteurs(c) for i, c in zip(self.si, champs)])
+            V = np.array([self.vecteurs(i["fiche"]) + self.vecteurs(c) for i, c in zip(self.questions, champs)])
             self.V = V / (np.linalg.norm(V, axis=1, keepdims=True) + 1e-9)
 
     # --- recherche ---------------------------------------------------------------------------------------------------
@@ -286,16 +286,16 @@ class Index:
         return X if self.vecteurs is None else np.hstack([np.array([self.vecteurs(t) for t in textes]), X])
 
     def apprendre(self, ex):
-        """Régression ridge : associe les mots et le sens d'un texte à un sous-indicateur."""
+        """Régression ridge : associe les mots et le sens d'un texte à une question."""
         self.appris_mots = {r: k for k, r in enumerate(sorted({r for _, t in ex for r in racines(t)}))}
-        X, Y = self._traits([t for _, t in ex]), np.zeros((len(ex), len(self.si)), np.float32)
-        Y[np.arange(len(ex)), [self.ids_si.index(i) for i, _ in ex]] = 1
+        X, Y = self._traits([t for _, t in ex]), np.zeros((len(ex), len(self.questions)), np.float32)
+        Y[np.arange(len(ex)), [self.qids.index(i) for i, _ in ex]] = 1
         A = X @ X.T
         A[np.diag_indices(len(A))] += RIDGE
-        self.appris = X.T @ np.linalg.solve(A, Y - 1 / len(self.si))
+        self.appris = X.T @ np.linalg.solve(A, Y - 1 / len(self.questions))
 
     def _charger_devinette(self):
-        ex = exemples() + [(i["id"], i["champ"]) for i in self.si]
+        ex = exemples() + [(i["id"], i["champ"]) for i in self.questions]
         cle = "devinette-" + hashlib.md5((json.dumps(ex) + str(self.vecteurs is None) + Path(__file__).read_text(encoding="utf-8")).encode()).hexdigest()[:16]
         f = CACHE / f"{cle}.npz"
         if f.exists() and f.with_suffix(".json").exists():
@@ -306,9 +306,9 @@ class Index:
             self._garder(cle, {"appris": self.appris}, self.appris_mots)
 
     def deviner(self, requete):
-        """Probabilité de chaque sous-indicateur ; la somme est inférieure à 1 quand la requête sort du questionnaire."""
+        """Probabilité de chaque question ; la somme est inférieure à 1 quand la requête sort du questionnaire."""
         r = set(racines(requete))
-        s = np.array([.15 * len(r & m) for m in self.mots_si])
+        s = np.array([.15 * len(r & m) for m in self.mots_q])
         if self.V is not None:
             s = s + self.V @ self.vecteurs(requete)
         sujet = np.clip((s.max() - HORS_SUJET) / (EN_SUJET - HORS_SUJET), 0, 1)
@@ -327,23 +327,23 @@ class Index:
         r[np.argsort(-o, kind="stable")] = np.arange(self.n)
         return np.where(np.isfinite(o), 1 / (60 + r), 0)
 
-    def passages(self, parti=None, question=None, documents=False):
+    def passages(self, parti=None, sujet=None, documents=False):
         ok = np.ones(len(self.src), bool)
         if parti:
             ok &= self.z["cite"][:, list(NOMS).index(parti)] & np.array([parti in p for p in self.partis])[self.src]
-        if question:
-            ok &= np.array([question in q for q in self.questions])[self.src]
+        if sujet:
+            ok &= np.array([sujet in s for s in self.sujets])[self.src]
         if documents:
             ok &= np.array([bool(s.get("fichier")) for s in self.sources])[self.src]
         return np.where(ok)[0]
 
-    def chercher(self, requete, parti=None, question=None, tag=None, documents=False, passages=None):
-        """Notes des sources (avec et sans l'aide du questionnaire), des passages, et probabilité des sous-indicateurs."""
+    def chercher(self, requete, parti=None, sujet=None, tag=None, documents=False, passages=None):
+        """Notes des sources (avec et sans l'aide du questionnaire), des passages, et probabilité des questions."""
         requete = self.etendre(requete)
-        ps = self.passages(parti, question, documents) if passages is None else passages
+        ps = self.passages(parti, sujet, documents) if passages is None else passages
         p = self.deviner(requete)
         if tag:
-            p = np.array([float(i == tag) for i in self.ids_si])
+            p = np.array([float(i == tag) for i in self.qids])
         d = int(p.argmax())
         ids = sorted({self.racines[r] for r in racines(requete) if r in self.racines})
         exact = np.asarray(self.M[:, ids].sum(1)).ravel()[ps]
@@ -373,14 +373,14 @@ class Index:
 
 
 def tags_proposes(ix, maximum=3):
-    """Pour chaque source, les sous-indicateurs les plus proches parmi ses questions : texte, titre et champs lexicaux."""
+    """Pour chaque source, les questions les plus proches parmi celles de ses sujets : texte, titre et champs lexicaux."""
     norme = lambda x: (x - x.mean(0)) / (x.std(0) + 1e-9)
     titres = [set(racines(s["titre"])) for s in ix.sources]
-    nb = Counter(m for x in ix.mots_si for m in x)
-    note = norme(np.array([[sum(1 / nb[m] for m in t & x) for x in ix.mots_si] for t in titres]))
+    nb = Counter(m for x in ix.mots_q for m in x)
+    note = norme(np.array([[sum(1 / nb[m] for m in t & x) for x in ix.mots_q] for t in titres]))
     if ix.V is not None:
-        sim, par = ix.E @ ix.V.T, np.full((ix.n, len(ix.si)), -1, np.float32)
+        sim, par = ix.E @ ix.V.T, np.full((ix.n, len(ix.questions)), -1, np.float32)
         np.maximum.at(par, ix.src, sim)
         note += norme(par) + norme(np.array([ix.vecteurs(s["titre"]) for s in ix.sources]) @ ix.V.T)
     ordre = np.argsort(-np.where(ix.masque > 0, note, -1e6), axis=1, kind="stable")
-    return [[ix.ids_si[j] for j in o[:min(maximum, int(m.sum()))]] for o, m in zip(ordre, ix.masque)]
+    return [[ix.qids[j] for j in o[:min(maximum, int(m.sum()))]] for o, m in zip(ordre, ix.masque)]
