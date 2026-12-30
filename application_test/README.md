@@ -1,8 +1,8 @@
 # Cartographie politique
 
 Application Streamlit de positionnement politique, conçue d'abord pour le téléphone. Le répondant prend position sur
-67 questions, regroupées en 17 sujets et 5 thèmes. Il obtient sa famille politique (avec la mention « profil hybride » si besoin), ses partis les
-plus proches parmi 13, sa position sur les 5 thèmes et sur une carte des partis, et ses points d'accord et de désaccord.
+67 questions, regroupées en 17 sujets et 5 thèmes, ou sur 17 questions tirées au hasard, une par sujet. Il obtient sa famille politique (avec la mention « profil hybride » si besoin), ses partis les
+plus proches parmi 13, sa position sur les 5 thèmes et sur une carte des partis.
 
 ## Lancer l'application
 
@@ -26,6 +26,7 @@ scripts/
   controle.py               contrôle complet avant publication (données, notices, application)
   valider.py                rapport de cohérence détaillé
   calibrer_seuils.py        seuils du profil hybride par simulation
+  mesurer_ecrans.js         vérifie que l'accueil, le choix et les questions tiennent sans défilement (Node, Playwright)
 NOTICE_CODAGE.md            positions en version lisible sur GitHub (générée)
 METHODOLOGIE.md             justification des méthodes
 CLAUDE.md                   consignes pour Claude

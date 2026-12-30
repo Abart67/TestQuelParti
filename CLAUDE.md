@@ -62,6 +62,16 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   les « Tendances » sont les pourcentages des autres familles. Positions par thème sans le détail des scores. Troisième
   sous-onglet, « Carte » : ACP, enveloppes des familles, cercle de corrélation sans vecteurs, répondant projeté sans influer
   sur le calcul des axes. Méthode : `METHODOLOGIE.md`, § 2.6, 2.8 et 2.9.
+- **Questionnaire réduit** (31 décembre 2026, validé par l'utilisateur sur une page test) : le répondant choisit entre les 67
+  questions et 17 questions, une par sujet, tirées au hasard au départ. Les partis restent calculés sur les 67 questions ; seul le
+  répondant l'est sur les questions posées, chaque sujet gardant son poids. Méthode : `METHODOLOGIE.md`, § 2.10.
+- **Accueil et choix du questionnaire** (31 décembre 2026, demandé par l'utilisateur) : l'accueil garde le premier paragraphe,
+  l'encart « Navigation », le déroulant des partis et « Commencer », qui ouvre une page de choix entre les deux questionnaires.
+  Les deux pages tiennent à l'écran sans défilement. Pendant le questionnaire, le thème et le sujet sont sur une même ligne.
+- **Taille de texte standard** (31 décembre 2026, validé par l'utilisateur) : 18 px, un peu moins sur petit écran, pour les
+  paragraphes de toutes les pages, hors cartes et déroulants (`--txt` dans `app.py`).
+- **Résultats** (31 décembre 2026, demandé par l'utilisateur) : retrait de « Ce qui vous rapproche et vous éloigne de… » et de
+  « Explorer une référence ».
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur S12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.

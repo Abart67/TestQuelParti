@@ -15,8 +15,9 @@ ce qui évite toute incohérence entre fichiers.
 """
 from __future__ import annotations
 
+import random
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import numpy as np
@@ -173,6 +174,36 @@ def poids_questions(d: Donnees) -> pd.Series:
     w = {q: w[q] for q in d.qids}
     w = pd.Series(w)
     return w / w.sum()
+
+
+# ------------------------------------------------------------------
+# Questionnaire réduit
+# ------------------------------------------------------------------
+def tirer_questions(d: Donnees, rng=random) -> list:
+    """Une question au hasard par sujet, dans l'ordre du questionnaire."""
+    sujets = {}
+    for q in d.qids:
+        sujets.setdefault(d.sujet_de[q], []).append(q)
+    return [rng.choice(qs) for qs in sujets.values()]
+
+
+def restreindre(d: Donnees, qids) -> Donnees:
+    """Le même questionnaire, limité aux questions `qids`, pour calculer le répondant.
+
+    Le poids d'un sujet est réparti entre les questions gardées : avec une question par sujet, chacune porte
+    le poids entier de son sujet. Les scores, les bornes et les familles des partis se calculent toujours sur
+    le questionnaire complet : passer `bornes_axes(complet)` et `classification(complet)` aux fonctions du répondant.
+    """
+    garde = set(qids)
+    if garde == set(d.qids):
+        return d
+    questions = [q for q in d.questions if q["id"] in garde]
+    ids = [q["id"] for q in questions]
+    r = replace(d, questions=questions, qids=ids, nmod=np.array([len(q["modalites"]) for q in questions], dtype=float),
+                theme_de={q: d.theme_de[q] for q in ids}, sujet_de={q: d.sujet_de[q] for q in ids},
+                rangs=d.rangs[ids], valeurs=d.valeurs[ids])
+    r.poids = poids_questions(r)
+    return r
 
 
 # ------------------------------------------------------------------
@@ -338,11 +369,17 @@ def qualite_classification(d: Donnees) -> dict:
     return out
 
 
-def rattacher(d: Donnees, v: np.ndarray, familles: pd.Series | None = None) -> dict:
-    """Famille du répondant = famille du parti le plus proche ; détection du profil hybride."""
+def rattacher(d: Donnees, v: np.ndarray, familles: pd.Series | None = None, ecart_themes: pd.Series | None = None) -> dict:
+    """Famille du répondant = famille du parti le plus proche ; détection du profil hybride.
+
+    `ecart_themes` (écart moyen avec chaque parti sur les scores par thème) départage les partis exactement à égalité,
+    cas rare avec le questionnaire complet, environ 1 sur 100 avec le réduit.
+    """
     familles = classification(d) if familles is None else familles
-    dist = distances_repondant(d, v)
-    par_famille = dist.groupby(familles).min().sort_values()
+    dist = distances_repondant(d, v).round(12)  # une égalité exacte ne dépend plus des arrondis de calcul
+    tri = pd.DataFrame({"d": dist, "e": 0.0 if ecart_themes is None else ecart_themes, "i": range(len(dist))})
+    ordre = tri.sort_values(["d", "e", "i"]).index
+    par_famille = dist[ordre].groupby(familles[ordre], sort=False).min()  # familles dans l'ordre de leur premier parti
     f1, f2 = par_famille.index[0], par_famille.index[1]
     ecart = float(par_famille.iloc[1] - par_famille.iloc[0])
     dmin = float(par_famille.iloc[0])
@@ -355,7 +392,7 @@ def rattacher(d: Donnees, v: np.ndarray, familles: pd.Series | None = None) -> d
         raison = "ecart"
     return {
         "famille": f1, "famille_2": f2, "ecart": ecart, "distance_min": dmin,
-        "hybride": hybride, "raison": raison, "parti_proche": dist.idxmin(),
+        "hybride": hybride, "raison": raison, "parti_proche": ordre[0], "ordre": list(ordre),
         "distances": dist, "distances_familles": par_famille,
     }
 
@@ -370,8 +407,8 @@ def matrice_charges(d: Donnees) -> pd.DataFrame:
     for q in d.qids:
         L.loc[q, d.theme_de[q]] = 1.0 / n[d.sujet_de[q]]
     for c in d.params.get("charges_croisees", []) or []:
-        qs = [q for q in d.qids if d.sujet_de[q] == c["sujet"]]
-        L.loc[qs, c["theme"]] = float(c["charge"]) / len(qs)
+        if qs := [q for q in d.qids if d.sujet_de[q] == c["sujet"]]:
+            L.loc[qs, c["theme"]] = float(c["charge"]) / len(qs)
     return L
 
 
@@ -415,7 +452,7 @@ def scores_bruts(d: Donnees, V: pd.DataFrame) -> pd.DataFrame:
         num = np.nansum(X * l, axis=1)
         den = (M * l).sum(axis=1)
         for c in CM:
-            if c["theme"] != a:
+            if c["theme"] != a or c["question"] not in d.qids:
                 continue
             j = d.qids.index(c["question"])
             actif = np.isclose(R[:, j], c["rang"])  # NaN -> False
@@ -440,9 +477,10 @@ def axes_partis(d: Donnees) -> pd.DataFrame:
     return normaliser(d, scores_bruts(d, d.valeurs))
 
 
-def axes_repondant(d: Donnees, v: np.ndarray) -> pd.Series:
+def axes_repondant(d: Donnees, v: np.ndarray, bornes: pd.DataFrame | None = None) -> pd.Series:
+    """`bornes` : celles du questionnaire complet quand `d` est un questionnaire réduit."""
     V = pd.DataFrame([v], columns=d.qids, index=["vous"])
-    return normaliser(d, scores_bruts(d, V)).iloc[0]
+    return normaliser(d, scores_bruts(d, V), bornes).iloc[0]
 
 
 def tendances(d: Donnees, scores: pd.Series, famille: str, familles: pd.Series, exclure=None) -> list:
@@ -496,16 +534,6 @@ def acp_partis(d: Donnees) -> dict:
 def projeter(acp: dict, scores: pd.Series) -> np.ndarray:
     """Point supplémentaire (répondant) : placé dans le plan sans modifier les composantes."""
     return acp["vecteurs"] @ ((scores - acp["moyenne"]) / acp["ecart_type"]).to_numpy(float)
-
-
-# ------------------------------------------------------------------
-# Accords / désaccords avec un parti
-# ------------------------------------------------------------------
-def ecarts_question(d: Donnees, v: np.ndarray, parti: str) -> pd.Series:
-    """Écart absolu (0 à 1) entre le répondant et un parti, par question codée."""
-    p = d.valeurs.loc[parti]
-    e = (pd.Series(v, index=d.qids) - p).abs()
-    return e.dropna()
 
 
 # ------------------------------------------------------------------
