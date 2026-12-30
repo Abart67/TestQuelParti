@@ -58,7 +58,8 @@ def main():
     print(d.poids.round(3).to_string())
 
     fam = m.classification(d)
-    print(f"\nFAMILLES ({d.params['classification']['methode']}, {d.params['classification']['nb_familles']} familles)")
+    print(f"\nFAMILLES ({d.params['classification']['methode']}, {d.params['classification']['nb_familles']} familles, "
+          f"base : {d.params['classification'].get('base', 'reponses')})")
     for f in dict.fromkeys(fam):
         print(f"  {f} : {', '.join(fam[fam == f].index)}")
     q = m.qualite_classification(d)

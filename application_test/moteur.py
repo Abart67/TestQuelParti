@@ -240,6 +240,8 @@ def valider(d: Donnees) -> tuple[list, list]:
     for t in theme_ids:
         if t not in d.params.get("axes", {}):
             err.append(f"parametres.yaml : libellés d'axe manquants pour {t}")
+    if d.params["classification"].get("base", "reponses") not in ("axes", "reponses"):
+        err.append("parametres.yaml : classification.base doit valoir « axes » ou « reponses »")
     anc = [f["ancre"] for f in d.params["classification"]["familles"]]
     if any(a not in d.sigles for a in anc):
         err.append("parametres.yaml : ancre de famille inconnue")
@@ -293,6 +295,12 @@ def distances_repondant(d: Donnees, v: np.ndarray) -> pd.Series:
 # ------------------------------------------------------------------
 def _linkage(d: Donnees):
     meth = d.params["classification"]["methode"]
+    if d.params["classification"].get("base", "reponses") == "axes":
+        # Classement global : positions sur les axes thématiques, centrées et réduites (chaque axe compte
+        # autant), comme dans une ACP normée dont on garde toutes les composantes.
+        X = axes_partis(d)
+        X = ((X - X.mean()) / X.std(ddof=0)).to_numpy(float)
+        return linkage(X, method=meth), None
     if meth == "ward":
         # Ward exige des distances euclidiennes : codes pondérés (racine des poids), valeurs
         # manquantes remplacées par la médiane de la question.
