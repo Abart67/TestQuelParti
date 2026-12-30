@@ -20,7 +20,8 @@ L'appelant te confie une ou plusieurs de ces missions.
    (`pdfinfo`) et dis-le.
 3. `analyser_document.py documents/<chemin> --ecrire` prépare la fiche. Corrige l'en-tête (titre, auteur, source, tags), puis remplace
    « (à compléter…) » dans « Lecture » : thèse ; tableau sous-indicateur, mesure et page, position en place (orientation et
-   moyens), lecture (orientation et moyens) ; ce que le document ne dit pas ; erreurs de l'analyse automatique. Modèle : `fiches/DLF_2026-12-10_livret_justice.md`.
+   moyens), lecture (orientation et moyens) ; ce que le document ne dit pas ; erreurs de l'analyse automatique.
+   Modèle : `fiches/DLF_2026-12-10_livret_justice.md`.
 4. Le document est déjà une source : son numéro va dans `source:`. Il ne l'est pas : donne à l'appelant sa référence au format de
    `ajouter_sources.py`, sans l'inscrire.
 
