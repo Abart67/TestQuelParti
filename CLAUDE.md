@@ -43,6 +43,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   Q12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
 - **Q11.1 DLF** (29 décembre 2026, validé par l'utilisateur) : lettre D gardée, « Faible » devient « Solide » (livret Justice,
   P2036, p. 3).
+- **DLF, livret Justice du 10/12/2026** (30 décembre 2026, validé par l'utilisateur) : moyens de Q11.1 fixés à 2 ; Q11.2,
+  Q11.3 et Q11.5 citent P2036 au lieu de P870. Aucune lettre changée.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.

@@ -516,7 +516,7 @@ Q11.1,REN,C,1,1,solide,Réparation et travail d'intérêt général sous trois m
 Q11.1,HOR,C,1,1,solide,Courtes peines dès la première infraction,P920;P922
 Q11.1,LR,C,1,1,solide,Peines de deux semaines à un mois,P971
 Q11.1,NE,D,2,2,solide,Alternatives refusées,P291
-Q11.1,DLF,D,2,,solide,"Mandat de dépôt de principe, sursis sans prison limité à deux condamnations (p. 3)",P2036
+Q11.1,DLF,D,2,2,solide,"Mandat de dépôt de principe, sursis sans prison limité à deux condamnations (p. 3)",P2036
 Q11.1,RN,D,2,2,solide,Alternatives refusées,P1800
 Q11.1,REC,D,2,2,solide,Ligne tout-répressif,P933
 Q11.2,LO,A,-2,-1,solide,Critique des peines planchers,P886
@@ -529,7 +529,7 @@ Q11.2,REN,C,1,1,solide,Perpétuité réelle pour les violeurs en série,P958
 Q11.2,HOR,C,1,1,solide,Peines planchers rétablies,P920
 Q11.2,LR,D,2,2,solide,Peine minimale dès la première condamnation,P967
 Q11.2,NE,C,1,1,solide,Planchers pour les agresseurs de policiers,P846
-Q11.2,DLF,D,2,2,solide,Référendum sur la peine de mort,P870
+Q11.2,DLF,D,2,2,solide,Référendum sur la peine de mort,P2036
 Q11.2,RN,D,2,2,solide,Planchers et perpétuité réelle,P778
 Q11.2,REC,D,2,2,solide,"Planchers dès la première condamnation (violence, effraction, trafic), cumul des peines",P2576;P2685;P2609;P945
 Q11.3,LO,A,-2,-2,faible,"Clause révolutionnaire : alignée sur LFI et PCF. Position propre : critique la prison, sans mesure sur les aménagements",P899
@@ -542,7 +542,7 @@ Q11.3,REN,D,2,2,solide,Juge de l'application des peines supprimé,P952
 Q11.3,HOR,D,2,2,solide,Juge de l'application des peines supprimé,P920
 Q11.3,LR,D,2,2,solide,Juge de l'application des peines supprimé,P971
 Q11.3,NE,C,1,1,solide,Peines intégralement exécutées,P1047
-Q11.3,DLF,C,1,1,solide,Sursis révoqués automatiquement,P870
+Q11.3,DLF,C,1,1,solide,Sursis révoqués automatiquement,P2036
 Q11.3,RN,C,1,1,solide,Aménagements supprimés pour les violences,P1010;P1011
 Q11.3,REC,D,2,2,solide,Juge de l'application des peines supprimé,P934
 Q11.4,LO,A,-2,-1,solide,Refus de nouvelles places,P1743
@@ -568,7 +568,7 @@ Q11.5,REN,C,1,1,solide,Comparution immédiate,P954;P955
 Q11.5,HOR,C,1,1,solide,Excuse levée pour le narcotrafic,P920
 Q11.5,LR,D,2,2,solide,Majorité pénale à 15 ans,P972
 Q11.5,NE,D,2,2,solide,"16 ans, comparution dès 13 ans",P291
-Q11.5,DLF,D,2,2,solide,Majorité pénale à 16 ans,P870
+Q11.5,DLF,D,2,2,solide,Majorité pénale à 16 ans,P2036
 Q11.5,RN,D,2,2,solide,Majorité pénale à 16 ans,P2612;P1009;P1008
 Q11.5,REC,D,2,2,solide,Excuse de minorité et code de la justice pénale des mineurs supprimés (2026),P2578;P2686;P2609;P945
 Q12.1,LO,A,-2,,faible,A par convention,
