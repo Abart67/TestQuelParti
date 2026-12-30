@@ -19,8 +19,9 @@ L'appelant te confie une ou plusieurs de ces missions.
 2. Nomme-le et range-le avec `git mv`, selon `../biblioth-que/CLAUDE.md`. Date inconnue : prends celle des propriétés du fichier
    (`pdfinfo`) et dis-le.
 3. `analyser_document.py documents/<chemin> --ecrire` prépare la fiche. Corrige l'en-tête (titre, auteur, source, tags), puis remplace
-   « (à compléter…) » dans « Lecture » : thèse ; tableau sous-indicateur, mesure et page, position en place, lecture ; ce que
-   le document ne dit pas ; erreurs de l'analyse automatique. Modèle : `fiches/DLF_2026-12-10_livret_justice.md`.
+   « (à compléter…) » dans « Lecture » : thèse ; tableau sous-indicateur, mesure et page, position en place (orientation et
+   moyens), lecture (orientation et moyens) ; ce que le document ne dit pas ; erreurs de l'analyse automatique.
+   Modèle : `fiches/DLF_2026-12-10_livret_justice.md`.
 4. Le document est déjà une source : son numéro va dans `source:`. Il ne l'est pas : donne à l'appelant sa référence au format de
    `ajouter_sources.py`, sans l'inscrire.
 
@@ -43,4 +44,5 @@ qui portent une position ; ne cherche pas de remplacement sans qu'on te le deman
 
 **Rends à l'appelant** : ce qui a été classé (ancien nom, nouveau chemin), les tags vérifiés (confirmés, retirés, ajoutés), les
 sources qui pourraient étayer une position « Faible » avec le passage et la page, les écarts avec les positions en place, et ce que tu
-n'as pas pu lire.
+n'as pas pu lire. Donne toujours l'orientation et les moyens. Pour un écart, ajoute l'historique des sources, trié par date, avec le
+support et le contexte politique de chacune (règle « Historique avant de changer une position » de `CLAUDE.md`).

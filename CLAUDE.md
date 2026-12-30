@@ -142,6 +142,25 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   2025 ou 2026 correspond clairement au texte d'une autre modalité. Les autres cas (mesure à cheval sur
   deux modalités, preuve plus ancienne, vote seul) sont seulement signalés et la lettre en place est
   gardée. Dans tous les cas, l'utilisateur arbitre.
+- **Orientation et moyens, toujours ensemble** (30 décembre 2026, demandé par l'utilisateur) : toute information sur la
+  position d'un parti (réponse, tableau, carte de décision, fiche, compte rendu) donne à la fois l'orientation (lettre)
+  et les moyens (note et outil, ou « sans outil connu »). Exemple : « orientation D, moyens 1 (état d'urgence existant,
+  au cas par cas) ». Vaut pour le fil principal, tous les fils et tous les agents.
+- **Historique avant de changer une position** (30 décembre 2026, demandé par l'utilisateur) : quand une nouvelle source
+  plus fiable modifie l'orientation ou les moyens en place, montrer d'abord, dans un seul tableau, toutes les sources
+  sur ce sous-indicateur : celles de la position, celles de la base pas encore citées, et la nouvelle. **Tri par date**, de
+  la plus ancienne à la plus récente, jamais par fiabilité. Un parti adapte son discours au contexte : l'historique sert
+  à relativiser chaque source et à évaluer la constance de la position dans le temps. Colonnes :
+  - **Date** ;
+  - **Source** : lien, et « en place », « base » ou « nouvelle » ;
+  - **Support** : programme, livret, communiqué, vote, presse, réseau social, chaîne d'info… Pour une émission ou un
+    entretien : la chaîne, l'émission, le journaliste et le sujet ;
+  - **Contexte politique** : élection, débat ou vote au Parlement, événement ;
+  - **Ce que dit la source**, puis l'**orientation** et les **moyens** qui en découlent.
+
+  Sous le tableau : la constance de l'orientation, celle des moyens, puis la proposition. Un élément de contexte
+  introuvable est écrit « non trouvé », jamais deviné. Les déclarations faites sur un média du groupe Bolloré y figurent
+  comme les autres.
 - **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
   questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
 - **Choix du modèle** : avant chaque étape ou tâche, proposer le modèle et l'effort adaptés, avec
@@ -187,8 +206,9 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
    texte long coupé) ; légende d'une publication Instagram avec son lien ; canaux Telegram publics, avec
    recherche par mot (`https://t.me/s/<canal>?q=<mot>`). Les profils X et Instagram et le contenu des
    vidéos YouTube ne se lisent pas de façon fiable : demander le lien, la capture ou la transcription.
-5. **Synthèse** : tableau parti, position en place, position proposée, moyens, confiance, fait daté avec
-   son lien ; puis les écarts et les points à trancher.
+5. **Synthèse** : tableau parti, position en place et position proposée (orientation et moyens pour chacune),
+   confiance, fait daté avec son lien ; puis l'historique des sources si une position change, les écarts et les points à
+   trancher.
 6. **Sous-agents** (recherches parallèles par parti) : seulement après accord explicite de
    l'utilisateur, demandé à chaque fois. Les 13 agents `.claude/agents/sources-<sigle>.md`
    cherchent et proposent sans modifier de fichier ; Claude inscrit leurs sources et arbitre.

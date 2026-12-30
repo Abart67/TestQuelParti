@@ -34,8 +34,17 @@ Règles : `CLAUDE.md` à la racine (sources, preuves, confiance, méthode) et `a
    L'orientation seule donne la lettre. Puis noter les **moyens** (−2, −1, 1, 2, ou vide sans outil connu) et la
    **confiance** (Solide : source directe de 2025 ou 2026 ; Faible : déduite, plus ancienne ou indirecte).
    Changement d'une lettre en place : règle stricte de `CLAUDE.md`.
-5. **Présenter un tableau** : parti, position en place, position proposée, moyens, confiance, fait daté avec son
-   lien, sources ; puis les cas limites et les points à trancher. L'utilisateur arbitre.
+5. **Présenter un tableau** : parti, position en place et position proposée (orientation et moyens pour chacune),
+   confiance, fait daté avec son lien, sources ; puis les cas limites et les points à trancher. L'utilisateur arbitre.
+   **Si une nouvelle source change l'orientation ou les moyens**, montrer d'abord l'historique des sources, trié par date
+   (règle « Historique avant de changer une position » de `CLAUDE.md`) :
+
+   | Date | Source | Support | Contexte politique | Ce que dit la source | Orientation | Moyens |
+   |---|---|---|---|---|---|---|
+   | AAAA-MM-JJ | [P123](lien), en place | Chaîne, émission, journaliste, sujet | Élection, débat, événement | Fait ou courte citation | D | 1 (outil) |
+
+   Pour le remplir : sources de la position, puis `chercher.py "mots" --parti DLF --tag Q13.4` pour celles de la base qui ne
+   sont pas citées. Ouvrir chaque source pour relever son contexte. Conclure sur la constance de l'orientation, puis des moyens.
 6. **Écrire après accord** : `positions.csv` avec le module `csv` (fins de ligne `\r\n`), `orientation` accordée
    à la lettre (A = −2, B = −1, C = 1, D = 2). Puis, depuis `application_test/` :
    `python scripts/notices.py generer` puis `python scripts/controle.py`. Commit et push sur la branche de travail.

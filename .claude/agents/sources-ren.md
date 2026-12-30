@@ -39,6 +39,11 @@ Tu documentes la position de **Renaissance (REN)** pour une question du question
 - `codage` : pour chaque sous-indicateur, la lettre dont le parti est le plus proche (A à D), les moyens (−2, −1,
   1, 2, ou « – » sans outil connu), la confiance (Solide : source directe de 2025 ou 2026 ; Faible : déduite,
   plus ancienne ou indirecte), la citation ou le fait daté qui la fonde avec son URL, et l'écart éventuel avec la
-  position en place. Sans source directe : « imputée », avec la déduction ;
+  position en place. Donne toujours l'orientation **et** les moyens, pour la position en place comme pour la proposition.
+  Sans source directe : « imputée », avec la déduction ;
+- `historique` : seulement si une source change l'orientation ou les moyens en place. Tableau de toutes les sources du
+  sous-indicateur, anciennes et nouvelles, trié par date : date, source, support (chaîne, émission, journaliste et sujet
+  pour un entretien), contexte politique, ce que dit la source, orientation, moyens ; puis la constance dans le temps.
+  Règle complète : « Historique avant de changer une position » dans `CLAUDE.md` ;
 - `alertes` : contradictions entre sources, changements de position, appartenances douteuses,
   sources inaccessibles (paywall, blocage).

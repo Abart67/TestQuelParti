@@ -4,7 +4,8 @@
 Usage : python3 couverture.py Q6 [--toutes]
         python3 couverture.py Q6.4        # un seul sous-indicateur, d'après les tags (« ? » : tag proposé, à vérifier)
   --toutes : liste aussi les sources de la question sans parti identifié.
-La position actuelle donne les lettres par indicateur de la grille (donnees/positions.csv).
+La position actuelle donne, par sous-indicateur, l'orientation (lettre) et les moyens entre parenthèses
+(donnees/positions.csv ; « – » : sans outil connu).
 Lit application_test/donnees/{partis,sources}.csv (chemins relatifs à la racine du dépôt).
 """
 import csv
@@ -31,7 +32,7 @@ def main():
     pos = {}
     for r in lire("positions.csv"):
         if r["indicateur"] == complet or not complet and r["indicateur"].split(".")[0] == q:
-            pos.setdefault(r["parti"], []).append(r["modalite"] or "–")
+            pos.setdefault(r["parti"], []).append(f"{r['modalite'] or '–'} ({r['moyens'] or '–'})")
     src = []
     for r in lire("sources.csv"):
         tags = [x.strip() for x in r.get("tags", "").split(";")]
@@ -41,12 +42,12 @@ def main():
             src.append(r)
     src.sort(key=lambda r: r["id"].endswith("?"))
     print(f"{complet or q} : {len(src)} sources inscrites\n")
-    print("| Parti | Position actuelle | Sources de la base (id) |")
+    print("| Parti | Position actuelle : orientation (moyens) | Sources de la base (id) |")
     print("|---|---|---|")
     for p in partis:
         s = p["sigle"]
         ids = [r["id"] for r in src if s in [x.strip() for x in r.get("partis", "").split(";")]]
-        etat = " ".join(pos.get(s, [])) or "—"
+        etat = ", ".join(pos.get(s, [])) or "—"
         print(f"| {s} | {etat} | {', '.join(ids) if ids else '**aucune**'} |")
     sans = [r["id"] for r in src if not r.get("partis", "").strip()]
     print(f"\nSources générales (sans parti) : {len(sans)}")
