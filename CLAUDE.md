@@ -7,64 +7,69 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 
 ## État du projet (à lire en premier, 28 décembre 2026)
 
-- **Un seul questionnaire fait foi** : « Idéaux-types politiques 2027 », validé par l'utilisateur (17 questions,
-  67 sous-indicateurs, 13 partis). Le répondant prend **une position par sous-indicateur**, parmi quatre (A à D).
+- **Un seul questionnaire fait foi** : « Idéaux-types politiques 2027 », validé par l'utilisateur, 13 partis.
+  Trois niveaux : **5 thèmes > 17 sujets (S1 à S17) > 67 questions (S1.1 à S17.4)**. Le répondant prend **une position par
+  question**, parmi quatre (A à D).
   Les « précisions » expliquent les réponses. Ne reformuler ni les questions ni les réponses.
+- **Noms des trois niveaux** (30 décembre 2026, demandé par l'utilisateur) : les « questions » d'avant sont devenues des
+  « sujets » (Q1 → S1), les « sous-indicateurs » des « questions » (Q1.1 → S1.1), et les « axes » des « thèmes ». Les numéros n'ont pas
+  changé : un ancien code Q11.1 (messages, pull requests) se lit S11.1. « Axe » ne désigne plus qu'une ligne graduée : celle de A à D,
+  celle d'un thème entre ses deux pôles, celles de la carte.
 - **Où sont les choses** : questionnaire dans `donnees/questions.yaml`, règles de la méthode dans
   `donnees/methode.yaml`, positions dans `donnees/positions.csv`, références dans `donnees/sources.csv`
   (dossier `application_test/`). Tout le reste en découle.
 - **Notices modifiables à la main** (`application_test/notice/`) : `ideaux-types-2027.odt` (méthode et
   questionnaire) et `positions-partis-2027.odt` (positions). Quand l'utilisateur les a modifiées ou en renvoie une :
   `python scripts/notices.py verifier [fichier]`, lui montrer les changements, puis `--appliquer` après son accord.
-- **Calcul** : par sous-indicateur, note = 0,75 × orientation + 0,25 × moyens, avec A = −2, B = −1, C = 1, D = 2.
+- **Calcul** : par question, note = 0,75 × orientation + 0,25 × moyens, avec A = −2, B = −1, C = 1, D = 2.
   L'orientation seule donne la lettre. L'application compare le répondant et les partis sur les 67
-  sous-indicateurs ; chaque question pèse autant dans son thème. Résumé par question (notices seulement) : lettre
+  questions ; chaque sujet pèse autant dans son thème. Résumé par sujet (notices seulement) : lettre
   d'après la moyenne des orientations : A jusqu'à −1,5 ; B jusqu'à 0 ; C jusqu'à 1,5 ; D à partir de 1,5 ; une
   moyenne nulle s'écrit B/C.
 - **Frontière entre B et C** : B défend l'existant ou le change dans un sens progressiste ; C le conserve ou le
   change dans un sens conservateur. Pas de case neutre.
 - **Moyens** : ±2 pour un outil de rupture (interdire, supprimer, nationaliser, changer la Constitution, seuil très
   élevé) ; ±1 pour un outil mesuré (seuil, incitation, vote, règle maintenue) ; vide sans outil connu.
-- **Confiance d'un sous-indicateur** : « Solide » = source directe de 2025 ou 2026 ; « Faible » = déduite, plus
-  ancienne ou indirecte. Par question ou par parti : bonne à partir de 70 % de solides, moyenne de 50 à 69 %,
+- **Confiance d'une question** : « Solide » = source directe de 2025 ou 2026 ; « Faible » = déduite, plus
+  ancienne ou indirecte. Par sujet ou par parti : bonne à partir de 70 % de solides, moyenne de 50 à 69 %,
   faible en dessous.
 - **Affichage** : sur téléphone, chaque écran du questionnaire tient sans défilement ; ni lettre ni ordre A à D
   visibles.
-- **International** (Q14, Q15, Q17) : de A à D, on va du retrait à l'intégration, pas de la gauche à la droite.
+- **International** (S14, S15, S17) : de A à D, on va du retrait à l'intégration, pas de la gauche à la droite.
 - **Clause « position révolutionnaire »** (28 décembre 2026) : les cases de LO restées vides sont alignées sur la
   plus proche de A entre LFI et le PCF (Faible), écologie comprise depuis le 29 décembre 2026 : LO en A
-  sur Q9.1 et Q9.2. Exception : LO en B sur Q9.4 (Faible), déduite de sa critique du recul sur 2035. Plus aucune case vide.
-- **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (Q12.1, Faible), en D sur l'éducation à la
-  sexualité (Q16) et en A sur les nouveaux accords commerciaux (Q17.2) ; sur les procureurs (Q13.1, Faible),
-  DLF en D et NE en C ; LO en B sur Q15 ; RN en B sur la primauté du droit européen (Q15.2, Solide : écarté seulement
+  sur S9.1 et S9.2. Exception : LO en B sur S9.4 (Faible), déduite de sa critique du recul sur 2035. Plus aucune case vide.
+- **Arbitrages de l'utilisateur** : RN en D sur la doctrine de police (S12.1, Faible), en D sur l'éducation à la
+  sexualité (S16) et en A sur les nouveaux accords commerciaux (S17.2) ; sur les procureurs (S13.1, Faible),
+  DLF en D et NE en C ; LO en B sur S15 ; RN en B sur la primauté du droit européen (S15.2, Solide : écarté seulement
   s'il est contraire à la Constitution, comme LR ; 28 décembre 2026).
 - **Positions « Solide » aux sources anciennes** (28 décembre 2026, validé par l'utilisateur) : les 22 cases ont été
-  revues. Q7.3 ECO et Q13.1 LR passent en « Faible », lettre inchangée (Q13.1 LR est à cheval entre C et D) ;
-  Q12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
-- **Q11.1 DLF** (29 décembre 2026, validé par l'utilisateur) : lettre D gardée, « Faible » devient « Solide » (livret Justice,
+  revues. S7.3 ECO et S13.1 LR passent en « Faible », lettre inchangée (S13.1 LR est à cheval entre C et D) ;
+  S12.1 REC garde D, moyens ramenés de 2 à 1 ; les autres restent « Solide » avec une source de 2025 ou 2026.
+- **S11.1 DLF** (29 décembre 2026, validé par l'utilisateur) : lettre D gardée, « Faible » devient « Solide » (livret Justice,
   P2036, p. 3).
-- **DLF, livret Justice du 10/12/2026** (30 décembre 2026, validé par l'utilisateur) : moyens de Q11.1 fixés à 2 ; Q11.2,
-  Q11.3 et Q11.5 citent P2036 au lieu de P870. Aucune lettre changée.
-- **DLF, livrets de décembre 2026** (30 décembre 2026, arbitrage de l'utilisateur) : Q17.4 passe de A à B (« Solide ») ; Q13.4
-  garde D (« Faible »), moyens ramenés de 2 à 1 ; Q5.4 garde C et passe en « Solide ».
+- **DLF, livret Justice du 10/12/2026** (30 décembre 2026, validé par l'utilisateur) : moyens de S11.1 fixés à 2 ; S11.2,
+  S11.3 et S11.5 citent P2036 au lieu de P870. Aucune lettre changée.
+- **DLF, livrets de décembre 2026** (30 décembre 2026, arbitrage de l'utilisateur) : S17.4 passe de A à B (« Solide ») ; S13.4
+  garde D (« Faible »), moyens ramenés de 2 à 1 ; S5.4 garde C et passe en « Solide ».
 - **Familles de partis : 4 au lieu de 5** (30 décembre 2026, découpage et noms validés par l'utilisateur) : Gauche de
   rupture (LO, LFI, PCF), Social-libéralisme (ECO, PP, LFH), Droite libérale (REN, HOR, LR, NE), Droite nationaliste (DLF, RN,
-  REC). Calcul : CAH de Ward sur les 5 axes centrés et réduits (`classification.base: axes` dans
-  `parametres.yaml`), et non plus sur les 67 sous-indicateurs ; les k-médoïdes donnent le même résultat. LR est le cas limite.
+  REC). Calcul : CAH de Ward sur les 5 thèmes centrés et réduits (`classification.base: themes` dans
+  `parametres.yaml`), et non plus sur les 67 questions ; les k-médoïdes donnent le même résultat. LR est le cas limite.
   Aucune position changée, seuils du profil hybride inchangés.
 - **Onglet Résultats refait** (30 décembre 2026, validé par l'utilisateur sur une page test) : l'encart donne la famille et
   son pourcentage d'appartenance (total de 100 % sur les 4 familles) ; en touchant le nom, on ouvre les partis et le résumé ;
-  les « Tendances » sont les pourcentages des autres familles. Axes par thème sans le détail des scores. Troisième
+  les « Tendances » sont les pourcentages des autres familles. Positions par thème sans le détail des scores. Troisième
   sous-onglet, « Carte » : ACP, enveloppes des familles, cercle de corrélation sans vecteurs, répondant projeté sans influer
   sur le calcul des axes. Méthode : `METHODOLOGIE.md`, § 2.6, 2.8 et 2.9.
-- **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
+- **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur S12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
 - **Recherche dans la base et les documents** (29 décembre 2026, remplace « BM25, pas de RAG ») : « RAG allégé », avec
   `chercher.py`. Il combine mots exacts, sens des mots et questionnaire (`donnees/champs_lexicaux.yaml`). Le texte des sources
   est archivé dans le dépôt privé `biblioth-que` (`textes/`), jamais ici.
-- **Tags** (29 décembre 2026) : la colonne `tags` de `sources.csv` donne les sous-indicateurs dont parle la source. `Q12.3` est
-  certain (cité par une position ou vérifié par lecture), `Q12.3?` est proposé par l'algorithme et reste à vérifier.
+- **Tags** (29 décembre 2026) : la colonne `tags` de `sources.csv` donne les questions dont parle la source. `S12.3` est
+  certain (cité par une position ou vérifié par lecture), `S12.3?` est proposé par l'algorithme et reste à vérifier.
 - **Agent documentaliste** (29 décembre 2026) : Sonnet, effort moyen. Il range et analyse les documents de l'utilisateur et vérifie
   les tags proposés ; l'assistant politique, lui, répond aux questions. Aucun des deux ne change une position.
 - En cas de contradiction avec une règle plus bas, cette section prime.
@@ -158,7 +163,7 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   au cas par cas) ». Vaut pour le fil principal, tous les fils et tous les agents.
 - **Historique avant de changer une position** (30 décembre 2026, demandé par l'utilisateur) : quand une nouvelle source
   plus fiable modifie l'orientation ou les moyens en place, montrer d'abord, dans un seul tableau, toutes les sources
-  sur ce sous-indicateur : celles de la position, celles de la base pas encore citées, et la nouvelle. **Tri par date**, de
+  sur cette question : celles de la position, celles de la base pas encore citées, et la nouvelle. **Tri par date**, de
   la plus ancienne à la plus récente, jamais par fiabilité. Un parti adapte son discours au contexte : l'historique sert
   à relativiser chaque source et à évaluer la constance de la position dans le temps. Colonnes :
   - **Date** ;
@@ -172,7 +177,7 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   introuvable est écrit « non trouvé », jamais deviné. Les déclarations faites sur un média du groupe Bolloré y figurent
   comme les autres.
 - **Impact des nouvelles sources** : à chaque source ajoutée, signaler brièvement les autres
-  questions touchées (« impact sur Q5, Q15 ») et le changement de note éventuel.
+  sujets touchés (« impact sur S5, S15 ») et le changement de note éventuel.
 - **Choix du modèle** : avant chaque étape ou tâche, proposer le modèle et l'effort adaptés, avec
   la commande à taper (`/model`) : Opus, effort élevé, pour la conception, le codage,
   l'arbitrage des sources et les simulations ; Sonnet, effort moyen, pour l'extraction mécanique,
@@ -198,15 +203,15 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 
 ## Méthode de recherche et de synthèse (instruction globale)
 
-1. **Partir de la base** : filtrer `sources.csv` sur les colonnes `questions` et `partis`, dresser
-   la matrice parti × indicateur et repérer les cases vides. Ne chercher que ces trous.
-   Les sources rattachées à la question sont prioritaires pour décider d'un code et suffisent
+1. **Partir de la base** : filtrer `sources.csv` sur les colonnes `sujets` et `partis`, dresser
+   la matrice parti × question et repérer les cases vides. Ne chercher que ces trous.
+   Les sources rattachées au sujet sont prioritaires pour décider d'un code et suffisent
    normalement : les relire toutes, page complète, avant d'imputer ou de chercher ailleurs.
   **Verrou avant le web** : aucune recherche web sur la position d'un parti sans avoir d'abord lancé
   `chercher_base.py <PARTI> "<mots>"` (texte complet de toutes ses sources, tous thèmes), ouvert
   autrement les sources illisibles utiles, et indiqué à l'utilisateur ce que la base donne.
 2. **Une recherche par parti** (programme, déclarations des responsables, réseaux sociaux) plutôt
-   qu'une par indicateur ; lire les pages elles-mêmes (le réseau de l'environnement est ouvert)
+   qu'une par question ; lire les pages elles-mêmes (le réseau de l'environnement est ouvert)
    plutôt que les résumés du moteur de recherche. Textes officiels sur Légifrance, Sénat, Assemblée.
 3. **Fiches externes** (Gemini, etc.) : ne retenir une affirmation qu'avec un lien vérifiable ;
    sans lien, la signaler comme non sourcée.
@@ -224,7 +229,7 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
    cherchent et proposent sans modifier de fichier ; Claude inscrit leurs sources et arbitre.
 
 Le skill `coder-question` (`.claude/skills/coder-question/`) applique ce déroulé, avec ces scripts :
-`couverture.py` (sources par parti pour une question), `chercher.py` (recherche dans toute la base et les documents),
+`couverture.py` (sources par parti pour un sujet ou une question), `chercher.py` (recherche dans toute la base et les documents),
 `chercher_base.py` (mots dans le texte complet des sources d'un parti), `lire.py` (ouvrir une source),
 `chercher_bibliotheque.py` (liste et pages des documents de l'utilisateur), `analyser_document.py` (fiche d'un document),
 `ajouter_sources.py` (ajout sans doublon dans `sources.csv`, puis archive du texte), `archiver.py` (textes des sources),

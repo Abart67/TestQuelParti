@@ -14,18 +14,18 @@ from moteur_recherche import DONNEES, Index, NOMS, decoupe, exemples, lire_csv, 
 
 def main():
     ix = Index()
-    ix.tags = np.array([[i in t for i in ix.ids_si] for t in tags_proposes(ix)], dtype=np.float32)
+    ix.tags = np.array([[i in t for i in ix.qids] for t in tags_proposes(ix)], dtype=np.float32)
     rang = {s["id"]: k for k, s in enumerate(ix.sources)}
     libre = yaml.safe_load((DONNEES / "validation" / "requetes_recherche.yaml").read_text(encoding="utf-8"))
     cas = []
     for r in lire_csv("positions.csv"):
         bons = {rang[i] for i in decoupe(r["sources"]) if i in rang and r["parti"] in ix.partis[rang[i]]}
         if r["confiance"] == "solide" and bons:
-            cas.append((r["indicateur"], r["parti"], bons, r["justification"]))
+            cas.append((r["question"], r["parti"], bons, r["justification"]))
     ps = {p: ix.passages(p) for p in NOMS}
-    champs = [i["champ"] for i in ix.si]
+    champs = [i["champ"] for i in ix.questions]
     sans = []
-    for i, c in zip(ix.ids_si, champs):
+    for i, c in zip(ix.qids, champs):
         interdits = set(racines(libre[i]))
         sans.append(" ".join(m for m in c.split() if not set(racines(m)) & interdits))
 
@@ -35,24 +35,24 @@ def main():
 
     res = {}
     ix.regler_champs(sans)
-    ix.apprendre(exemples() + list(zip(ix.ids_si, sans)))
+    ix.apprendre(exemples() + list(zip(ix.qids, sans)))
     for donne in (False, True):
         res["mots courants", donne] = [trouve(i, p, b, libre[i], i if donne else None) for i, p, b, _ in cas]
-    devine = [ix.ids_si[ix.deviner(ix.etendre(q)).argmax()] == i for i, q in libre.items()]
+    devine = [ix.qids[ix.deviner(ix.etendre(q)).argmax()] == i for i, q in libre.items()]
     ix.regler_champs(champs)
     devine2 = []
     res["requête précise", False], res["requête précise", True] = [], []
     for parti in NOMS:
-        ix.apprendre(exemples(sauf=parti) + list(zip(ix.ids_si, champs)))
+        ix.apprendre(exemples(sauf=parti) + list(zip(ix.qids, champs)))
         for i, p, b, j in cas:
             if p == parti:
                 res["requête précise", False].append(trouve(i, p, b, j))
                 res["requête précise", True].append(trouve(i, p, b, j, i))
-                devine2.append(ix.ids_si[ix.deviner(ix.etendre(j)).argmax()] == i)
+                devine2.append(ix.qids[ix.deviner(ix.etendre(j)).argmax()] == i)
     print(f"{len(cas)} positions. Part des cas où une source citée est dans les 10 premiers résultats :")
     for (jeu, donne), v in sorted(res.items()):
-        print(f"  {jeu:16s} sous-indicateur {'indiqué' if donne else 'deviné '} {np.mean(v):.1%}")
-    print(f"Sous-indicateur deviné du premier coup : mots courants {np.mean(devine):.1%}, requête précise {np.mean(devine2):.1%}")
+        print(f"  {jeu:16s} question {'indiquée' if donne else 'devinée '} {np.mean(v):.1%}")
+    print(f"Question devinée du premier coup : mots courants {np.mean(devine):.1%}, requête précise {np.mean(devine2):.1%}")
 
 
 if __name__ == "__main__":

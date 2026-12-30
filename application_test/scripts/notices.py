@@ -7,7 +7,7 @@ Notices .odt modifiables à la main, et contrôle de ce qui y a changé.
     python scripts/notices.py verifier --appliquer # les reporte dans donnees/, contrôle, régénère les notices
     python scripts/notices.py verifier fichier.odt # même contrôle sur un fichier reçu (.odt ou .docx)
 
-notice/ideaux-types-2027.odt      méthode, 17 questions, 67 sous-indicateurs, partis proches
+notice/ideaux-types-2027.odt      méthode, 17 sujets (S1), 67 questions (S1.1), partis proches
 notice/positions-partis-2027.odt  position, moyens, confiance, justification et sources des 13 partis
 notice/reference.json             état des données à la dernière génération : le contrôle compare l'odt à cet
                                   état, puis aux données, pour ne pas écraser une modification plus récente.
@@ -42,7 +42,7 @@ NOTE = {"A": "A (−2)", "B": "B (−1)", "C": "C (1)", "D": "D (2)"}
 CHAMPS = ("modalite", "moyens", "confiance", "justification", "sources")
 NOMS = {"modalite": "position", "a_noter": "à noter", "appui": "mesure d'appui", "mesure": "mesure test",
         "enjeu": "déterminant commun", "nom": "nom", "titre": "titre"}
-LIENS = {"Q1": "Fiscalité", "Q3": "État", "Q7": "Famille", "Q8": "Médias", "Q9": "Énergie"}
+LIENS = {"S1": "Fiscalité", "S3": "État", "S7": "Famille", "S8": "Médias", "S9": "Énergie"}
 
 
 def lire_csv(nom):
@@ -58,21 +58,21 @@ def net(s):
 # ------------------------------------------------------------------ état des données : {clé: texte}
 def etat_donnees():
     e = {f"methode|{r['nom']}": net(r["texte"]) for r in textes.lire(textes.METHODE)["regles"]}
-    for q in textes.lire(textes.QUESTIONS)["questions"]:
-        e[f"{q['id']}|titre"], e[f"{q['id']}|enjeu"] = net(q["titre"]), net(q["enjeu"])
+    for s in textes.lire(textes.QUESTIONS)["sujets"]:
+        e[f"{s['id']}|titre"], e[f"{s['id']}|enjeu"] = net(s["titre"]), net(s["enjeu"])
         for x in "ABCD":
-            e[f"{q['id']}|{x}|type"] = net(q["precisions"][x]["titre"])
-            e[f"{q['id']}|{x}|synthese"] = net(q["syntheses"][x])
-            e[f"{q['id']}|{x}|detail"] = net(q["precisions"][x]["texte"])
-        for i in q["indicateurs"]:
+            e[f"{s['id']}|{x}|type"] = net(s["precisions"][x]["titre"])
+            e[f"{s['id']}|{x}|synthese"] = net(s["syntheses"][x])
+            e[f"{s['id']}|{x}|detail"] = net(s["precisions"][x]["texte"])
+        for i in s["questions"]:
             for c in ("nom", "mesure", "appui", "a_noter"):
                 e[f"{i['id']}|{c}"] = net(i.get(c))
             for x in "ABCD":
                 e[f"{i['id']}|{x}"] = net(i["positions"][x])
     for r in lire_csv("positions.csv"):
         for c in CHAMPS:
-            e[f"{r['indicateur']}|{r['parti']}|{c}"] = net(r[c])
-        e[f"{r['indicateur']}|{r['parti']}|sources"] = ";".join(re.findall(r"[A-Z]+\d+", r["sources"]))
+            e[f"{r['question']}|{r['parti']}|{c}"] = net(r[c])
+        e[f"{r['question']}|{r['parti']}|sources"] = ";".join(re.findall(r"[A-Z]+\d+", r["sources"]))
     return e
 
 
@@ -187,7 +187,7 @@ def ids_source(ids, sources):
     return ", ".join(lien(sources[s]["url"], s) if s in sources and sources[s]["url"].startswith("http") else escape(s) for s in ids)
 
 
-def lettre_question(vals):
+def lettre_sujet(vals):
     m = sum(vals) / len(vals)
     return "B/C" if abs(m) < 1e-9 else "A" if m <= -1.5 else "B" if m < 0 else "C" if m < 1.5 else "D"
 
@@ -199,17 +199,17 @@ def nombre(x):
 class Contexte:
     def __init__(self):
         q = textes.lire(textes.QUESTIONS)
-        self.themes, self.questions = q["themes"], q["questions"]
+        self.themes, self.sujets = q["themes"], q["sujets"]
         self.partis = sorted(lire_csv("partis.csv"), key=lambda r: int(r["ordre"]))
         self.sigles = [r["sigle"] for r in self.partis]
-        self.pos = {(r["indicateur"], r["parti"]): r for r in lire_csv("positions.csv")}
+        self.pos = {(r["question"], r["parti"]): r for r in lire_csv("positions.csv")}
         self.sources = {r["id"]: r for r in lire_csv("sources.csv")}
         self.regles = textes.lire(textes.METHODE)["regles"]
         self.poids = float(re.search(r"^poids_moyens:\s*([\d.]+)", (RACINE / "donnees/parametres.yaml").read_text(encoding="utf-8"), re.M)[1])
 
     def par_theme(self):
         for t in self.themes:
-            yield t, [q for q in self.questions if q["theme"] == t["id"]]
+            yield t, [s for s in self.sujets if s["theme"] == t["id"]]
 
     def note(self, r):
         o = float(r["orientation"])
@@ -219,30 +219,30 @@ class Contexte:
 def tete(c, nom, intro, version):
     o = [p(escape(nom), "Title"), p(f"{b('Version.')} {version}"), p(intro)]
     o.append(p(b("Accès direct"), "Suivi"))
-    for t, qs in c.par_theme():
-        o.append(p(escape(t["nom"]) + " : " + " · ".join(lien("#" + q["id"], f"{q['id']} {LIENS.get(q['id'], q['titre'])}") for q in qs)))
+    for t, sujets in c.par_theme():
+        o.append(p(escape(t["nom"]) + " : " + " · ".join(lien("#" + s["id"], f"{s['id']} {LIENS.get(s['id'], s['titre'])}") for s in sujets)))
     return o
 
 
 def notice_ideaux(c, version):
     tab, larg = Tableaux(), [1.6, 11.4, 4.4]
     o = tete(c, "Idéaux-types politiques 2027",
-             f"Les {len(c.questions)} questions regroupent {len(c.pos) // len(c.partis)} sous-indicateurs, chacun avec une mesure test et quatre "
-             "positions idéal-typiques. Les textes et les partis proches se modifient ici à la main ; garder les numéros (Q1, Q1.1), les "
+             f"Les {len(c.sujets)} sujets regroupent {len(c.pos) // len(c.partis)} questions, chacune avec une mesure test et quatre "
+             "positions idéal-typiques. Les textes et les partis proches se modifient ici à la main ; garder les numéros (S1, S1.1), les "
              "lettres et les intitulés en gras, qui servent à relire le fichier. Les sources se modifient dans la notice des positions.", version)
     o.append(titre(1, "Méthode"))
     o.append(tab(["Élément", "Règle"], [[b(r["nom"]), escape(r["texte"])] for r in c.regles], [4.4, 13.0]))
     o.append(p(b("Abréviations.") + " " + escape(" ; ".join(f"{r['sigle']} : {r['nom']}" for r in c.partis) + ".")))
     o.append(p(b("Base de travail.") + f" {len(c.sources)} références inscrites dans la base du projet. Les programmes n'ont pas tous été lus en entier."))
-    for t, qs in c.par_theme():
+    for t, sujets in c.par_theme():
         o.append(titre(1, t["nom"]))
-        for q in qs:
-            o += [titre(2, f"{q['id']}. {q['titre']}", q["id"]), p(b("Déterminant commun.") + " " + escape(q["enjeu"]), "Suivi")]
+        for su in sujets:
+            o += [titre(2, f"{su['id']}. {su['titre']}", su["id"]), p(b("Déterminant commun.") + " " + escape(su["enjeu"]), "Suivi")]
             o.append(tab(["Note", "Idéal-type", "Synthèse"],
-                         [[NOTE[x], b(q["precisions"][x]["titre"]), escape(q["syntheses"][x])] for x in "ABCD"], [1.6, 4.4, 11.4]))
+                         [[NOTE[x], b(su["precisions"][x]["titre"]), escape(su["syntheses"][x])] for x in "ABCD"], [1.6, 4.4, 11.4]))
             o.append(p(b("Détail"), "Suivi"))
-            o += [p(b(f"{x}.") + " " + escape(q["precisions"][x]["texte"])) for x in "ABCD"]
-            for i in q["indicateurs"]:
+            o += [p(b(f"{x}.") + " " + escape(su["precisions"][x]["texte"])) for x in "ABCD"]
+            for i in su["questions"]:
                 o += [titre(3, f"{i['id']} {i['nom']}"), p(b("Mesure test.") + " " + escape(i["mesure"]), "Suivi")]
                 if i.get("appui"):
                     o.append(p(b("Appui.") + " " + escape(i["appui"]), "Suivi"))
@@ -272,24 +272,24 @@ def notice_ideaux(c, version):
 def notice_positions(c, version):
     tab = Tableaux()
     o = tete(c, "Positions des partis 2027",
-             "Une ligne par parti et par sous-indicateur. Se modifient ici à la main : position (A, B, C, D ou – si non classé), moyens "
+             "Une ligne par parti et par question. Se modifient ici à la main : position (A, B, C, D ou – si non classé), moyens "
              "(−2, −1, 1, 2 ou –), confiance (Solide, Faible ou Non classé), justification et sources (numéros séparés par des virgules). "
-             "Garder les numéros des sous-indicateurs et les sigles, qui servent à relire le fichier.", version)
-    o.append(titre(1, "Résumé par question"))
+             "Garder les numéros des questions et les sigles, qui servent à relire le fichier.", version)
+    o.append(titre(1, "Résumé par sujet"))
     o.append(p("Lettre d'après la moyenne des orientations, et position sur l'axe de −2 à 2 (orientation et moyens). Tableau calculé : ne pas le modifier."))
     lignes = []
-    for q in c.questions:
-        ligne = [b(q["id"]) + " " + escape(LIENS.get(q["id"], q["titre"]))]
+    for su in c.sujets:
+        ligne = [b(su["id"]) + " " + escape(LIENS.get(su["id"], su["titre"]))]
         for s in c.sigles:
-            rs = [r for r in (c.pos[i["id"], s] for i in q["indicateurs"]) if r["modalite"]]
-            ligne.append(f"{b(lettre_question([float(r['orientation']) for r in rs]))}<text:line-break/>{nombre(sum(map(c.note, rs)) / len(rs))}" if rs else "–")
+            rs = [r for r in (c.pos[i["id"], s] for i in su["questions"]) if r["modalite"]]
+            ligne.append(f"{b(lettre_sujet([float(r['orientation']) for r in rs]))}<text:line-break/>{nombre(sum(map(c.note, rs)) / len(rs))}" if rs else "–")
         lignes.append(ligne)
-    o.append(tab(["Question"] + c.sigles, lignes, [4.3] + [1.67] * 13, "Resume"))
-    for t, qs in c.par_theme():
+    o.append(tab(["Sujet"] + c.sigles, lignes, [4.3] + [1.67] * 13, "Resume"))
+    for t, sujets in c.par_theme():
         o.append(titre(1, t["nom"]))
-        for q in qs:
-            o.append(titre(2, f"{q['id']}. {q['titre']}", q["id"]))
-            for i in q["indicateurs"]:
+        for su in sujets:
+            o.append(titre(2, f"{su['id']}. {su['titre']}", su["id"]))
+            for i in su["questions"]:
                 o += [titre(3, f"{i['id']} {i['nom']}"), p(b("Mesure test.") + " " + escape(i["mesure"]), "Rappel")]
                 o += [p(b(NOTE[x]) + " " + escape(i["positions"][x]), "Rappel") for x in "ABCD"]
                 lignes = []
@@ -335,6 +335,11 @@ def vide(s):
     return "" if s in ("–", "—", "-", "−") else s
 
 
+def code(k):
+    """Les notices antérieures au 30/12/2026 notaient Q1 et Q1.1 ce qui s'appelle maintenant S1 et S1.1."""
+    return re.sub(r"^Q(?=\d)", "S", k)
+
+
 def lire_odt(chemin):
     """Renvoie (type, version, {clé: texte}, problèmes)."""
     chemin = Path(chemin)
@@ -344,7 +349,7 @@ def lire_odt(chemin):
         chemin = Path(dossier) / (chemin.stem + ".odt")
     with zipfile.ZipFile(chemin) as z:
         corps = ET.fromstring(z.read("content.xml")).find(f"{T('office:body')}/{T('office:text')}")
-    e, pb, version, q, i, genre = {}, [], None, None, None, None
+    e, pb, version, su, i, genre = {}, [], None, None, None, None
     labels = {"Déterminant commun.": "enjeu", "Mesure test.": "mesure", "Appui.": "appui", "À noter.": "a_noter"}
 
     def poser(cle, val):
@@ -356,21 +361,21 @@ def lire_odt(chemin):
         if tableau is None:
             if m := re.match(r"Version\. .*?([0-9a-f]{10})", ligne):
                 version = m[1]
-            elif m := re.match(r"(Q\d+\.\d+) +(.*)", ligne):
-                i = m[1]
+            elif m := re.match(r"([SQ]\d+\.\d+) +(.*)", ligne):
+                i = code(m[1])
                 poser(f"{i}|nom", m[2])
                 e.setdefault(f"{i}|appui", ""), e.setdefault(f"{i}|a_noter", "")
-            elif m := re.match(r"(Q\d+)\. +(.*)", ligne):
-                q, i = m[1], None
-                poser(f"{q}|titre", m[2])
+            elif m := re.match(r"([SQ]\d+)\. +(.*)", ligne):
+                su, i = code(m[1]), None
+                poser(f"{su}|titre", m[2])
             elif i and (m := re.match(r"([A-D]) \(.?\d\) +(.*)", ligne)):
                 poser(f"{i}|{m[1]}", m[2])
-            elif q and not i and (m := re.match(r"([A-D])\. +(.*)", ligne)):
-                poser(f"{q}|{m[1]}|detail", m[2])
+            elif su and not i and (m := re.match(r"([A-D])\. +(.*)", ligne)):
+                poser(f"{su}|{m[1]}|detail", m[2])
             else:
                 for lab, champ in labels.items():
-                    if ligne.startswith(lab) and (i if champ != "enjeu" else q):
-                        cle = f"{q if champ == 'enjeu' else i}|{champ}"
+                    if ligne.startswith(lab) and (i if champ != "enjeu" else su):
+                        cle = f"{su if champ == 'enjeu' else i}|{champ}"
                         e.pop(cle, None) if e.get(cle) == "" else None
                         poser(cle, ligne[len(lab):].strip())
             continue
@@ -381,9 +386,9 @@ def lire_odt(chemin):
             genre = "ideaux"
             for x in lignes:
                 poser(f"methode|{x[0]}", x[1])
-        elif "Synthèse" in entetes and q:
+        elif "Synthèse" in entetes and su:
             for x in lignes:
-                poser(f"{q}|{x[0][:1]}|type", x[1]), poser(f"{q}|{x[0][:1]}|synthese", x[2])
+                poser(f"{su}|{x[0][:1]}|type", x[1]), poser(f"{su}|{x[0][:1]}|synthese", x[2])
         elif "Partis proches" in entetes and i:
             for x in lignes:
                 poser(f"{i}|{x[0][:1]}", x[1])
@@ -411,13 +416,13 @@ def trouver_reference(version):
     if REFERENCE.exists():
         r = json.loads(REFERENCE.read_text(encoding="utf-8"))
         if r["version"] == version:
-            return r["etat"]
+            return {code(k): x for k, x in r["etat"].items()}
     chemin = REFERENCE.relative_to(RACINE).as_posix()
     commits = subprocess.run(["git", "log", "--format=%H", "--", chemin], cwd=RACINE, capture_output=True, text=True).stdout.split()
     for h in commits:
         s = subprocess.run(["git", "show", f"{h}:./{chemin}"], cwd=RACINE, capture_output=True, text=True).stdout
         if s and json.loads(s)["version"] == version:
-            return json.loads(s)["etat"]
+            return {code(k): x for k, x in json.loads(s)["etat"].items()}
     return None
 
 
@@ -426,7 +431,7 @@ def attendu(genre, ref):
     if genre == "positions":
         champs = {k for k in ref if k.count("|") == 2 and k.split("|")[2] in CHAMPS}
         return champs | {k for k in ref if k.endswith(("|nom", "|titre", "|mesure"))} | {
-            k for k in ref if re.fullmatch(r"Q\d+\.\d+\|[A-D]", k)}
+            k for k in ref if re.fullmatch(r"S\d+\.\d+\|[A-D]", k)}
     return {k for k in ref if not (k.count("|") == 2 and k.split("|")[2] in CHAMPS)} | {k for k in ref if k.endswith("|modalite")}
 
 
@@ -489,8 +494,8 @@ def valider_changements(ch, sources):
 def appliquer(ch):
     pos = {}
     q, m = textes.lire(textes.QUESTIONS), textes.lire(textes.METHODE)
-    ques = {x["id"]: x for x in q["questions"]}
-    ind = {i["id"]: i for x in q["questions"] for i in x["indicateurs"]}
+    sujets = {s["id"]: s for s in q["sujets"]}
+    questions = {i["id"]: i for s in q["sujets"] for i in s["questions"]}
     regles = {r["nom"]: r for r in m["regles"]}
     tq = tm = False
     for k, _, ap in ch:
@@ -502,15 +507,15 @@ def appliquer(ch):
         else:
             tq = True
             if len(c) == 3:
-                x = ques[c[0]]
+                x = sujets[c[0]]
                 if c[2] == "synthese":
                     x["syntheses"][c[1]] = ap
                 else:
                     x["precisions"][c[1]][{"type": "titre", "detail": "texte"}[c[2]]] = ap
             elif c[1] in "ABCD":
-                ind[c[0]]["positions"][c[1]] = ap
+                questions[c[0]]["positions"][c[1]] = ap
             else:
-                (ind if "." in c[0] else ques)[c[0]][c[1]] = ap
+                (questions if "." in c[0] else sujets)[c[0]][c[1]] = ap
     if tq:
         textes.ecrire(textes.QUESTIONS, q)
     if tm:
@@ -518,7 +523,7 @@ def appliquer(ch):
     if pos:
         lignes = lire_csv("positions.csv")
         for r in lignes:
-            if v := pos.get((r["indicateur"], r["parti"])):
+            if v := pos.get((r["question"], r["parti"])):
                 r.update(v)
                 if "modalite" in v:
                     r["orientation"] = VALEUR[v["modalite"]]

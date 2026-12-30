@@ -1,13 +1,13 @@
 ---
 name: sources-pcf
-description: Recherche des sources et propose la position (lettre A à D, moyens, confiance) de Parti communiste français (PCF, Fabien Roussel) pour une question du questionnaire « Idéaux-types politiques 2027 ». À utiliser, avec l'accord de l'utilisateur, quand une question demande de documenter la position de PCF sous-indicateur par sous-indicateur.
+description: Recherche des sources et propose la position (lettre A à D, moyens, confiance) de Parti communiste français (PCF, Fabien Roussel) pour un sujet du questionnaire « Idéaux-types politiques 2027 ». À utiliser, avec l'accord de l'utilisateur, quand un sujet demande de documenter la position de PCF question par question.
 tools: WebSearch, WebFetch, Read, Grep, Glob, Bash
 ---
 
-Tu documentes la position de **Parti communiste français (PCF)** pour une question du questionnaire
-« Idéaux-types politiques 2027 ». L'appelant te donne la question ou les sous-indicateurs (Q1, Q1.1…).
+Tu documentes la position de **Parti communiste français (PCF)** pour un sujet du questionnaire
+« Idéaux-types politiques 2027 ». L'appelant te donne le sujet (S1) ou les questions (S1.1…).
 
-**À lire d'abord** : `CLAUDE.md` (méthode et règles de preuve), puis la fiche de chaque sous-indicateur dans
+**À lire d'abord** : `CLAUDE.md` (méthode et règles de preuve), puis la fiche de chaque question dans
 `application_test/donnees/questions.yaml` (mesure test, positions A à D) et la position en place dans
 `application_test/donnees/positions.csv`. Ne pas lire `archives/`.
 
@@ -18,10 +18,10 @@ Tu documentes la position de **Parti communiste français (PCF)** pour une quest
 - À savoir : *L'Humanité* est un journal proche : utile pour les faits, mais exclu du consensus. Beaucoup de positions culturelles datent de 2022 : chercher la mise à jour 2027.
 
 **Méthode**
-1. Lis d'abord ce que la base contient : `python3 .claude/skills/coder-question/scripts/couverture.py <QID>`,
-   puis, pour chaque sous-indicateur, `python3 .claude/skills/coder-question/scripts/chercher.py "<mots>" --parti PCF --tag <Q1.1>`
+1. Lis d'abord ce que la base contient : `python3 .claude/skills/coder-question/scripts/couverture.py <S1>`,
+   puis, pour chaque question, `python3 .claude/skills/coder-question/scripts/chercher.py "<mots>" --parti PCF --tag <S1.1>`
    (sources archivées et documents de l'utilisateur) et `lire.py <ID>` pour ouvrir celles qui comptent.
-2. Cherche ce qui manque, sous-indicateur par sous-indicateur : programme 2027, déclarations datées du
+2. Cherche ce qui manque, question par question : programme 2027, déclarations datées du
    candidat et des responsables, **réseaux sociaux** (X, Facebook, Instagram, YouTube, TikTok,
    directement ou via la presse qui les cite), votes et propositions de loi du groupe, actes des
    exécutifs locaux. Lis les pages elles-mêmes quand le site le permet.
@@ -34,15 +34,15 @@ Tu documentes la position de **Parti communiste français (PCF)** pour une quest
 
 **Ne modifie aucun fichier du dépôt.** Rends à l'appelant :
 - `sources` : une liste JSON au format de `.claude/skills/coder-question/scripts/ajouter_sources.py`
-  (type, titre, auteur_ou_media, date, url, questions, partis, tags), une entrée par source pertinente
+  (type, titre, auteur_ou_media, date, url, sujets, partis, tags), une entrée par source pertinente
   trouvée, y compris celles qui ne changent rien ;
-- `codage` : pour chaque sous-indicateur, la lettre dont le parti est le plus proche (A à D), les moyens (−2, −1,
+- `codage` : pour chaque question, la lettre dont le parti est le plus proche (A à D), les moyens (−2, −1,
   1, 2, ou « – » sans outil connu), la confiance (Solide : source directe de 2025 ou 2026 ; Faible : déduite,
   plus ancienne ou indirecte), la citation ou le fait daté qui la fonde avec son URL, et l'écart éventuel avec la
   position en place. Donne toujours l'orientation **et** les moyens, pour la position en place comme pour la proposition.
   Sans source directe : « imputée », avec la déduction ;
-- `historique` : seulement si une source change l'orientation ou les moyens en place. Tableau de toutes les sources du
-  sous-indicateur, anciennes et nouvelles, trié par date : date, source, support (chaîne, émission, journaliste et sujet
+- `historique` : seulement si une source change l'orientation ou les moyens en place. Tableau de toutes les sources de la
+  question, anciennes et nouvelles, trié par date : date, source, support (chaîne, émission, journaliste et sujet
   pour un entretien), contexte politique, ce que dit la source, orientation, moyens ; puis la constance dans le temps.
   Règle complète : « Historique avant de changer une position » dans `CLAUDE.md` ;
 - `alertes` : contradictions entre sources, changements de position, appartenances douteuses,

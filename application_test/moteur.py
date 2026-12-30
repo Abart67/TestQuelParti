@@ -3,9 +3,9 @@
 Moteur de calcul de la Cartographie politique (sans dépendance à Streamlit).
 
 Toutes les données viennent du dossier `donnees/` :
-  questions.yaml   thèmes, questions, sous-indicateurs (mesure et quatre positions)
+  questions.yaml   thèmes, sujets (S1), questions (S1.1 : mesure et quatre positions)
   partis.csv       partis, couleurs, ordre d'affichage
-  positions.csv    par sous-indicateur et par parti : modalité, orientation, moyens, confiance,
+  positions.csv    par question et par parti : modalité, orientation, moyens, confiance,
                    justification, sources
   sources.csv      références citées dans positions.csv
   parametres.yaml  poids, charges croisées, axes, classification, seuils du profil hybride
@@ -73,7 +73,7 @@ class Donnees:
     qids: list = field(default_factory=list)
     nmod: np.ndarray = None
     theme_de: dict = field(default_factory=dict)
-    groupe_de: dict = field(default_factory=dict)   # sous-indicateur -> question
+    sujet_de: dict = field(default_factory=dict)    # question (S1.1) -> sujet (S1)
     rangs: pd.DataFrame = None      # rang (0..k-1, demi-rangs possibles), NaN si non codé
     valeurs: pd.DataFrame = None    # position sur l'axe, dans [0, 1]
     poids: pd.Series = None
@@ -96,25 +96,24 @@ def charger(dossier: str | Path) -> Donnees:
     partis = _lire_csv(dossier / "partis.csv")
     partis["ordre"] = partis["ordre"].astype(int)
     partis = partis.sort_values("ordre").set_index("sigle")
-    positions = _lire_csv(dossier / "positions.csv").rename(columns={"indicateur": "question"})
+    positions = _lire_csv(dossier / "positions.csv")
     sources = _lire_csv(dossier / "sources.csv").set_index("id")
 
-    # Le répondant prend une position par sous-indicateur : l'unité de calcul (« question » dans le
-    # reste du module) est donc le sous-indicateur ; la question d'origine est son « groupe ».
-    unites = []
-    for g in qy["questions"]:
-        for i in g["indicateurs"]:
-            unites.append({
-                "id": i["id"], "theme": g["theme"], "groupe": g["id"], "titre": g["titre"], "nom": i["nom"],
-                "titre_court": f"{g['titre']} · {i['nom']}", "enjeu": g["enjeu"], "question": i["mesure"],
-                "precisions": g["precisions"],
+    # Le répondant prend une position par question : c'est l'unité de calcul de tout le module.
+    questions = []
+    for s in qy["sujets"]:
+        for i in s["questions"]:
+            questions.append({
+                "id": i["id"], "theme": s["theme"], "sujet": s["id"], "titre": s["titre"], "nom": i["nom"],
+                "titre_court": f"{s['titre']} · {i['nom']}", "enjeu": s["enjeu"], "question": i["mesure"],
+                "precisions": s["precisions"],
                 "modalites": {l: {"libelle": t} for l, t in i["positions"].items()},
             })
-    d = Donnees(dossier, qy["themes"], unites, partis, positions, sources, params)
+    d = Donnees(dossier, qy["themes"], questions, partis, positions, sources, params)
     d.qids = [q["id"] for q in d.questions]
     d.nmod = np.array([len(q["modalites"]) for q in d.questions], dtype=float)
     d.theme_de = {q["id"]: q["theme"] for q in d.questions}
-    d.groupe_de = {q["id"]: q["groupe"] for q in d.questions}
+    d.sujet_de = {q["id"]: q["sujet"] for q in d.questions}
 
     rangs = pd.DataFrame(np.nan, index=d.sigles, columns=d.qids)
     valeurs = rangs.copy()
@@ -122,7 +121,7 @@ def charger(dossier: str | Path) -> Donnees:
     for _, r in positions.iterrows():
         ou = f"positions.csv ({r['parti']}, {r['question']})"
         if r["parti"] not in rangs.index or r["question"] not in rangs.columns:
-            d.erreurs.append(f"{ou} : parti ou sous-indicateur inconnu")
+            d.erreurs.append(f"{ou} : parti ou question inconnus")
             continue
         k = len(d.question(r["question"])["modalites"])
         e = echelle(d, k)
@@ -161,16 +160,16 @@ def valeur_rang(d: Donnees, rang, k: int):
 
 def poids_questions(d: Donnees) -> pd.Series:
     pt = d.params.get("poids_themes", {})
-    mult = d.params.get("multiplicateurs_questions") or {}
-    # Poids d'un thème réparti également entre ses questions, puis entre les sous-indicateurs de chacune.
-    groupes = {}
+    mult = d.params.get("multiplicateurs_sujets") or {}
+    # Poids d'un thème réparti également entre ses sujets, puis entre les questions de chacun.
+    themes = {}
     for q in d.qids:
-        groupes.setdefault(d.theme_de[q], {}).setdefault(d.groupe_de[q], []).append(q)
+        themes.setdefault(d.theme_de[q], {}).setdefault(d.sujet_de[q], []).append(q)
     w = {}
-    for t, gs in groupes.items():
-        for g, qs in gs.items():
+    for t, sujets in themes.items():
+        for s, qs in sujets.items():
             for q in qs:
-                w[q] = float(pt.get(t, 1.0)) / len(gs) * float(mult.get(g, 1.0)) / len(qs)
+                w[q] = float(pt.get(t, 1.0)) / len(sujets) * float(mult.get(s, 1.0)) / len(qs)
     w = {q: w[q] for q in d.qids}
     w = pd.Series(w)
     return w / w.sum()
@@ -225,23 +224,23 @@ def valider(d: Donnees) -> tuple[list, list]:
         if t not in pt:
             avert.append(f"parametres.yaml : pas de poids pour le thème {t} (1.0 utilisé)")
     for c in d.params.get("charges_croisees", []) or []:
-        if c["question"] not in d.groupe_de.values() or c["axe"] not in theme_ids:
+        if c["sujet"] not in d.sujet_de.values() or c["theme"] not in theme_ids:
             err.append(f"parametres.yaml : charge croisée invalide {c}")
     for c in d.params.get("charges_modalites", []) or []:
         try:
             q = d.question(c["question"])
-            ok = (str(c["modalite"]).upper() in q["modalites"] and c["axe"] in theme_ids
+            ok = (str(c["modalite"]).upper() in q["modalites"] and c["theme"] in theme_ids
                   and 0.0 <= float(c["valeur"]) <= 1.0 and float(c["charge"]) >= 0.0)
         except (KeyError, StopIteration, TypeError, ValueError):
             ok = False
         if not ok:
             err.append(f"parametres.yaml : charge de modalité invalide {c} "
-                       "(question et modalité existantes, axe connu, valeur dans [0, 1], charge ≥ 0)")
+                       "(question et modalité existantes, thème connu, valeur dans [0, 1], charge ≥ 0)")
     for t in theme_ids:
         if t not in d.params.get("axes", {}):
-            err.append(f"parametres.yaml : libellés d'axe manquants pour {t}")
-    if d.params["classification"].get("base", "reponses") not in ("axes", "reponses"):
-        err.append("parametres.yaml : classification.base doit valoir « axes » ou « reponses »")
+            err.append(f"parametres.yaml : noms des pôles (axes) manquants pour le thème {t}")
+    if d.params["classification"].get("base", "reponses") not in ("themes", "reponses"):
+        err.append("parametres.yaml : classification.base doit valoir « themes » ou « reponses »")
     anc = [f["ancre"] for f in d.params["classification"]["familles"]]
     if any(a not in d.sigles for a in anc):
         err.append("parametres.yaml : ancre de famille inconnue")
@@ -277,7 +276,7 @@ def matrice_distances(d: Donnees) -> pd.DataFrame:
 
 
 def vecteur_reponses(d: Donnees, reponses: dict) -> np.ndarray:
-    """reponses : {"Q1": "B", …} -> vecteur de valeurs normalisées dans [0, 1]."""
+    """reponses : {"S1.1": "B", …} -> vecteur de valeurs normalisées dans [0, 1]."""
     v = []
     for q, k in zip(d.qids, d.nmod):
         r = reponses.get(q)
@@ -295,8 +294,8 @@ def distances_repondant(d: Donnees, v: np.ndarray) -> pd.Series:
 # ------------------------------------------------------------------
 def _linkage(d: Donnees):
     meth = d.params["classification"]["methode"]
-    if d.params["classification"].get("base", "reponses") == "axes":
-        # Classement global : positions sur les axes thématiques, centrées et réduites (chaque axe compte
+    if d.params["classification"].get("base", "reponses") == "themes":
+        # Classement global : positions sur les thèmes, centrées et réduites (chaque thème compte
         # autant), comme dans une ACP normée dont on garde toutes les composantes.
         X = axes_partis(d)
         X = ((X - X.mean()) / X.std(ddof=0)).to_numpy(float)
@@ -362,29 +361,29 @@ def rattacher(d: Donnees, v: np.ndarray, familles: pd.Series | None = None) -> d
 
 
 # ------------------------------------------------------------------
-# Axes thématiques normalisés dans [-1, +1]
+# Thèmes : score de chacun sur un axe normalisé dans [-1, +1]
 # ------------------------------------------------------------------
 def matrice_charges(d: Donnees) -> pd.DataFrame:
     tids = [t["id"] for t in d.themes]
     L = pd.DataFrame(0.0, index=d.qids, columns=tids)
-    n = pd.Series(d.groupe_de).value_counts()  # chaque question pèse 1, partagé entre ses sous-indicateurs
+    n = pd.Series(d.sujet_de).value_counts()  # chaque sujet pèse 1, partagé entre ses questions
     for q in d.qids:
-        L.loc[q, d.theme_de[q]] = 1.0 / n[d.groupe_de[q]]
+        L.loc[q, d.theme_de[q]] = 1.0 / n[d.sujet_de[q]]
     for c in d.params.get("charges_croisees", []) or []:
-        qs = [q for q in d.qids if d.groupe_de[q] == c["question"]]
-        L.loc[qs, c["axe"]] = float(c["charge"]) / len(qs)
+        qs = [q for q in d.qids if d.sujet_de[q] == c["sujet"]]
+        L.loc[qs, c["theme"]] = float(c["charge"]) / len(qs)
     return L
 
 
 def charges_modalites(d: Donnees) -> list:
     """Charges par modalité (parametres.yaml, `charges_modalites`) : un point supplémentaire
-    (`valeur` dans [0, 1]) ajouté à la moyenne d'un axe quand la réponse est exactement la
+    (`valeur` dans [0, 1]) ajouté à la moyenne d'un thème quand la réponse est exactement la
     modalité indiquée. Une charge de 0 neutralise la règle."""
     out = []
     for c in d.params.get("charges_modalites") or []:
         out.append({
             "question": c["question"], "rang": LETTRES.index(str(c["modalite"]).upper()),
-            "axe": c["axe"], "valeur": float(c["valeur"]), "charge": float(c["charge"]),
+            "theme": c["theme"], "valeur": float(c["valeur"]), "charge": float(c["charge"]),
         })
     return out
 
@@ -393,10 +392,10 @@ def scores_bruts(d: Donnees, V: pd.DataFrame) -> pd.DataFrame:
     """Moyenne pondérée par les charges des valeurs [0, 1] (questions non codées ignorées).
 
     Deux types de charges :
-      - charges de question (`charges_croisees`) : la valeur de la réponse compte sur l'axe
-        d'un autre thème, avec une charge (négative = lecture inversée) ;
+      - charges de sujet (`charges_croisees`) : la valeur de la réponse compte aussi sur
+        un autre thème, avec une charge (négative = lecture inversée) ;
       - charges de modalité (`charges_modalites`) : une modalité précise ajoute un point de
-        valeur fixe à la moyenne de l'axe. Seule une réponse exactement égale à la modalité
+        valeur fixe à la moyenne du thème. Seule une réponse exactement égale à la modalité
         déclenche la règle (une position intermédiaire comme « C/D » ne la déclenche pas).
     """
     L = matrice_charges(d)
@@ -409,14 +408,14 @@ def scores_bruts(d: Donnees, V: pd.DataFrame) -> pd.DataFrame:
     for a in L.columns:
         l = L[a].to_numpy(float)
         X = V[d.qids].to_numpy(float)
-        # Charge négative : la question est lue dans l'autre sens sur cet axe (1 - valeur).
+        # Charge négative : la question est lue dans l'autre sens sur ce thème (1 - valeur).
         X = np.where(l < 0, 1 - X, X)
         l = np.abs(l)
         M = ~np.isnan(X)
         num = np.nansum(X * l, axis=1)
         den = (M * l).sum(axis=1)
         for c in CM:
-            if c["axe"] != a:
+            if c["theme"] != a:
                 continue
             j = d.qids.index(c["question"])
             actif = np.isclose(R[:, j], c["rang"])  # NaN -> False
@@ -432,7 +431,7 @@ def bornes_axes(d: Donnees) -> pd.DataFrame:
 
 
 def normaliser(d: Donnees, bruts: pd.DataFrame, bornes: pd.DataFrame | None = None) -> pd.DataFrame:
-    """Les partis les plus extrêmes définissent les bornes -1 et +1 de chaque axe."""
+    """Les partis les plus extrêmes définissent les bornes -1 et +1 de chaque thème."""
     b = bornes_axes(d) if bornes is None else bornes
     return 2 * (bruts - b["min"]) / (b["max"] - b["min"]) - 1
 
@@ -447,7 +446,7 @@ def axes_repondant(d: Donnees, v: np.ndarray) -> pd.Series:
 
 
 def tendances(d: Donnees, scores: pd.Series, famille: str, familles: pd.Series, exclure=None) -> list:
-    """Axes sur lesquels `scores` dépasse le plus haut (ou passe sous le plus bas) score de la famille."""
+    """Thèmes sur lesquels `scores` dépasse le plus haut (ou passe sous le plus bas) score de la famille."""
     membres = [p for p in familles[familles == famille].index if p != exclure]
     if not membres:
         return []
@@ -481,10 +480,10 @@ def appartenance(distances_familles: pd.Series) -> pd.Series:
 
 
 # ------------------------------------------------------------------
-# Carte : ACP normée des partis sur les 5 axes
+# Carte : ACP normée des partis sur les 5 thèmes
 # ------------------------------------------------------------------
 def acp_partis(d: Donnees) -> dict:
-    """Deux premières composantes, calculées sur les partis seulement (mêmes axes réduits que les familles)."""
+    """Deux premières composantes, calculées sur les partis seulement (mêmes scores réduits que les familles)."""
     X = axes_partis(d)
     moy, ec = X.mean(), X.std(ddof=0)
     _, s, vt = np.linalg.svd(((X - moy) / ec).to_numpy(float), full_matrices=False)

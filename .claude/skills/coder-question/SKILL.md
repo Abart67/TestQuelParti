@@ -1,6 +1,6 @@
 ---
 name: coder-question
-description: Coder ou revoir la position d'un ou plusieurs partis sur les sous-indicateurs du questionnaire « Idéaux-types politiques 2027 » (lettre A à D, moyens, confiance, justification, sources), à partir de la base puis du web. À utiliser pour toute position à coder ou à vérifier, toute nouvelle source à intégrer, ou toute fiche externe (autre IA, comparateur) à contrôler.
+description: Coder ou revoir la position d'un ou plusieurs partis sur les questions du questionnaire « Idéaux-types politiques 2027 » (lettre A à D, moyens, confiance, justification, sources), à partir de la base puis du web. À utiliser pour toute position à coder ou à vérifier, toute nouvelle source à intégrer, ou toute fiche externe (autre IA, comparateur) à contrôler.
 ---
 
 # Coder une position
@@ -13,11 +13,11 @@ Règles : `CLAUDE.md` à la racine (sources, preuves, confiance, méthode) et `a
 
 ## Déroulé
 
-1. **Lire la fiche** du sous-indicateur dans `application_test/donnees/questions.yaml` : mesure test, mesure
+1. **Lire la fiche** de la question (S1.1…) dans `application_test/donnees/questions.yaml` : mesure test, mesure
    d'appui, quatre positions, « à noter ». Lire la position en place dans `positions.csv`.
 2. **Partir de la base** (depuis la racine du dépôt) :
-   - `python3 .claude/skills/coder-question/scripts/couverture.py Q13` : sources de la question par parti ;
-   - `python3 .claude/skills/coder-question/scripts/chercher.py "mots" --parti NE --tag Q13.3` : sources et documents de
+   - `python3 .claude/skills/coder-question/scripts/couverture.py S13` : sources du sujet par parti (`S13.3` : d'une seule question) ;
+   - `python3 .claude/skills/coder-question/scripts/chercher.py "mots" --parti NE --tag S13.3` : sources et documents de
      l'utilisateur, par pertinence. **Toujours indiquer `--tag`** : c'est ce qui améliore le plus les résultats ;
    - `python3 .claude/skills/coder-question/scripts/chercher_base.py NE "motif|autre motif"` : texte complet ;
    - `python3 .claude/skills/coder-question/scripts/lire.py P123 "motif"` : ouvrir une source.
@@ -43,7 +43,7 @@ Règles : `CLAUDE.md` à la racine (sources, preuves, confiance, méthode) et `a
    |---|---|---|---|---|---|---|
    | AAAA-MM-JJ | [P123](lien), en place | Chaîne, émission, journaliste, sujet | Élection, débat, événement | Fait ou courte citation | D | 1 (outil) |
 
-   Pour le remplir : sources de la position, puis `chercher.py "mots" --parti DLF --tag Q13.4` pour celles de la base qui ne
+   Pour le remplir : sources de la position, puis `chercher.py "mots" --parti DLF --tag S13.4` pour celles de la base qui ne
    sont pas citées. Ouvrir chaque source pour relever son contexte. Conclure sur la constance de l'orientation, puis des moyens.
 6. **Écrire après accord** : `positions.csv` avec le module `csv` (fins de ligne `\r\n`), `orientation` accordée
    à la lettre (A = −2, B = −1, C = 1, D = 2). Puis, depuis `application_test/` :

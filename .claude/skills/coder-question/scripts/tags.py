@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Remplit la colonne « tags » de sources.csv : les sous-indicateurs dont parle chaque source.
+"""Remplit la colonne « tags » de sources.csv : les questions dont parle chaque source.
 
 Usage : python3 tags.py                      # montre ce qui changerait
         python3 tags.py --ecrire             # écrit la colonne
-        python3 tags.py --a-verifier [--parti LO] [--question Q9] [--n 20]    # sources à relire, les plus utiles d'abord
-        python3 tags.py --verifier P123 "Q12.1 ; Q12.3"    # inscrit des tags vérifiés par lecture de la source
-« Q12.3 » est certain : une position de Q12.3 cite la source, ou quelqu'un l'a vérifié en la lisant.
-« Q12.3? » est proposé par l'algorithme : il aide à chercher, sans rien prouver. Les tags certains ne sont jamais effacés.
-« aucun » (--verifier P123 aucun) : source relue, qui ne parle d'aucun sous-indicateur ; rien n'est plus proposé pour elle.
+        python3 tags.py --a-verifier [--parti LO] [--sujet S9] [--n 20]    # sources à relire, les plus utiles d'abord
+        python3 tags.py --verifier P123 "S12.1 ; S12.3"    # inscrit des tags vérifiés par lecture de la source
+« S12.3 » est certain : une position de S12.3 cite la source, ou quelqu'un l'a vérifié en la lisant.
+« S12.3? » est proposé par l'algorithme : il aide à chercher, sans rien prouver. Les tags certains ne sont jamais effacés.
+« aucun » (--verifier P123 aucun) : source relue, qui ne parle d'aucune question ; rien n'est plus proposé pour elle.
 Un tag dit de quoi parle la source, jamais dans quel sens elle va.
 """
 import argparse
@@ -15,19 +15,19 @@ import csv
 from collections import Counter, defaultdict
 
 import archiver
-from moteur_recherche import DONNEES, Index, decoupe, lire_csv, sous_indicateurs, tags_proposes
+from moteur_recherche import DONNEES, Index, decoupe, lire_csv, lire_questions, tags_proposes
 
 FICHIER = DONNEES / "sources.csv"
 
 
-def a_verifier(lignes, parti, question, n):
+def a_verifier(lignes, parti, sujet, n):
     """Sources aux tags proposés, en commençant par celles qui peuvent étayer une position « Faible »."""
-    faibles = {(r["indicateur"], r["parti"]) for r in lire_csv("positions.csv") if r["confiance"] != "solide"}
+    faibles = {(r["question"], r["parti"]) for r in lire_csv("positions.csv") if r["confiance"] != "solide"}
     etat = {i: r["etat"] for i, r in archiver.lire_etat().items()}
     out = []
     for s in lignes:
         doutes, partis = [t.rstrip("?") for t in decoupe(s["tags"]) if t.endswith("?")], decoupe(s["partis"])
-        if doutes and etat.get(s["id"]) == "lisible" and (not parti or parti in partis) and (not question or question in decoupe(s["questions"])):
+        if doutes and etat.get(s["id"]) == "lisible" and (not parti or parti in partis) and (not sujet or sujet in decoupe(s["sujets"])):
             utiles = [f"{t} {p}" for t in doutes for p in partis if (t, p) in faibles and (not parti or p == parti)]
             out.append((bool(utiles), s["date"][:4] >= "2025", len(partis) == 1, s["type"] in ("programme", "vote"), len(utiles), s, utiles))
     out.sort(key=lambda x: x[:5], reverse=True)
@@ -43,18 +43,18 @@ def main():
     a.add_argument("--verifier", nargs=2, metavar=("ID", "TAGS"))
     a.add_argument("--a-verifier", action="store_true")
     a.add_argument("--parti")
-    a.add_argument("--question")
+    a.add_argument("--sujet")
     a.add_argument("--n", type=int, default=20)
     a = a.parse_args()
     lignes = lire_csv("sources.csv")
     if a.a_verifier:
-        return a_verifier(lignes, a.parti, a.question, a.n)
-    rang = {i["id"]: k for k, i in enumerate(sous_indicateurs())}
+        return a_verifier(lignes, a.parti, a.sujet, a.n)
+    rang = {i["id"]: k for k, i in enumerate(lire_questions())}
     if a.verifier:
         i, tags = a.verifier[0], decoupe(a.verifier[1])
         if (faux := [t for t in tags if t not in rang and tags != ["aucun"]]) or not tags or i not in {s["id"] for s in lignes}:
             raise SystemExit(f"Inconnu : {faux or i}")
-        cite = {r["indicateur"] for r in lire_csv("positions.csv") if i in decoupe(r["sources"])}
+        cite = {r["question"] for r in lire_csv("positions.csv") if i in decoupe(r["sources"])}
         if oublies := cite - set(tags):
             print(f"Gardés, car des positions citent {i} : {', '.join(sorted(oublies, key=rang.get))}. Le signaler si la source n'en parle pas.")
         for s in lignes:
@@ -64,7 +64,7 @@ def main():
         ix, cites = Index(), defaultdict(set)
         for r in lire_csv("positions.csv"):
             for i in decoupe(r["sources"]):
-                cites[i].add(r["indicateur"])
+                cites[i].add(r["question"])
         prop = {s["id"]: t for s, t in zip(ix.sources, tags_proposes(ix))}
         for s in lignes:
             avant = decoupe(s.get("tags", ""))
@@ -76,7 +76,7 @@ def main():
             s["tags"] = " ; ".join(sorted(surs, key=rang.get) + [t + "?" for t in sorted(autres, key=rang.get)])
     c = Counter("aucun" if s["tags"] == "aucun" else "certain" if any(not t.endswith("?") for t in decoupe(s["tags"])) else "proposé" if s["tags"] else "aucun" for s in lignes)
     print(f"{len(lignes)} sources : {c['certain']} avec au moins un tag certain, {c['proposé']} avec des tags proposés seulement, "
-          f"{c['aucun']} sans tag (aucune question inscrite, ou relues sans rien trouver)")
+          f"{c['aucun']} sans tag (aucun sujet inscrit, ou relues sans rien trouver)")
     if a.ecrire or a.verifier:
         with open(FICHIER, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, list(lignes[0]), lineterminator="\n")

@@ -19,18 +19,18 @@ L'appelant te confie une ou plusieurs de ces missions.
 2. Nomme-le et range-le avec `git mv`, selon `../biblioth-que/CLAUDE.md`. Date inconnue : prends celle des propriétés du fichier
    (`pdfinfo`) et dis-le.
 3. `analyser_document.py documents/<chemin> --ecrire` prépare la fiche. Corrige l'en-tête (titre, auteur, source, tags), puis remplace
-   « (à compléter…) » dans « Lecture » : thèse ; tableau sous-indicateur, mesure et page, position en place (orientation et
+   « (à compléter…) » dans « Lecture » : thèse ; tableau question, mesure et page, position en place (orientation et
    moyens), lecture (orientation et moyens) ; ce que le document ne dit pas ; erreurs de l'analyse automatique.
    Modèle : `fiches/DLF_2026-12-10_livret_justice.md`.
 4. Le document est déjà une source : son numéro va dans `source:`. Il ne l'est pas : donne à l'appelant sa référence au format de
    `ajouter_sources.py`, sans l'inscrire.
 
 **2. Vérifier des tags proposés** (ceux qui finissent par « ? »)
-1. `tags.py --a-verifier [--parti LO] [--question Q9] --n 20` donne les sources à relire, les plus utiles d'abord.
-2. Lis la source (`lire.py P123`, puis `lire.py P123 "motif"` si elle est longue) et la mesure test du sous-indicateur dans
+1. `tags.py --a-verifier [--parti LO] [--sujet S9] --n 20` donne les sources à relire, les plus utiles d'abord.
+2. Lis la source (`lire.py P123`, puis `lire.py P123 "motif"` si elle est longue) et la mesure test de la question dans
    `application_test/donnees/questions.yaml`.
 3. Garde un tag seulement si un passage de la source traite de cette mesure ; ajoute ceux qui manquent.
-   `tags.py --verifier P123 "Q9.1 ; Q9.4"`, ou `tags.py --verifier P123 aucun`. Une source illisible n'est pas vérifiée : laisse-la.
+   `tags.py --verifier P123 "S9.1 ; S9.4"`, ou `tags.py --verifier P123 aucun`. Une source illisible n'est pas vérifiée : laisse-la.
 
 **3. Contrôler l'archive** : `archiver.py --etat` liste les sources non lues, `archiver.py` lit celles qui manquent. Signale celles
 qui portent une position ; ne cherche pas de remplacement sans qu'on te le demande.

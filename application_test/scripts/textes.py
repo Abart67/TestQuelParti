@@ -32,16 +32,16 @@ def _questions(d, entete):
     o = [entete + "themes:"]
     for t in d["themes"]:
         o += [f"  - id: {t['id']}", f"    nom: {t['nom']}"]
-    o += ["", "questions:"]
-    for q in d["questions"]:
-        o += [f"  - id: {q['id']}", f"    theme: {q['theme']}", f"    titre: {_q(q['titre'])}",
-              f"    enjeu: {_q(q['enjeu'])}", "    syntheses:"]
-        o += [f"      {x}: {_q(q['syntheses'][x])}" for x in LETTRES] + ["    precisions:"]
+    o += ["", "sujets:"]
+    for s in d["sujets"]:
+        o += [f"  - id: {s['id']}", f"    theme: {s['theme']}", f"    titre: {_q(s['titre'])}",
+              f"    enjeu: {_q(s['enjeu'])}", "    syntheses:"]
+        o += [f"      {x}: {_q(s['syntheses'][x])}" for x in LETTRES] + ["    precisions:"]
         for x in LETTRES:
-            p = q["precisions"][x]
+            p = s["precisions"][x]
             o += [f"      {x}:", f"        titre: {_q(p['titre'])}", f"        texte: {_q(p['texte'])}"]
-        o += ["    indicateurs:"]
-        for i in q["indicateurs"]:
+        o += ["    questions:"]
+        for i in s["questions"]:
             o += [f"      - id: {i['id']}", f"        nom: {_q(i['nom'])}", f"        mesure: {_q(i['mesure'])}"]
             o += [f"        {c}: {_q(i[c])}" for c in ("appui", "a_noter") if i.get(c)]
             o += ["        positions:"] + [f"          {x}: {_q(i['positions'][x])}" for x in LETTRES]

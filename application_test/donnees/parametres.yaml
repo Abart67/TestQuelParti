@@ -5,7 +5,7 @@
 # 0. Valeur des réponses A, B, C, D sur l'axe
 # ------------------------------------------------------------------
 # Échelle du questionnaire validé (28/12/2026) : pas de position neutre, l'écart entre B et C
-# est donc deux fois plus grand qu'entre A et B. La note d'un parti sur un sous-indicateur est sur
+# est donc deux fois plus grand qu'entre A et B. La note d'un parti sur une question est sur
 # la même échelle : (1 - poids_moyens) x orientation + poids_moyens x moyens (positions.csv).
 echelle_reponses: [-2, -1, 1, 2]
 poids_moyens: 0.25
@@ -13,9 +13,9 @@ poids_moyens: 0.25
 # ------------------------------------------------------------------
 # 1. Poids des thèmes dans la distance (proximité ; familles si classification.base = reponses)
 # ------------------------------------------------------------------
-# Le poids d'un thème est réparti également entre ses questions, puis entre les sous-indicateurs
-# de chaque question, et multiplié par
-# l'éventuel multiplicateur de la question (section 2). Les poids sont normalisés : seule
+# Le poids d'un thème est réparti également entre ses sujets, puis entre les questions
+# de chaque sujet, et multiplié par
+# l'éventuel multiplicateur du sujet (section 2). Les poids sont normalisés : seule
 # leur proportion compte. Justification : hiérarchie des préoccupations des électeurs
 # (sources L11, L12, L13) — le social, l'immigration et la sécurité dominent, l'environnement
 # et l'international viennent après.
@@ -27,60 +27,61 @@ poids_themes:
   int: 0.6
 
 # ------------------------------------------------------------------
-# 2. Multiplicateurs par question (facultatif, 1.0 par défaut)
+# 2. Multiplicateurs par sujet (facultatif, 1.0 par défaut)
 # ------------------------------------------------------------------
 # À n'utiliser qu'avec une justification documentée (commentaire obligatoire).
-multiplicateurs_questions: {}
-#   Q8: 0.8   # exemple : question jugée moins saillante (source …)
+multiplicateurs_sujets: {}
+#   S8: 0.8   # exemple : sujet jugé moins saillant (source …)
 
 # ------------------------------------------------------------------
-# 3. Axes thématiques (visuels) et charges croisées
+# 3. Thèmes (positions affichées) et charges croisées
 # ------------------------------------------------------------------
-# Chaque question contribue à l'axe de son thème avec une charge de 1.
-# Une « charge croisée » fait aussi compter une réponse sur un autre axe.
-# Une charge négative signifie que la question est lue en sens inverse sur cet axe :
-# la dernière modalité (la plus restrictive) tire vers le pôle « gauche » de l'axe.
+# Chaque sujet contribue à son thème avec une charge de 1.
+# Une « charge croisée » fait aussi compter une réponse sur un autre thème.
+# Une charge négative signifie que le sujet est lu en sens inverse sur ce thème :
+# la dernière modalité (la plus restrictive) tire vers le pôle « gauche » du thème.
 # Justification : clivage transnational qui associe immigration, primauté du droit national
 # et rejet de l'intégration européenne (Hooghe et Marks 2018 ; CHES 2024 — sources L05, L06).
 charges_croisees:
-  - question: Q5      # immigration : restreindre = souveraineté nationale
-    axe: int
+  - sujet: S5      # immigration : restreindre = souveraineté nationale
+    theme: int
     charge: -0.5    # fixée le 21/12/2026 à la fin du thème international (simulation : CHES UE 0,92 -> 0,98)
-    justification: L'immigration est au cœur du clivage transnational souveraineté / ouverture (L05, L06) ; elle sépare sur l'axe international la gauche altermondialiste de la droite nationale.
-  - question: Q13     # juges : primauté du droit national, sortie de la CEDH
-    axe: int
+    justification: L'immigration est au cœur du clivage transnational souveraineté / ouverture (L05, L06) ; elle sépare sur le thème international la gauche altermondialiste de la droite nationale.
+  - sujet: S13     # juges : primauté du droit national, sortie de la CEDH
+    theme: int
     charge: 0       # neutralisée (valeur précédente : -0.5)
     justification: La primauté du droit national sur le droit européen et la CEDH relève de la souveraineté (L05).
-  - question: Q10     # rôle de l'État dans la transition : modes de vie et normes
-    axe: soc
+  - sujet: S10     # rôle de l'État dans la transition : modes de vie et normes
+    theme: soc
     charge: 0.5
-    justification: Les contraintes sur les modes de vie (voiture, alimentation, publicité) et le refus d'une écologie dite punitive relèvent aussi du clivage progressisme / conservatisme ; recoupement partiel avec Q9 et Q16.
-  - question: Q10     # rôle de l'État face au marché
-    axe: eco
+    justification: Les contraintes sur les modes de vie (voiture, alimentation, publicité) et le refus d'une écologie dite punitive relèvent aussi du clivage progressisme / conservatisme ; recoupement partiel avec S9 et S16.
+  - sujet: S10     # rôle de l'État face au marché
+    theme: eco
     charge: 0.5
-    justification: Planification et normes contre marché et innovation opposent interventionnisme et libéralisme économique ; la question porte sur le rôle de l'État dans l'économie.
-  - question: Q16     # éducation : autorité et transmission
-    axe: soc
+    justification: Planification et normes contre marché et innovation opposent interventionnisme et libéralisme économique ; le sujet porte sur le rôle de l'État dans l'économie.
+  - sujet: S16     # éducation : autorité et transmission
+    theme: soc
     charge: 0.5
-    justification: L'autorité scolaire (uniforme, sanctions) et les contenus (laïcité, éducation à la sexualité, histoire nationale) relèvent aussi du clivage progressisme / conservatisme ; recoupement partiel avec Q6 et Q7.
-  - question: Q16     # éducation : libre choix de l'école et place du privé
-    axe: eco
+    justification: L'autorité scolaire (uniforme, sanctions) et les contenus (laïcité, éducation à la sexualité, histoire nationale) relèvent aussi du clivage progressisme / conservatisme ; recoupement partiel avec S6 et S7.
+  - sujet: S16     # éducation : libre choix de l'école et place du privé
+    theme: eco
     charge: 0.25
-    justification: L'indicateur « mixité et école privée » (libre choix, autonomie, carte scolaire, frais d'inscription) oppose égalité et logique de marché ; un indicateur sur quatre.
+    justification: La question « mixité et école privée » (libre choix, autonomie, carte scolaire, frais d'inscription) oppose égalité et logique de marché ; une question sur quatre.
 
 # Charges par modalité (généralisation des charges croisées) :
 # quand une réponse est exactement la modalité indiquée, un point supplémentaire est ajouté à
-# la moyenne de l'axe `axe`. Il s'ajoute comme une question de plus : numérateur += charge × valeur,
-# dénominateur += charge. Les axes sont concernés, donc les familles (classification.base = axes),
+# la moyenne du thème `theme`. Il s'ajoute comme un sujet de plus : numérateur += charge × valeur,
+# dénominateur += charge. Les thèmes sont concernés, donc les familles (classification.base = themes),
 # mais pas la distance.
-#   question   : id du sous-indicateur déclencheur (ex. Q8.1)
+#   question   : id de la question déclencheuse (ex. S8.1)
 #   modalite   : lettre de la modalité qui déclenche (une position intermédiaire « C/D » ne déclenche pas)
-#   axe        : id du thème dont on modifie la moyenne
-#   valeur     : score ajouté, de 0 (pôle gauche de l'axe) à 1 (pôle droit)
-#   charge     : poids du point (0 = règle neutralisée ; 1 = autant qu'une question entière)
+#   theme      : id du thème dont on modifie la moyenne
+#   valeur     : score ajouté, de 0 (pôle gauche du thème) à 1 (pôle droit)
+#   charge     : poids du point (0 = règle neutralisée ; 1 = autant qu'un sujet entier)
 # Toute valeur non nulle exige une justification documentée.
 charges_modalites: []
 
+# Noms des deux pôles de chaque thème (scores de -1, à gauche, à +1, à droite).
 axes:
   eco:
     gauche: Redistribution
@@ -112,38 +113,38 @@ axes:
 # 4. Familles de partis (classification ascendante hiérarchique)
 # ------------------------------------------------------------------
 classification:
-  # Découpage validé par l'utilisateur le 30/12/2026 (ACP, CAH et k-médoïdes sur les 5 axes, METHODOLOGIE.md § 2.5).
-  base: axes              # axes (5 axes centrés et réduits) ou reponses (67 sous-indicateurs pondérés)
+  # Découpage validé par l'utilisateur le 30/12/2026 (ACP, CAH et k-médoïdes sur les 5 thèmes, METHODOLOGIE.md § 2.5).
+  base: themes            # themes (5 scores centrés et réduits) ou reponses (67 questions pondérées)
   methode: ward           # ward, average (lien moyen) ou complete (lien complet)
   nb_familles: 4
   # Une famille reçoit le nom dont le parti « ancre » fait partie. Chaque famille issue
   # de la classification doit contenir exactement une ancre (contrôlé par valider.py).
   # Noms choisis par l'utilisateur (30/12/2026). Chaque description ne retient que des positions communes à tous les
-  # partis de la famille (positions.csv) : la revoir si l'une d'elles change (sous-indicateurs indiqués en commentaire).
+  # partis de la famille (positions.csv) : la revoir si l'une d'elles change (questions indiquées en commentaire).
   # `couleur` : zone de la famille sur la carte des résultats.
   familles:
-    - nom: Gauche de rupture            # Q1.1, Q3.1, Q2.1, Q5.1, Q14.1, Q17.2
+    - nom: Gauche de rupture            # S1.1, S3.1, S2.1, S5.1, S14.1, S17.2
       ancre: LFI
       couleur: "#d9363e"
       description: >-
         Ses partis veulent taxer fortement les grandes fortunes, nationaliser les autoroutes et ramener la retraite à
         60 ans. Ils veulent aussi ouvrir les voies légales d'immigration, quitter l'OTAN et refuser tout nouvel accord
         commercial.
-    - nom: Social-libéralisme           # Q1.1, Q10.1, Q5.3, Q14.1, Q15.4
+    - nom: Social-libéralisme           # S1.1, S10.1, S5.3, S14.1, S15.4
       ancre: ECO
       couleur: "#0f8f6a"
       description: >-
         Ses partis veulent taxer davantage les très hauts patrimoines, planifier la transition écologique par
         l'investissement public et garder les mêmes droits sociaux pour les étrangers. Ils veulent aussi rester dans
         l'OTAN, avec un pilier européen, et augmenter le budget de l'Union européenne.
-    - nom: Droite libérale              # Q1.2, Q4.3, Q2.2, Q5.1, Q11.5, Q14.1
+    - nom: Droite libérale              # S1.2, S4.3, S2.2, S5.1, S11.5, S14.1
       ancre: HOR
       couleur: "#c98500"
       description: >-
         Ses partis veulent baisser les impôts de production, faire primer l'accord d'entreprise et ajouter une part de
         capitalisation aux retraites. Ils veulent aussi réduire fortement l'immigration, durcir la justice des mineurs
         et rester pleinement dans l'OTAN.
-    - nom: Droite nationaliste          # Q5.1, Q5.3, Q11.1, Q9.1, Q17.2, Q15.1
+    - nom: Droite nationaliste          # S5.1, S5.3, S11.1, S9.1, S17.2, S15.1
       ancre: RN
       couleur: "#4a5be0"
       description: >-

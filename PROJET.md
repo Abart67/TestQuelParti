@@ -7,7 +7,7 @@ chaque fil lit tout seul : ne pas les recopier ailleurs.
 
 - **Nom** : Cartographie politique 2027
 - **Sujet du projet** : Tenir à jour l'application de positionnement politique : positions sourcées de 13 partis sur
-  67 sous-indicateurs, notices et interface.
+  67 questions, notices et interface.
 - **Contexte** : dépôts `Abart67/TestQuelParti` et `Abart67/biblioth-que` (privé, pour tes documents). Les notices sont déjà
   dans le premier.
 - **Project coordinator** : activé.
@@ -47,7 +47,7 @@ Ce projet tient à jour l'application « Cartographie politique » (dépôt Abar
 Ouvre un fil de vérification, sans rien modifier : lis CLAUDE.md et application_test/CLAUDE.md, lance « python scripts/controle.py » depuis application_test/, puis dis-moi en dix lignes au plus : le questionnaire en vigueur, le calcul d'une note, la règle pour changer une lettre, le nombre de positions solides, faibles et non classées, et le résultat du contrôle.
 ```
 
-Réponse attendue : « Idéaux-types politiques 2027 », 17 questions et 67 sous-indicateurs ; 0,75 × orientation + 0,25 × moyens ;
+Réponse attendue : « Idéaux-types politiques 2027 », 5 thèmes, 17 sujets et 67 questions ; 0,75 × orientation + 0,25 × moyens ;
 source de 2025 ou 2026 correspondant clairement à une autre réponse, et accord de l'utilisateur ; 678 solides, 193 faibles,
 aucune non classée (29 décembre 2026) ; « CONTRÔLE RÉUSSI ». Un autre résultat signale un réglage à corriger.
 
@@ -68,7 +68,7 @@ Repère les liens morts et les adresses en double de sources.csv. Propose un rem
 **Cases à revérifier** (Opus, effort élevé ; propose seulement)
 
 ```text
-Revérifie les positions sur la primauté du droit européen (Q15.2) qui citent P1109, et la position de Place publique sur les nouveaux accords commerciaux (Q17.2) : vérifie que ses sources parlent bien de Place publique, et pas seulement du Parti socialiste. Propose sans écrire.
+Revérifie les positions sur la primauté du droit européen (S15.2) qui citent P1109, et la position de Place publique sur les nouveaux accords commerciaux (S17.2) : vérifie que ses sources parlent bien de Place publique, et pas seulement du Parti socialiste. Propose sans écrire.
 ```
 
 **Confiance du PCF et de Reconquête** (Opus, effort élevé ; propose seulement)
@@ -106,7 +106,7 @@ Il répond avec sources et dates, cite le document et la page pour tes documents
 positions :
 
 ```text
-J'ai déposé DLF_2026_Livret-Justice.pdf. Compare-le aux positions de DLF sur Q11 et Q13 : montre les écarts avec la page, sans rien écrire.
+J'ai déposé DLF_2026_Livret-Justice.pdf. Compare-le aux positions de DLF sur S11 et S13 : montre les écarts avec la page, sans rien écrire.
 ```
 
 L'agent **documentaliste** (Sonnet, effort moyen) range et analyse tes documents, puis vérifie les tags des sources. Il ne change

@@ -2,8 +2,8 @@
 """Analyse le texte d'un document de biblioth-que et prépare sa fiche, qui sert ensuite de contexte à la recherche.
 
 Usage : python3 analyser_document.py documents/partis/DLF/DLF_2026-12-10_livret_justice.pdf [--ecrire]
-Le script relève ce qui se compte : versions déjà présentes dans la base et phrases qui diffèrent, mesures rattachées à un
-sous-indicateur (avec la page et la position déjà codée), mots caractéristiques, textes de loi, chiffres, mots à ajouter aux
+Le script relève ce qui se compte : versions déjà présentes dans la base et phrases qui diffèrent, mesures rattachées à une
+question (avec la page et la position déjà codée), mots caractéristiques, textes de loi, chiffres, mots à ajouter aux
 champs lexicaux. --ecrire crée fiches/<nom>.md. Claude lit ensuite le document et complète « Lecture ».
 Les rattachements sont des propositions : aucun ne change une position.
 """
@@ -66,10 +66,10 @@ def main():
             neuves = [p for t in ps for p in phrases(t) if (x := grammes(p, 3)) and len(x & grammes(archiver.archive(s["id"]), 3)) < .6 * len(x)]
             out += [f"\nPhrases du document absentes ou différentes dans {s['id']} :"] + ([f"- {p}" for p in neuves[:12]] or ["- aucune"])
 
-    # 2. Mesures et sous-indicateurs
+    # 2. Mesures et questions
     partis = [p for p in NOMS if f"/partis/{p}/" in "/" + a.fichier] or \
              [p for p, m in NOMS.items() if len(re.findall(m, tout)) >= 3]
-    codees = {(r["indicateur"], r["parti"]): r for r in lire_csv("positions.csv")}
+    codees = {(r["question"], r["parti"]): r for r in lire_csv("positions.csv")}
     lignes, tags, vues = [], Counter(), set()
     for n, t in enumerate(ps, 1):
         for p in phrases(t):
@@ -79,13 +79,13 @@ def main():
             vues.add(cle)
             q = ix.deviner(p)
             j = int(q.argmax())
-            tag = ix.ids_si[j] if q[j] >= .4 else ""
+            tag = ix.qids[j] if q[j] >= .4 else ""
             if tag:
                 tags[tag] += q[j]
             c = codees.get((tag, partis[0])) if len(partis) == 1 else None
             lignes.append(f"| {n} | {p[:230].replace('|', '/')} | {tag + ' (' + format(q[j], '.0%') + ')' if tag else '–'} | "
                           f"{(c['modalite'] or '–') + ', moyens ' + (c['moyens'] or '–') + ', ' + c['confiance'] if c else '–'} |")
-    out += ["\n## Mesures relevées\n", "| Page | Mesure | Sous-indicateur proposé | Position en place (orientation, moyens) |", "| --- | --- | --- | --- |", *lignes]
+    out += ["\n## Mesures relevées\n", "| Page | Mesure | Question proposée | Position en place (orientation, moyens) |", "| --- | --- | --- | --- |", *lignes]
 
     # 3. Mots caractéristiques : fréquents ici, rares dans la base
     df = np.diff(ix.M.indptr)
@@ -104,7 +104,7 @@ def main():
             "- **Expressions répétées** : " + (", ".join(x for x, n in suites.most_common(12) if n > 1) or "aucune"),
             "- **Textes cités** : " + (", ".join(dict.fromkeys(re.sub(r"\s+", " ", x) for x in LOIS.findall(tout))) or "aucun"),
             "- **Chiffres** : " + (", ".join(list(dict.fromkeys(re.sub(r"\s+", " ", x).strip() for x in CHIFFRES.findall(tout)))[:20]) or "aucun")]
-    connus = set().union(*ix.mots_si)
+    connus = set().union(*ix.mots_q)
     manque = [m for m in rares if not set(racines(m)) & connus]
     out.append("- **Absents des champs lexicaux** (à ajouter s'ils sont utiles) : " + (", ".join(manque) or "aucun"))
 
