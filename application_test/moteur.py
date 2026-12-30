@@ -464,6 +464,41 @@ def tendances(d: Donnees, scores: pd.Series, famille: str, familles: pd.Series, 
     return out
 
 
+def appartenance(distances_familles: pd.Series) -> pd.Series:
+    """Pourcentage d'appartenance à chaque famille (entiers, total 100), par ordre décroissant.
+
+    Degrés d'appartenance des k-médoïdes flous (m = 2) : inverse du carré de la distance au parti le plus
+    proche de la famille. La première famille est donc toujours celle de `rattacher`.
+    """
+    d = distances_familles.sort_values(kind="stable")
+    u = (d < 1e-9).astype(float) if (d < 1e-9).any() else 1 / d ** 2
+    part = 100 * u / u.sum()
+    ent = np.floor(part + 1e-9).astype(int)
+    # Plus forts restes : les entiers affichés totalisent exactement 100.
+    for f in (part - ent).sort_values(ascending=False, kind="stable").index[: 100 - int(ent.sum())]:
+        ent[f] += 1
+    return ent
+
+
+# ------------------------------------------------------------------
+# Carte : ACP normée des partis sur les 5 axes
+# ------------------------------------------------------------------
+def acp_partis(d: Donnees) -> dict:
+    """Deux premières composantes, calculées sur les partis seulement (mêmes axes réduits que les familles)."""
+    X = axes_partis(d)
+    moy, ec = X.mean(), X.std(ddof=0)
+    _, s, vt = np.linalg.svd(((X - moy) / ec).to_numpy(float), full_matrices=False)
+    vt = vt * np.sign(vt[np.arange(len(vt)), np.abs(vt).argmax(axis=1)])[:, None]  # sens stable : gauche -> droite
+    acp = {"moyenne": moy, "ecart_type": ec, "vecteurs": vt[:2], "parts": (s ** 2 / (s ** 2).sum())[:2]}
+    acp["partis"] = pd.DataFrame([projeter(acp, X.loc[p]) for p in X.index], index=X.index, columns=["x", "y"])
+    return acp
+
+
+def projeter(acp: dict, scores: pd.Series) -> np.ndarray:
+    """Point supplémentaire (répondant) : placé dans le plan sans modifier les composantes."""
+    return acp["vecteurs"] @ ((scores - acp["moyenne"]) / acp["ecart_type"]).to_numpy(float)
+
+
 # ------------------------------------------------------------------
 # Accords / désaccords avec un parti
 # ------------------------------------------------------------------

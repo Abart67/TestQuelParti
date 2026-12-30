@@ -52,6 +52,11 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   REC). Calcul : CAH de Ward sur les 5 axes centrés et réduits (`classification.base: axes` dans
   `parametres.yaml`), et non plus sur les 67 sous-indicateurs ; les k-médoïdes donnent le même résultat. LR est le cas limite.
   Aucune position changée, seuils du profil hybride inchangés.
+- **Onglet Résultats refait** (30 décembre 2026, validé par l'utilisateur sur une page test) : l'encart donne la famille et
+  son pourcentage d'appartenance (total de 100 % sur les 4 familles) ; en touchant le nom, on ouvre les partis et le résumé ;
+  les « Tendances » sont les pourcentages des autres familles. Axes par thème sans le détail des scores. Troisième
+  sous-onglet, « Carte » : ACP, enveloppes des familles, cercle de corrélation sans vecteurs, répondant projeté sans influer
+  sur le calcul des axes. Méthode : `METHODOLOGIE.md`, § 2.6, 2.8 et 2.9.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.

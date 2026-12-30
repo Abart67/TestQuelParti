@@ -146,6 +146,15 @@ peut donc jamais contredire son premier parti, ce qui n'est pas garanti par une 
 centre de la famille ou par un lien complet. Cette règle équivaut au lien simple (*single
 linkage*) entre le répondant et chaque famille.
 
+**Pourcentage d'appartenance** (validé par l'utilisateur le 30 décembre 2026) : 100 % répartis entre les 4 familles.
+Avec *d* la distance au parti le plus proche de chaque famille, la part d'une famille est
+
+    part = (1 / d²) / somme des (1 / d²) des 4 familles
+
+C'est le degré d'appartenance des k-médoïdes flous (paramètre de flou m = 2). La famille affichée a donc toujours la part la
+plus élevée ; un répondant identique à un parti obtient 100 %. Les entiers affichés sont arrondis aux plus forts restes
+pour totaliser 100. Ce pourcentage dépend des 4 familles entre elles : ce n'est pas une proximité.
+
 ### 2.7 « Profil hybride »
 
 Deux critères, sur l'échelle de distance de 0 à 1 :
@@ -173,11 +182,24 @@ pas adopté.
 Ces seuils reposent sur des répondants simulés : ils devront être recalibrés avec les réponses
 réelles des premiers utilisateurs (« validation dynamique » de Germann et al., L04).
 
-### 2.8 Tendance
+### 2.8 Tendances
 
-Un axe donne une « tendance » quand le score du répondant (ou d'un parti, comparé aux autres
-partis de sa famille) dépasse le plus haut score de sa famille ou passe sous le plus bas. Les
-adjectifs sont dans `parametres.yaml`. Pas de tendance pour un profil hybride.
+- **Répondant** : pourcentages d'appartenance aux trois autres familles (§ 2.6), par ordre décroissant, profil hybride compris.
+- **Parti** (page « Profil des partis ») : un axe donne une « tendance » quand le score du parti dépasse le plus haut score
+  des autres partis de sa famille ou passe sous le plus bas. Les adjectifs sont dans `parametres.yaml`.
+
+### 2.9 Carte des partis
+
+Plan des deux premières composantes de l'ACP du § 2.5 (98 % de la variance des 5 axes), avec une enveloppe par famille.
+
+- **Répondant** : point supplémentaire. Ses scores sur les axes sont centrés et réduits avec la moyenne et l'écart-type des
+  13 partis, puis projetés : il n'influe ni sur les composantes ni sur les familles.
+- **Cercle de corrélation** : tracé sans les vecteurs et agrandi jusqu'à entourer les partis ; c'est un repère, sans échelle.
+- **Lisibilité** : les étiquettes qui se touchent sont écartées de quelques pixels. Quand l'icône du répondant est décalée,
+  un point relié à l'icône marque sa position exacte.
+- **Écart possible avec l'encart** : la carte résume les 5 axes, la famille du répondant se calcule sur les 67
+  sous-indicateurs. Sur 800 répondants simulés proches d'une famille, l'icône était toujours plus près d'un parti de cette
+  famille ; pour les profils hybrides, elle peut être plus près d'une autre.
 
 ## 3. Validation
 

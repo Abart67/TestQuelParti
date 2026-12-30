@@ -23,6 +23,7 @@ jamais dans `app.py`.
 | `NOTICE_CODAGE.md` | Les positions en version lisible sur GitHub | Jamais à la main |
 | `moteur.py` | Tous les calculs | Seulement si la méthode change |
 | `app.py` | Interface | Seulement pour l'interface |
+| `carte.html` | Dessin de la carte des résultats (données et calculs fournis par `app.py` et `moteur.py`) | Seulement pour l'interface |
 | `METHODOLOGIE.md` | Justification des méthodes | Si une méthode ou un poids change |
 
 ## Après toute modification de `donnees/` (depuis `application_test/`)

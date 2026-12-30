@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!-- Carte de l'onglet Résultats : plan de l'ACP des partis, familles, cercle de corrélation et répondant projeté.
+     app.py (carte_html) remplace le repère DONNEES ; tous les calculs sont dans moteur.py, ce fichier ne fait que dessiner. -->
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light;--ink:#31333f;--mut:#5a6275}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.5 "Source Sans","Source Sans 3","Source Sans Pro",system-ui,sans-serif}
+.carte{position:relative;background:#fff;border:1px solid #e5e8f0;border-radius:12px;padding:8px 4px 12px}
+.carte svg{display:block;width:100%;font-family:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.carte text{fill:var(--ink);font-size:13px}
+.carte .bout{fill:var(--mut);font-weight:600;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.carte .nom{font-weight:700;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.carte .s{cursor:pointer;outline:none;transition:opacity .15s}
+.carte .s:focus-visible .halo{stroke:#111;stroke-width:2.5}
+.carte .p text{font-size:12px;font-weight:700;pointer-events:none}
+.carte .petit text{font-size:12px}.carte .petit .p text{font-size:11px}
+.carte .z path{fill-opacity:.16;stroke-width:2}
+.carte .z.on path{fill-opacity:.3;stroke-width:3}
+.carte .p.on .halo{stroke:#111;stroke-width:2.5}
+.carte .off{opacity:.22}
+#bulle{position:absolute;z-index:3;pointer-events:none;background:#fff;border:1px solid #c9ced8;border-radius:10px;box-shadow:0 6px 20px rgba(17,24,39,.18);padding:10px 12px;font-size:14px;line-height:1.4;width:max-content;max-width:min(270px,calc(100% - 16px))}
+#bulle b{display:block;font-size:15px;line-height:1.25;color:#111827}#bulle p{margin:4px 0 0}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div class="carte"><svg id="plan" role="group" aria-label="Carte des partis et de leurs familles"></svg><div id="bulle" role="status" hidden></div></div>
+<script>
+{
+const D=/*DONNEES*/;
+const $=i=>document.getElementById(i);
+function enveloppe(P,m){                                           // enveloppe convexe arrondie autour des étiquettes, marge m
+  const pts=P.flatMap(q=>[-1,1].flatMap(c=>Array.from({length:28},(_,i)=>[q.x+c*(q.w-q.h)/2+(q.h/2+m)*Math.cos(i*Math.PI/14),q.y+(q.h/2+m)*Math.sin(i*Math.PI/14)]))).sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  const moitie=L=>{const s=[];for(const p of L){while(s.length>1){const [a,b]=s.slice(-2);if((b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0])>0)break;s.pop()}s.push(p)}s.pop();return s};
+  return [...moitie(pts),...moitie([...pts].reverse())];
+}
+const touche=(a,b,j)=>Math.min((a.w+b.w)/2+j-Math.abs(a.x-b.x),(a.h+b.h)/2+j-Math.abs(a.y-b.y))>.1;
+function ecarter(P){                                               // décale de quelques pixels les étiquettes qui se touchent
+  for(let t=0,ok=false;t<80&&!ok;t++){ok=true;
+    P.forEach((a,i)=>P.slice(i+1).forEach(b=>{
+      if(!touche(a,b,2))return;ok=false;
+      const ox=(a.w+b.w)/2+2-Math.abs(a.x-b.x),oy=(a.h+b.h)/2+2-Math.abs(a.y-b.y),k=ox<oy?'x':'y',s=Math.min(ox,oy)/2*(a[k]<=b[k]?1:-1);
+      a[k]-=s;b[k]+=s;
+    }));
+  }
+}
+function placer(v,P,dedans){                                       // répondant : place libre la plus proche de sa position exacte
+  const {x,y}=v;
+  for(let d=0;d<60;d+=1.5)for(let a=0;a<(d?32:1);a++){v.x=x+d*Math.cos(a*Math.PI/16);v.y=y+d*Math.sin(a*Math.PI/16);if(dedans(v)&&!P.some(p=>touche(v,p,1)))return}
+  v.x=x;v.y=y;
+}
+let zones=[],etiq=[],portee,largeur;
+function carte(){
+  const svg=$('plan'),W=svg.clientWidth;if(!W||W===largeur)return;largeur=W;
+  const r=Math.min(W/2-2,250),m=24,H=2*r+2*m,cx=W/2,cy=m+r,petit=W<325;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('height',H);
+  try{const f=window.frameElement;for(const e of [f,f.closest('[data-testid=stElementContainer]')])if(e)e.style.height=H+22+'px'}catch(e){}  // hauteur du cadre
+  /* Le cercle de corrélation (rayon 1) est agrandi jusqu'à entourer toutes les familles : portee = son rayon en unités de l'ACP. */
+  let u;portee=2.8;
+  do{
+    portee+=.05;u=r/portee;
+    etiq=D.partis.map((p,i)=>({p,i,x:cx+p.x*u,y:cy-p.y*u,w:petit?11+7*p.s.length:14+8*p.s.length,h:petit?18:21}));
+    ecarter(etiq);
+    zones=D.familles.map((f,k)=>{const q=enveloppe(etiq.filter(e=>e.p.fam===k),petit?6:9),X=q.map(a=>a[0]),Y=q.map(a=>a[1]);
+      return {q,x0:Math.min(...X),x1:Math.max(...X),y0:Math.min(...Y),y1:Math.max(...Y)}});
+  }while(portee<4&&zones.some(z=>z.q.some(a=>Math.hypot(a[0]-cx,a[1]-cy)>r-(petit?0:3))));
+  /* Le répondant est un point supplémentaire : projeté après coup, il ne compte ni dans les axes ni dans les familles. */
+  const k=Math.min(1,(r-18)/(u*Math.hypot(D.vous.x,D.vous.y))),vx=cx+D.vous.x*k*u,vy=cy-D.vous.y*k*u,moi={moi:1,i:D.partis.length,x:vx,y:vy,w:petit?28:32,h:petit?20:23};
+  placer(moi,etiq,v=>Math.hypot(v.x-cx,v.y-cy)<=r-16);etiq.push(moi);
+  svg.classList.toggle('petit',petit);
+  svg.innerHTML=`<g stroke="#8b92a3" stroke-width="1.25"><line x1="${cx-r}" x2="${cx+r}" y1="${cy}" y2="${cy}"/><line x1="${cx}" x2="${cx}" y1="${cy-r}" y2="${cy+r}"/></g>
+<text class="bout" x="${cx}" y="${m-9}" text-anchor="middle">${D.bouts.haut}</text><text class="bout" x="${cx}" y="${H-8}" text-anchor="middle">${D.bouts.bas}</text>
+${zones.map((z,k)=>`<g class="s z" data-z="${k}" tabindex="0" role="button" aria-label="${D.familles[k].nom}"><path class="halo" d="M${z.q.map(a=>a.map(n=>n.toFixed(1)).join(' ')).join('L')}Z" fill="${D.familles[k].couleur}" stroke="${D.familles[k].couleur}"/></g>`).join('')}
+<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#000" stroke-width="2" pointer-events="none"/>
+<text class="bout" x="${cx-r+7}" y="${cy+13}">${D.bouts.gauche}</text><text class="bout" x="${cx+r-7}" y="${cy+13}" text-anchor="end">${D.bouts.droite}</text>
+${zones.map((z,k)=>`<text class="nom" data-n="${k}" text-anchor="middle">${D.familles[k].nom}</text>`).join('')}
+${etiq.map(e=>`${e.moi&&Math.hypot(vx-e.x,vy-e.y)>9?`<g pointer-events="none"><line x1="${vx}" y1="${vy}" x2="${e.x}" y2="${e.y}" stroke="#e11d74" stroke-width="2"/><circle cx="${vx}" cy="${vy}" r="4" fill="#e11d74" stroke="#fff" stroke-width="1.5"/></g>`:''}<g class="s p" data-p="${e.i}" tabindex="0" role="button" aria-label="${e.moi?'Vous':e.p.nom}" transform="translate(${e.x.toFixed(1)} ${e.y.toFixed(1)})"><rect class="halo" x="${-e.w/2}" y="${-e.h/2}" width="${e.w}" height="${e.h}" rx="${e.h/2}" fill="${e.moi?'#e11d74':e.p.couleur}" stroke="#fff" stroke-width="1.5"/>${e.moi?'<g transform="translate(-8 -8.5) scale(.67)" fill="#fff"><circle cx="12" cy="8" r="4.2"/><path d="M4 21c0-4.4 3.6-7.5 8-7.5s8 3.1 8 7.5z"/></g>':`<text y="4.2" text-anchor="middle" style="fill:${e.p.encre}">${e.p.s}</text>`}</g>`).join('')}`;
+  zones.forEach((z,k)=>{                                           // nom de la famille au-dessus ou au-dessous de sa zone, dans le cercle
+    const t=svg.querySelector(`[data-n="${k}"]`),haut=(z.y0+z.y1)/2<cy,l=t.getComputedTextLength()/2+6,c=(z.x0+z.x1)/2-cx;
+    const place=y=>cx+Math.sign(c)*Math.max(0,Math.min(Math.abs(c),Math.sqrt(Math.max(0,r**2-(Math.abs(y-cy)+(haut?10:3))**2))-l));
+    let y=haut?z.y0-7:z.y1+16,x=place(y);
+    if(Math.abs(x-moi.x)<l+moi.w/2&&y>moi.y-moi.h/2-3&&y-11<moi.y+moi.h/2+3){y=haut?moi.y-moi.h/2-5:moi.y+moi.h/2+14;x=place(y)}
+    t.setAttribute('x',x);t.setAttribute('y',y);
+  });
+  masquer();
+}
+function montrer(g){
+  const svg=$('plan'),b=$('bulle'),fam=g.dataset.z!==undefined?+g.dataset.z:null;let bx,by0,by1;
+  masquer();b.replaceChildren();
+  const ligne=(tag,t)=>{const e=document.createElement(tag);e.textContent=t;b.append(e)};
+  const garde=f=>{g.classList.add('on');svg.querySelectorAll('.p').forEach(p=>{const q=D.partis[p.dataset.p];p.classList.toggle('off',!!q&&q.fam!==f)});svg.querySelectorAll('.z').forEach(z=>{z.classList.toggle('on',+z.dataset.z===f);z.classList.toggle('off',+z.dataset.z!==f)});svg.querySelectorAll('.nom').forEach(n=>n.classList.toggle('off',+n.dataset.n!==f))};
+  if(fam!==null){
+    const z=zones[fam];ligne('b',`${D.familles[fam].nom} : ${D.familles[fam].part} %`);ligne('p',D.familles[fam].desc);
+    garde(fam);
+    [bx,by0,by1]=[(z.x0+z.x1)/2,z.y0,z.y1];
+  }else{
+    const e=etiq[+g.dataset.p];
+    if(e.moi){ligne('b','Vous');ligne('p',`Votre famille : ${D.familles[D.vous.fam].nom}`);ligne('p',`Parti le plus proche : ${D.vous.proche}`)}
+    else{ligne('b',e.p.nom);ligne('p',e.p.tete);ligne('p',D.familles[e.p.fam].nom);ligne('p',`${e.p.prox} % de proximité avec vous`)}
+    garde(e.moi?D.vous.fam:e.p.fam);
+    [bx,by0,by1]=[e.x,e.y-e.h/2,e.y+e.h/2];
+  }
+  b.hidden=false;
+  const W=svg.clientWidth,H=svg.clientHeight,w=b.offsetWidth,h=b.offsetHeight,dessous=by1+8+h<=H||H-by1>by0;
+  b.style.left=4+Math.max(4,Math.min(W-w-4,bx-w/2))+'px';b.style.top=8+(dessous?by1+8:by0-8-h)+'px';
+}
+function masquer(){$('bulle').hidden=true;$('plan').querySelectorAll('.off,.on').forEach(e=>e.classList.remove('off','on'))}
+{
+  const svg=$('plan'),cible=e=>e.target.closest?.('.s');
+  svg.addEventListener('pointerover',e=>{const g=cible(e);if(g)montrer(g);else if(e.pointerType==='mouse')masquer()});
+  svg.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')masquer()});
+  svg.addEventListener('focusin',e=>{const g=cible(e);if(g)montrer(g)});
+  svg.addEventListener('focusout',masquer);
+  document.addEventListener('click',e=>{const g=cible(e);if(g&&svg.contains(g))montrer(g);else masquer()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')masquer()});
+}
+const obs=new ResizeObserver(carte);obs.observe($('plan').parentNode);
+carte();
+/* Police de l'application, reprise de la page qui contient la carte ; sinon police du système. */
+try{
+  const css=[...parent.document.styleSheets].flatMap(f=>{try{return [...f.cssRules].filter(x=>/^@font-face.*"Source Sans"/s.test(x.cssText)).map(x=>x.cssText.replace(/url\("([^"]+)"\)/g,(_,u)=>`url("${new URL(u,f.href||parent.location.href)}")`))}catch(e){return []}});
+  if(css.length){const e=document.createElement('style');e.textContent=css.join('');document.head.append(e);document.fonts.load('600 13px "Source Sans"').then(()=>{largeur=0;carte()})}
+}catch(e){}
+}
+</script></body></html>
