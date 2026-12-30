@@ -5,6 +5,7 @@ Cartographie politique : application Streamlit (conçue d'abord pour le mobile).
 Les données (questions, positions des partis, poids, familles, seuils) sont dans donnees/
 et les calculs dans moteur.py. Ce fichier ne contient que l'interface.
 """
+import json
 import random
 from pathlib import Path
 
@@ -42,13 +43,13 @@ def charger(signature):
     d = m.charger(DOSSIER)
     err, _ = m.valider(d)
     if err:
-        return d, err, None, None
+        return d, err, None, None, None
     familles = m.classification(d)
     axes = m.axes_partis(d)
-    return d, [], familles, axes
+    return d, [], familles, axes, m.acp_partis(d)
 
 
-D, ERREURS, FAMILLES, AXES_PARTIS = charger(_signature())
+D, ERREURS, FAMILLES, AXES_PARTIS, ACP = charger(_signature())
 
 if ERREURS:
     st.title("Données invalides")
@@ -81,18 +82,34 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .subtitle{color:#5a6275;font-size:.95rem;margin-top:-.6rem;margin-bottom:1.1rem;}
 .family-card{background:#eefaf2;border:1px solid #ccebd7;border-radius:14px;padding:14px 16px;margin-bottom:1.2rem;}
 .family-card.hybride{background:#fff7ed;border-color:#fed7aa;}
-.family-kicker{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:#166534;text-transform:uppercase;margin-bottom:4px;}
+.family-kicker{font-size:.8rem;font-weight:700;color:#166534;margin-bottom:4px;}
 .hybride .family-kicker{color:#9a3412;}
 .family-name{font-size:1.35rem;font-weight:800;color:#14532d;margin-bottom:6px;}
 .hybride .family-name{color:#7c2d12;}
 .family-desc{font-size:.9rem;line-height:1.45;color:#243b2e;margin:0;}
 .hybride .family-desc{color:#431407;}
+/* Résultats : le nom de la famille s'ouvre sur ses partis et son résumé */
+.fam-res{border:0;margin:-6px 0 8px;}
+.fam-res summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;border-radius:8px;}
+.fam-res summary::-webkit-details-marker{display:none;}
+.fam-res summary:focus-visible{outline:2px solid #166534;outline-offset:2px;}
+.fam-res .family-name{display:flex;flex-wrap:wrap;gap:0 .5em;line-height:1.25;margin:0;}
+.fam-res .family-pills{margin:4px 0 10px;}
+.fam-res .family-desc{font-size:.95rem;margin:0 0 14px;}
+.fam-rond{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:none;color:#14532d;background:rgba(20,83,45,.13);}
+.hybride .fam-rond{color:#7c2d12;background:rgba(124,45,18,.13);}
+.fam-chev{width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);}
+.fam-res[open] .fam-chev{transform:translateY(2px) rotate(225deg);}
+.fam-tend{font-size:.9rem;line-height:1.55;color:#14532d;}
+.hybride .fam-tend{color:#7c2d12;}
+.fam-tend-liste{display:grid;grid-template-columns:max-content max-content;gap:0 14px;}
+.fam-tend-liste b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;}
 .kpi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:1rem;}
 .kpi-card{background:#fff;border:1px solid #e5e8f0;border-radius:12px;padding:10px;}
 .kpi-top{display:flex;align-items:center;gap:6px;margin-bottom:4px;flex-wrap:wrap;}
-.kpi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:22px;padding:0 7px;border-radius:999px;color:#fff;font-size:.72rem;font-weight:700;}
+.kpi-pill{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:22px;padding:0 7px;border-radius:999px;color:#fff;font-size:.75rem;font-weight:700;}
 .kpi-score{font-size:1.1rem;font-weight:800;color:#111827;}
-.kpi-label{font-size:.72rem;color:#6b7280;line-height:1.25;}
+.kpi-label{font-size:.8rem;color:#6b7280;line-height:1.25;}
 .st-key-quiz [data-testid="stElementContainer"]:has([data-testid="stRadio"]),.st-key-quiz [data-testid="stRadio"],.st-key-quiz [data-testid="stRadio"] > div,.st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{width:100% !important;}
 .st-key-quiz [data-testid="stRadio"] [role="radiogroup"] > div{display:flex;width:100%;align-self:stretch;}
 /* Contours : gris soutenu pour les réponses (contraste de 3:1 avec le fond blanc, norme WCAG 1.4.11),
@@ -131,9 +148,9 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .family-tend{font-size:.9rem;color:#14532d;margin:8px 0 0;}
 .pc-vous{background:#e11d74 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Ccircle cx='12' cy='8' r='4.2'/%3E%3Cpath d='M4 21c0-4.4 3.6-7.5 8-7.5s8 3.1 8 7.5z'/%3E%3C/svg%3E") center/14px 14px no-repeat;}
 .pc-axis{background:#fff;border:1px solid #e5e8f0;border-radius:12px;padding:12px;margin-bottom:12px;color:#111827;}
-.pc-axis-title{font-size:14px;font-weight:700;margin-bottom:6px;}
+.pc-axis-title{font-size:15px;font-weight:700;margin-bottom:6px;}
 .pc-axis-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"l s r";align-items:center;gap:8px;}
-.pc-pole{font-size:11px;color:#5a6275;line-height:1.25;max-width:92px;}
+.pc-pole{font-size:13px;color:#5a6275;line-height:1.25;max-width:104px;}
 .pc-pole.l{grid-area:l;} .pc-pole.r{grid-area:r;text-align:right;}
 .pc-stage{grid-area:s;position:relative;margin:0 24px;}
 .pc-track{position:relative;height:6px;border-radius:999px;background:#dce2ec;}
@@ -154,7 +171,7 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .pc-bar-row{display:grid;grid-template-columns:46px minmax(0,1fr) 48px;align-items:center;gap:10px;padding:7px 0;}
 .pc-bar-row + .pc-bar-row{border-top:1px solid #f0f2f7;}
 .pc-bar-row .kpi-pill{width:100%;}
-.pc-bar-name{font-size:12px;color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:3px;}
+.pc-bar-name{font-size:13px;color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:3px;}
 .pc-bar-track{height:10px;border-radius:999px;background:#eef1f6;overflow:hidden;}
 .pc-bar-fill{height:100%;border-radius:999px;}
 .pc-bar-val{font-size:14px;font-weight:800;text-align:right;}
@@ -223,7 +240,8 @@ def compute_results(answers):
     r = m.rattacher(D, v, FAMILLES)
     prox = pd.DataFrame({"distance": r["distances"]})
     prox["proximite"] = (100 * (1 - prox["distance"])).round().astype(int)
-    return {"v": v, "prox": prox, "rattachement": r, "axes_vous": m.axes_repondant(D, v)}
+    return {"v": v, "prox": prox, "rattachement": r, "parts": m.appartenance(r["distances_familles"]),
+            "axes_vous": m.axes_repondant(D, v)}
 
 
 def validate():
@@ -339,12 +357,22 @@ def _fmt(v):
     return f"{v:+.2f}".replace(".", ",")
 
 
+def encre(sig):
+    """Texte d'une étiquette de parti : foncé sur une couleur très claire (jaune), blanc sinon."""
+    r, v, b = (int(COLORS[sig][i:i + 2], 16) for i in (1, 3, 5))
+    return "#1f2937" if 0.2126 * r + 0.7152 * v + 0.0722 * b > 190 else "#fff"
+
+
+def fond(sig):
+    return f"background:{COLORS[sig]};color:{encre(sig)}"
+
+
 def pill(sig):
-    return f'<span class="kpi-pill" style="background:{COLORS[sig]}" title="{NAMES[sig]}">{sig}</span>'
+    return f'<span class="kpi-pill" style="{fond(sig)}" title="{NAMES[sig]}">{sig}</span>'
 
 
-def axes_html(sigles, vous=None):
-    """Axes normalisés : les partis les plus extrêmes sont à -1 et +1."""
+def axes_html(sigles, vous=None, detail=False):
+    """Axes normalisés : les partis les plus extrêmes sont à -1 et +1. `detail` ajoute le déroulant des scores."""
     cards = []
     for a in AXES:
         pts = []
@@ -375,15 +403,19 @@ def axes_html(sigles, vous=None):
                 dots.append(f'<span class="pc-dot pc-vous" style="left:{pct:.2f}%;margin-top:{off}px" title="{title}"></span>')
             else:
                 dots.append(f'<span class="pc-dot" style="left:{pct:.2f}%;margin-top:{off}px;'
-                            f'background:{COLORS[p["sigle"]]}" title="{title}">{p["sigle"]}</span>')
+                            f'{fond(p["sigle"])}" title="{title}">{p["sigle"]}</span>')
 
         def chip(p):
             if p["sigle"] is None:
                 return '<span class="pc-chip pc-vous"></span>'
-            return f'<span class="pc-chip" style="background:{COLORS[p["sigle"]]}">{p["sigle"]}</span>'
+            return f'<span class="pc-chip" style="{fond(p["sigle"])}">{p["sigle"]}</span>'
 
-        detail = "".join(f'<span class="pc-item">{chip(p)}<b>{_fmt(p["score"])}</b></span>'
-                         for p in sorted(pts, key=lambda p: p["score"]))
+        scores = ""
+        if detail:
+            scores = "".join(f'<span class="pc-item">{chip(p)}<b>{_fmt(p["score"])}</b></span>'
+                             for p in sorted(pts, key=lambda p: p["score"]))
+            scores = ('<details class="pc-detail"><summary>Détail des scores (de -1 à +1)</summary>'
+                      f'<div class="pc-items">{scores}</div></details>')
         cards.append(
             '<div class="pc-axis">'
             f'<div class="pc-axis-title">{a["theme"]}</div>'
@@ -392,15 +424,13 @@ def axes_html(sigles, vous=None):
             f'<div class="pc-stage" style="padding:{14 + up * AXIS_STEP}px 0 {14 + down * AXIS_STEP}px">'
             f'<div class="pc-track">{"".join(dots)}</div></div>'
             f'<div class="pc-pole r">{a["droite"]}</div></div>'
-            f'<details class="pc-detail"><summary>Détail des scores (de -1 à +1)</summary>'
-            f'<div class="pc-items">{detail}</div></details>'
-            '</div>'
+            f'{scores}</div>'
         )
     return "".join(cards)
 
 
-def show_axes(sigles, vous=None):
-    st.markdown(axes_html(sigles, vous), unsafe_allow_html=True)
+def show_axes(sigles, vous=None, detail=False):
+    st.markdown(axes_html(sigles, vous, detail), unsafe_allow_html=True)
 
 
 def bars_html(prox):
@@ -416,26 +446,56 @@ def bars_html(prox):
     return f'<div class="pc-bars">{rows}</div>'
 
 
-def family_card_html(kicker, family, intro, tend, hybride=False, familles_proches=None):
-    cls = "family-card hybride" if hybride else "family-card"
-    name = "Profil hybride" if hybride else family
-    html = (f'<div class="{cls}"><div class="family-kicker">{kicker}</div>'
-            f'<div class="family-name">{name} 🧭</div><p class="family-desc">{intro}</p>')
-    for f in (familles_proches or [family]):
-        members = FAMILLES[FAMILLES == f].index
-        label = f"{f} :" if hybride else "Partis de la famille :"
-        html += (f'<div class="family-pills"><span class="family-pills-label">{label}</span>'
-                 f'{"".join(pill(s) for s in members)}</div>')
+def family_card_html(kicker, family, intro, tend):
+    """Encart de la page « Profil des partis »."""
+    members = "".join(pill(s) for s in FAMILLES[FAMILLES == family].index)
+    html = (f'<div class="family-card"><div class="family-kicker">{kicker}</div>'
+            f'<div class="family-name">{family} 🧭</div><p class="family-desc">{intro}</p>'
+            f'<div class="family-pills"><span class="family-pills-label">Partis de la famille :</span>{members}</div>')
     if tend:
         html += f'<p class="family-tend"><b>Tendance</b> : {", ".join(tend)}</p>'
     return html + "</div>"
+
+
+def result_card_html(parts, hybride):
+    """Encart des résultats : famille principale et pourcentage (le nom s'ouvre sur les partis et le résumé),
+    puis les autres familles par pourcentage décroissant."""
+    famille = parts.index[0]
+    membres = "".join(pill(s) for s in FAMILLES[FAMILLES == famille].index)
+    autres = "".join(f"<span>{f}</span><b>{p} %</b>" for f, p in parts.iloc[1:].items())
+    return (f'<div class="family-card{" hybride" if hybride else ""}">'
+            f'<div class="family-kicker">Votre famille politique{" (profil hybride)" if hybride else ""}</div>'
+            f'<details class="fam-res"><summary><span class="family-name"><span>{famille}</span>'
+            f'<span>{parts.iloc[0]} %</span></span><span class="fam-rond"><span class="fam-chev"></span></span></summary>'
+            f'<div class="family-pills">{membres}</div><p class="family-desc">{FAMILY_DESC.get(famille, "")}</p></details>'
+            f'<div class="fam-tend"><b>Tendances</b><div class="fam-tend-liste">{autres}</div></div></div>')
+
+
+def carte_html(res):
+    """Carte des partis (carte.html) : le répondant est projeté, il ne modifie pas les composantes."""
+    cfg = D.params["classification"]["familles"]
+    noms = [f["nom"] for f in cfg]
+    x, y = m.projeter(ACP, res["axes_vous"])
+    donnees = {
+        "bouts": D.params["carte"],
+        "familles": [{"nom": f["nom"], "desc": f.get("description", "").strip(), "couleur": f["couleur"],
+                      "part": int(res["parts"][f["nom"]])} for f in cfg],
+        "partis": [{"s": s, "nom": NAMES[s], "tete": D.partis.loc[s, "leader_reference"], "couleur": COLORS[s],
+                    "encre": encre(s), "fam": noms.index(FAMILLES[s]), "x": round(float(ACP["partis"].loc[s, "x"]), 4),
+                    "y": round(float(ACP["partis"].loc[s, "y"]), 4), "prox": int(res["prox"].loc[s, "proximite"])}
+                   for s in PARTY_ORDER],
+        "vous": {"x": round(float(x), 4), "y": round(float(y), 4), "fam": noms.index(res["rattachement"]["famille"]),
+                 "proche": NAMES[res["rattachement"]["parti_proche"]]},
+    }
+    return (ROOT / "carte.html").read_text(encoding="utf-8").replace(
+        "/*DONNEES*/", json.dumps(donnees, ensure_ascii=False).replace("</", "<\\/"))
 
 
 def kpi_cards(prox, n=3):
     top = prox.sort_values("distance").head(n)
     cards = "".join(
         f'<div class="kpi-card" title="{NAMES[s]}"><div class="kpi-top">'
-        f'<span class="kpi-pill" style="background:{COLORS[s]}">{s}</span>'
+        f'<span class="kpi-pill" style="{fond(s)}">{s}</span>'
         f'<span class="kpi-score">{int(r.proximite)} %</span></div>'
         f'<div class="kpi-label">Proximité</div></div>'
         for s, r in top.iterrows()
@@ -584,33 +644,25 @@ def page_results():
     st.title("Votre profil politique")
     st.markdown('<div class="subtitle">Résultats de votre test de positionnement</div>', unsafe_allow_html=True)
 
-    if r["hybride"]:
-        if r["raison"] == "eloignement":
-            intro = ("Vos réponses combinent des positions que les partis associent rarement : aucune famille ne vous "
-                     f"correspond nettement (proximité maximale : {100 * (1 - r['distance_min']):.0f} %). "
-                     "Les familles les plus proches sont :")
-        else:
-            intro = "Vous êtes presque à égale distance de deux familles politiques :"
-        st.markdown(family_card_html("Votre famille politique", r["famille"], intro, [], hybride=True,
-                                     familles_proches=[r["famille"], r["famille_2"]]), unsafe_allow_html=True)
-    else:
-        fam = r["famille"]
-        st.markdown(
-            family_card_html("Votre famille politique", fam,
-                             f"Vos réponses vous rapprochent de la famille « {fam} ». {FAMILY_DESC.get(fam, '')}",
-                             m.tendances(D, res["axes_vous"], fam, FAMILLES)),
-            unsafe_allow_html=True,
-        )
+    st.markdown(result_card_html(res["parts"], r["hybride"]), unsafe_allow_html=True)
     st.subheader("Partis les plus proches")
     kpi_cards(prox)
 
-    tab_axes, tab_prox = st.tabs(["Axes par thème", "Toutes les proximités"])
+    tab_axes, tab_prox, tab_carte = st.tabs(["Axes par thème", "Toutes les proximités", "Carte"])
     with tab_axes:
         st.caption("Sur chaque axe, les partis les plus éloignés l'un de l'autre définissent les deux extrémités.")
         show_axes(PARTY_ORDER, vous=res["axes_vous"])
     with tab_prox:
         st.caption("Du parti le plus proche au moins proche (indice de proximité, de 0 à 100 %).")
         st.markdown(bars_html(prox), unsafe_allow_html=True)
+    with tab_carte:
+        st.caption("Plus deux partis sont proches sur la carte, plus leurs positions se ressemblent. Survolez ou touchez "
+                   "un parti, une famille ou votre icône.")
+        embed_html(carte_html(res), 398)
+        h, v = (100 * p for p in ACP["parts"])
+        st.caption(f"Ces deux axes résument {h + v:.0f} % des différences entre partis sur les 5 thèmes. L'axe horizontal "
+                   f"({h:.0f} %) réunit quatre thèmes sur cinq ; l'axe vertical ({v:.0f} %) correspond à l'international. "
+                   f"Votre icône est projetée après coup : elle ne modifie pas les axes, calculés sur les {len(PARTY_ORDER)} partis.")
 
     proche = r["parti_proche"]
     with st.expander(f"Ce qui vous rapproche et vous éloigne de {NAMES[proche]}"):
@@ -640,7 +692,7 @@ def page_profile():
     if has_res:
         st.markdown(f"Proximité avec vous : **{int(ss.results['prox'].loc[sig, 'proximite'])} %**")
     with st.expander("Position du parti sur les 5 axes"):
-        show_axes([sig], vous=ss.results["axes_vous"] if has_res else None)
+        show_axes([sig], vous=ss.results["axes_vous"] if has_res else None, detail=True)
     with st.expander("Tableau comparatif des positions par sujet"):
         comp = pd.DataFrame({
             "Sujet": [D.question(c)["titre_court"] for c in QCODES],
@@ -736,6 +788,8 @@ Les sujets sur lesquels un parti n'est pas classé sont ignorés pour ce parti.
     st.write(f"Les partis sont regroupés en {fam_cfg['nb_familles']} familles par classification ascendante "
              f"hiérarchique (méthode de {meth}), d'après {base}. Vous êtes rattaché à la famille du parti dont vous êtes le plus proche : "
              "votre famille est donc toujours celle de votre premier parti.")
+    st.write("Le pourcentage d'appartenance répartit 100 % entre les familles : chacune pèse selon l'inverse du carré de la "
+             "distance qui vous sépare de son parti le plus proche (degré d'appartenance des k-médoïdes flous).")
     Z, _ = m._linkage(D)
     ddata = dendrogram(Z, no_plot=True)
     fig = go.Figure()
@@ -754,16 +808,24 @@ Les sujets sur lesquels un parti n'est pas classé sont ignorés pour ce parti.
 
     st.subheader("Profil hybride")
     s = p["profil_hybride"]
-    st.write(f"Le résultat affiche « Profil hybride » au lieu d'une famille dans deux cas : quand la deuxième famille "
+    st.write(f"Le résultat ajoute « profil hybride » au-dessus de votre famille dans deux cas : quand la deuxième famille "
              f"est presque aussi proche que la première (écart inférieur à {s['ecart_min']:.2f} sur l'échelle de "
              f"distance de 0 à 1), ou quand même le parti le plus proche est éloigné (proximité inférieure à "
              f"{100 * (1 - s['distance_max']):.0f} %). Ces seuils ont été calibrés par simulation : ils reconnaissent "
              "la grande majorité des profils proches d'un parti et signalent la plupart des profils qui combinent des "
              "positions de familles éloignées.")
 
-    st.subheader("Tendance")
-    st.write("La tendance signale un thème sur lequel vous (ou un parti, comparé aux autres partis de sa famille) "
-             "avez un score plus élevé que tous les partis de la famille, ou plus bas que tous.")
+    st.subheader("Tendances")
+    st.write("Dans vos résultats, les tendances sont vos pourcentages d'appartenance aux autres familles. Dans le profil d'un "
+             "parti, la tendance signale un thème sur lequel il a un score plus élevé que tous les autres partis de sa "
+             "famille, ou plus bas que tous.")
+
+    st.subheader("Carte")
+    st.write("La carte est une analyse en composantes principales des partis sur les 5 axes, chaque axe comptant autant. Elle "
+             "garde les deux composantes principales. Vous y êtes projeté sans modifier le calcul. Le cercle de corrélation "
+             "est agrandi pour entourer les partis : c'est un repère, pas une mesure. Les étiquettes trop proches sont "
+             "écartées de quelques pixels. La carte résume les 5 axes, alors que votre famille se calcule sur tous les sujets : "
+             "si votre profil est hybride, votre icône peut donc être plus près d'une autre famille.")
 
     st.subheader("Thèmes qui distinguent les familles")
     eta = pd.DataFrame({

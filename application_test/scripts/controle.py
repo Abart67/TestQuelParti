@@ -74,6 +74,8 @@ def application():
             bloquants.append(f"application : erreur avec les réponses de {p} : {at.exception[0].value}")
         elif (r := at.session_state["results"]["rattachement"])["parti_proche"] != p:
             bloquants.append(f"application : les réponses de {p} donnent {r['parti_proche']}")
+        elif (a := at.session_state["results"]["parts"]).sum() != 100 or a.index[0] != r["famille"]:
+            bloquants.append(f"application : pourcentages d'appartenance incohérents avec les réponses de {p} : {a.to_dict()}")
     for nav in ("Accueil", "Profil des partis", "Méthodologie"):
         at.session_state["nav"] = nav
         if at.run().exception:
