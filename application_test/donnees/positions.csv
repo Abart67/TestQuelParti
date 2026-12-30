@@ -230,7 +230,7 @@ Q5.4,REN,C,1,1,solide,Interdiction avant 15 ans,P01;P1865
 Q5.4,HOR,B,-1,-1,solide,Refus d'interdire dans le sport,P1887
 Q5.4,LR,C,1,1,solide,Interdiction à l'université et pour les mineures,P1867;P1889
 Q5.4,NE,C,1,1,solide,Interdiction à l'université et sur les plages,P1868
-Q5.4,DLF,C,1,2,faible,"Université, hôpitaux, services publics et entreprises. Position de 2016",P1891
+Q5.4,DLF,C,1,2,solide,"Université, hôpitaux, services publics et entreprises",P2035;P161
 Q5.4,RN,D,2,1,solide,"Interdiction par étapes, par décret",P1866
 Q5.4,REC,D,2,2,solide,Voile et kippa interdits,P1872
 Q6.1,LO,A,-2,,solide,"Position générale du parti, sans outil précisé",P1836
@@ -659,7 +659,7 @@ Q13.4,REN,C,1,,faible,Déduite de la ligne générale,
 Q13.4,HOR,C,1,1,solide,État d'urgence court et localisé,P690
 Q13.4,LR,D,2,2,solide,"État d'urgence antitrafic, Constitution révisée",P669;P1075
 Q13.4,NE,C,1,1,solide,État d'urgence pour des perquisitions administratives,P2532
-Q13.4,DLF,D,2,2,faible,Loi d'exception avec l'armée (2012). Position de 2012,P842;P565;P271;P1963;P2717;P570
+Q13.4,DLF,D,2,1,faible,État d'urgence dans la Constitution voté (2016) ; au cas par cas et par zones (2025). Position de 2016,P842;P565;P271;P1963;P2717;P2720;P570
 Q13.4,RN,D,2,,faible,Déduite de la ligne générale,
 Q13.4,REC,C,1,1,faible,État d'urgence demandé pendant les émeutes (2023). Position de 2023,
 Q16.1,LO,A,-2,-1,solide,Opposition à l'uniforme,P1743;P425;P1129
@@ -867,6 +867,6 @@ Q17.4,REN,C,1,1,solide,Ouverture avec clauses miroirs,P1434;P1442
 Q17.4,HOR,C,1,1,faible,Réciprocité systématique. Position de 2024,P1434;P1677
 Q17.4,LR,C,1,1,solide,Réciprocité,P1434;P1488
 Q17.4,NE,D,2,2,solide,Défense publique du libre-échange (2024),P1434;P1454
-Q17.4,DLF,A,-2,-1,faible,Renégociation des accords. Déduite de la ligne générale,P1434
+Q17.4,DLF,B,-1,-1,solide,"Protectionnisme : normes exigées à l'importation, droits de douane contre les importations déloyales",P2033;P1390
 Q17.4,RN,B,-1,-1,solide,Agriculture sortie des accords de libre-échange,P1434;P1658
 Q17.4,REC,B,-1,-1,solide,Réciprocité et préférence nationale,P1434

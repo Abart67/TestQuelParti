@@ -45,6 +45,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   P2036, p. 3).
 - **DLF, livret Justice du 10/12/2026** (30 décembre 2026, validé par l'utilisateur) : moyens de Q11.1 fixés à 2 ; Q11.2,
   Q11.3 et Q11.5 citent P2036 au lieu de P870. Aucune lettre changée.
+- **DLF, livrets de décembre 2026** (30 décembre 2026, arbitrage de l'utilisateur) : Q17.4 passe de A à B (« Solide ») ; Q13.4
+  garde D (« Faible »), moyens ramenés de 2 à 1 ; Q5.4 garde C et passe en « Solide ».
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve
   associées, relèvements de confiance du PCF.
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.

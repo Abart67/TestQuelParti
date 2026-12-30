@@ -460,7 +460,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | B | -1 | ●● | Refus d'interdire dans le sport | P1887 |
 | LR | C | 1 | ●● | Interdiction à l'université et pour les mineures | P1867, P1889 |
 | NE | C | 1 | ●● | Interdiction à l'université et sur les plages | P1868 |
-| DLF | C | 2 | ●○ | Université, hôpitaux, services publics et entreprises. Position de 2016 | P1891 |
+| DLF | C | 2 | ●● | Université, hôpitaux, services publics et entreprises | P2035, P161 |
 | RN | D | 1 | ●● | Interdiction par étapes, par décret | P1866 |
 | REC | D | 2 | ●● | Voile et kippa interdits | P1872 |
 
@@ -1289,7 +1289,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | État d'urgence court et localisé | P690 |
 | LR | D | 2 | ●● | État d'urgence antitrafic, Constitution révisée | P669, P1075 |
 | NE | C | 1 | ●● | État d'urgence pour des perquisitions administratives | P2532 |
-| DLF | D | 2 | ●○ | Loi d'exception avec l'armée (2012). Position de 2012 | P842, P565, P271, P1963, P2717, P570 |
+| DLF | D | 1 | ●○ | État d'urgence dans la Constitution voté (2016) ; au cas par cas et par zones (2025). Position de 2016 | P842, P565, P271, P1963, P2717, P2720, P570 |
 | RN | D | — | ●○ | Déduite de la ligne générale | — |
 | REC | C | 1 | ●○ | État d'urgence demandé pendant les émeutes (2023). Position de 2023 | — |
 
@@ -1691,7 +1691,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●○ | Réciprocité systématique. Position de 2024 | P1434, P1677 |
 | LR | C | 1 | ●● | Réciprocité | P1434, P1488 |
 | NE | D | 2 | ●● | Défense publique du libre-échange (2024) | P1434, P1454 |
-| DLF | A | -1 | ●○ | Renégociation des accords. Déduite de la ligne générale | P1434 |
+| DLF | B | -1 | ●● | Protectionnisme : normes exigées à l'importation, droits de douane contre les importations déloyales | P2033, P1390 |
 | RN | B | -1 | ●● | Agriculture sortie des accords de libre-échange | P1434, P1658 |
 | REC | B | -1 | ●● | Réciprocité et préférence nationale | P1434 |
 
@@ -1932,7 +1932,6 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P1886** — Assemblée nationale, « Compte rendu n° 30, audition de Marine Tondelier (« les Français ont le droit de porter dans l'espace public des signes religieux visibles » ; citation relevée par VotezPour) » (2025-12-02). <https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cepolisl/l17cepolisl2526030_compte-rendu.pdf>
 - **P1887** — Agence Anadolu, « Édouard Philippe ne veut pas « interdire le port du voile dans l'espace public. Même pour les jeunes filles mineures » » (2025-12-10). <https://www.aa.com.tr/fr/journal-de-lislamophobie/%C3%A9douard-philippe-se-dit-mal-%C3%A0-l-aise-face-au-port-du-voile-et-le-qualifie-de-signe-de-soumission-/3767071>
 - **P1889** — Entrevue, « Voile dans l'espace public : Bruno Retailleau accuse le RN de « populisme » et rejette une interdiction générale » (2026-09-01). <https://entrevue.fr/entrevue/voile-dans-lespace-public-bruno-retailleau-accuse-le-rn-de-populisme-et-de-demagogie/>
-- **P1891** — Debout la France, « Nicolas Dupont-Aignan : « Dans l'espace public, chacun peut se vêtir comme il veut » ; voile à interdire dans les services publics et les universités (Atlantico) » (2016-04-21). <https://www.debout-la-france.fr/actualite/atlantico-que-vous-inspire-le-hijab-day-organise-sciences-po-paris-pour-dedramatiser-le/>
 - **P1894** — TF1 Info, « « Objectif 2027 » : Dominique de Villepin invité de LCI ; interdire le voile par décret serait « à la fois inconstitutionnel et totalement illégal » » (2026-09-17). <https://www.tf1info.fr/politique/direct-video-election-presidentielle-objectif-2027-l-ex-premier-ministre-dominique-de-villepin-invite-de-lci-jeudi-17-septembre-2026-2464821.html>
 - **P1897** — La France humaniste (D. de Villepin), « La rupture du pacte social (la préférence nationale « serait non seulement anticonstitutionnelle, mais coûteuse pour l'économie réelle ») » (2025-12). <https://lafrancehumaniste.fr/articles/la-rupture-du-pacte-social.html>
 - **P19** — Assemblée nationale, « Proposition de loi portant réforme de l'assurance chômage (G. Attal et al.) » (2025-09-16). <https://www.assemblee-nationale.fr/dyn/17/textes/l17b1791_proposition-loi.pdf>
@@ -2111,6 +2110,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P2709** — Lutte ouvrière (journal n° 2981), « Voitures thermiques : l'UE au service des constructeurs automobiles (critique du recul sur 2035 ; juge « assez illusoire » l'avancée écologique de la voiture électrique) » (2025-09-17). <https://lutte-ouvriere.org/journal/article/voitures-thermiques-lue-service-constructeurs-automobiles-187086.html>
 - **P271** — Quizz du Berger, « Programme Debout la France 2027 : toutes ses positions (pass Culture gardé mais ciblé) » (2026). <https://www.quizz-du-berger.com/parti/debout-la-france>
 - **P2717** — Sud Radio, « N. Dupont-Aignan : le débat sur l'état d'urgence était « accablant » (demande un « état d'urgence renforcé » et l'incarcération des fichés S les plus dangereux, après les attentats du 13 novembre 2015) » (2015-11-23). <https://www.sudradio.fr/politique/n-dupont-aignan-le-debat-sur-letat-durgence-etait-accablant>
+- **P2720** — Sénat, « Projet de loi constitutionnelle de protection de la Nation, texte n° 113 modifié par le Sénat le 22 mars 2016 : l'article 1er inscrit l'état d'urgence dans la Constitution (art. 36-1), prorogation par la loi au-delà de douze jours (texte jamais adopté définitivement) » (2016-03-22). <https://www.senat.fr/leg/tas15-113.html>
 - **P277** — La France humaniste (D. de Villepin), « La République culturelle : Vivants, toujours ! (seuil de 507 h, budget en euros constants, 1 % artistique étendu) » (2026-07-23). <https://lafrancehumaniste.fr/articles/la-republique-culturelle.html>
 - **P278** — MonVote2027, « Dominique de Villepin : programme et positions » (2026). <https://monvote2027.fr/candidat/devillepin>
 - **P288** — Lutte ouvrière, « Le site de Nathalie Arthaud » (2026). <https://www.nathalie-arthaud.info/>
