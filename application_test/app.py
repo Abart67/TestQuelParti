@@ -775,8 +775,8 @@ Les questions sur lesquelles un parti n'est pas classé sont ignorées pour ce p
 
     st.subheader("Thèmes")
     st.write("Votre position sur un thème est la moyenne de vos réponses à ses sujets. Certains sujets comptent aussi, "
-             "avec un poids réduit, sur un autre thème : l'immigration et la primauté du droit national comptent pour "
-             "moitié sur le thème international, car elles relèvent toutes deux du clivage entre souveraineté nationale "
+             "avec un poids réduit, sur un autre thème : par exemple, l'immigration compte pour "
+             "moitié sur le thème international, car elle relève du clivage entre souveraineté nationale "
              "et ouverture (« clivage transnational », Hooghe et Marks). Les scores sont ensuite normalisés : les deux "
              "partis les plus éloignés définissent les extrémités -1 et +1, votre position est donc relative aux partis.")
 
