@@ -84,8 +84,8 @@ def main():
                 tags[tag] += q[j]
             c = codees.get((tag, partis[0])) if len(partis) == 1 else None
             lignes.append(f"| {n} | {p[:230].replace('|', '/')} | {tag + ' (' + format(q[j], '.0%') + ')' if tag else '–'} | "
-                          f"{(c['modalite'] or '–') + ' ' + c['confiance'] if c else '–'} |")
-    out += ["\n## Mesures relevées\n", "| Page | Mesure | Sous-indicateur proposé | Position en place |", "| --- | --- | --- | --- |", *lignes]
+                          f"{(c['modalite'] or '–') + ', moyens ' + (c['moyens'] or '–') + ', ' + c['confiance'] if c else '–'} |")
+    out += ["\n## Mesures relevées\n", "| Page | Mesure | Sous-indicateur proposé | Position en place (orientation, moyens) |", "| --- | --- | --- | --- |", *lignes]
 
     # 3. Mots caractéristiques : fréquents ici, rares dans la base
     df = np.diff(ix.M.indptr)

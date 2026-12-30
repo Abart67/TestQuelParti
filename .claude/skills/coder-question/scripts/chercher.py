@@ -107,7 +107,8 @@ def lancer(args=None):
         if len(partis) > 1:
             print(f"== {parti}")
         if parti and ordre and (r := codees.get((ix.ids_si[ordre[0]], parti))):
-            print(f"Position déjà codée sur {r['indicateur']} : {r['modalite'] or 'non classé'} ({r['confiance']}) : "
+            print(f"Position déjà codée sur {r['indicateur']} : orientation {r['modalite'] or 'non classée'}, "
+                  f"moyens {r['moyens'] or 'sans outil connu'} ({r['confiance']}) : "
                   f"{r['justification']} [{r['sources'] or 'sans source'}]\n")
         afficher(ix, ix.chercher(a.requete, parti, a.question, a.tag, a.documents), q, 2 if len(partis) > 1 else a.n, qid)
     illisibles = [s["id"] for s in ix.sources if ix.etat.get(s["id"], "lisible") != "lisible" and not s.get("fichier")

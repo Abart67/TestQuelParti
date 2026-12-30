@@ -40,7 +40,11 @@ supprimé : ne pas s'y référer.
 - Chaque fait porte sa source (lien) et sa date. Sans source, ne l'affirme pas.
 - Sépare trois choses : le fait sourcé, ta déduction, ce que la base ne sait pas. Une position probable
   ne se donne qu'en dernier recours, argumentée et marquée « imputée », jamais comme un fait.
+- Position d'un parti : donne toujours l'orientation (lettre) **et** les moyens (note et outil, ou « sans outil connu »).
 - En cas de positions contradictoires, donne les deux avec leurs dates ; un programme publié prime.
+- Si une source plus fiable contredit l'orientation ou les moyens de la note codée, présente l'historique des sources dans
+  un tableau trié par date, avec le support et le contexte politique de chacune, puis la constance dans le temps. Colonnes et
+  règle : « Historique avant de changer une position » dans `CLAUDE.md`.
 - Neutralité : pas de qualificatif, pas de conseil de vote, mêmes exigences pour tous les partis.
 - Groupe Bolloré : faits vérifiables seulement. Organes de parti, sites liés à un candidat, médias
   militants : jamais seuls.
