@@ -1,6 +1,6 @@
 # Notice de codage des positions des partis
 
-*Générée automatiquement le 29/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
+*Générée automatiquement le 30/12/2026 à partir de `donnees/`. Ne pas modifier ce fichier à la main : modifier `donnees/positions.csv` puis relancer `python scripts/generer_notice.py`.*
 
 ## Méthode de codage
 
@@ -1014,7 +1014,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | Courtes peines dès la première infraction | P920, P922 |
 | LR | C | 1 | ●● | Peines de deux semaines à un mois | P971 |
 | NE | D | 2 | ●● | Alternatives refusées | P291 |
-| DLF | D | — | ●● | Mandat de dépôt de principe, sursis sans prison limité à deux condamnations (p. 3) | P2036 |
+| DLF | D | 2 | ●● | Mandat de dépôt de principe, sursis sans prison limité à deux condamnations (p. 3) | P2036 |
 | RN | D | 2 | ●● | Alternatives refusées | P1800 |
 | REC | D | 2 | ●● | Ligne tout-répressif | P933 |
 
@@ -1039,7 +1039,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | Peines planchers rétablies | P920 |
 | LR | D | 2 | ●● | Peine minimale dès la première condamnation | P967 |
 | NE | C | 1 | ●● | Planchers pour les agresseurs de policiers | P846 |
-| DLF | D | 2 | ●● | Référendum sur la peine de mort | P870 |
+| DLF | D | 2 | ●● | Référendum sur la peine de mort | P2036 |
 | RN | D | 2 | ●● | Planchers et perpétuité réelle | P778 |
 | REC | D | 2 | ●● | Planchers dès la première condamnation (violence, effraction, trafic), cumul des peines | P2576, P2685, P2609, P945 |
 
@@ -1064,7 +1064,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | D | 2 | ●● | Juge de l'application des peines supprimé | P920 |
 | LR | D | 2 | ●● | Juge de l'application des peines supprimé | P971 |
 | NE | C | 1 | ●● | Peines intégralement exécutées | P1047 |
-| DLF | C | 1 | ●● | Sursis révoqués automatiquement | P870 |
+| DLF | C | 1 | ●● | Sursis révoqués automatiquement | P2036 |
 | RN | C | 1 | ●● | Aménagements supprimés pour les violences | P1010, P1011 |
 | REC | D | 2 | ●● | Juge de l'application des peines supprimé | P934 |
 
@@ -1114,7 +1114,7 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 | HOR | C | 1 | ●● | Excuse levée pour le narcotrafic | P920 |
 | LR | D | 2 | ●● | Majorité pénale à 15 ans | P972 |
 | NE | D | 2 | ●● | 16 ans, comparution dès 13 ans | P291 |
-| DLF | D | 2 | ●● | Majorité pénale à 16 ans | P870 |
+| DLF | D | 2 | ●● | Majorité pénale à 16 ans | P2036 |
 | RN | D | 2 | ●● | Majorité pénale à 16 ans | P2612, P1009, P1008 |
 | REC | D | 2 | ●● | Excuse de minorité et code de la justice pénale des mineurs supprimés (2026) | P2578, P2686, P2609, P945 |
 
@@ -2230,7 +2230,6 @@ Les comparateurs Repère 2027 et Voter en 2027 sont des sources secondaires : il
 - **P865** — La France humaniste (organe de parti), « Réussir à nouveau, chapitre 7, introduction (prison « machine à récidive », « école du crime » pour les plus jeunes ; « peines plus claires et plus visibles » ; alternatives complémentaires à l'enfermement) et proposition 072 (15 000 places en structures éducatives fermées nouvelle génération pour les primo-délinquants) » (2026-11). <https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html#proposition-72>
 - **P867** — La Gazette France, « Lyhanna : Villepin propose la création d'un parquet pour les violences faites aux femmes et aux enfants (« Il faut humaniser notre justice » ; ne se prononce pas sur le durcissement des peines) » (2026-06-07). <https://www.lagazettefrance.fr/article/lyhanna-villepin-propose-la-creation-d-un-parquet-pour-les-violences-faites-aux-femmes-et-aux-enfants>
 - **P87** — Polradar, « Zemmour : indemnisation chômage limitée à un an » (2026). <https://polradar.fr/mesures/zemmour-chomage-indemnisation-un-an/>
-- **P870** — Debout la France (organe de parti), « Livret Justice de Debout la France (PDF du 10/06/2026, 18 mesures) : abrogation de la loi du 23/03/2019 et mandat de dépôt à l'audience (1) ; refonte du CPP par référendum (2) ; 10 ans incompressibles pour armes de guerre (3) ; perpétuité réelle et référendum sur la peine de mort pour meurtres d'enfants (4) ; peines planchers élargies (5) ; révocation automatique des sursis (6) ; abrogation de l'ordonnance de 1945, majorité pénale à 16 ans, fin de la césure (8) ; revoir le rôle des JAP (16) » (2026-06-10). <https://www.debout-la-france.fr/wp-content/uploads/2026/06/Justice-2026_06-10_Livret.pdf>
 - **P872** — IFRAP, « Politique carcérale : le coût des propositions des candidats à la présidentielle (Dupont-Aignan : ouvrir 40 000 places de prison supplémentaires, 5,76 Md€ ; campagne 2022) » (2022-01-12). <https://www.ifrap.org/etat-et-collectivites/politique-carcerale-le-cout-des-propositions-des-candidats-la-presidentielle>
 - **P886** — Lutte ouvrière (journal, organe de parti), « Bayrou-Darmanin : Bas de plancher (peines planchers « n'ont pas fait baisser la délinquance », inapplicables car prisons pleines) » (2025-06-05). <https://lutte-ouvriere.org/portail/breves/bas-plancher-184928.html>
 - **P888** — Lutte ouvrière (journal, organe de parti), « Justice des mineurs : Attal et Darmanin récidivent (censure du 19/06/2025, excuse de minorité, majorité pénale à 16 ans) (LO n° 2969) » (2025-06-25). <https://www.lutte-ouvriere.org/journal/article/justice-mineurs-attal-darmanin-recidivent-185323.html>
