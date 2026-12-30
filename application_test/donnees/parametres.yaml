@@ -118,19 +118,33 @@ classification:
   nb_familles: 4
   # Une famille reçoit le nom dont le parti « ancre » fait partie. Chaque famille issue
   # de la classification doit contenir exactement une ancre (contrôlé par valider.py).
+  # Noms choisis par l'utilisateur (30/12/2026). Chaque description ne retient que des positions communes à tous les
+  # partis de la famille (positions.csv) : la revoir si l'une d'elles change (sous-indicateurs indiqués en commentaire).
   familles:
-    - nom: Gauche de rupture
+    - nom: Gauche de rupture            # Q1.1, Q3.1, Q2.1, Q5.1, Q14.1, Q17.2
       ancre: LFI
-      description: Rupture avec le capitalisme, forte redistribution, non-alignement.
-    - nom: Social-libéralisme
+      description: >-
+        Ses partis veulent taxer fortement les grandes fortunes, nationaliser les autoroutes et ramener la retraite à
+        60 ans. Ils veulent aussi ouvrir les voies légales d'immigration, quitter l'OTAN et refuser tout nouvel accord
+        commercial.
+    - nom: Social-libéralisme           # Q1.1, Q10.1, Q5.3, Q14.1, Q15.4
       ancre: ECO
-      description: Redistribution ciblée, priorité écologique, Europe intégrée.
-    - nom: Centre et droite libérale
+      description: >-
+        Ses partis veulent taxer davantage les très hauts patrimoines, planifier la transition écologique par
+        l'investissement public et garder les mêmes droits sociaux pour les étrangers. Ils veulent aussi rester dans
+        l'OTAN, avec un pilier européen, et augmenter le budget de l'Union européenne.
+    - nom: Droite libérale              # Q1.2, Q4.3, Q2.2, Q5.1, Q11.5, Q14.1
       ancre: HOR
-      description: Libéralisme économique, fermeté régalienne ; du centre pro-européen à la droite conservatrice.
-    - nom: Droite nationale et souverainiste
+      description: >-
+        Ses partis veulent baisser les impôts de production, faire primer l'accord d'entreprise et ajouter une part de
+        capitalisation aux retraites. Ils veulent aussi réduire fortement l'immigration, durcir la justice des mineurs
+        et rester pleinement dans l'OTAN.
+    - nom: Droite nationaliste          # Q5.1, Q5.3, Q11.1, Q9.1, Q17.2, Q15.1
       ancre: RN
-      description: Priorité nationale, souverainisme, conservatisme, fermeté régalienne.
+      description: >-
+        Ses partis veulent arrêter presque toute immigration, réserver aux Français les aides non contributives et faire
+        de la prison la réponse pénale normale. Ils veulent aussi donner la priorité au nucléaire, refuser tout nouvel
+        accord commercial et reprendre des compétences à l'Union européenne.
 
 # ------------------------------------------------------------------
 # 5. Rattachement du répondant et « Profil hybride »

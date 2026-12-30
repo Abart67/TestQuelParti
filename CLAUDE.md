@@ -47,8 +47,9 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   Q11.3 et Q11.5 citent P2036 au lieu de P870. Aucune lettre changée.
 - **DLF, livrets de décembre 2026** (30 décembre 2026, arbitrage de l'utilisateur) : Q17.4 passe de A à B (« Solide ») ; Q13.4
   garde D (« Faible »), moyens ramenés de 2 à 1 ; Q5.4 garde C et passe en « Solide ».
-- **Familles de partis : 4 au lieu de 5** (30 décembre 2026, découpage validé par l'utilisateur) : LO, LFI, PCF ; ECO, PP, LFH ;
-  REN, HOR, LR, NE ; DLF, RN, REC. Calcul : CAH de Ward sur les 5 axes centrés et réduits (`classification.base: axes` dans
+- **Familles de partis : 4 au lieu de 5** (30 décembre 2026, découpage et noms validés par l'utilisateur) : Gauche de
+  rupture (LO, LFI, PCF), Social-libéralisme (ECO, PP, LFH), Droite libérale (REN, HOR, LR, NE), Droite nationaliste (DLF, RN,
+  REC). Calcul : CAH de Ward sur les 5 axes centrés et réduits (`classification.base: axes` dans
   `parametres.yaml`), et non plus sur les 67 sous-indicateurs ; les k-médoïdes donnent le même résultat. LR est le cas limite.
   Aucune position changée, seuils du profil hybride inchangés.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur Q12), règles de preuve

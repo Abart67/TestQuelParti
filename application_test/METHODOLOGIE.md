@@ -121,8 +121,8 @@ Ward sur les 5 axes centrés et réduits, chaque axe comptant autant (réglage `
 |---|---|
 | Gauche de rupture | LO, LFI, PCF |
 | Social-libéralisme | ECO, PP, LFH |
-| Centre et droite libérale | REN, HOR, LR, NE |
-| Droite nationale et souverainiste | DLF, RN, REC |
+| Droite libérale | REN, HOR, LR, NE |
+| Droite nationaliste | DLF, RN, REC |
 
 - **Deux dimensions.** Une ACP sur les 5 axes donne un clivage gauche-droite (77 % de la variance : économie, sociétal,
   écologie et régalien, corrélés entre eux de 0,90 à 0,99) et l'axe international (21 %).
@@ -136,7 +136,8 @@ Ward sur les 5 axes centrés et réduits, chaque axe comptant autant (réglage `
   4 familles placeraient REC avec REN, HOR, LR et NE. Les 5 familles étaient alors : LO, LFI, PCF ; ECO, PP, LFH ;
   REN, HOR ; LR, NE, REC ; DLF, RN.
 
-Les noms des familles se modifient dans `parametres.yaml`.
+Les noms, choisis par l'utilisateur, et les descriptions se modifient dans `parametres.yaml`. Chaque description ne retient
+que des positions communes à tous les partis de la famille.
 
 ### 2.6 Rattachement du répondant : cohérence garantie
 
