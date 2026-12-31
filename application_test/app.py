@@ -193,6 +193,7 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .legend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 16px;margin-bottom:.5rem;}
 .legend-item{display:flex;align-items:center;gap:10px;font-size:.92rem;}
 .legend-item .kpi-pill{min-width:46px;}
+[role="dialog"] .legend-grid{gap:5px 16px;margin-bottom:0;}  /* carte des partis : les 13 tiennent sur un petit écran */
 @media (max-width:768px){.st-key-vtest_block{display:none !important;}}
 </style>
 """
@@ -553,6 +554,13 @@ def precisions(q):
     st.markdown(f'<div class="details-list">{html}</div>', unsafe_allow_html=True)
 
 
+@st.dialog("Les partis et leurs abréviations")
+def legende_partis():
+    """Carte superposée à la page : la page de choix garde sa hauteur."""
+    items = "".join(f'<div class="legend-item">{pill(s)}<span>{NAMES[s]}</span></div>' for s in PARTY_ORDER)
+    st.markdown(f'<div class="legend-grid">{items}</div>', unsafe_allow_html=True)
+
+
 def entete_question(q):
     """Questionnaire : thème et sujet sur une ligne, puis nom de la question et mesure."""
     st.markdown(f'<div class="q-titre">{D.nom_theme(q["theme"])} · {q["titre"]}</div>'
@@ -577,13 +585,23 @@ CSS_ACCUEIL = CSS_ECRAN + """
 [data-testid="stMain"] [data-testid="stMarkdownContainer"]{margin-bottom:0;}
 [data-testid="stMain"] [data-testid="stMarkdownContainer"] > p:not([class]){margin-bottom:0;}
 [data-testid="stMain"] [data-testid="stAlertContainer"]{padding:calc(var(--txt)*.75) calc(var(--txt)*.9);}
-[data-testid="stMain"] [data-testid="stExpander"] summary p{font-size:calc(var(--txt)*.92);}
 [data-testid="stMain"] [data-testid="stButton"] button{min-height:44px;height:calc(var(--txt)*2.7);}
 [data-testid="stMain"] [data-testid="stButton"] button p{font-size:calc(var(--txt)*.95);}
 [data-testid="stMain"] [class*="st-key-offre_"]{gap:calc(var(--txt)*.55);border-radius:14px;padding:calc(var(--txt)*.65) calc(var(--txt)*.9) calc(var(--txt)*.8);}
 .offre-titre{font-size:calc(var(--txt)*1.2);font-weight:600;line-height:1.25;}
 .offre-texte{font-size:calc(var(--txt)*.92);line-height:1.42;}
 @media (max-width:640px){[data-testid="stMain"] [data-testid="stHorizontalBlock"]{gap:calc(var(--txt)*.7);}}
+</style>
+"""
+
+# Sas : écarts resserrés sur les écrans peu hauts, pour garder sans défilement les deux cartes et le bouton des partis.
+CSS_SAS = CSS_ACCUEIL + """
+<style>
+.st-key-btn_partis button{min-height:40px !important;height:calc(var(--txt)*2.5) !important;}
+@media (max-height:700px){
+  [data-testid="stMain"] [data-testid="stVerticalBlock"]{gap:calc(var(--txt)*.65);}
+  [data-testid="stMain"] [class*="st-key-offre_"]{padding:calc(var(--txt)*.45) calc(var(--txt)*.8) calc(var(--txt)*.55);gap:calc(var(--txt)*.4);}
+}
 </style>
 """
 
@@ -620,15 +638,12 @@ def page_home():
     st.button("Commencer", type="primary", width="stretch", on_click=ouvrir_sas, key="btn_start")
     st.info("**Navigation** : touchez l'icône **»** (chevron) en haut à gauche de l'écran pour ouvrir la barre "
             "latérale et passer d'une page à l'autre.")
-    with st.expander("Les partis et leurs abréviations"):
-        items = "".join(f'<div class="legend-item">{pill(s)}<span>{NAMES[s]}</span></div>' for s in PARTY_ORDER)
-        st.markdown(f'<div class="legend-grid">{items}</div>', unsafe_allow_html=True)
 
 
 def page_sas():
     """Entre l'accueil et les questions : consigne, puis choix du questionnaire."""
     ss = st.session_state
-    st.markdown(CSS_ACCUEIL, unsafe_allow_html=True)
+    st.markdown(CSS_SAS, unsafe_allow_html=True)
     st.title("Choisir un questionnaire")
     st.write("Il n'y a pas de bonne ou de mauvaise réponse : choisissez la proposition la plus proche de votre opinion, "
              "même si elle ne la résume pas parfaitement.")
@@ -641,6 +656,8 @@ def page_sas():
                           on_click=reprendre, key=f"btn_{mode}")
             else:
                 st.button(c["bouton"], type="primary", width="stretch", on_click=commencer, args=(mode,), key=f"btn_{mode}")
+    if st.button("Les partis et leurs abréviations", width="stretch", key="btn_partis"):
+        legende_partis()
 
 
 def page_questionnaire():

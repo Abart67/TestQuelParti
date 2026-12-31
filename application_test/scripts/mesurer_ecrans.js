@@ -38,6 +38,22 @@ const ECRANS = [[412, 732], [393, 690], [390, 664], [384, 700], [360, 660], [360
   await p.getByRole('button', {name: 'Commencer le complet'}).waitFor();
   await p.waitForTimeout(600);
   await mesurer('sas');
+  // Carte des partis, ouverte depuis le sas : elle doit tenir elle aussi à l'écran.
+  await p.getByRole('button', {name: 'Les partis et leurs abréviations'}).click();
+  const carte = p.getByRole('dialog');
+  await carte.locator('.legend-item').nth(12).waitFor();
+  await p.waitForTimeout(600);
+  for (const [width, height] of ECRANS) {
+    await p.setViewportSize({width, height});
+    await p.waitForTimeout(150);
+    const r = await carte.evaluate(d => {
+      const noms = d.querySelectorAll('.legend-item'), bas = noms[noms.length - 1].getBoundingClientRect().bottom;
+      return {reste: Math.round(innerHeight - bas), haut: d.getBoundingClientRect().top};
+    });
+    bilan[width + 'x' + height].carte = {reste: r.reste, defile: r.reste < 0 || r.haut < 0, texte: '-'};
+  }
+  await p.keyboard.press('Escape');
+  await carte.waitFor({state: 'hidden'});
   await p.getByRole('button', {name: 'Commencer le complet'}).click();
   for (let i = 1; i <= 67; i++) {
     await p.getByText(`Question ${i} sur 67`).waitFor();
