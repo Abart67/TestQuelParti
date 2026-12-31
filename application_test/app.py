@@ -46,10 +46,10 @@ def charger(signature):
         return d, err, None, None, None
     familles = m.classification(d)
     axes = m.axes_partis(d)
-    return d, [], familles, axes, m.acp_partis(d)
+    return d, [], familles, axes, (m.acp_partis(d), m.bornes_axes(d))
 
 
-D, ERREURS, FAMILLES, AXES_PARTIS, ACP = charger(_signature())
+D, ERREURS, FAMILLES, AXES_PARTIS, _reperes = charger(_signature())
 
 if ERREURS:
     st.title("Données invalides")
@@ -58,12 +58,20 @@ if ERREURS:
         st.write("•", e)
     st.stop()
 
+ACP, BORNES = _reperes  # carte et extrémités des thèmes : toujours calculées sur les partis et toutes les questions
 QUESTIONS = D.questions
 QCODES = D.qids  # une position à prendre par question (S1.1…)
 SUJETS = list(dict.fromkeys(q["sujet"] for q in QUESTIONS))
 PARTY_ORDER = D.sigles
 NAMES = D.partis["nom"].to_dict()
 COLORS = D.partis["couleur"].to_dict()
+# Choix proposé dans le sas : questionnaire complet, ou une question tirée au hasard par sujet
+MODES = {
+    "complet": {"titre": "Questionnaire complet", "n": len(QCODES), "minutes": 15, "bouton": "Commencer le complet",
+                "texte": f"Toutes les questions des {len(SUJETS)} sujets, pour le résultat le plus précis."},
+    "reduit": {"titre": "Questionnaire réduit", "n": len(SUJETS), "minutes": 4, "bouton": "Commencer le réduit",
+               "texte": "Une question par sujet, tirée au hasard, pour un résultat moins précis."},
+}
 FAMILY_LIST = list(dict.fromkeys(FAMILLES.tolist()))
 FAMILY_DESC = {f["nom"]: f.get("description", "") for f in D.params["classification"]["familles"]}
 AXES = [
@@ -79,6 +87,12 @@ CSS = """
 <style>
 .block-container{max-width:640px;padding:1.2rem 1rem 3rem;}
 h1{font-size:1.7rem !important;line-height:1.2 !important;}
+/* Taille standard des paragraphes, hors cartes, légendes, tableaux et boutons */
+:root{--txt:clamp(16px,4.8vw,18px);}
+[data-testid="stMain"] [data-testid="stMarkdown"]:not([data-testid="stExpander"] *) [data-testid="stMarkdownContainer"] > :is(p,ul,ol):not([class]),
+[data-testid="stMain"] [data-testid="stMarkdown"]:not([data-testid="stExpander"] *) [data-testid="stMarkdownContainer"] > :is(ul,ol) li,
+[data-testid="stMain"] [data-testid="stAlertContainer"] p{font-size:var(--txt);line-height:1.52;}
+.avis{background:#f0f2f6;border-radius:8px;padding:10px 12px;font-size:.9rem;line-height:1.45;margin-bottom:1rem;}
 .subtitle{color:#5a6275;font-size:.95rem;margin-top:-.6rem;margin-bottom:1.1rem;}
 .family-card{background:#eefaf2;border:1px solid #ccebd7;border-radius:14px;padding:14px 16px;margin-bottom:1.2rem;}
 .family-card.hybride{background:#fff7ed;border-color:#fed7aa;}
@@ -112,9 +126,11 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .kpi-label{font-size:.8rem;color:#6b7280;line-height:1.25;}
 .st-key-quiz [data-testid="stElementContainer"]:has([data-testid="stRadio"]),.st-key-quiz [data-testid="stRadio"],.st-key-quiz [data-testid="stRadio"] > div,.st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{width:100% !important;}
 .st-key-quiz [data-testid="stRadio"] [role="radiogroup"] > div{display:flex;width:100%;align-self:stretch;}
+/* Règle : dans une question, toutes les cartes de réponse ont la même taille ; leur texte est centré verticalement */
+.st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{display:grid !important;grid-auto-rows:1fr;align-items:stretch !important;gap:8px;}
 /* Contours : gris soutenu pour les réponses (contraste de 3:1 avec le fond blanc, norme WCAG 1.4.11),
    gris plus léger pour les déroulants, afin de les distinguer des réponses */
-.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #8a94a6;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100% !important;background:#fff;color:#111827;cursor:pointer;transition:border-color .15s,background-color .15s;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{display:flex;align-items:center !important;flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #8a94a6;border-radius:12px;padding:10px 12px;margin-bottom:0;width:100% !important;background:#fff;color:#111827;cursor:pointer;transition:border-color .15s,background-color .15s;}
 [data-testid="stExpander"] details{border:1px solid #cfd5de !important;border-radius:12px !important;}
 .q-titre{font-size:.9rem;color:#1f2937;line-height:1.3;}
 .q-text{font-weight:700;line-height:1.35;margin:.1rem 0 0;}
@@ -128,10 +144,9 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:hover{border-color:#4b5563;}
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked):hover{border-color:#e11d74;}
 }
-/* Mobile : police réduite au minimum confortable (14 px), cartes de même hauteur dans une question */
+/* Mobile : police réduite au minimum confortable (14 px) */
 @media (max-width:640px){
-  .st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{display:grid !important;grid-auto-rows:1fr;align-items:stretch !important;gap:8px;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{margin-bottom:0;padding:8px 10px;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:8px 10px;}
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{font-size:14px;line-height:1.35;}
 }
 /* Très petits écrans (320 px) : marges réduites pour tenir en 3 lignes */
@@ -178,7 +193,6 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .legend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 16px;margin-bottom:.5rem;}
 .legend-item{display:flex;align-items:center;gap:10px;font-size:.92rem;}
 .legend-item .kpi-pill{min-width:46px;}
-.accord{font-size:.9rem;line-height:1.4;margin:0 0 .5rem;}
 @media (max-width:768px){.st-key-vtest_block{display:none !important;}}
 </style>
 """
@@ -192,6 +206,9 @@ def init_state():
     ss = st.session_state
     ss.setdefault("nav", "Accueil")
     ss.setdefault("answers", {})
+    ss.setdefault("mode", None)    # "complet" ou "reduit" ; None tant qu'aucun questionnaire n'est choisi
+    ss.setdefault("qids", [])      # questions posées : le tirage du réduit est fait une fois, au départ
+    ss.setdefault("sas", False)    # sas demandé depuis l'accueil alors qu'un questionnaire est en cours
     ss.setdefault("q_idx", 0)
     ss.setdefault("validated", False)
     ss.setdefault("results", None)
@@ -206,12 +223,43 @@ init_state()
 
 
 def flag_scroll():
+    st.session_state.sas = False
     st.session_state.scroll_top = True
 
 
 def goto(page):
     st.session_state.nav = page
     st.session_state.scroll_top = True
+
+
+def ouvrir_sas():
+    st.session_state.sas = True
+    goto("Questionnaire")
+
+
+def vider_reponses():
+    ss = st.session_state
+    for c in QCODES:
+        ss.pop(f"w_{c}", None)
+    ss.answers = {}
+    ss.pop("ordres", None)  # nouvel ordre aléatoire des modalités
+    ss.q_idx = 0
+    ss.validated = False
+    ss.results = None
+    ss.warn = False
+
+
+def commencer(mode):
+    vider_reponses()
+    ss = st.session_state
+    ss.mode = mode
+    ss.qids = list(QCODES) if mode == "complet" else m.tirer_questions(D)
+    reprendre()
+
+
+def reprendre():
+    st.session_state.sas = False
+    goto("Questionnaire")
 
 
 def save_answer(code):
@@ -221,7 +269,7 @@ def save_answer(code):
 
 def next_q():
     ss = st.session_state
-    if QCODES[ss.q_idx] not in ss.answers:
+    if ss.qids[ss.q_idx] not in ss.answers:
         ss.warn = True
         return
     ss.warn = False
@@ -235,46 +283,34 @@ def prev_q():
     st.session_state.scroll_top = True
 
 
-def compute_results(answers):
-    v = m.vecteur_reponses(D, answers)
-    r = m.rattacher(D, v, FAMILLES)
-    prox = pd.DataFrame({"distance": r["distances"]})
+def compute_results(answers, qids):
+    """Le répondant est calculé sur les questions posées ; les partis, les bornes et les familles, sur toutes."""
+    d = m.restreindre(D, qids)
+    v = m.vecteur_reponses(d, answers)
+    axes = m.axes_repondant(d, v, BORNES)
+    r = m.rattacher(d, v, FAMILLES, (AXES_PARTIS - axes).abs().mean(axis=1))
+    prox = pd.DataFrame({"distance": r["distances"]}).loc[r["ordre"]]  # du plus proche au moins proche
     prox["proximite"] = (100 * (1 - prox["distance"])).round().astype(int)
-    return {"v": v, "prox": prox, "rattachement": r, "parts": m.appartenance(r["distances_familles"]),
-            "axes_vous": m.axes_repondant(D, v)}
+    return {"prox": prox, "rattachement": r, "parts": m.appartenance(r["distances_familles"]), "axes_vous": axes,
+            "reduit": len(d.qids) < len(QCODES)}
 
 
 def validate():
     ss = st.session_state
-    if not all(c in ss.answers for c in QCODES):
+    if not all(c in ss.answers for c in ss.qids):
         ss.warn = True
         return
-    ss.results = compute_results(ss.answers)
+    ss.results = compute_results(ss.answers, ss.qids)
     ss.validated = True
     ss.warn = False
     goto("Résultats")
 
 
 def reset_quiz():
-    ss = st.session_state
-    for c in QCODES:
-        ss.pop(f"w_{c}", None)
-    ss.answers = {}
-    ss.pop("ordres", None)  # nouvel ordre aléatoire des modalités
-    ss.q_idx = 0
-    ss.validated = False
-    ss.results = None
-    ss.warn = False
+    vider_reponses()
+    st.session_state.mode = None  # retour au sas : nouveau choix, et nouveau tirage pour le réduit
+    st.session_state.qids = []
     goto("Questionnaire")
-
-
-def open_profile():
-    ss = st.session_state
-    if ss.get("explore_sel"):
-        ss.profile_party = ss.explore_sel
-        ss.profile_q = 0
-        ss.explore_sel = None
-        goto("Profil des partis")
 
 
 def reset_profile_q():
@@ -435,13 +471,12 @@ def show_axes(sigles, vous=None, detail=False):
 
 def bars_html(prox):
     """Classement de proximité en barres horizontales, du plus proche au moins proche."""
-    order = prox.assign(i=range(len(prox))).sort_values(["distance", "i"]).index
     rows = "".join(
         f'<div class="pc-bar-row">{pill(s)}<div><div class="pc-bar-name">{NAMES[s]}</div>'
         f'<div class="pc-bar-track"><div class="pc-bar-fill" '
         f'style="width:{int(prox.loc[s, "proximite"])}%;background:{COLORS[s]}"></div></div></div>'
         f'<div class="pc-bar-val">{int(prox.loc[s, "proximite"])} %</div></div>'
-        for s in order
+        for s in prox.index
     )
     return f'<div class="pc-bars">{rows}</div>'
 
@@ -492,7 +527,7 @@ def carte_html(res):
 
 
 def kpi_cards(prox, n=3):
-    top = prox.sort_values("distance").head(n)
+    top = prox.head(n)
     cards = "".join(
         f'<div class="kpi-card" title="{NAMES[s]}"><div class="kpi-top">'
         f'<span class="kpi-pill" style="{fond(s)}">{s}</span>'
@@ -518,22 +553,56 @@ def precisions(q):
     st.markdown(f'<div class="details-list">{html}</div>', unsafe_allow_html=True)
 
 
-# Écrans du questionnaire : tout tient dans la hauteur de l'écran, sans défilement.
-CSS_QUIZ = """
+def entete_question(q):
+    """Questionnaire : thème et sujet sur une ligne, puis nom de la question et mesure."""
+    st.markdown(f'<div class="q-titre">{D.nom_theme(q["theme"])} · {q["titre"]}</div>'
+                f'<p class="q-text">{q["nom"]} · {q["question"]}</p>', unsafe_allow_html=True)
+
+
+# Accueil, sas et questions : tout tient dans la hauteur visible, sans défilement. Les tailles suivent la largeur et la
+# hauteur de l'écran (svh : barre d'adresse affichée). Mesure sur neuf téléphones : `node scripts/mesurer_ecrans.js`.
+CSS_ECRAN = """
 <style>
 .block-container{padding-top:3.6rem;padding-bottom:.5rem;}
+[data-testid="stElementContainer"]:has(style),[data-testid="stElementContainer"]:has(iframe){position:absolute;height:0;width:0;}
+</style>
+"""
+
+CSS_ACCUEIL = CSS_ECRAN + """
+<style>
+:root{--txt:15px;}
+@supports (height:1svh){:root{--txt:clamp(13.5px,min(4.8vw,2.65svh),18px);}}
+[data-testid="stMain"] [data-testid="stVerticalBlock"]{gap:calc(var(--txt)*.85);}
+[data-testid="stMain"] h1{font-size:calc(var(--txt)*1.55) !important;padding:0 !important;}
+[data-testid="stMain"] [data-testid="stMarkdownContainer"]{margin-bottom:0;}
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] > p:not([class]){margin-bottom:0;}
+[data-testid="stMain"] [data-testid="stAlertContainer"]{padding:calc(var(--txt)*.75) calc(var(--txt)*.9);}
+[data-testid="stMain"] [data-testid="stExpander"] summary p{font-size:calc(var(--txt)*.92);}
+[data-testid="stMain"] [data-testid="stButton"] button{min-height:44px;height:calc(var(--txt)*2.7);}
+[data-testid="stMain"] [data-testid="stButton"] button p{font-size:calc(var(--txt)*.95);}
+[data-testid="stMain"] [class*="st-key-offre_"]{gap:calc(var(--txt)*.55);border-radius:14px;padding:calc(var(--txt)*.65) calc(var(--txt)*.9) calc(var(--txt)*.8);}
+.offre-titre{font-size:calc(var(--txt)*1.2);font-weight:600;line-height:1.25;}
+.offre-texte{font-size:calc(var(--txt)*.92);line-height:1.42;}
+@media (max-width:640px){[data-testid="stMain"] [data-testid="stHorizontalBlock"]{gap:calc(var(--txt)*.7);}}
+</style>
+"""
+
+CSS_QUIZ = CSS_ECRAN + """
+<style>
+:root{--rep:14px;--ligne:1.45;--marge:.5;}
+@supports (height:1svh){:root{--rep:clamp(13px,min(4.35vw,2.5svh),18px);}}
+@media (max-height:600px),(max-width:359px){:root{--ligne:1.36;--marge:.34;}}
 .st-key-quiz [data-testid="stMarkdownContainer"]:has(.q-text){margin-bottom:0 !important;}
-.q-text{margin-bottom:.35rem !important;}
 [data-testid="stMain"] [data-testid="stVerticalBlock"]{gap:.5rem;}
-[data-testid="stElementContainer"]:has(style),[data-testid="stElementContainer"]:has(iframe){position:absolute;height:0;}
-@media (max-height:700px),(max-width:640px){
+.st-key-quiz .q-titre{font-size:min(4.6vw,18px);white-space:nowrap;margin-bottom:4px;}
+.st-key-quiz .q-text{font-size:calc(var(--rep) + 1px);margin-bottom:.35rem !important;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:calc(var(--rep)*var(--marge)) 12px;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{font-size:var(--rep);line-height:var(--ligne);}
+.st-key-quiz_nav button{min-height:44px;}
+[data-testid="stMain"] [data-testid="stProgress"] p{font-size:15px;}
+.st-key-quiz_nav button p{font-size:min(4.2vw,16px);}
+@media (max-width:640px){
   .st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{gap:6px;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:6px 10px;margin-bottom:0;}
-}
-@media (max-height:600px),(max-width:359px){
-  .q-text{font-size:.9rem;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:4px 8px;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{font-size:13px;line-height:1.28;}
 }
 </style>
 """
@@ -543,25 +612,39 @@ CSS_QUIZ = """
 # Pages
 # ------------------------------------------------------------
 def page_home():
+    st.markdown(CSS_ACCUEIL, unsafe_allow_html=True)
     st.title("Cartographie politique")
-    st.write(f"Prenez position sur {len(QUESTIONS)} questions, regroupées en {len(SUJETS)} sujets (environ 15 minutes), pour situer vos opinions par rapport à "
-             f"{len(PARTY_ORDER)} partis : votre famille politique, les partis les plus proches de vous et votre "
-             "position sur 5 grands thèmes.")
-    st.write("Il n'y a pas de bonne ou de mauvaise réponse : choisissez la proposition la plus proche de votre opinion, "
-             "même si elle ne la résume pas parfaitement.")
+    st.write("Prenez position sur 5 grands thèmes (économie, culture, institutions, écologie et international) par rapport aux "
+             f"{len(PARTY_ORDER)} principaux partis en lice pour la présidentielle de 2027, et découvrez vos proximités avec tel ou "
+             "tel parti et telle ou telle famille politique.")
     st.info("**Navigation** : touchez l'icône **»** (chevron) en haut à gauche de l'écran pour ouvrir la barre "
             "latérale et passer d'une page à l'autre.")
-    st.button("Commencer le questionnaire", type="primary", width="stretch", on_click=goto,
-              args=("Questionnaire",), key="btn_start")
-    st.subheader("Les partis et leurs abréviations")
-    items = "".join(f'<div class="legend-item">{pill(s)}<span>{NAMES[s]}</span></div>' for s in PARTY_ORDER)
-    st.markdown(f'<div class="legend-grid">{items}</div>', unsafe_allow_html=True)
-    st.caption("Ce test est indicatif : il mesure une proximité d'opinions, il ne prédit pas un vote.")
+    with st.expander("Les partis et leurs abréviations"):
+        items = "".join(f'<div class="legend-item">{pill(s)}<span>{NAMES[s]}</span></div>' for s in PARTY_ORDER)
+        st.markdown(f'<div class="legend-grid">{items}</div>', unsafe_allow_html=True)
+    st.button("Commencer", type="primary", width="stretch", on_click=ouvrir_sas, key="btn_start")
+
+
+def page_sas():
+    """Entre l'accueil et les questions : consigne, puis choix du questionnaire."""
+    ss = st.session_state
+    st.markdown(CSS_ACCUEIL, unsafe_allow_html=True)
+    st.title("Choisir un questionnaire")
+    st.write("Il n'y a pas de bonne ou de mauvaise réponse : choisissez la proposition la plus proche de votre opinion, "
+             "même si elle ne la résume pas parfaitement.")
+    for colonne, (mode, c) in zip(st.columns(2), MODES.items()):
+        with colonne.container(border=True, key=f"offre_{mode}"):
+            st.markdown(f'<div class="offre-titre" role="heading" aria-level="2">{c["titre"]}</div><div class="offre-texte">'
+                        f'<b>{c["n"]} questions, environ {c["minutes"]} minutes</b><br>{c["texte"]}</div>', unsafe_allow_html=True)
+            if ss.mode == mode and ss.answers:
+                st.button(f"Reprendre à la question {min(ss.q_idx + 1, c['n'])} sur {c['n']}", type="primary", width="stretch",
+                          on_click=reprendre, key=f"btn_{mode}")
+            else:
+                st.button(c["bouton"], type="primary", width="stretch", on_click=commencer, args=(mode,), key=f"btn_{mode}")
 
 
 def page_questionnaire():
     ss = st.session_state
-    n = len(QUESTIONS)
     if ss.validated:
         st.title("Questionnaire validé")
         st.success("Vos réponses ont été validées.")
@@ -569,13 +652,17 @@ def page_questionnaire():
         st.button("Recommencer le questionnaire", width="stretch", on_click=reset_quiz)
         return
 
-    i = ss.q_idx
+    if ss.sas or ss.mode is None:
+        page_sas()
+        return
+
+    n, i = len(ss.qids), ss.q_idx
     st.markdown(CSS_QUIZ, unsafe_allow_html=True)
 
     if i >= n:  # écran de validation finale
         st.progress(1.0, text=f"{n} questions sur {n}")
         st.subheader("Valider vos réponses")
-        missing = [c for c in QCODES if c not in ss.answers]
+        missing = [c for c in ss.qids if c not in ss.answers]
         if missing:
             st.warning("Il reste des questions sans réponse : " + ", ".join(D.question(c)["titre_court"] for c in missing) + ".")
         else:
@@ -588,11 +675,11 @@ def page_questionnaire():
                       disabled=bool(missing), key="btn_validate")
         return
 
-    q = QUESTIONS[i]
-    code = q["id"]
-    st.progress(i / n, text=f"Question {i + 1} sur {n} · {D.nom_theme(q['theme'])}")
+    code = ss.qids[i]
+    q = D.question(code)
+    st.progress(i / n, text=f"Question {i + 1} sur {n}")
     with st.container(key="quiz"):
-        entete_position(q)
+        entete_question(q)
         if f"w_{code}" not in ss and code in ss.answers:
             ss[f"w_{code}"] = ss.answers[code]
         st.radio(
@@ -612,25 +699,6 @@ def page_questionnaire():
                   on_click=next_q, key="btn_next")
 
 
-def accords_html(v, parti, n=3):
-    e = m.ecarts_question(D, v, parti)
-    ans = st.session_state.answers
-
-    def ligne(qid):
-        q = D.question(qid)
-        pos = texte_code(q, m.libelle_code(D.rangs.loc[parti, qid]))
-        rep_ = texte_code(q, ans[qid])
-        return (f'<p class="accord"><b>{q["titre_court"]}</b> : vous avez répondu <b>{rep_}</b> ; '
-                f'position de {parti} : <b>{pos}</b>.</p>')
-
-    proches = e.sort_values(kind="stable").head(n).index
-    loin = e[e > 0].sort_values(ascending=False, kind="stable").head(n).index
-    html = "<p><b>Vos principaux points d'accord</b></p>" + "".join(ligne(q) for q in proches)
-    if len(loin):
-        html += "<p><b>Vos principaux désaccords</b></p>" + "".join(ligne(q) for q in loin)
-    return html
-
-
 def page_results():
     ss = st.session_state
     if not ss.validated or ss.results is None:
@@ -643,6 +711,9 @@ def page_results():
     r = res["rattachement"]
     st.title("Votre profil politique")
     st.markdown('<div class="subtitle">Résultats de votre test de positionnement</div>', unsafe_allow_html=True)
+    if res["reduit"]:
+        st.markdown(f'<div class="avis">Questionnaire réduit : {len(SUJETS)} questions sur {len(QUESTIONS)}, une par sujet, tirées au '
+                    'hasard. Un autre tirage peut donner un résultat différent.</div>', unsafe_allow_html=True)
 
     st.markdown(result_card_html(res["parts"], r["hybride"]), unsafe_allow_html=True)
     st.subheader("Partis les plus proches")
@@ -650,10 +721,13 @@ def page_results():
 
     tab_axes, tab_prox, tab_carte = st.tabs(["Thèmes", "Toutes les proximités", "Carte"])
     with tab_axes:
-        st.caption("Sur chaque thème, les partis les plus éloignés l'un de l'autre définissent les deux extrémités.")
+        st.caption("Sur chaque thème, les partis les plus éloignés l'un de l'autre définissent les deux extrémités."
+                   + (f" Les partis sont placés d'après les {len(QUESTIONS)} questions, vous d'après une question par sujet "
+                      "(deux seulement pour l'écologie)." if res["reduit"] else ""))
         show_axes(PARTY_ORDER, vous=res["axes_vous"])
     with tab_prox:
-        st.caption("Du parti le plus proche au moins proche (indice de proximité, de 0 à 100 %).")
+        st.caption("Du parti le plus proche au moins proche (indice de proximité, de 0 à 100 %)."
+                   + (f" Vos réponses sont comparées à celles des partis sur les {len(SUJETS)} questions posées." if res["reduit"] else ""))
         st.markdown(bars_html(prox), unsafe_allow_html=True)
     with tab_carte:
         st.caption("Plus deux partis sont proches sur la carte, plus leurs positions se ressemblent. Survolez ou touchez "
@@ -664,15 +738,6 @@ def page_results():
                    f"({h:.0f} %) réunit quatre thèmes sur cinq ; l'axe vertical ({v:.0f} %) correspond à l'international. "
                    f"Votre icône est projetée après coup : elle ne modifie pas les axes, calculés sur les {len(PARTY_ORDER)} partis.")
 
-    proche = r["parti_proche"]
-    with st.expander(f"Ce qui vous rapproche et vous éloigne de {NAMES[proche]}"):
-        st.markdown(accords_html(res["v"], proche), unsafe_allow_html=True)
-
-    st.divider()
-    st.subheader("Explorer une référence")
-    st.write("Sélectionnez un parti pour ouvrir sa page de profil détaillée.")
-    st.selectbox("Parti", PARTY_ORDER, index=None, key="explore_sel", placeholder="Choisir un parti…",
-                 format_func=lambda s: f"{NAMES[s]} ({s})", on_change=open_profile, label_visibility="collapsed")
     st.button("Refaire le questionnaire", width="stretch", on_click=reset_quiz)
 
 

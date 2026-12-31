@@ -36,11 +36,15 @@ dans `notice/positions-partis-2027.odt`. Les versions précédentes et leur mét
 
 ### 1.3 Règles d'expérience utilisateur (téléphone)
 
-- **Aucun défilement** pendant le questionnaire : la mesure, les quatre réponses et les boutons tiennent à l'écran.
+- **Aucun défilement** sur l'accueil, le choix du questionnaire et les questions : la mesure, les quatre réponses et les
+  boutons tiennent à l'écran (mesuré par `scripts/mesurer_ecrans.js`, de 320 × 568 à 412 × 732).
+- **Cartes de même taille** pour les quatre réponses d'une question, texte centré verticalement : aucune réponse ne ressort par
+  sa taille.
 - **Ni lettre ni ordre A à D visibles**, pour ne pas suggérer un classement des réponses.
 - **« Précisions »** ouvre l'explication des quatre réponses sans en sélectionner une.
 - **Formulations neutres et de longueur comparable** (Van Camp et al., L10).
-- **Durée.** 67 réponses : la longueur est une cause connue de fatigue et d'abandon (Bachmann et al. 2024, L14).
+- **Durée.** 67 réponses : la longueur est une cause connue de fatigue et d'abandon (Bachmann et al. 2024, L14). Un
+  questionnaire réduit de 17 questions est donc proposé (§ 2.10).
 
 ## 2. Calculs
 
@@ -144,7 +148,8 @@ que des positions communes à tous les partis de la famille.
 Le répondant est rattaché à la **famille du parti dont il est le plus proche**. Son résultat ne
 peut donc jamais contredire son premier parti, ce qui n'est pas garanti par une distance au
 centre de la famille ou par un lien complet. Cette règle équivaut au lien simple (*single
-linkage*) entre le répondant et chaque famille.
+linkage*) entre le répondant et chaque famille. Quand deux partis sont exactement à la même distance, le premier est celui
+dont les scores sur les 5 thèmes sont les plus proches de ceux du répondant ; sa famille est retenue.
 
 **Pourcentage d'appartenance** (validé par l'utilisateur le 30 décembre 2026) : 100 % répartis entre les 4 familles.
 Avec *d* la distance au parti le plus proche de chaque famille, la part d'une famille est
@@ -200,6 +205,30 @@ Plan des deux premières composantes de l'ACP du § 2.5 (98 % de la variance des
 - **Écart possible avec l'encart** : la carte résume les 5 thèmes, la famille du répondant se calcule sur les 67
   questions. Sur 800 répondants simulés proches d'une famille, l'icône était toujours plus près d'un parti de cette
   famille ; pour les profils hybrides, elle peut être plus près d'une autre.
+
+### 2.10 Questionnaire réduit
+
+Le répondant choisit entre les 67 questions et une version réduite de 17 questions, une par sujet (validé par l'utilisateur le
+31 décembre 2026).
+
+- **Tirage.** Une question au hasard dans chaque sujet, avec la même chance pour chacune. Il est fait au départ, reste le même
+  jusqu'à la fin et change quand on recommence.
+- **Partis inchangés.** Leurs scores, les bornes de chaque thème, les familles et la carte restent calculés sur les 67 questions.
+- **Répondant.** Chaque sujet garde son poids : le score d'un thème est la moyenne d'une question par sujet, avec les charges du
+  § 2.3 pour les seules questions posées, puis la même normalisation et la même projection.
+- **Proximité.** Réponses et positions des partis sont comparées sur les 17 questions posées. Deux autres calculs ont été
+  essayés (position moyenne du parti sur chaque sujet, scores des 5 thèmes) : ils retrouvent moins souvent le résultat complet.
+- **Fiabilité**, sur 3 120 répondants simulés et 20 tirages chacun, par rapport aux 67 questions :
+
+| Répondants simulés | Même famille | Même premier parti |
+|---|---|---|
+| Proches d'un parti | 99 % | 90 % |
+| Mélange de deux partis | 76 % | 57 % |
+
+- **Profil hybride.** Les seuils du § 2.7 sont gardés : 96,5 % des profils cohérents bien classés, 89,5 % des profils
+  contradictoires signalés.
+- **Limite.** L'écologie n'a que deux sujets : son score repose sur deux réponses. Le résultat signale donc qu'un autre tirage
+  peut en donner un différent.
 
 ## 3. Validation
 

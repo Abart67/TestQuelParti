@@ -9,6 +9,7 @@ Code de sortie 1 si un point bloque. Les points « à revoir » n'empêchent pas
 """
 import csv
 import json
+import random
 import re
 import subprocess
 import sys
@@ -64,22 +65,46 @@ def application():
     import moteur as m
     from streamlit.testing.v1 import AppTest
     d = m.charger(RACINE / "donnees")
+    familles = m.classification(d)
     for p in d.sigles:
-        at = AppTest.from_file(str(RACINE / "app.py"), default_timeout=60).run()
-        at.session_state["answers"] = {q: m.LETTRES[int(x)] if (x := d.rangs.loc[p, q]) == x else "B" for q in d.qids}
-        at.session_state["nav"], at.session_state["q_idx"] = "Questionnaire", len(d.qids)
-        at.run()
-        at.button(key="btn_validate").click().run()
-        if at.exception:
-            bloquants.append(f"application : erreur avec les réponses de {p} : {at.exception[0].value}")
-        elif (r := at.session_state["results"]["rattachement"])["parti_proche"] != p:
-            bloquants.append(f"application : les réponses de {p} donnent {r['parti_proche']}")
-        elif (a := at.session_state["results"]["parts"]).sum() != 100 or a.index[0] != r["famille"]:
-            bloquants.append(f"application : pourcentages d'appartenance incohérents avec les réponses de {p} : {a.to_dict()}")
+        for mode, qids in (("complet", d.qids), ("reduit", m.tirer_questions(d, random.Random(p)))):
+            at = AppTest.from_file(str(RACINE / "app.py"), default_timeout=60).run()
+            at.session_state["answers"] = {q: m.LETTRES[int(x)] if (x := d.rangs.loc[p, q]) == x else "B" for q in qids}
+            at.session_state["mode"], at.session_state["qids"] = mode, list(qids)
+            at.session_state["nav"], at.session_state["q_idx"] = "Questionnaire", len(qids)
+            at.run()
+            at.button(key="btn_validate").click().run()
+            if at.exception:
+                bloquants.append(f"application : erreur avec les réponses de {p} ({mode}) : {at.exception[0].value}")
+                continue
+            r, a = at.session_state["results"]["rattachement"], at.session_state["results"]["parts"]
+            # Avec 17 questions, un parti très proche peut passer devant (LO et LFI) : seule la famille est vérifiée.
+            if mode == "complet" and r["parti_proche"] != p:
+                bloquants.append(f"application : les réponses de {p} donnent {r['parti_proche']}")
+            if r["famille"] != familles[p] or r["famille"] != familles[r["parti_proche"]]:
+                bloquants.append(f"application : les réponses de {p} ({mode}) donnent la famille {r['famille']}")
+            if a.sum() != 100 or a.index[0] != r["famille"]:
+                bloquants.append(f"application : pourcentages d'appartenance incohérents avec les réponses de {p} ({mode}) : {a.to_dict()}")
     for nav in ("Accueil", "Profil des partis", "Méthodologie"):
         at.session_state["nav"] = nav
         if at.run().exception:
             bloquants.append(f"application : erreur sur la page {nav}")
+    # Parcours du réduit : accueil, sas, deux réponses, retour par l'accueil ; le tirage ne doit pas changer.
+    at = AppTest.from_file(str(RACINE / "app.py"), default_timeout=60).run()
+    at.button(key="btn_start").click().run()
+    at.button(key="btn_reduit").click().run()
+    tirage = list(at.session_state["qids"])
+    for _ in range(2):
+        at.radio[0].set_value("B").run()
+        next(b for b in at.button if b.label.startswith("Suivante")).click().run()
+    at.sidebar.radio[0].set_value("Accueil").run()
+    at.button(key="btn_start").click().run()
+    reprise = at.button(key="btn_reduit").label
+    at.button(key="btn_reduit").click().run()
+    if at.exception or [d.sujet_de[c] for c in tirage] != list(dict.fromkeys(d.sujet_de.values())):
+        bloquants.append(f"application : tirage du questionnaire réduit incorrect : {tirage}")
+    elif reprise != f"Reprendre à la question 3 sur {len(tirage)}" or list(at.session_state["qids"]) != tirage or at.session_state["q_idx"] != 2:
+        bloquants.append(f"application : le questionnaire réduit ne reprend pas où il était (« {reprise} »)")
 
 
 def main():
