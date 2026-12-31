@@ -67,8 +67,10 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   questions et 17 questions, une par sujet, tirées au hasard au départ. Les partis restent calculés sur les 67 questions ; seul le
   répondant l'est sur les questions posées, chaque sujet gardant son poids. Méthode : `METHODOLOGIE.md`, § 2.10.
 - **Accueil et choix du questionnaire** (31 décembre 2026, demandé par l'utilisateur) : l'accueil garde un paragraphe
-  d'introduction (texte de l'utilisateur, 5 thèmes et 13 partis), l'encart « Navigation », le déroulant des partis et « Commencer », qui ouvre une page de choix entre les deux questionnaires.
-  Les deux pages tiennent à l'écran sans défilement. Pendant le questionnaire, le thème et le sujet sont sur une même ligne.
+  d'introduction (texte de l'utilisateur, 5 thèmes et 13 partis), l'encart « Navigation », le déroulant des partis et
+  « Commencer », qui ouvre une page de choix entre les deux questionnaires. Les deux pages tiennent à l'écran sans défilement.
+  Pendant le questionnaire, le thème et le sujet sont sur une même ligne. Le mot « institutions » est provisoire et ne sert que
+  sur l'accueil : le thème s'appelle toujours « Régalien » ailleurs.
 - **Taille de texte standard** (31 décembre 2026, validé par l'utilisateur) : 18 px, un peu moins sur petit écran, pour les
   paragraphes de toutes les pages, hors cartes et déroulants (`--txt` dans `app.py`).
 - **Résultats** (31 décembre 2026, demandé par l'utilisateur) : retrait de « Ce qui vous rapproche et vous éloigne de… » et de
