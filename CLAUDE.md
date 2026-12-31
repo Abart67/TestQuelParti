@@ -68,8 +68,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   répondant l'est sur les questions posées, chaque sujet gardant son poids. Méthode : `METHODOLOGIE.md`, § 2.10.
 - **Accueil et choix du questionnaire** (31 décembre 2026, demandé par l'utilisateur) : l'accueil garde un paragraphe
   d'introduction (texte de l'utilisateur, 5 thèmes et 13 partis), puis « Commencer » au-dessus de l'encart « Navigation ».
-  « Commencer » ouvre une page de choix entre les deux questionnaires, avec un bouton « Les partis et leurs abréviations » qui
-  affiche une carte superposée à la page (plus de déroulant). Les deux pages tiennent à l'écran sans défilement.
+  « Commencer » ouvre une page de choix entre les deux questionnaires, avec un grand bouton « Les partis et leurs abréviations »
+  sous les deux cartes (choisi parmi quatre versions) qui affiche une carte superposée à la page (plus de déroulant). Les deux pages tiennent à l'écran sans défilement.
   Pendant le questionnaire, le thème et le sujet sont sur une même ligne. Le mot « institutions » est provisoire et ne sert que
   sur l'accueil : le thème s'appelle toujours « Régalien » ailleurs.
 - **Taille de texte standard** (31 décembre 2026, validé par l'utilisateur) : 18 px, un peu moins sur petit écran, pour les
