@@ -38,6 +38,8 @@ dans `notice/positions-partis-2027.odt`. Les versions précédentes et leur mét
 
 - **Aucun défilement** sur l'accueil, le choix du questionnaire et les questions : la mesure, les quatre réponses et les
   boutons tiennent à l'écran (mesuré par `scripts/mesurer_ecrans.js`, de 320 × 568 à 412 × 732).
+- **Cartes de même taille** pour les quatre réponses d'une question, texte centré verticalement : aucune réponse ne ressort par
+  sa taille.
 - **Ni lettre ni ordre A à D visibles**, pour ne pas suggérer un classement des réponses.
 - **« Précisions »** ouvre l'explication des quatre réponses sans en sélectionner une.
 - **Formulations neutres et de longueur comparable** (Van Camp et al., L10).

@@ -2,7 +2,8 @@
 // Demande Node et Playwright (présents dans l'environnement de Claude). Durée : moins d'une minute.
 //   streamlit run app.py --server.headless true --server.port 8599   (dans un autre terminal)
 //   node scripts/mesurer_ecrans.js http://localhost:8599
-// Affiche, par écran, la place qui reste sous le dernier élément (en px) ; code de sortie 1 si un écran défile.
+// Affiche, par écran, la place qui reste sous le dernier élément (en px). Vérifie aussi que les quatre cartes d'une question
+// ont la même taille et que leur texte est centré verticalement. Code de sortie 1 si une vérification échoue.
 const {chromium} = require('playwright');
 const URL_APP = process.argv[2] || 'http://localhost:8599';
 const ECRANS = [[412, 732], [393, 690], [390, 664], [384, 700], [360, 660], [360, 600], [375, 553], [360, 560], [320, 568], [1280, 720]];
@@ -18,12 +19,15 @@ const ECRANS = [[412, 732], [393, 690], [390, 664], [384, 700], [360, 660], [360
         const m = document.querySelector('[data-testid="stMain"]'), c = document.querySelector('.block-container');
         const bas = Math.max(...[...c.querySelectorAll('button, [data-testid="stExpander"]')].map(x => x.getBoundingClientRect().bottom + m.scrollTop));
         const t = c.querySelector('.q-titre'), s = e => e && Math.round(10 * parseFloat(getComputedStyle(e).fontSize)) / 10;
-        return {reste: Math.round(innerHeight - bas), defile: m.scrollHeight > m.clientHeight, large: m.scrollWidth > m.clientWidth || (!!t && t.scrollWidth > t.clientWidth),
+        const boite = e => e.getBoundingClientRect(), cartes = [...c.querySelectorAll('.st-key-quiz [data-testid="stRadioOption"]')];
+        const egal = f => { const v = cartes.map(f); return !v.length || Math.max(...v) - Math.min(...v) <= 1; };
+        const decale = cartes.some(x => { const k = boite(x), q = boite(x.querySelector('p')); return Math.abs((q.top - k.top) - (k.bottom - q.bottom)) > 2; });
+        return {cartes: !egal(x => boite(x).height) || !egal(x => boite(x).width), decale, reste: Math.round(innerHeight - bas), defile: m.scrollHeight > m.clientHeight, large: m.scrollWidth > m.clientWidth || (!!t && t.scrollWidth > t.clientWidth),
           texte: s(c.querySelector('.st-key-quiz [data-testid="stRadioOption"] p') || c.querySelector('[data-testid="stMarkdown"] p'))};
       });
       const cle = nom.startsWith('S') ? 'questions' : nom, o = bilan[width + 'x' + height], a = o[cle];
-      if (!a || r.reste < a.reste) o[cle] = {...r, defile: r.defile || !!a?.defile, large: r.large || !!a?.large, pire: nom};
-      else { a.defile ||= r.defile; a.large ||= r.large; }
+      if (!a || r.reste < a.reste) o[cle] = {...r, defile: r.defile || !!a?.defile, large: r.large || !!a?.large, cartes: r.cartes || !!a?.cartes, decale: r.decale || !!a?.decale, pire: nom};
+      else for (const k of ['defile', 'large', 'cartes', 'decale']) a[k] ||= r[k];
     }
   };
   await p.goto(URL_APP);
@@ -49,8 +53,8 @@ const ECRANS = [[412, 732], [393, 690], [390, 664], [384, 700], [360, 660], [360
   let echec = false;
   for (const [e, o] of Object.entries(bilan)) {
     console.log(e.padEnd(9), Object.entries(o).map(([n, r]) => {
-      echec ||= r.defile || r.large;
-      return `${n} ${r.reste} px, texte ${r.texte}${n === 'questions' ? ` ${r.pire.slice(2)}` : ''}${r.defile ? ' DÉFILE' : ''}${r.large ? ' TROP LARGE' : ''}`;
+      echec ||= r.defile || r.large || r.cartes || r.decale;
+      return `${n} ${r.reste} px, texte ${r.texte}${n === 'questions' ? ` ${r.pire.slice(2)}` : ''}${r.defile ? ' DÉFILE' : ''}${r.large ? ' TROP LARGE' : ''}${r.cartes ? ' CARTES INÉGALES' : ''}${r.decale ? ' TEXTE NON CENTRÉ' : ''}`;
     }).join(' | '));
   }
   await b.close();

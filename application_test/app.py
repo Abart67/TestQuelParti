@@ -126,9 +126,11 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
 .kpi-label{font-size:.8rem;color:#6b7280;line-height:1.25;}
 .st-key-quiz [data-testid="stElementContainer"]:has([data-testid="stRadio"]),.st-key-quiz [data-testid="stRadio"],.st-key-quiz [data-testid="stRadio"] > div,.st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{width:100% !important;}
 .st-key-quiz [data-testid="stRadio"] [role="radiogroup"] > div{display:flex;width:100%;align-self:stretch;}
+/* Règle : dans une question, toutes les cartes de réponse ont la même taille ; leur texte est centré verticalement */
+.st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{display:grid !important;grid-auto-rows:1fr;align-items:stretch !important;gap:8px;}
 /* Contours : gris soutenu pour les réponses (contraste de 3:1 avec le fond blanc, norme WCAG 1.4.11),
    gris plus léger pour les déroulants, afin de les distinguer des réponses */
-.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #8a94a6;border-radius:12px;padding:10px 12px;margin-bottom:8px;width:100% !important;background:#fff;color:#111827;cursor:pointer;transition:border-color .15s,background-color .15s;}
+.st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{display:flex;align-items:center !important;flex:1 1 auto;align-self:stretch;box-sizing:border-box;border:1px solid #8a94a6;border-radius:12px;padding:10px 12px;margin-bottom:0;width:100% !important;background:#fff;color:#111827;cursor:pointer;transition:border-color .15s,background-color .15s;}
 [data-testid="stExpander"] details{border:1px solid #cfd5de !important;border-radius:12px !important;}
 .q-titre{font-size:.9rem;color:#1f2937;line-height:1.3;}
 .q-text{font-weight:700;line-height:1.35;margin:.1rem 0 0;}
@@ -142,10 +144,9 @@ h1{font-size:1.7rem !important;line-height:1.2 !important;}
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:hover{border-color:#4b5563;}
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]:has(input:checked):hover{border-color:#e11d74;}
 }
-/* Mobile : police réduite au minimum confortable (14 px), cartes de même hauteur dans une question */
+/* Mobile : police réduite au minimum confortable (14 px) */
 @media (max-width:640px){
-  .st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{display:grid !important;grid-auto-rows:1fr;align-items:stretch !important;gap:8px;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{margin-bottom:0;padding:8px 10px;}
+  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{padding:8px 10px;}
   .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"] p{font-size:14px;line-height:1.35;}
 }
 /* Très petits écrans (320 px) : marges réduites pour tenir en 3 lignes */
@@ -602,7 +603,6 @@ CSS_QUIZ = CSS_ECRAN + """
 .st-key-quiz_nav button p{font-size:min(4.2vw,16px);}
 @media (max-width:640px){
   .st-key-quiz [data-testid="stRadio"] [role="radiogroup"]{gap:6px;}
-  .st-key-quiz [data-testid="stRadio"] label[data-testid="stRadioOption"]{margin-bottom:0;}
 }
 </style>
 """
@@ -614,9 +614,9 @@ CSS_QUIZ = CSS_ECRAN + """
 def page_home():
     st.markdown(CSS_ACCUEIL, unsafe_allow_html=True)
     st.title("Cartographie politique")
-    st.write(f"Prenez position sur {len(QUESTIONS)} questions, regroupées en {len(SUJETS)} sujets (environ 15 minutes), pour situer vos opinions par rapport à "
-             f"{len(PARTY_ORDER)} partis : votre famille politique, les partis les plus proches de vous et votre "
-             "position sur 5 grands thèmes.")
+    st.write("Prenez position sur 5 grands thèmes (économie, culture, institutions, écologie et international) par rapport aux "
+             f"{len(PARTY_ORDER)} principaux partis en lice pour la présidentielle de 2027, et découvrez vos proximités avec tel ou "
+             "tel parti et telle ou telle famille politique.")
     st.info("**Navigation** : touchez l'icône **»** (chevron) en haut à gauche de l'écran pour ouvrir la barre "
             "latérale et passer d'une page à l'autre.")
     with st.expander("Les partis et leurs abréviations"):

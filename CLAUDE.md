@@ -34,7 +34,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   ancienne ou indirecte. Par sujet ou par parti : bonne à partir de 70 % de solides, moyenne de 50 à 69 %,
   faible en dessous.
 - **Affichage** : sur téléphone, chaque écran du questionnaire tient sans défilement ; ni lettre ni ordre A à D
-  visibles.
+  visibles. **Règle** (31 décembre 2026, demandée par l'utilisateur) : les cartes des réponses ont toujours la même taille pour une
+  même question ; leur texte est centré verticalement.
 - **International** (S14, S15, S17) : de A à D, on va du retrait à l'intégration, pas de la gauche à la droite.
 - **Clause « position révolutionnaire »** (28 décembre 2026) : les cases de LO restées vides sont alignées sur la
   plus proche de A entre LFI et le PCF (Faible), écologie comprise depuis le 29 décembre 2026 : LO en A
@@ -65,8 +66,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
 - **Questionnaire réduit** (31 décembre 2026, validé par l'utilisateur sur une page test) : le répondant choisit entre les 67
   questions et 17 questions, une par sujet, tirées au hasard au départ. Les partis restent calculés sur les 67 questions ; seul le
   répondant l'est sur les questions posées, chaque sujet gardant son poids. Méthode : `METHODOLOGIE.md`, § 2.10.
-- **Accueil et choix du questionnaire** (31 décembre 2026, demandé par l'utilisateur) : l'accueil garde le premier paragraphe,
-  l'encart « Navigation », le déroulant des partis et « Commencer », qui ouvre une page de choix entre les deux questionnaires.
+- **Accueil et choix du questionnaire** (31 décembre 2026, demandé par l'utilisateur) : l'accueil garde un paragraphe
+  d'introduction (texte de l'utilisateur, 5 thèmes et 13 partis), l'encart « Navigation », le déroulant des partis et « Commencer », qui ouvre une page de choix entre les deux questionnaires.
   Les deux pages tiennent à l'écran sans défilement. Pendant le questionnaire, le thème et le sujet sont sur une même ligne.
 - **Taille de texte standard** (31 décembre 2026, validé par l'utilisateur) : 18 px, un peu moins sur petit écran, pour les
   paragraphes de toutes les pages, hors cartes et déroulants (`--txt` dans `app.py`).
