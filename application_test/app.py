@@ -617,12 +617,12 @@ def page_home():
     st.write("Prenez position sur 5 grands thèmes (économie, culture, institutions, écologie et international) par rapport aux "
              f"{len(PARTY_ORDER)} principaux partis en lice pour la présidentielle de 2027, et découvrez vos proximités avec tel ou "
              "tel parti et telle ou telle famille politique.")
+    st.button("Commencer", type="primary", width="stretch", on_click=ouvrir_sas, key="btn_start")
     st.info("**Navigation** : touchez l'icône **»** (chevron) en haut à gauche de l'écran pour ouvrir la barre "
             "latérale et passer d'une page à l'autre.")
     with st.expander("Les partis et leurs abréviations"):
         items = "".join(f'<div class="legend-item">{pill(s)}<span>{NAMES[s]}</span></div>' for s in PARTY_ORDER)
         st.markdown(f'<div class="legend-grid">{items}</div>', unsafe_allow_html=True)
-    st.button("Commencer", type="primary", width="stretch", on_click=ouvrir_sas, key="btn_start")
 
 
 def page_sas():
