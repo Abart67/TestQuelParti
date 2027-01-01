@@ -80,8 +80,8 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   réduite à un socle, les autres régimes basculant vers la capitalisation (P2215), est une rupture avec le cadre actuel, même si la
   part annoncée reste inférieure à la moitié. Aucune position changée.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur S12), règles de preuve
-  associées, relèvements de confiance du PCF ; réponses découpées en briques « à sommes égales » (page test sur S2, rien dans
-  l'application).
+  associées, relèvements de confiance du PCF ; réponses découpées en briques, avec un argument visible par réponse
+  (page test sur S2, rien dans l'application).
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
 - **Recherche dans la base et les documents** (29 décembre 2026, remplace « BM25, pas de RAG ») : « RAG allégé », avec
   `chercher.py`. Il combine mots exacts, sens des mots et questionnaire (`donnees/champs_lexicaux.yaml`). Le texte des sources
