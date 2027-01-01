@@ -76,8 +76,12 @@ l'application sont dans `application_test/CLAUDE.md` : **les lire avant de touch
   paragraphes de toutes les pages, hors cartes et déroulants (`--txt` dans `app.py`).
 - **Résultats** (31 décembre 2026, demandé par l'utilisateur) : retrait de « Ce qui vous rapproche et vous éloigne de… » et de
   « Explorer une référence ».
+- **S2.2 Nouvelle Énergie** (31 décembre 2026, confirmé par l'utilisateur) : orientation D et moyens 2 gardés. La répartition
+  réduite à un socle, les autres régimes basculant vers la capitalisation (P2215), est une rupture avec le cadre actuel, même si la
+  part annoncée reste inférieure à la moitié. Aucune position changée.
 - **En discussion, pas encore adopté** : arbre de décision par questions binaires (essai sur S12), règles de preuve
-  associées, relèvements de confiance du PCF.
+  associées, relèvements de confiance du PCF ; réponses découpées en briques « à sommes égales » (page test sur S2, rien dans
+  l'application).
 - **À reprendre** (liste à jour : `python scripts/controle.py --rapide`) : 41 liens morts, 20 adresses en double.
 - **Recherche dans la base et les documents** (29 décembre 2026, remplace « BM25, pas de RAG ») : « RAG allégé », avec
   `chercher.py`. Il combine mots exacts, sens des mots et questionnaire (`donnees/champs_lexicaux.yaml`). Le texte des sources
